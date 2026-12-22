@@ -1,0 +1,427 @@
+[
+  {
+    "id": "plate-shops-00-0",
+    "en": "copy studio",
+    "file": "plate-shops-00-0.webp"
+  },
+  {
+    "id": "plate-shops-00-1",
+    "en": "copy studio",
+    "file": "plate-shops-00-1.webp"
+  },
+  {
+    "id": "plate-shops-00-2",
+    "en": "copy studio",
+    "file": "plate-shops-00-2.webp"
+  },
+  {
+    "id": "plate-shops-01-0",
+    "en": "pharmacy",
+    "file": "plate-shops-01-0.webp"
+  },
+  {
+    "id": "plate-shops-01-1",
+    "en": "pharmacy",
+    "file": "plate-shops-01-1.webp"
+  },
+  {
+    "id": "plate-shops-01-2",
+    "en": "pharmacy",
+    "file": "plate-shops-01-2.webp"
+  },
+  {
+    "id": "plate-shops-02-0",
+    "en": "bike repair",
+    "file": "plate-shops-02-0.webp"
+  },
+  {
+    "id": "plate-shops-02-1",
+    "en": "bike repair",
+    "file": "plate-shops-02-1.webp"
+  },
+  {
+    "id": "plate-shops-02-2",
+    "en": "bike repair",
+    "file": "plate-shops-02-2.webp"
+  },
+  {
+    "id": "plate-shops-03-0",
+    "en": "flower shop",
+    "file": "plate-shops-03-0.webp"
+  },
+  {
+    "id": "plate-shops-03-1",
+    "en": "flower shop",
+    "file": "plate-shops-03-1.webp"
+  },
+  {
+    "id": "plate-shops-03-2",
+    "en": "flower shop",
+    "file": "plate-shops-03-2.webp"
+  },
+  {
+    "id": "plate-shops-04-0",
+    "en": "record shop",
+    "file": "plate-shops-04-0.webp"
+  },
+  {
+    "id": "plate-shops-04-1",
+    "en": "record shop",
+    "file": "plate-shops-04-1.webp"
+  },
+  {
+    "id": "plate-shops-04-2",
+    "en": "record shop",
+    "file": "plate-shops-04-2.webp"
+  },
+  {
+    "id": "plate-shops-05-0",
+    "en": "coffee bar",
+    "file": "plate-shops-05-0.webp"
+  },
+  {
+    "id": "plate-shops-05-1",
+    "en": "coffee bar",
+    "file": "plate-shops-05-1.webp"
+  },
+  {
+    "id": "plate-shops-05-2",
+    "en": "coffee bar",
+    "file": "plate-shops-05-2.webp"
+  },
+  {
+    "id": "plate-shops-06-0",
+    "en": "laundry",
+    "file": "plate-shops-06-0.webp"
+  },
+  {
+    "id": "plate-shops-06-1",
+    "en": "laundry",
+    "file": "plate-shops-06-1.webp"
+  },
+  {
+    "id": "plate-shops-06-2",
+    "en": "laundry",
+    "file": "plate-shops-06-2.webp"
+  },
+  {
+    "id": "plate-shops-07-0",
+    "en": "noodle house",
+    "file": "plate-shops-07-0.webp"
+  },
+  {
+    "id": "plate-shops-07-1",
+    "en": "noodle house",
+    "file": "plate-shops-07-1.webp"
+  },
+  {
+    "id": "plate-shops-07-2",
+    "en": "noodle house",
+    "file": "plate-shops-07-2.webp"
+  },
+  {
+    "id": "plate-shops-08-0",
+    "en": "fruit stall",
+    "file": "plate-shops-08-0.webp"
+  },
+  {
+    "id": "plate-shops-08-1",
+    "en": "fruit stall",
+    "file": "plate-shops-08-1.webp"
+  },
+  {
+    "id": "plate-shops-08-2",
+    "en": "fruit stall",
+    "file": "plate-shops-08-2.webp"
+  },
+  {
+    "id": "plate-shops-09-0",
+    "en": "tea room",
+    "file": "plate-shops-09-0.webp"
+  },
+  {
+    "id": "plate-shops-09-1",
+    "en": "tea room",
+    "file": "plate-shops-09-1.webp"
+  },
+  {
+    "id": "plate-shops-09-2",
+    "en": "tea room",
+    "file": "plate-shops-09-2.webp"
+  },
+  {
+    "id": "plate-shops-10-0",
+    "en": "bookshop",
+    "file": "plate-shops-10-0.webp"
+  },
+  {
+    "id": "plate-shops-10-1",
+    "en": "bookshop",
+    "file": "plate-shops-10-1.webp"
+  },
+  {
+    "id": "plate-shops-10-2",
+    "en": "bookshop",
+    "file": "plate-shops-10-2.webp"
+  },
+  {
+    "id": "plate-shops-11-0",
+    "en": "tailor",
+    "file": "plate-shops-11-0.webp"
+  },
+  {
+    "id": "plate-shops-11-1",
+    "en": "tailor",
+    "file": "plate-shops-11-1.webp"
+  },
+  {
+    "id": "plate-shops-11-2",
+    "en": "tailor",
+    "file": "plate-shops-11-2.webp"
+  },
+  {
+    "id": "plate-shops-12-0",
+    "en": "ceramics",
+    "file": "plate-shops-12-0.webp"
+  },
+  {
+    "id": "plate-shops-12-1",
+    "en": "ceramics",
+    "file": "plate-shops-12-1.webp"
+  },
+  {
+    "id": "plate-shops-12-2",
+    "en": "ceramics",
+    "file": "plate-shops-12-2.webp"
+  },
+  {
+    "id": "plate-shops-13-0",
+    "en": "key cutter",
+    "file": "plate-shops-13-0.webp"
+  },
+  {
+    "id": "plate-shops-13-1",
+    "en": "key cutter",
+    "file": "plate-shops-13-1.webp"
+  },
+  {
+    "id": "plate-shops-13-2",
+    "en": "key cutter",
+    "file": "plate-shops-13-2.webp"
+  },
+  {
+    "id": "plate-shops-14-0",
+    "en": "bakery",
+    "file": "plate-shops-14-0.webp"
+  },
+  {
+    "id": "plate-shops-14-1",
+    "en": "bakery",
+    "file": "plate-shops-14-1.webp"
+  },
+  {
+    "id": "plate-shops-14-2",
+    "en": "bakery",
+    "file": "plate-shops-14-2.webp"
+  },
+  {
+    "id": "plate-vehicles-00-0",
+    "en": "step-through scooter",
+    "file": "plate-vehicles-00-0.webp"
+  },
+  {
+    "id": "plate-vehicles-00-1",
+    "en": "step-through scooter",
+    "file": "plate-vehicles-00-1.webp"
+  },
+  {
+    "id": "plate-vehicles-01-0",
+    "en": "motorbike",
+    "file": "plate-vehicles-01-0.webp"
+  },
+  {
+    "id": "plate-vehicles-01-1",
+    "en": "motorbike",
+    "file": "plate-vehicles-01-1.webp"
+  },
+  {
+    "id": "plate-vehicles-02-0",
+    "en": "songthaew",
+    "file": "plate-vehicles-02-0.webp"
+  },
+  {
+    "id": "plate-vehicles-02-1",
+    "en": "songthaew",
+    "file": "plate-vehicles-02-1.webp"
+  },
+  {
+    "id": "plate-vehicles-03-0",
+    "en": "tuk tuk",
+    "file": "plate-vehicles-03-0.webp"
+  },
+  {
+    "id": "plate-vehicles-03-1",
+    "en": "tuk tuk",
+    "file": "plate-vehicles-03-1.webp"
+  },
+  {
+    "id": "plate-vehicles-04-0",
+    "en": "hatchback",
+    "file": "plate-vehicles-04-0.webp"
+  },
+  {
+    "id": "plate-vehicles-04-1",
+    "en": "hatchback",
+    "file": "plate-vehicles-04-1.webp"
+  },
+  {
+    "id": "plate-vehicles-05-0",
+    "en": "pickup truck",
+    "file": "plate-vehicles-05-0.webp"
+  },
+  {
+    "id": "plate-vehicles-05-1",
+    "en": "pickup truck",
+    "file": "plate-vehicles-05-1.webp"
+  },
+  {
+    "id": "plate-vehicles-06-0",
+    "en": "campus shuttle",
+    "file": "plate-vehicles-06-0.webp"
+  },
+  {
+    "id": "plate-vehicles-06-1",
+    "en": "campus shuttle",
+    "file": "plate-vehicles-06-1.webp"
+  },
+  {
+    "id": "plate-vehicles-07-0",
+    "en": "delivery van",
+    "file": "plate-vehicles-07-0.webp"
+  },
+  {
+    "id": "plate-vehicles-07-1",
+    "en": "delivery van",
+    "file": "plate-vehicles-07-1.webp"
+  },
+  {
+    "id": "plate-vehicles-08-0",
+    "en": "bicycle",
+    "file": "plate-vehicles-08-0.webp"
+  },
+  {
+    "id": "plate-vehicles-08-1",
+    "en": "bicycle",
+    "file": "plate-vehicles-08-1.webp"
+  },
+  {
+    "id": "plate-vehicles-09-0",
+    "en": "sedan",
+    "file": "plate-vehicles-09-0.webp"
+  },
+  {
+    "id": "plate-vehicles-09-1",
+    "en": "sedan",
+    "file": "plate-vehicles-09-1.webp"
+  },
+  {
+    "id": "plate-people-00-0",
+    "en": "student",
+    "file": "plate-people-00-0.webp"
+  },
+  {
+    "id": "plate-people-00-1",
+    "en": "student",
+    "file": "plate-people-00-1.webp"
+  },
+  {
+    "id": "plate-people-01-0",
+    "en": "lecturer",
+    "file": "plate-people-01-0.webp"
+  },
+  {
+    "id": "plate-people-01-1",
+    "en": "lecturer",
+    "file": "plate-people-01-1.webp"
+  },
+  {
+    "id": "plate-people-02-0",
+    "en": "runner",
+    "file": "plate-people-02-0.webp"
+  },
+  {
+    "id": "plate-people-02-1",
+    "en": "runner",
+    "file": "plate-people-02-1.webp"
+  },
+  {
+    "id": "plate-people-03-0",
+    "en": "food vendor",
+    "file": "plate-people-03-0.webp"
+  },
+  {
+    "id": "plate-people-03-1",
+    "en": "food vendor",
+    "file": "plate-people-03-1.webp"
+  },
+  {
+    "id": "plate-people-04-0",
+    "en": "barista",
+    "file": "plate-people-04-0.webp"
+  },
+  {
+    "id": "plate-people-04-1",
+    "en": "barista",
+    "file": "plate-people-04-1.webp"
+  },
+  {
+    "id": "plate-people-05-0",
+    "en": "courier",
+    "file": "plate-people-05-0.webp"
+  },
+  {
+    "id": "plate-people-05-1",
+    "en": "courier",
+    "file": "plate-people-05-1.webp"
+  },
+  {
+    "id": "plate-people-06-0",
+    "en": "artist",
+    "file": "plate-people-06-0.webp"
+  },
+  {
+    "id": "plate-people-06-1",
+    "en": "artist",
+    "file": "plate-people-06-1.webp"
+  },
+  {
+    "id": "plate-people-07-0",
+    "en": "gardener",
+    "file": "plate-people-07-0.webp"
+  },
+  {
+    "id": "plate-people-07-1",
+    "en": "gardener",
+    "file": "plate-people-07-1.webp"
+  },
+  {
+    "id": "plate-people-08-0",
+    "en": "commuter",
+    "file": "plate-people-08-0.webp"
+  },
+  {
+    "id": "plate-people-08-1",
+    "en": "commuter",
+    "file": "plate-people-08-1.webp"
+  },
+  {
+    "id": "plate-people-09-0",
+    "en": "visitor",
+    "file": "plate-people-09-0.webp"
+  },
+  {
+    "id": "plate-people-09-1",
+    "en": "visitor",
+    "file": "plate-people-09-1.webp"
+  }
+]

@@ -1,0 +1,1154 @@
+{
+  "mission-00-opening-th": {
+    "file": "mission-00-opening-th-b.mp3",
+    "speaker": "Nok",
+    "voice": "coral",
+    "script": "มาถึงประตู มอ ชอ แล้ว ช่วยฉันดูชุดวิทยุที่มีคนเอามาคืนหน่อยสิ",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-00-opening-en": {
+    "file": "mission-00-opening-en-b.mp3",
+    "speaker": "Nok",
+    "voice": "coral",
+    "script": "At CMU’s main gate, help me inspect this returned radio kit.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-00-success-th": {
+    "file": "mission-00-success-th-b.mp3",
+    "speaker": "Nok",
+    "voice": "coral",
+    "script": "ป้ายพาเรามาถูกที่แล้ว พรุ่งนี้เช้ามาฟังกันว่าอ่างแก้วมีเสียงอะไรบ้าง",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-00-success-en": {
+    "file": "mission-00-success-en-b.mp3",
+    "speaker": "Nok",
+    "voice": "coral",
+    "script": "The label led us here. Tomorrow morning, let’s listen.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-01-opening-th": {
+    "file": "mission-01-opening-th.mp3",
+    "speaker": "Ton",
+    "voice": "ash",
+    "script": "ไปเอาเสียงเช้าที่อ่างแก้วกัน หวังว่าเครื่องอัดจะตื่นเช้ากว่าฉันนะ",
+    "match": 0.9531,
+    "review": false
+  },
+  "mission-01-opening-en": {
+    "file": "mission-01-opening-en.mp3",
+    "speaker": "Ton",
+    "voice": "ash",
+    "script": "Let’s collect the lake recording. Hope it woke before me.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-01-success-th": {
+    "file": "mission-01-success-th.mp3",
+    "speaker": "Ton",
+    "voice": "ash",
+    "script": "เจอสายแล้ว แถวตลาดข้างหน้าอาจมีคนช่วยเราได้",
+    "match": 0.9767,
+    "review": false
+  },
+  "mission-01-success-en": {
+    "file": "mission-01-success-en.mp3",
+    "speaker": "Ton",
+    "voice": "ash",
+    "script": "There’s our cable. Someone near the market might help us.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-02-opening-th": {
+    "file": "mission-02-opening-th.mp3",
+    "speaker": "Pim",
+    "voice": "nova",
+    "script": "สายตรงนี้ดูไม่ไหวแล้วนะ ช่วยกันหาคนใจดีแถวนี้เถอะ",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-02-opening-en": {
+    "file": "mission-02-opening-en.mp3",
+    "speaker": "Pim",
+    "voice": "nova",
+    "script": "That cable has seen better mornings. Let’s find a helpful neighbour.",
+    "match": 0.9908,
+    "review": false
+  },
+  "mission-02-success-th": {
+    "file": "mission-02-success-th.mp3",
+    "speaker": "Pim",
+    "voice": "nova",
+    "script": "เยี่ยมเลย สายได้แล้ว ทีนี้กลับไปดูชุดวิทยุกันต่อ",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-02-success-en": {
+    "file": "mission-02-success-en.mp3",
+    "speaker": "Pim",
+    "voice": "nova",
+    "script": "Nice work. We have the cable; let’s check the radio kit next.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-03-opening-th": {
+    "file": "mission-03-opening-th.mp3",
+    "speaker": "Som",
+    "voice": "sage",
+    "script": "ได้สายสีส้มมาแล้ว ทีนี้ลองฟังกันว่าตลาดมีเสียงอะไรซ่อนอยู่",
+    "match": 0.9391,
+    "review": false
+  },
+  "mission-03-opening-en": {
+    "file": "mission-03-opening-en.mp3",
+    "speaker": "Som",
+    "voice": "sage",
+    "script": "We have the orange cable; now let's hear what the market hides.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-03-success-th": {
+    "file": "mission-03-success-th.mp3",
+    "speaker": "Som",
+    "voice": "sage",
+    "script": "เจอร้านแล้ว เสียงถนนก็ติดมาเพียบ หวังว่าหมึกจะพูดเก่งน้อยกว่านะ",
+    "match": 0.9836,
+    "review": false
+  },
+  "mission-03-success-en": {
+    "file": "mission-03-success-en.mp3",
+    "speaker": "Som",
+    "voice": "sage",
+    "script": "We found the booth; hopefully its ink talks less than traffic.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-04-opening-th": {
+    "file": "mission-04-opening-th.mp3",
+    "speaker": "Lek",
+    "voice": "onyx",
+    "script": "ปลอกใหม่รออยู่ที่ซุ้มอิฐ วันนิมมานไปกันเถอะ เดี๋ยวกระดาษคิดถึงเรา",
+    "match": 0.9524,
+    "review": false
+  },
+  "mission-04-opening-en": {
+    "file": "mission-04-opening-en.mp3",
+    "speaker": "Lek",
+    "voice": "onyx",
+    "script": "The new sleeve awaits at One Nimman. Paper gets lonely.",
+    "match": 0.9773,
+    "review": false
+  },
+  "mission-04-success-th": {
+    "file": "mission-04-success-th.mp3",
+    "speaker": "Lek",
+    "voice": "onyx",
+    "script": "มีช่องเสียงสี่ช่องกับกระดิ่งว่างหนึ่งดวง มหาวิทยาลัยคงมีการบ้านให้เราแล้ว",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-04-success-en": {
+    "file": "mission-04-success-en.mp3",
+    "speaker": "Lek",
+    "voice": "onyx",
+    "script": "Four sound spaces and an empty bell. Campus has homework for us.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-05-opening-th": {
+    "file": "mission-05-opening-th.mp3",
+    "speaker": "Ton",
+    "voice": "ash",
+    "script": "ปลอกที่พิมพ์มาใหม่มีช่องว่างสี่ช่อง ลองตามจักรยานไปหาเสียงแรกกัน",
+    "match": 0.9431,
+    "review": false
+  },
+  "mission-05-opening-en": {
+    "file": "mission-05-opening-en.mp3",
+    "speaker": "Ton",
+    "voice": "ash",
+    "script": "Four blanks on the sleeve. Let’s follow those bikes.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-05-success-th": {
+    "file": "mission-05-success-th-c.mp3",
+    "speaker": "Ton",
+    "voice": "ash",
+    "script": "ตรงนี้เงียบดีนะ ไว้ฟังเสียงแรกกัน จักรยานคงไม่บ่นหรอก",
+    "match": 0.9901,
+    "review": false
+  },
+  "mission-05-success-en": {
+    "file": "mission-05-success-en.mp3",
+    "speaker": "Ton",
+    "voice": "ash",
+    "script": "Good spot. Let’s listen here; the bicycles won’t complain.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-06-opening-th": {
+    "file": "mission-06-opening-th.mp3",
+    "speaker": "Pim",
+    "voice": "nova",
+    "script": "ทางอ้อมเช้านี้อาจมีเสียงที่เราตามหาอยู่นะ",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-06-opening-en": {
+    "file": "mission-06-opening-en.mp3",
+    "speaker": "Pim",
+    "voice": "nova",
+    "script": "This detour might have the sound we need.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-06-success-th": {
+    "file": "mission-06-success-th.mp3",
+    "speaker": "Pim",
+    "voice": "nova",
+    "script": "ได้สองเสียงแล้ว คราวนี้ไปฟังเสียงบานประตูตลาดกัน",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-06-success-en": {
+    "file": "mission-06-success-en.mp3",
+    "speaker": "Pim",
+    "voice": "nova",
+    "script": "Two sounds down. Let's listen for market shutters next.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-07-opening-th": {
+    "file": "mission-07-opening-th.mp3",
+    "speaker": "Som",
+    "voice": "sage",
+    "script": "มาถึงแยกเมญ่าแล้ว เอาสองเสียงนั้นไปชวนเพื่อนบ้านช่วยกัน",
+    "match": 0.9533,
+    "review": false
+  },
+  "mission-07-opening-en": {
+    "file": "mission-07-opening-en.mp3",
+    "speaker": "Som",
+    "voice": "sage",
+    "script": "At MAYA intersection, let’s use those two samples to earn a neighbour’s help.",
+    "match": 0.9917,
+    "review": false
+  },
+  "mission-07-success-th": {
+    "file": "mission-07-success-th.mp3",
+    "speaker": "Som",
+    "voice": "sage",
+    "script": "ป้านวลยอมช่วยแล้ว ไปทางซุ้มโค้งกัน หูฉันยังว่างอยู่",
+    "match": 0.8866,
+    "review": false
+  },
+  "mission-07-success-en": {
+    "file": "mission-07-success-en.mp3",
+    "speaker": "Som",
+    "voice": "sage",
+    "script": "Nuan’s on board. Let’s head for the arches; my ears are available.",
+    "match": 0.9412,
+    "review": false
+  },
+  "mission-08-opening-th": {
+    "file": "mission-08-opening-th.mp3",
+    "speaker": "Lek",
+    "voice": "onyx",
+    "script": "จากมาลินพลาซ่าไปฟังเสียงเช้ากัน เทปยังขาดท่อนแรกอยู่",
+    "match": 0.9505,
+    "review": false
+  },
+  "mission-08-opening-en": {
+    "file": "mission-08-opening-en.mp3",
+    "speaker": "Lek",
+    "voice": "onyx",
+    "script": "From Malin Plaza, let’s find the tape’s missing morning.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-08-success-th": {
+    "file": "mission-08-success-th.mp3",
+    "speaker": "Lek",
+    "voice": "onyx",
+    "script": "เข้าจังหวะแล้ว เก็บเสียงไว้ก่อน เดี๋ยวค่อยไปต่อที่ประตู",
+    "match": 0.972,
+    "review": false
+  },
+  "mission-08-success-en": {
+    "file": "mission-08-success-en.mp3",
+    "speaker": "Lek",
+    "voice": "onyx",
+    "script": "That’s the rhythm! Keep those recordings handy for the gate.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-09-opening-th": {
+    "file": "mission-09-opening-th.mp3",
+    "speaker": "Win",
+    "voice": "echo",
+    "script": "เอามิกซ์ไปส่งกันเถอะ เช้านี้ติดอยู่ในเทปเรียบร้อยแล้ว",
+    "match": 0.9808,
+    "review": false
+  },
+  "mission-09-opening-en": {
+    "file": "mission-09-opening-en.mp3",
+    "speaker": "Win",
+    "voice": "echo",
+    "script": "Let’s deliver the mix; morning is safely on tape.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-09-success-th": {
+    "file": "mission-09-success-th-b.mp3",
+    "speaker": "Win",
+    "voice": "echo",
+    "script": "ส่งเรียบร้อย ฟังสิ เทปมีเสียงรถสั่นแถมมาด้วย",
+    "match": 0.9762,
+    "review": false
+  },
+  "mission-09-success-en": {
+    "file": "mission-09-success-en.mp3",
+    "speaker": "Win",
+    "voice": "echo",
+    "script": "Delivered! Listen, the tape threw in a rattling truck.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-10-opening-th": {
+    "file": "mission-10-opening-th-c.mp3",
+    "speaker": "Pim",
+    "voice": "nova",
+    "script": "ส่งมิกซ์เช้าแล้ว เทปก็ปล่อยเสียงกุกกักออกมาอีกจนได้",
+    "match": 0.9697,
+    "review": false
+  },
+  "mission-10-opening-en": {
+    "file": "mission-10-opening-en.mp3",
+    "speaker": "Pim",
+    "voice": "nova",
+    "script": "Morning mix delivered, and the tape has rattled awake again.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-10-success-th": {
+    "file": "mission-10-success-th.mp3",
+    "speaker": "Pim",
+    "voice": "nova",
+    "script": "คำบอกเล่านี้พาเราไปต่อได้ หวังว่ารถจะจำเราไม่ได้นะ",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-10-success-en": {
+    "file": "mission-10-success-en.mp3",
+    "speaker": "Pim",
+    "voice": "nova",
+    "script": "That description gives us a lead; hope the truck forgets us.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-11-opening-th": {
+    "file": "mission-11-opening-th.mp3",
+    "speaker": "Som",
+    "voice": "sage",
+    "script": "รถติดก็มีจังหวะนะ ตามทางอ้อมไปด้วยกันเถอะ",
+    "match": 0.963,
+    "review": false
+  },
+  "mission-11-opening-en": {
+    "file": "mission-11-opening-en.mp3",
+    "speaker": "Som",
+    "voice": "sage",
+    "script": "Even traffic has a rhythm. Follow the detour with me.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-11-success-th": {
+    "file": "mission-11-success-th-c.mp3",
+    "speaker": "Som",
+    "voice": "sage",
+    "script": "คันนี้แหละ ลายตรงกัน ไว้รถจอดแล้วค่อยดูม้านั่งกัน",
+    "match": 0.9362,
+    "review": false
+  },
+  "mission-11-success-en": {
+    "file": "mission-11-success-en.mp3",
+    "speaker": "Som",
+    "voice": "sage",
+    "script": "That’s our truck. Let’s look at the bench once it parks.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-12-opening-th": {
+    "file": "mission-12-opening-th.mp3",
+    "speaker": "Lek",
+    "voice": "onyx",
+    "script": "เจอรถคันที่ใช่แล้ว มาลองฟังม้านั่งมันบ่นกัน",
+    "match": 0.988,
+    "review": false
+  },
+  "mission-12-opening-en": {
+    "file": "mission-12-opening-en.mp3",
+    "speaker": "Lek",
+    "voice": "onyx",
+    "script": "You found the right truck. Let’s hear its bench complain.",
+    "match": 0.989,
+    "review": false
+  },
+  "mission-12-success-th": {
+    "file": "mission-12-success-th-c.mp3",
+    "speaker": "Lek",
+    "voice": "onyx",
+    "script": "ช่างฟังออกแล้ว ทีนี้เรามาหาทางหยุดเสียงบ่นกัน",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-12-success-en": {
+    "file": "mission-12-success-en.mp3",
+    "speaker": "Lek",
+    "voice": "onyx",
+    "script": "The mechanic recognises it. Now let’s quiet that complaint.",
+    "match": 0.9792,
+    "review": false
+  },
+  "mission-13-opening-th": {
+    "file": "mission-13-opening-th.mp3",
+    "speaker": "Win",
+    "voice": "echo",
+    "script": "มาลินพลาซ่ามีคำตอบแล้ว แต่หูเธอยังต้องทำงานอีกหน่อย",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-13-opening-en": {
+    "file": "mission-13-opening-en.mp3",
+    "speaker": "Win",
+    "voice": "echo",
+    "script": "Malin Plaza has answers, but your ears aren't off duty.",
+    "match": 0.9655,
+    "review": false
+  },
+  "mission-13-success-th": {
+    "file": "mission-13-success-th.mp3",
+    "speaker": "Win",
+    "voice": "echo",
+    "script": "จังหวะบ่ายได้แล้ว รถก็เงียบลง เหลือพาเขากลับบ้าน",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-13-success-en": {
+    "file": "mission-13-success-en.mp3",
+    "speaker": "Win",
+    "voice": "echo",
+    "script": "There's our afternoon rhythm. Now the truck needs its ride home.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-14-opening-th": {
+    "file": "mission-14-opening-th-b.mp3",
+    "speaker": "Nok",
+    "voice": "coral",
+    "script": "แหวนรองช่วยไว้ได้เยอะเลยนะ ไปส่งรถกับจังหวะบ่ายกัน",
+    "match": 0.9796,
+    "review": false
+  },
+  "mission-14-opening-en": {
+    "file": "mission-14-opening-en.mp3",
+    "speaker": "Nok",
+    "voice": "coral",
+    "script": "Those washers earned their keep. Let’s deliver the afternoon rhythm.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-14-success-th": {
+    "file": "mission-14-success-th.mp3",
+    "speaker": "Nok",
+    "voice": "coral",
+    "script": "ส่งครบแล้ว เมฆทางตลาดนั่นดูเหมือนกำลังซ้อมเข้าจังหวะนะ",
+    "match": 0.963,
+    "review": false
+  },
+  "mission-14-success-en": {
+    "file": "mission-14-success-en.mp3",
+    "speaker": "Nok",
+    "voice": "coral",
+    "script": "Delivery complete. Those clouds over the market look ready to join in.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-15-opening-th": {
+    "file": "mission-15-opening-th.mp3",
+    "speaker": "Som",
+    "voice": "sage",
+    "script": "ส่งเสียงรถไว้ที่ประตูแล้ว ไปหาจังหวะตลาดกันก่อนฝนจะมา",
+    "match": 0.9714,
+    "review": false
+  },
+  "mission-15-opening-en": {
+    "file": "mission-15-opening-en.mp3",
+    "speaker": "Som",
+    "voice": "sage",
+    "script": "The truck rhythm is delivered. Let’s find the market beat before rain.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-15-success-th": {
+    "file": "mission-15-success-th-c.mp3",
+    "speaker": "Som",
+    "voice": "sage",
+    "script": "เครื่องรอดแล้ว โสมว่าเบาะแสเครื่องครัวนั่นคุ้มเดินลุยฝนหน่อยนะ",
+    "match": 0.95,
+    "review": false
+  },
+  "mission-15-success-en": {
+    "file": "mission-15-success-en.mp3",
+    "speaker": "Som",
+    "voice": "sage",
+    "script": "Recorder saved. That kitchen-gear lead was worth a little rain.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-16-opening-th": {
+    "file": "mission-16-opening-th.mp3",
+    "speaker": "Lek",
+    "voice": "onyx",
+    "script": "เครื่องอัดรอดแล้ว ทีนี้ไปหาจังหวะฝนกัน",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-16-opening-en": {
+    "file": "mission-16-opening-en.mp3",
+    "speaker": "Lek",
+    "voice": "onyx",
+    "script": "The recorder’s safe. Now let’s catch the rain’s rhythm.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-16-success-th": {
+    "file": "mission-16-success-th.mp3",
+    "speaker": "Lek",
+    "voice": "onyx",
+    "script": "เก่งมาก ร่มแห้ง แถมฝนยังอัดจังหวะฝากเราไว้ด้วย",
+    "match": 0.9438,
+    "review": false
+  },
+  "mission-16-success-en": {
+    "file": "mission-16-success-en.mp3",
+    "speaker": "Lek",
+    "voice": "onyx",
+    "script": "Nice work. The umbrella’s dry, and the rain kept time.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-17-opening-th": {
+    "file": "mission-17-opening-th.mp3",
+    "speaker": "Win",
+    "voice": "echo",
+    "script": "ร่มถึงแยกแบบแห้ง ๆ แล้ว เก่งมาก ไปช่วยตลาดกันต่อ",
+    "match": 0.9451,
+    "review": false
+  },
+  "mission-17-opening-en": {
+    "file": "mission-17-opening-en.mp3",
+    "speaker": "Win",
+    "voice": "echo",
+    "script": "The umbrella made it dry. Now let's help the market.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-17-success-th": {
+    "file": "mission-17-success-th.mp3",
+    "speaker": "Win",
+    "voice": "echo",
+    "script": "ป้านวลยอมช่วยแล้ว ครัวนี้มีหวังดังกว่าฝนอีกนะ",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-17-success-en": {
+    "file": "mission-17-success-en.mp3",
+    "speaker": "Win",
+    "voice": "echo",
+    "script": "Aunt Nuan's in. Her kitchen might just outplay the rain.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-18-opening-th": {
+    "file": "mission-18-opening-th.mp3",
+    "speaker": "Nok",
+    "voice": "coral",
+    "script": "ฝนกลบเสียงตลาดหมดเลย เอาเสียงครัวมาแทนกันไหม",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-18-opening-en": {
+    "file": "mission-18-opening-en.mp3",
+    "speaker": "Nok",
+    "voice": "coral",
+    "script": "The rain drowned our market; shall we borrow the kitchen instead?",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-18-success-th": {
+    "file": "mission-18-success-th.mp3",
+    "speaker": "Nok",
+    "voice": "coral",
+    "script": "เรามาถึงแล้ว ครัววงนี้ยังไม่ได้เก็บเครื่องนะ",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-18-success-en": {
+    "file": "mission-18-success-en.mp3",
+    "speaker": "Nok",
+    "voice": "coral",
+    "script": "We made it; our kitchen orchestra isn't packing up yet.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-19-opening-th": {
+    "file": "mission-19-opening-th.mp3",
+    "speaker": "Ton",
+    "voice": "ash",
+    "script": "เครื่องครัวครบสามชิ้นแล้ว เหลือแค่เอาเพลงฝนไปส่งกัน",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-19-opening-en": {
+    "file": "mission-19-opening-en.mp3",
+    "speaker": "Ton",
+    "voice": "ash",
+    "script": "Three utensils, one rain movement. Let’s deliver them together.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-19-success-th": {
+    "file": "mission-19-success-th.mp3",
+    "speaker": "Ton",
+    "voice": "ash",
+    "script": "ฝนมาถึงแล้ว คราวนี้ไปฟังกันต่อว่าเพลงยังขาดเสียงอะไร",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-19-success-en": {
+    "file": "mission-19-success-en.mp3",
+    "speaker": "Ton",
+    "voice": "ash",
+    "script": "The rain has arrived. Now let’s hear what’s still missing.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-20-opening-th": {
+    "file": "mission-20-opening-th.mp3",
+    "speaker": "Lek",
+    "voice": "onyx",
+    "script": "เทปทั้งสี่อยู่ครบแล้ว เหลือแค่พาเสียงปรบมือไปซ้อมกัน",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-20-opening-en": {
+    "file": "mission-20-opening-en.mp3",
+    "speaker": "Lek",
+    "voice": "onyx",
+    "script": "All four tapes are here. Let’s bring some applause to rehearsal.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-20-success-th": {
+    "file": "mission-20-success-th.mp3",
+    "speaker": "Lek",
+    "voice": "onyx",
+    "script": "เสียงดีเลย ลองเอาไปต่อกันที่ทางข้ามนะ",
+    "match": 0.9722,
+    "review": false
+  },
+  "mission-20-success-en": {
+    "file": "mission-20-success-en.mp3",
+    "speaker": "Lek",
+    "voice": "onyx",
+    "script": "That sounds good. Let’s carry it on at the crossing.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-21-opening-th": {
+    "file": "mission-21-opening-th.mp3",
+    "speaker": "Win",
+    "voice": "echo",
+    "script": "ถือเทปทั้งสี่ม้วนนั้นไว้ดี ๆ ทางอ้อมของเรารออยู่",
+    "match": 0.9451,
+    "review": false
+  },
+  "mission-21-opening-en": {
+    "file": "mission-21-opening-en.mp3",
+    "speaker": "Win",
+    "voice": "echo",
+    "script": "Keep those four tapes close; our detour awaits.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-21-success-th": {
+    "file": "mission-21-success-th.mp3",
+    "speaker": "Win",
+    "voice": "echo",
+    "script": "โน้ตสูงหลุดจากเทปไปได้ แต่หนีหูเธอไม่พ้นนะ",
+    "match": 0.975,
+    "review": false
+  },
+  "mission-21-success-en": {
+    "file": "mission-21-success-en.mp3",
+    "speaker": "Win",
+    "voice": "echo",
+    "script": "That high note escaped the tape, but not your ears.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-22-opening-th": {
+    "file": "mission-22-opening-th.mp3",
+    "speaker": "Nok",
+    "voice": "coral",
+    "script": "เสียงสูงนั่นยังติดหูนกอยู่เลย ลองตามหาแถวแยกเมญากัน",
+    "match": 0.9697,
+    "review": false
+  },
+  "mission-22-opening-en": {
+    "file": "mission-22-opening-en.mp3",
+    "speaker": "Nok",
+    "voice": "coral",
+    "script": "That high note is still in my ear. Let's follow it.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-22-success-th": {
+    "file": "mission-22-success-th-c.mp3",
+    "speaker": "Nok",
+    "voice": "coral",
+    "script": "ได้กระดิ่งครบแล้ว ไปที่ลานกัน นกยังไม่ขอเดาว่าใบไหนใช่",
+    "match": 0.9808,
+    "review": false
+  },
+  "mission-22-success-en": {
+    "file": "mission-22-success-en.mp3",
+    "speaker": "Nok",
+    "voice": "coral",
+    "script": "Three bells borrowed. At the courtyard, we'll let our ears decide.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-23-opening-th": {
+    "file": "mission-23-opening-th-b.mp3",
+    "speaker": "Ton",
+    "voice": "ash",
+    "script": "ระฆังสามใบพร้อมนะ ไปหาว่าใบไหนร้องตรงกัน",
+    "match": 0.9091,
+    "review": false
+  },
+  "mission-23-opening-en": {
+    "file": "mission-23-opening-en.mp3",
+    "speaker": "Ton",
+    "voice": "ash",
+    "script": "Three bells ready? Let's find which one sings true.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-23-success-th": {
+    "file": "mission-23-success-th.mp3",
+    "speaker": "Ton",
+    "voice": "ash",
+    "script": "นั่นแหละเสียงที่หายไป หูเธอไม่ต้องตั้งศูนย์เลยนะ",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-23-success-en": {
+    "file": "mission-23-success-en.mp3",
+    "speaker": "Ton",
+    "voice": "ash",
+    "script": "That's our missing note. Your ears need no tuning.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-24-opening-th": {
+    "file": "mission-24-opening-th.mp3",
+    "speaker": "Pim",
+    "voice": "nova",
+    "script": "เอาล่ะ เอากระดิ่งสองอันไปคืน แล้วพาเสียงที่ใช่ไปส่งกัน",
+    "match": 0.9808,
+    "review": false
+  },
+  "mission-24-opening-en": {
+    "file": "mission-24-opening-en.mp3",
+    "speaker": "Pim",
+    "voice": "nova",
+    "script": "All right, return two bells, then deliver the right ring.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-24-success-th": {
+    "file": "mission-24-success-th-c.mp3",
+    "speaker": "Pim",
+    "voice": "nova",
+    "script": "ของถึงแล้ว เสียงนี้พาเราไปนัดริมอ่างต่อได้เลย",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-24-success-en": {
+    "file": "mission-24-success-en.mp3",
+    "speaker": "Pim",
+    "voice": "nova",
+    "script": "We have the mix. Next stop: our lakeside meeting.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-25-opening-th": {
+    "file": "mission-25-opening-th.mp3",
+    "speaker": "Win",
+    "voice": "echo",
+    "script": "กริ่งใบที่เข้าคู่กับเสียงซ้อมอยู่กับเธอแล้ว ไปหาเจ้าของเสียงกัน",
+    "match": 0.9919,
+    "review": false
+  },
+  "mission-25-opening-en": {
+    "file": "mission-25-opening-en.mp3",
+    "speaker": "Win",
+    "voice": "echo",
+    "script": "You have the matching bell and rehearsal mix. Let’s find our voices.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-25-success-th": {
+    "file": "mission-25-success-th.mp3",
+    "speaker": "Win",
+    "voice": "echo",
+    "script": "ครบแล้ว มะลิรู้ด้วยว่าใครช่วยส่งเสียงของเราไปต่อได้",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-25-success-en": {
+    "file": "mission-25-success-en.mp3",
+    "speaker": "Win",
+    "voice": "echo",
+    "script": "All accounted for. Mali knows who can carry our broadcast onward.",
+    "match": 0.9533,
+    "review": false
+  },
+  "mission-26-opening-th": {
+    "file": "mission-26-opening-th.mp3",
+    "speaker": "Nok",
+    "voice": "coral",
+    "script": "เก็บบัตรอนุญาตให้ดีนะ ทางตรงปิดแล้ว แต่ทางอ้อมยังไม่ไปไหน",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-26-opening-en": {
+    "file": "mission-26-opening-en.mp3",
+    "speaker": "Nok",
+    "voice": "coral",
+    "script": "Keep those permission cards safe; our detour isn't going anywhere.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-26-success-th": {
+    "file": "mission-26-success-th.mp3",
+    "speaker": "Nok",
+    "voice": "coral",
+    "script": "รีเลย์ติดแล้ว เหลือข้ามแยกไปหาเพื่อน ๆ ที่ตลาดกัน",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-26-success-en": {
+    "file": "mission-26-success-en.mp3",
+    "speaker": "Nok",
+    "voice": "coral",
+    "script": "Relay's live. Our market friends are just across the intersection.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-27-opening-th": {
+    "file": "mission-27-opening-th.mp3",
+    "speaker": "Ton",
+    "voice": "ash",
+    "script": "เครื่องมิกเซอร์ผ่านฉลุยแล้ว ไปหาคนฟังกันเถอะ",
+    "match": 0.9767,
+    "review": false
+  },
+  "mission-27-opening-en": {
+    "file": "mission-27-opening-en.mp3",
+    "speaker": "Ton",
+    "voice": "ash",
+    "script": "The mixer passed its test. Let’s find our listeners.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-27-success-th": {
+    "file": "mission-27-success-th.mp3",
+    "speaker": "Ton",
+    "voice": "ash",
+    "script": "เสียงกริ่งพร้อมแล้ว คนก็พร้อม เหลือแค่ยกไปลานซ้อม",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-27-success-en": {
+    "file": "mission-27-success-en.mp3",
+    "speaker": "Ton",
+    "voice": "ash",
+    "script": "The bell and listeners are ready. Next stop, the courtyard.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-28-opening-th": {
+    "file": "mission-28-opening-th.mp3",
+    "speaker": "Pim",
+    "voice": "nova",
+    "script": "ที่มาลินพลาซ่า เก็บเสียงคนดูไว้นะ เดี๋ยวเราเอาความคึกคักไปด้วย",
+    "match": 0.95,
+    "review": false
+  },
+  "mission-28-opening-en": {
+    "file": "mission-28-opening-en.mp3",
+    "speaker": "Pim",
+    "voice": "nova",
+    "script": "At Malin Plaza, capture the crowd before we go.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-28-success-th": {
+    "file": "mission-28-success-th.mp3",
+    "speaker": "Pim",
+    "voice": "nova",
+    "script": "ทำได้แล้ว คนฟังยิ้มกันใหญ่ ส่วนเทปยังมีธุระต่ออีกนิด",
+    "match": 0.9515,
+    "review": false
+  },
+  "mission-28-success-en": {
+    "file": "mission-28-success-en.mp3",
+    "speaker": "Pim",
+    "voice": "nova",
+    "script": "You did it. The tape still has one errand left.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-29-opening-th": {
+    "file": "mission-29-opening-th.mp3",
+    "speaker": "Som",
+    "voice": "sage",
+    "script": "เสียงปรบมือยังอุ่นอยู่เลย ไปส่งเทปคืนกันเถอะ",
+    "match": 0.9425,
+    "review": false
+  },
+  "mission-29-opening-en": {
+    "file": "mission-29-opening-en.mp3",
+    "speaker": "Som",
+    "voice": "sage",
+    "script": "The applause is still warm; let’s return the tape.",
+    "match": 1.0,
+    "review": false
+  },
+  "mission-29-success-th": {
+    "file": "mission-29-success-th.mp3",
+    "speaker": "Som",
+    "voice": "sage",
+    "script": "เทปคืนบ้านแล้ว ม้วนเปล่านี่คงรอฟังเจ้าของเพลงคนต่อไป",
+    "match": 0.9608,
+    "review": false
+  },
+  "mission-29-success-en": {
+    "file": "mission-29-success-en.mp3",
+    "speaker": "Som",
+    "voice": "sage",
+    "script": "The tape is home; this blank one awaits its next musician.",
+    "match": 1.0,
+    "review": false
+  },
+  "radio-00-line-th": {
+    "file": "radio-00-line-th-c.mp3",
+    "speaker": "Nok",
+    "voice": "coral",
+    "script": "นี่คือซอย ซาวด์ เสียงจากเชียงใหม่ นกอยู่เป็นเพื่อนค่ะ เราจะค่อย ๆ เก็บเมืองนี้ทีละเสียง ตั้งแต่จักรยานเลี้ยวเข้าซอยจนถึงกาต้มน้ำเดือด ส่วนเสียงบ่นเรื่องรถติด เราน่าจะเก็บได้ครบก่อนอย่างอื่นค่ะ",
+    "match": 0.9973,
+    "review": false
+  },
+  "radio-00-line-en": {
+    "file": "radio-00-line-en.mp3",
+    "speaker": "Nok",
+    "voice": "coral",
+    "script": "This is Soi Sound, broadcasting from Chiang Mai. Nok here. We’ll collect the city sound by sound, from bicycles turning into lanes to kettles boiling. We’ll probably finish collecting traffic complaints first.",
+    "match": 1.0,
+    "review": false
+  },
+  "radio-01-line-th": {
+    "file": "radio-01-line-th.mp3",
+    "speaker": "Win",
+    "voice": "echo",
+    "script": "อรุณสวัสดิ์ครับ ผมวินจากซอย ซาวด์ เช้านี้อากาศเย็น หมอกลอยเหนือทะเลสาบ ส่วนนักวิ่งคนหนึ่งวิ่งแซงคำพยากรณ์ไปแล้ว ผมเดาว่าคำพยากรณ์คงยังผูกเชือกรองเท้าอยู่",
+    "match": 0.9691,
+    "review": false
+  },
+  "radio-01-line-en": {
+    "file": "radio-01-line-en.mp3",
+    "speaker": "Win",
+    "voice": "echo",
+    "script": "Good morning, I’m Win on Soi Sound. It’s a cool morning, mist is drifting over the lake, and one runner has already outrun the forecast. I’m guessing the forecast is still tying its shoes.",
+    "match": 0.9863,
+    "review": false
+  },
+  "radio-02-line-th": {
+    "file": "radio-02-line-th.mp3",
+    "speaker": "Nok",
+    "voice": "coral",
+    "script": "ฉันนกจากซอย ซาวด์ค่ะ ร้านซักผ้าถุงเท้าซ้ายสองข้างเปิดแลกถุงเท้าที่เหลือข้างเดียวแล้ว เอาคู่เหงามาฝากไว้ เผื่อเจอคู่ใหม่ ฉันชอบแนวคิดนี้นะ อย่างน้อยถุงเท้าก็มีโอกาสสมหวังมากกว่าฉัน",
+    "match": 0.9884,
+    "review": false
+  },
+  "radio-02-line-en": {
+    "file": "radio-02-line-en.mp3",
+    "speaker": "Nok",
+    "voice": "coral",
+    "script": "I'm Nok on Soi Sound. Two Left Socks Laundry is hosting a missing sock exchange. Bring your lonely sock and find it a new partner. At least one of us might get lucky.",
+    "match": 0.9845,
+    "review": false
+  },
+  "radio-03-line-th": {
+    "file": "radio-03-line-th.mp3",
+    "speaker": "Win",
+    "voice": "echo",
+    "script": "ผมวินจากซอย ซาวด์ รายงานจราจรในเกมแถว MAYA ครับ รถแดงคันหนึ่งจอดรอให้คนข้ามถนนอย่างใจเย็น รอจนคนข้ามแวะซื้อขนมแล้วเดินกลับมา คนขับบอกผมว่าไม่รีบครับ วันนี้เขามีธุระพรุ่งนี้",
+    "match": 0.9756,
+    "review": false
+  },
+  "radio-03-line-en": {
+    "file": "radio-03-line-en.mp3",
+    "speaker": "Win",
+    "voice": "echo",
+    "script": "I’m Win on Soi Sound, with the in-game traffic near MAYA. A red truck patiently waited while a pedestrian crossed, bought a snack, and came back. The driver told me he’s in no hurry; his appointment is tomorrow.",
+    "match": 0.9878,
+    "review": false
+  },
+  "radio-04-line-th": {
+    "file": "radio-04-line-th-c.mp3",
+    "speaker": "Nok",
+    "voice": "coral",
+    "script": "ฉันนกจากซอย ซาวด์ ขอส่งเสียงเชียร์วงออร์เคสตรากระดิ่งจักรยานในมหาวิทยาลัย เย็นนี้ซ้อมกันที่ลานคณะนะ ใครมีกระดิ่งก็มาแจมได้ ฉันได้ยินว่าทุกคนพร้อมมาก เหลือแค่ตกลงกันว่าคันไหนจะเป็นวาทยกร",
+    "match": 0.9888,
+    "review": false
+  },
+  "radio-04-line-en": {
+    "file": "radio-04-line-en.mp3",
+    "speaker": "Nok",
+    "voice": "coral",
+    "script": "I’m Nok from Soi Sound, sending a shout-out to the campus bike bell orchestra. Rehearsal is at the faculty courtyard this evening; bring your bell. I hear everyone’s ready, except the bikes still need a conductor.",
+    "match": 0.9971,
+    "review": false
+  },
+  "radio-05-line-th": {
+    "file": "radio-05-line-th.mp3",
+    "speaker": "Win",
+    "voice": "echo",
+    "script": "ผมวินจากซอย ซาวด์ครับ ฝนกำลังจะมาทางมาลินพลาซ่า ผ้าใบก็เตรียมโซโลกลองกันแล้ว ผมว่าจะพกร่มไปด้วย แต่สงสัยมันจะจับจังหวะไม่ค่อยได้",
+    "match": 0.9839,
+    "review": false
+  },
+  "radio-05-line-en": {
+    "file": "radio-05-line-en.mp3",
+    "speaker": "Win",
+    "voice": "echo",
+    "script": "I’m Win on Soi Sound. Rain is headed for Malin Plaza, and the tarps are already rehearsing a drum solo. I’d bring an umbrella, but I doubt it can keep a beat.",
+    "match": 0.9793,
+    "review": false
+  },
+  "radio-06-line-th": {
+    "file": "radio-06-line-th.mp3",
+    "speaker": "Nok",
+    "voice": "coral",
+    "script": "ฉันนกจากซอย ซาวด์นะ วันนี้ป้าออร์บิทมีบะหมี่พร้อมช้อนสำรองฉุกเฉิน เผื่อช้อนแรกหายไปในชามลึก ๆ ฉันชอบที่เขาเตรียมพร้อมสำหรับทุกอย่าง ยกเว้นการรอให้บะหมี่เย็น",
+    "match": 0.9574,
+    "review": false
+  },
+  "radio-06-line-en": {
+    "file": "radio-06-line-en.mp3",
+    "speaker": "Nok",
+    "voice": "coral",
+    "script": "I’m Nok on Soi Sound. Auntie Orbit’s noodles come with an emergency extra spoon, in case the first one disappears into the deep bowl. I appreciate being prepared for everything except waiting for noodles to cool.",
+    "match": 0.9794,
+    "review": false
+  },
+  "radio-07-line-th": {
+    "file": "radio-07-line-th.mp3",
+    "speaker": "Win",
+    "voice": "echo",
+    "script": "ผมวินครับ เมื่อเย็นมีคนโทรมาถามว่าทำไมม้านั่งลึกลับถึงมีเสียงกุกกัก ผมไปลองนั่งแล้วครับ เสียงยังดังอยู่ สรุปม้านั่งไม่ได้มีผี แค่ขาข้างหนึ่งหลวมกว่าคำสัญญาของผมว่าจะเข้านอนเร็ว",
+    "match": 0.9942,
+    "review": false
+  },
+  "radio-07-line-en": {
+    "file": "radio-07-line-en.mp3",
+    "speaker": "Win",
+    "voice": "echo",
+    "script": "I'm Win. A caller this evening asked why the mysterious bench keeps rattling. I sat on it myself, and the noise continued. Turns out there's no ghost; one leg is just looser than my promise to go to bed early.",
+    "match": 0.9938,
+    "review": false
+  },
+  "radio-08-line-th": {
+    "file": "radio-08-line-th.mp3",
+    "speaker": "Nok",
+    "voice": "coral",
+    "script": "นี่ซอย ซาวด์ ฉันนกเอง อีกสามนาทีเราจะเริ่มถ่ายทอดสดจากลานกลางบ้าน ใครยังหาที่นั่งไม่ได้ก็ใจเย็น ๆ นะ ฉันจองเก้าอี้ไว้แล้วหนึ่งตัว เผื่อความมั่นใจของฉันอยากนั่งพัก",
+    "match": 0.9705,
+    "review": false
+  },
+  "radio-08-line-en": {
+    "file": "radio-08-line-en.mp3",
+    "speaker": "Nok",
+    "voice": "coral",
+    "script": "This is Soi Sound, and I’m Nok. Our courtyard broadcast starts in three minutes. If you’re still looking for a seat, relax. I’ve reserved one chair in case my confidence needs a rest.",
+    "match": 0.9859,
+    "review": false
+  },
+  "radio-09-line-th": {
+    "file": "radio-09-line-th.mp3",
+    "speaker": "Win",
+    "voice": "echo",
+    "script": "ผมวินจากซอย ซาวด์ครับ วันนี้มีร่มหยดสุดท้ายมาแนะนำ ร่มคันนี้จะกางได้ก็ต่อเมื่อฝนหยุดแล้ว เหมาะสำหรับใครที่อยากเดินกลับบ้านแบบเปียก ๆ แต่ดูเตรียมตัวมาดีครับ",
+    "match": 0.9542,
+    "review": false
+  },
+  "radio-09-line-en": {
+    "file": "radio-09-line-en.mp3",
+    "speaker": "Win",
+    "voice": "echo",
+    "script": "I’m Win on Soi Sound, recommending Last Drop Umbrellas. They only open after the rain stops, so you can walk home soaked while looking like someone who planned ahead.",
+    "match": 0.985,
+    "review": false
+  },
+  "radio-10-line-th": {
+    "file": "radio-10-line-th-c.mp3",
+    "speaker": "Nok",
+    "voice": "coral",
+    "script": "คืนนี้ที่อ่างเก็บน้ำ ลมเย็นกำลังดี ฉันนกมองเห็นดาวเต็มฟ้าเลย ใครออกมาเดินเล่นก็พกเสื้อคลุมมาด้วยนะ ส่วนฉันพกความหวังมาแล้ว แต่ดูเหมือนลมจะเย็นกว่านั้น",
+    "match": 1.0,
+    "review": false
+  },
+  "radio-10-line-en": {
+    "file": "radio-10-line-en.mp3",
+    "speaker": "Nok",
+    "voice": "coral",
+    "script": "Tonight by the reservoir, the breeze is pleasantly cool and I can see stars scattered overhead. If you’re out for a walk, bring a jacket. I brought optimism, but it turns out the breeze is cooler.",
+    "match": 1.0,
+    "review": false
+  },
+  "radio-11-line-th": {
+    "file": "radio-11-line-th.mp3",
+    "speaker": "Win",
+    "voice": "echo",
+    "script": "ผมวินขอลาคลื่นซอย ซาวด์ ขอบคุณชาวซอยที่ให้ผมยืมเสียงจักรยาน เสียงทักทาย และเสียงกวาดลานไปออกอากาศนะครับ คืนเสียงครบแล้ว เหลือแต่เสียงบ่นเรื่องรถติด อันนั้นไม่มีใครมารับคืนเลย",
+    "match": 1.0,
+    "review": false
+  },
+  "radio-11-line-en": {
+    "file": "radio-11-line-en.mp3",
+    "speaker": "Win",
+    "voice": "echo",
+    "script": "I'm Win, signing off from Soi Sound. Thanks to the neighbourhood for lending me your bicycle bells, greetings, and sweeping sounds. I've returned them all, except the traffic complaints. Nobody came to collect those.",
+    "match": 0.9913,
+    "review": false
+  }
+}

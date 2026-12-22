@@ -1,0 +1,86 @@
+[
+  {
+    "line": {
+      "th": "นี่คือซอยซาวด์ เสียงจากเชียงใหม่ นกอยู่เป็นเพื่อนค่ะ เราจะค่อย ๆ เก็บเมืองนี้ทีละเสียง ตั้งแต่จักรยานเลี้ยวเข้าซอยจนถึงกาต้มน้ำเดือด ส่วนเสียงบ่นเรื่องรถติด เราน่าจะเก็บได้ครบก่อนอย่างอื่นค่ะ",
+      "en": "This is Soi Sound, broadcasting from Chiang Mai. Nok here. We’ll collect the city sound by sound, from bicycles turning into lanes to kettles boiling. We’ll probably finish collecting traffic complaints first."
+    },
+    "id": "radio-00"
+  },
+  {
+    "line": {
+      "th": "อรุณสวัสดิ์ครับ ผมวินจากซอยซาวด์ เช้านี้อากาศเย็น หมอกลอยเหนือทะเลสาบ ส่วนนักวิ่งคนหนึ่งวิ่งแซงคำพยากรณ์ไปแล้ว ผมเดาว่าคำพยากรณ์คงยังผูกเชือกรองเท้าอยู่",
+      "en": "Good morning, I’m Win on Soi Sound. It’s a cool morning, mist is drifting over the lake, and one runner has already outrun the forecast. I’m guessing the forecast is still tying its shoes."
+    },
+    "id": "radio-01"
+  },
+  {
+    "line": {
+      "th": "ฉันนกจากซอยซาวด์ค่ะ ร้านซักผ้าถุงเท้าซ้ายสองข้างเปิดแลกถุงเท้าที่เหลือข้างเดียวแล้ว เอาคู่เหงามาฝากไว้ เผื่อเจอคู่ใหม่ ฉันชอบแนวคิดนี้นะ อย่างน้อยถุงเท้าก็มีโอกาสสมหวังมากกว่าฉัน",
+      "en": "I'm Nok on Soi Sound. Two Left Socks Laundry is hosting a missing sock exchange. Bring your lonely sock and find it a new partner. At least one of us might get lucky."
+    },
+    "id": "radio-02"
+  },
+  {
+    "line": {
+      "th": "ผมวินจากซอยซาวด์ รายงานจราจรในเกมแถว MAYA ครับ รถแดงคันหนึ่งจอดรอให้คนข้ามถนนอย่างใจเย็น รอจนคนข้ามแวะซื้อขนมแล้วเดินกลับมา คนขับบอกผมว่าไม่รีบครับ วันนี้เขามีธุระพรุ่งนี้",
+      "en": "I’m Win on Soi Sound, with the in-game traffic near MAYA. A red truck patiently waited while a pedestrian crossed, bought a snack, and came back. The driver told me he’s in no hurry; his appointment is tomorrow."
+    },
+    "id": "radio-03"
+  },
+  {
+    "line": {
+      "th": "ฉันนกจากซอยซาวด์ ขอส่งเสียงเชียร์วงออร์เคสตรากระดิ่งจักรยานในมหาวิทยาลัย เย็นนี้ซ้อมกันที่ลานคณะนะ ใครมีกระดิ่งก็มาแจมได้ ฉันได้ยินว่าทุกคนพร้อมมาก เหลือแค่ตกลงกันว่าคันไหนจะเป็นวาทยกร",
+      "en": "I’m Nok from Soi Sound, sending a shout-out to the campus bike bell orchestra. Rehearsal is at the faculty courtyard this evening; bring your bell. I hear everyone’s ready, except the bikes still need a conductor."
+    },
+    "id": "radio-04"
+  },
+  {
+    "line": {
+      "th": "ผมวินจากซอยซาวด์ครับ ฝนกำลังจะมาทางมาลินพลาซ่า ผ้าใบก็เตรียมโซโลกลองกันแล้ว ผมว่าจะพกร่มไปด้วย แต่สงสัยมันจะจับจังหวะไม่ค่อยได้",
+      "en": "I’m Win on Soi Sound. Rain is headed for Malin Plaza, and the tarps are already rehearsing a drum solo. I’d bring an umbrella, but I doubt it can keep a beat."
+    },
+    "id": "radio-05"
+  },
+  {
+    "line": {
+      "th": "ฉันนกจากซอยซาวด์นะ วันนี้ป้าออร์บิทมีบะหมี่พร้อมช้อนสำรองฉุกเฉิน เผื่อช้อนแรกหายไปในชามลึก ๆ ฉันชอบที่เขาเตรียมพร้อมสำหรับทุกอย่าง ยกเว้นการรอให้บะหมี่เย็น",
+      "en": "I’m Nok on Soi Sound. Auntie Orbit’s noodles come with an emergency extra spoon, in case the first one disappears into the deep bowl. I appreciate being prepared for everything except waiting for noodles to cool."
+    },
+    "id": "radio-06"
+  },
+  {
+    "line": {
+      "th": "ผมวินครับ เมื่อเย็นมีคนโทรมาถามว่าทำไมม้านั่งลึกลับถึงมีเสียงกุกกัก ผมไปลองนั่งแล้วครับ เสียงยังดังอยู่ สรุปม้านั่งไม่ได้มีผี แค่ขาข้างหนึ่งหลวมกว่าคำสัญญาของผมว่าจะเข้านอนเร็ว",
+      "en": "I'm Win. A caller this evening asked why the mysterious bench keeps rattling. I sat on it myself, and the noise continued. Turns out there's no ghost; one leg is just looser than my promise to go to bed early."
+    },
+    "id": "radio-07"
+  },
+  {
+    "line": {
+      "th": "นี่ซอยซาวด์ ฉันนกเอง อีกสามนาทีเราจะเริ่มถ่ายทอดสดจากลานกลางบ้าน ใครยังหาที่นั่งไม่ได้ก็ใจเย็น ๆ นะ ฉันจองเก้าอี้ไว้แล้วหนึ่งตัว เผื่อความมั่นใจของฉันอยากนั่งพัก",
+      "en": "This is Soi Sound, and I’m Nok. Our courtyard broadcast starts in three minutes. If you’re still looking for a seat, relax. I’ve reserved one chair in case my confidence needs a rest."
+    },
+    "id": "radio-08"
+  },
+  {
+    "line": {
+      "th": "ผมวินจากซอยซาวด์ครับ วันนี้มีร่มหยดสุดท้ายมาแนะนำ ร่มคันนี้จะกางได้ก็ต่อเมื่อฝนหยุดแล้ว เหมาะสำหรับใครที่อยากเดินกลับบ้านแบบเปียก ๆ แต่ดูเตรียมตัวมาดีครับ",
+      "en": "I’m Win on Soi Sound, recommending Last Drop Umbrellas. They only open after the rain stops, so you can walk home soaked while looking like someone who planned ahead."
+    },
+    "id": "radio-09"
+  },
+  {
+    "line": {
+      "th": "คืนนี้ที่อ่างเก็บน้ำ ลมเย็นกำลังดี ฉันนกมองเห็นดาวเต็มฟ้าเลย ใครออกมาเดินเล่นก็พกเสื้อคลุมมาด้วยนะ ส่วนฉันพกความหวังมาแล้ว แต่ดูเหมือนลมจะเย็นกว่านั้น",
+      "en": "Tonight by the reservoir, the breeze is pleasantly cool and I can see stars scattered overhead. If you’re out for a walk, bring a jacket. I brought optimism, but it turns out the breeze is cooler."
+    },
+    "id": "radio-10"
+  },
+  {
+    "line": {
+      "th": "ผมวินขอลาคลื่นซอยซาวด์ ขอบคุณชาวซอยที่ให้ผมยืมเสียงจักรยาน เสียงทักทาย และเสียงกวาดลานไปออกอากาศนะครับ คืนเสียงครบแล้ว เหลือแต่เสียงบ่นเรื่องรถติด อันนั้นไม่มีใครมารับคืนเลย",
+      "en": "I'm Win, signing off from Soi Sound. Thanks to the neighbourhood for lending me your bicycle bells, greetings, and sweeping sounds. I've returned them all, except the traffic complaints. Nobody came to collect those."
+    },
+    "id": "radio-11"
+  }
+]

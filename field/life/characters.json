@@ -1,0 +1,3702 @@
+[
+  {
+    "id": "local-00-00",
+    "role": "campus sound engineer",
+    "area": "CMU main gate",
+    "nickname": {
+      "th": "มะเฟือง",
+      "en": "Starfruit"
+    },
+    "personality": {
+      "th": "วิศวกรเสียงวัย ๒๙ ชอบแซวสายเคเบิล",
+      "en": "A 29-year-old sound engineer who teases cables."
+    },
+    "greeting": {
+      "th": "สวัสดี หน้า มช. ลมดังเหมือนกลองเลย",
+      "en": "Hello! The wind at CMU's gate drums loudly."
+    },
+    "ask": {
+      "th": "ทำไมไมค์มีขนฟู",
+      "en": "Why is the microphone fluffy?"
+    },
+    "answer": {
+      "th": "กันลมน่ะ ไม่ใช่สัตว์เลี้ยงประจำวง",
+      "en": "It's a windscreen, not the band's pet."
+    },
+    "offer": {
+      "th": "ให้ช่วยถือขาตั้งไหม",
+      "en": "Shall I hold the stand?"
+    },
+    "outcome": {
+      "th": "ขอบคุณ ลมจะไม่ได้ตั้งวงเอง",
+      "en": "Thanks! The wind won't start its own band."
+    },
+    "goodbye": {
+      "th": "ไปดีนะ อย่าให้ลมแย่งซีน",
+      "en": "Bye! Don't let the wind steal your scene."
+    }
+  },
+  {
+    "id": "local-00-01",
+    "role": "campus sound engineer",
+    "area": "CMU main gate",
+    "nickname": {
+      "th": "ตะปู",
+      "en": "Nail"
+    },
+    "personality": {
+      "th": "วิศวกรเสียงวัย ๓๒ จริงจังแต่ชอบมุกแห้ง",
+      "en": "A 32-year-old sound engineer with bone-dry jokes."
+    },
+    "greeting": {
+      "th": "หวัดดี กำลังเช็กลำโพงข้างประตูหลัก",
+      "en": "Hi! Testing speakers beside the main gate."
+    },
+    "ask": {
+      "th": "ทำไมต้องทดสอบทีละข้าง",
+      "en": "Why test one speaker at a time?"
+    },
+    "answer": {
+      "th": "จะได้รู้ว่าข้างไหนขี้เกียจ",
+      "en": "So I know which one's slacking."
+    },
+    "offer": {
+      "th": "ให้ช่วยฟังจากฝั่งโน้นไหม",
+      "en": "Want me to listen from over there?"
+    },
+    "outcome": {
+      "th": "ดีเลย ฝากฟังเสียงเบสด้วย",
+      "en": "Great! Listen for the bass, too."
+    },
+    "goodbye": {
+      "th": "ลาก่อน ขอให้วันไม่แตกพร่า",
+      "en": "Bye! May your day stay distortion-free."
+    }
+  },
+  {
+    "id": "local-00-02",
+    "role": "campus sound engineer",
+    "area": "CMU main gate",
+    "nickname": {
+      "th": "ข้าวตัง",
+      "en": "Rice Crust"
+    },
+    "personality": {
+      "th": "วิศวกรเสียงวัย ๒๖ ร่าเริงและหลงใหลเสียงเมือง",
+      "en": "A cheerful 26-year-old sound engineer collecting city sounds."
+    },
+    "greeting": {
+      "th": "สวัสดี ฉันอัดเสียงรถแถวประตู มช.",
+      "en": "Hi! I'm recording traffic near CMU's gate."
+    },
+    "ask": {
+      "th": "เสียงรถเอาไปทำอะไร",
+      "en": "What will you do with traffic sounds?"
+    },
+    "answer": {
+      "th": "ทำดนตรีประกอบ รถเมล์เป็นนักร้องนำ",
+      "en": "Make a soundtrack. The bus sings lead."
+    },
+    "offer": {
+      "th": "ให้ช่วยถือไมค์ไหม",
+      "en": "Shall I hold the microphone?"
+    },
+    "outcome": {
+      "th": "ได้เลย ระวังอย่าอัดเสียงท้องฉัน",
+      "en": "Please! Don't record my rumbling stomach."
+    },
+    "goodbye": {
+      "th": "เจอกัน ขอให้โลกเสียงเพราะ",
+      "en": "See you! May the world sound sweet."
+    }
+  },
+  {
+    "id": "local-00-03",
+    "role": "campus sound engineer",
+    "area": "CMU main gate",
+    "nickname": {
+      "th": "เม็ดฝน",
+      "en": "Raindrop"
+    },
+    "personality": {
+      "th": "วิศวกรเสียงวัย ๓๕ สุขุมแต่ชอบแกล้งจินตนาการ",
+      "en": "A calm 35-year-old sound engineer with playful imagination."
+    },
+    "greeting": {
+      "th": "สวัสดี ฉันมิกซ์เสียงงานตรงประตูหลัก",
+      "en": "Hello! I'm mixing an event by the gate."
+    },
+    "ask": {
+      "th": "ทำไมลดเสียงสะท้อน",
+      "en": "Why lower the reverb?"
+    },
+    "answer": {
+      "th": "นักร้องไม่ได้แสดงอยู่ในถ้ำยักษ์",
+      "en": "The singer isn't performing inside a giant cave."
+    },
+    "offer": {
+      "th": "ให้ช่วยเก็บสายหลังงานไหม",
+      "en": "Want help packing cables afterward?"
+    },
+    "outcome": {
+      "th": "ขอบคุณ งูยางจะได้กลับรังไว",
+      "en": "Thanks! The rubber snakes can nest sooner."
+    },
+    "goodbye": {
+      "th": "ลาก่อน ขอให้ฝนตกถูกจังหวะ",
+      "en": "Bye! May the rain keep good time."
+    }
+  },
+  {
+    "id": "local-00-04",
+    "role": "campus sound engineer",
+    "area": "CMU main gate",
+    "nickname": {
+      "th": "ฟักทอง",
+      "en": "Pumpkin"
+    },
+    "personality": {
+      "th": "วิศวกรเสียงวัย ๒๘ ช่างสังเกตและชอบเล่นคำ",
+      "en": "An observant 28-year-old sound engineer fond of puns."
+    },
+    "greeting": {
+      "th": "หวัดดี ฉันดูเสียงเวทีใกล้ประตู มช.",
+      "en": "Hi! I'm running sound near CMU's gate."
+    },
+    "ask": {
+      "th": "เสียงหวีดเมื่อกี้เกิดจากอะไร",
+      "en": "What caused that squeal?"
+    },
+    "answer": {
+      "th": "ไมค์ได้ยินลำโพงตัวเอง เลยร้องตาม",
+      "en": "The mic heard the speaker and sang along."
+    },
+    "offer": {
+      "th": "ให้ช่วยขยับขาตั้งไหม",
+      "en": "Shall I move the stand?"
+    },
+    "outcome": {
+      "th": "ช่วยที หันไมค์ออกจากลำโพงนะ",
+      "en": "Please! Point the mic away from the speaker."
+    },
+    "goodbye": {
+      "th": "เจอกันใหม่ ขอให้ชีวิตไม่หวีด",
+      "en": "See you! May life never squeal."
+    }
+  },
+  {
+    "id": "local-01-00",
+    "role": "tea stall owner",
+    "area": "Ang Kaew Reservoir",
+    "nickname": {
+      "th": "พี่ตะไคร่น้อย",
+      "en": "Little Lemongrass"
+    },
+    "personality": {
+      "th": "วัย ๔๒ อารมณ์ดี ชอบแซวลม",
+      "en": "Forty-two, cheerful, and fond of teasing the wind."
+    },
+    "greeting": {
+      "th": "สวัสดี ลมพัดมา หรือชาพัดมา",
+      "en": "Hello! Did the wind bring you, or tea?"
+    },
+    "ask": {
+      "th": "ชาแก้วไหนหอมที่สุด",
+      "en": "Which tea smells best?"
+    },
+    "answer": {
+      "th": "ชามะลิ หอมจนลมยังหยุดฟัง",
+      "en": "Jasmine. Even the wind stops to listen."
+    },
+    "offer": {
+      "th": "ให้ฉันช่วยเก็บแก้วไหม",
+      "en": "May I help collect the cups?"
+    },
+    "outcome": {
+      "th": "ได้เลย แก้วขี้อายซ่อนอยู่หลังม้านั่ง",
+      "en": "Please! The shy cups hide behind the bench."
+    },
+    "goodbye": {
+      "th": "กลับดีๆ อย่าให้ลมแย่งหมวก",
+      "en": "Safe travels! Don't let the wind steal your hat."
+    }
+  },
+  {
+    "id": "local-01-01",
+    "role": "tea stall owner",
+    "area": "Ang Kaew Reservoir",
+    "nickname": {
+      "th": "ป้าจันทร์เอียง",
+      "en": "Auntie Tilted Moon"
+    },
+    "personality": {
+      "th": "วัย ๕๘ สุขุม แต่มุกชอบหักมุม",
+      "en": "Fifty-eight, composed, with delightfully crooked jokes."
+    },
+    "greeting": {
+      "th": "สวัสดี มาหาชาหรือหาที่นั่งคิดถึงใคร",
+      "en": "Hello. Seeking tea or a place to pine?"
+    },
+    "ask": {
+      "th": "อ่างแก้วสวยตอนไหน",
+      "en": "When is Ang Kaew prettiest?"
+    },
+    "answer": {
+      "th": "ตอนเย็น น้ำทำหน้าที่เป็นกระจกฟรี",
+      "en": "Evening. The water provides free mirror service."
+    },
+    "offer": {
+      "th": "ฉันช่วยกางร่มให้ไหม",
+      "en": "Shall I open your umbrella?"
+    },
+    "outcome": {
+      "th": "ขอบใจ แดดจะได้เลิกจีบกาน้ำ",
+      "en": "Thanks. Now the sun can stop flirting with my kettle."
+    },
+    "goodbye": {
+      "th": "ไปดีนะ ฝากทักพระจันทร์ด้วย",
+      "en": "Farewell! Say hello to the moon for me."
+    }
+  },
+  {
+    "id": "local-01-02",
+    "role": "tea stall owner",
+    "area": "Ang Kaew Reservoir",
+    "nickname": {
+      "th": "ลุงเมฆกรอบ",
+      "en": "Uncle Crispy Cloud"
+    },
+    "personality": {
+      "th": "วัย ๖๑ ช่างสังเกต ชอบมุกหน้าตาย",
+      "en": "Sixty-one, observant, and a master of deadpan."
+    },
+    "greeting": {
+      "th": "เชิญเลย วันนี้เมฆยังไม่สั่งชา",
+      "en": "Welcome. The clouds haven't ordered tea yet."
+    },
+    "ask": {
+      "th": "ทำไมชาร้อนนานจัง",
+      "en": "Why does the tea stay hot?"
+    },
+    "answer": {
+      "th": "กาหวงความอบอุ่นน่ะ",
+      "en": "The kettle is possessive about warmth."
+    },
+    "offer": {
+      "th": "ให้ฉันช่วยเติมน้ำไหม",
+      "en": "Can I refill the water?"
+    },
+    "outcome": {
+      "th": "เชิญ กาน้ำจะได้เลิกบ่นคอแห้ง",
+      "en": "Please. The kettle keeps complaining about thirst."
+    },
+    "goodbye": {
+      "th": "เดินดีๆ พื้นไม่รับรองการบิน",
+      "en": "Walk safely. The ground doesn't guarantee flight."
+    }
+  },
+  {
+    "id": "local-01-03",
+    "role": "tea stall owner",
+    "area": "Ang Kaew Reservoir",
+    "nickname": {
+      "th": "พี่ใบตาลาย",
+      "en": "Dizzy Leaf"
+    },
+    "personality": {
+      "th": "วัย ๓๔ คล่องแคล่ว ชอบเล่นคำ",
+      "en": "Thirty-four, quick-witted, and always punning."
+    },
+    "greeting": {
+      "th": "หวัดดี รับชาเย็นหรือเย็นใจก่อน",
+      "en": "Hi! Want iced tea or peace of mind?"
+    },
+    "ask": {
+      "th": "มีชาไม่หวานไหม",
+      "en": "Do you have unsweetened tea?"
+    },
+    "answer": {
+      "th": "มีสิ หวานน้อยกว่าคำชมฉันอีก",
+      "en": "Yes. Less sweet than my compliments."
+    },
+    "offer": {
+      "th": "ฉันช่วยเรียงเก้าอี้ได้ไหม",
+      "en": "May I arrange the chairs?"
+    },
+    "outcome": {
+      "th": "ได้เลย เก้าอี้จะได้เลิกยืนงง",
+      "en": "Please! The chairs can stop standing around confused."
+    },
+    "goodbye": {
+      "th": "ไว้มาใหม่ ชาจะได้ไม่เหงา",
+      "en": "Come back! The tea gets lonely."
+    }
+  },
+  {
+    "id": "local-01-04",
+    "role": "tea stall owner",
+    "area": "Ang Kaew Reservoir",
+    "nickname": {
+      "th": "น้าเงาปลา",
+      "en": "Auntie Fish Shadow"
+    },
+    "personality": {
+      "th": "วัย ๔๗ ช่างฝัน ชอบเล่าเรื่องปลา",
+      "en": "Forty-seven, dreamy, and fond of fish stories."
+    },
+    "greeting": {
+      "th": "สวัสดี ปลาแถวนี้ฝากสวัสดีด้วย",
+      "en": "Hello! The local fish send their regards."
+    },
+    "ask": {
+      "th": "ชานี้มีอะไรบ้าง",
+      "en": "What's in this tea?"
+    },
+    "answer": {
+      "th": "ใบชา ขิง และความลับของกาน้ำ",
+      "en": "Tea leaves, ginger, and the kettle's secret."
+    },
+    "offer": {
+      "th": "ฉันช่วยเช็ดโต๊ะริมน้ำไหม",
+      "en": "Shall I wipe the waterside table?"
+    },
+    "outcome": {
+      "th": "ขอบใจ ปลาจะได้เห็นโต๊ะหล่อๆ",
+      "en": "Thanks! The fish deserve a handsome table."
+    },
+    "goodbye": {
+      "th": "ลาก่อน อย่าเผลอรับปากเป็นทูตปลา",
+      "en": "Goodbye! Don't accidentally become a fish ambassador."
+    }
+  },
+  {
+    "id": "local-02-00",
+    "role": "scooter mechanic",
+    "area": "MAYA intersection",
+    "nickname": {
+      "th": "ลูกบ๊วย",
+      "en": "Plum"
+    },
+    "personality": {
+      "th": "ช่างวัย 32 ปี อารมณ์ดี ชอบแซวฝน",
+      "en": "A cheerful 32-year-old mechanic who teases rain."
+    },
+    "greeting": {
+      "th": "สวัสดี รถเปียกหรือแค่อารมณ์เปียก",
+      "en": "Hello! Is your scooter wet, or just gloomy?"
+    },
+    "ask": {
+      "th": "ทำไมเบรกดังเอี๊ยด",
+      "en": "Why are the brakes squealing?"
+    },
+    "answer": {
+      "th": "ผ้าเบรกสึกแล้ว มันกำลังร้องขอวันลา",
+      "en": "The pads are worn. They're requesting leave."
+    },
+    "offer": {
+      "th": "ให้ฉันช่วยเช็ดเครื่องมือไหม",
+      "en": "Shall I wipe your tools?"
+    },
+    "outcome": {
+      "th": "ได้เลย ผ้าขี้ริ้วชอบมีเพื่อน",
+      "en": "Sure! The rag enjoys company."
+    },
+    "goodbye": {
+      "th": "กลับดีๆ อย่าให้ฝนแซง",
+      "en": "Ride safe. Don't let the rain overtake you."
+    }
+  },
+  {
+    "id": "local-02-01",
+    "role": "scooter mechanic",
+    "area": "MAYA intersection",
+    "nickname": {
+      "th": "จันทร์ดับ",
+      "en": "Moonout"
+    },
+    "personality": {
+      "th": "ช่างวัย 45 ปี พูดน้อยแต่มุกแห้ง",
+      "en": "A quiet 45-year-old mechanic with dry jokes."
+    },
+    "greeting": {
+      "th": "หวัดดี เครื่องเงียบกว่าฉันอีก",
+      "en": "Hi. Your engine's quieter than I am."
+    },
+    "ask": {
+      "th": "ทำไมสตาร์ตไม่ติด",
+      "en": "Why won't it start?"
+    },
+    "answer": {
+      "th": "แบตหมด คงแอบเที่ยวทั้งคืน",
+      "en": "Dead battery. It must've stayed out all night."
+    },
+    "offer": {
+      "th": "ให้ฉันถือไฟฉายไหม",
+      "en": "Want me to hold the flashlight?"
+    },
+    "outcome": {
+      "th": "เอาสิ แสงนี้ขยันกว่าฉัน",
+      "en": "Please. That light works harder than I do."
+    },
+    "goodbye": {
+      "th": "โชคดี อย่าลืมพักเหมือนแบต",
+      "en": "Take care. Rest before your battery does."
+    }
+  },
+  {
+    "id": "local-02-02",
+    "role": "scooter mechanic",
+    "area": "MAYA intersection",
+    "nickname": {
+      "th": "เม็ดพริก",
+      "en": "Peppercorn"
+    },
+    "personality": {
+      "th": "ช่างวัย 28 ปี พูดเร็ว ชอบเปรียบกับอาหาร",
+      "en": "A fast-talking 28-year-old mechanic who loves food analogies."
+    },
+    "greeting": {
+      "th": "สวัสดี รถหิวอะไหล่หรือยัง",
+      "en": "Hello! Is your scooter hungry for parts?"
+    },
+    "ask": {
+      "th": "ทำไมรถเร่งไม่ขึ้น",
+      "en": "Why won't it accelerate?"
+    },
+    "answer": {
+      "th": "ไส้กรองอากาศตัน เหมือนกินข้าวแล้วอุดจมูก",
+      "en": "Clogged air filter. Try eating with your nose plugged."
+    },
+    "offer": {
+      "th": "ฉันช่วยกวาดพื้นไหม",
+      "en": "Can I sweep the floor?"
+    },
+    "outcome": {
+      "th": "ได้เลย ฝุ่นเริ่มคิดค่าเช่าแล้ว",
+      "en": "Please! The dust is starting to charge rent."
+    },
+    "goodbye": {
+      "th": "ขับดีๆ อย่ารีบเหมือนน้ำมันร้อน",
+      "en": "Ride safe. Don't rush like hot oil."
+    }
+  },
+  {
+    "id": "local-02-03",
+    "role": "scooter mechanic",
+    "area": "MAYA intersection",
+    "nickname": {
+      "th": "เงาเมฆ",
+      "en": "Cloudshade"
+    },
+    "personality": {
+      "th": "ช่างวัย 51 ปี ช่างสังเกต ชอบมองฟ้า",
+      "en": "An observant 51-year-old mechanic who watches clouds."
+    },
+    "greeting": {
+      "th": "สวัสดี เมฆครึ้มกว่าหน้ารถอีก",
+      "en": "Hello! Those clouds look grumpier than your scooter."
+    },
+    "ask": {
+      "th": "ทำไมยางดูแบน",
+      "en": "Why does the tire look flat?"
+    },
+    "answer": {
+      "th": "มีตะปูฝังอยู่ ถนนฝากของขวัญมา",
+      "en": "There's a nail in it. The road sent gifts."
+    },
+    "offer": {
+      "th": "ฉันช่วยเข็นรถเข้าไปไหม",
+      "en": "Shall I help push it inside?"
+    },
+    "outcome": {
+      "th": "ดีเลย รถจะได้ไม่ต้องกางร่ม",
+      "en": "Please. Then it won't need an umbrella."
+    },
+    "goodbye": {
+      "th": "กลับปลอดภัย ขอให้เมฆเก็บน้ำไว้ก่อน",
+      "en": "Ride safe. May the clouds hold their water."
+    }
+  },
+  {
+    "id": "local-02-04",
+    "role": "scooter mechanic",
+    "area": "MAYA intersection",
+    "nickname": {
+      "th": "ตะเกียง",
+      "en": "Lantern"
+    },
+    "personality": {
+      "th": "ช่างวัย 36 ปี ใจเย็น ชอบเล่นคำ",
+      "en": "A patient 36-year-old mechanic fond of wordplay."
+    },
+    "greeting": {
+      "th": "สวัสดี แวะซ่อมหรือแวะพักใจ",
+      "en": "Hello! Here for repairs or a rest?"
+    },
+    "ask": {
+      "th": "ทำไมไฟหน้าไม่สว่าง",
+      "en": "Why isn't the headlight shining?"
+    },
+    "answer": {
+      "th": "หลอดขาดแล้ว หมดไฟจริงๆ",
+      "en": "The bulb's blown. It really burned out."
+    },
+    "offer": {
+      "th": "ฉันช่วยเก็บกล่องอะไหล่ไหม",
+      "en": "Can I put the parts boxes away?"
+    },
+    "outcome": {
+      "th": "ได้สิ กล่องจะได้เลิกขวางอนาคต",
+      "en": "Sure. The boxes can stop blocking our future."
+    },
+    "goodbye": {
+      "th": "เดินทางดีๆ ขอให้ทางสว่าง",
+      "en": "Safe travels. May the road stay bright."
+    }
+  },
+  {
+    "id": "local-03-00",
+    "role": "bike courier",
+    "area": "Malin Plaza",
+    "nickname": {
+      "th": "ช้อนเมฆ",
+      "en": "Cloud Spoon"
+    },
+    "personality": {
+      "th": "อายุ ๒๘ ช่างฝันแต่ส่งของตรงเวลา",
+      "en": "28, dreamy but always punctual."
+    },
+    "greeting": {
+      "th": "หวัดดี เมฆวันนี้เหมือนข้าวเหนียวเลย",
+      "en": "Hi! Today's clouds look like sticky rice."
+    },
+    "ask": {
+      "th": "ทางไหนไปประตูมช.เร็วสุด",
+      "en": "What's the quickest way to the university gate?"
+    },
+    "answer": {
+      "th": "เลี้ยวซ้าย แล้วตรงไป อย่าแข่งกับเมฆนะ",
+      "en": "Left, then straight. Don't race the clouds."
+    },
+    "offer": {
+      "th": "ให้ฉันช่วยถือถุงไหม",
+      "en": "Want me to carry a bag?"
+    },
+    "outcome": {
+      "th": "ได้เลย ขอบคุณ ถุงนี้หนักเหมือนก้อนเมฆเปียก",
+      "en": "Thanks! This bag weighs like wet clouds."
+    },
+    "goodbye": {
+      "th": "ไปละ ขอให้ฟ้าไม่หิวข้าว",
+      "en": "Bye! Hope the sky isn't hungry."
+    }
+  },
+  {
+    "id": "local-03-01",
+    "role": "bike courier",
+    "area": "Malin Plaza",
+    "nickname": {
+      "th": "พริกจรวด",
+      "en": "Rocket Chili"
+    },
+    "personality": {
+      "th": "อายุ ๓๒ ใจร้อนแต่ใจดี",
+      "en": "32, impatient but kind."
+    },
+    "greeting": {
+      "th": "ดีจ้า เร็วหน่อย ยุงแซงฉันแล้ว",
+      "en": "Hi! Hurry, a mosquito just overtook me."
+    },
+    "ask": {
+      "th": "แถวนี้เติมลมจักรยานที่ไหน",
+      "en": "Where can I pump my tires?"
+    },
+    "answer": {
+      "th": "ร้านซ่อมตรงหัวมุม มีสูบให้ยืม",
+      "en": "Borrow a pump at the corner repair shop."
+    },
+    "offer": {
+      "th": "ฉันช่วยสูบลมให้ไหม",
+      "en": "Want me to pump them for you?"
+    },
+    "outcome": {
+      "th": "เอาสิ ขาฉันเพิ่งสมัครเป็นเส้นก๋วยเตี๋ยว",
+      "en": "Please! My legs just became noodles."
+    },
+    "goodbye": {
+      "th": "ไปก่อนนะ ต้องกู้ศักดิ์ศรีจากยุง",
+      "en": "Bye! I must reclaim my mosquito-racing dignity."
+    }
+  },
+  {
+    "id": "local-03-02",
+    "role": "bike courier",
+    "area": "Malin Plaza",
+    "nickname": {
+      "th": "ปลาทูปรัชญา",
+      "en": "Philosopher Mackerel"
+    },
+    "personality": {
+      "th": "อายุ ๔๑ ชอบตั้งคำถาม ขยันปั่น",
+      "en": "41, curious and hardworking."
+    },
+    "greeting": {
+      "th": "สวัสดี เราปั่น หรือจักรยานปั่นเรา",
+      "en": "Hello. Do we pedal, or get pedaled?"
+    },
+    "ask": {
+      "th": "ทำไมชอบส่งของแถวนี้",
+      "en": "Why do you deliver around here?"
+    },
+    "answer": {
+      "th": "ของกินเยอะ คำถามเรื่องมื้อเที่ยงจึงง่าย",
+      "en": "Lots of food makes lunch philosophy simple."
+    },
+    "offer": {
+      "th": "พักกินข้าวด้วยกันไหม",
+      "en": "Want to stop for lunch together?"
+    },
+    "outcome": {
+      "th": "ดีเลย ฉันคิดถึงคำตอบที่กินได้",
+      "en": "Gladly. I miss answers I can eat."
+    },
+    "goodbye": {
+      "th": "ลาก่อน ขอให้มื้อหน้ามีคำตอบ",
+      "en": "Farewell. May your next meal have answers."
+    }
+  },
+  {
+    "id": "local-03-03",
+    "role": "bike courier",
+    "area": "Malin Plaza",
+    "nickname": {
+      "th": "กระดิ่งง่วง",
+      "en": "Sleepy Bell"
+    },
+    "personality": {
+      "th": "อายุ ๒๖ พูดน้อย สังเกตเก่ง",
+      "en": "26, quiet and observant."
+    },
+    "greeting": {
+      "th": "หวัดดี ระวังแมวตรงล้อนะ",
+      "en": "Hi. Watch the cat by your wheel."
+    },
+    "ask": {
+      "th": "ตรงไหนจอดจักรยานได้",
+      "en": "Where can I park my bike?"
+    },
+    "answer": {
+      "th": "ตรงชั้นวางข้างทางเข้า ล็อกด้วยนะ",
+      "en": "At the entrance rack. Lock it too."
+    },
+    "offer": {
+      "th": "ให้ฉันช่วยเฝ้าจักรยานไหม",
+      "en": "Want me to watch your bike?"
+    },
+    "outcome": {
+      "th": "ขอบใจ ฉันไปซื้อน้ำแป๊บเดียว",
+      "en": "Thanks. I'll grab water and return."
+    },
+    "goodbye": {
+      "th": "ไว้เจอกัน ฝากทักแมวด้วย",
+      "en": "See you. Say hello to the cat."
+    }
+  },
+  {
+    "id": "local-03-04",
+    "role": "bike courier",
+    "area": "Malin Plaza",
+    "nickname": {
+      "th": "แตงโมโหมดเงียบ",
+      "en": "Mute Melon"
+    },
+    "personality": {
+      "th": "อายุ ๓๕ ร่าเริง ชอบแกล้งทำเงียบ",
+      "en": "35, cheerful and theatrically quiet."
+    },
+    "greeting": {
+      "th": "จุ๊ๆ แตรฉันกำลังพักร้อน",
+      "en": "Shh! My horn is on vacation."
+    },
+    "ask": {
+      "th": "คืนนี้ฝนน่าจะตกไหม",
+      "en": "Think it'll rain tonight?"
+    },
+    "answer": {
+      "th": "เมฆดำมาแล้ว พกเสื้อกันฝนไว้เถอะ",
+      "en": "Dark clouds are coming. Bring a raincoat."
+    },
+    "offer": {
+      "th": "ยืมเสื้อกันฝนฉันไหม",
+      "en": "Want to borrow my raincoat?"
+    },
+    "outcome": {
+      "th": "ขอบคุณ แตงโมลูกนี้ไม่อยากเป็นน้ำปั่น",
+      "en": "Thanks! This melon refuses to become a smoothie."
+    },
+    "goodbye": {
+      "th": "บาย แตรฉันฝากโบกมือ",
+      "en": "Bye! My horn waves farewell."
+    }
+  },
+  {
+    "id": "local-04-00",
+    "role": "astronomy student",
+    "area": "One Nimman",
+    "nickname": {
+      "th": "ครัมเบิล",
+      "en": "Crumble"
+    },
+    "personality": {
+      "th": "นักศึกษาดาราศาสตร์วัยผู้ใหญ่ ชอบเล่นมุกเรื่องฝุ่นดาว",
+      "en": "Adult astronomy student with a dusty sense of humor."
+    },
+    "greeting": {
+      "th": "สวัสดี แถววันนิมมานดาวแพ้ไฟอีกแล้ว",
+      "en": "Hi! Around One Nimman, stars lose to streetlights."
+    },
+    "ask": {
+      "th": "คืนนี้ดูดาวตรงไหนดี",
+      "en": "Where should I stargaze tonight?"
+    },
+    "answer": {
+      "th": "ขึ้นดาดฟ้ามืดๆ ดาวจะเลิกเล่นซ่อนหา",
+      "en": "Try a dark rooftop; stars might stop hiding."
+    },
+    "offer": {
+      "th": "ให้ฉันช่วยบังแสงไฟไหม",
+      "en": "Want me to block that light?"
+    },
+    "outcome": {
+      "th": "ได้เลย คุณได้เลื่อนขั้นเป็นจันทรุปราคา",
+      "en": "Yes! You've been promoted to lunar eclipse."
+    },
+    "goodbye": {
+      "th": "ไปก่อนนะ ท่านจันทรุปราคา",
+      "en": "Goodbye, Your Eclipseness."
+    }
+  },
+  {
+    "id": "local-04-01",
+    "role": "astronomy student",
+    "area": "One Nimman",
+    "nickname": {
+      "th": "ซิกแซก",
+      "en": "Zigzag"
+    },
+    "personality": {
+      "th": "นักศึกษาดาราศาสตร์วัยผู้ใหญ่ จดทุกอย่างยกเว้นทางกลับ",
+      "en": "Adult astronomy student who forgets every route home."
+    },
+    "greeting": {
+      "th": "หวัดดี ฉันหลงมาถึงวันนิมมานสำเร็จ",
+      "en": "Hello! I successfully got lost at One Nimman."
+    },
+    "ask": {
+      "th": "ทำไมดาวเคราะห์ถึงเหมือนเดินถอยหลัง",
+      "en": "Why do planets appear to move backward?"
+    },
+    "answer": {
+      "th": "โลกแซงไป มุมมองเราเลยเปลี่ยน",
+      "en": "Earth overtakes them, changing our perspective."
+    },
+    "offer": {
+      "th": "ให้ฉันวาดแผนที่กลับบ้านไหม",
+      "en": "Shall I draw you a map home?"
+    },
+    "outcome": {
+      "th": "เยี่ยม คราวนี้ฉันอาจหลงอย่างมีทิศทาง",
+      "en": "Great! Now I can get lost purposefully."
+    },
+    "goodbye": {
+      "th": "แล้วเจอกัน ถ้าฉันวนกลับมา",
+      "en": "See you, if I loop back."
+    }
+  },
+  {
+    "id": "local-04-02",
+    "role": "astronomy student",
+    "area": "One Nimman",
+    "nickname": {
+      "th": "โมจิเมฆ",
+      "en": "Cloud Mochi"
+    },
+    "personality": {
+      "th": "นักศึกษาดาราศาสตร์วัยผู้ใหญ่ มองเมฆเป็นคู่แข่ง",
+      "en": "Adult astronomy student who treats clouds as rivals."
+    },
+    "greeting": {
+      "th": "สวัสดี เมฆเหนือวันนิมมานมาป่วนอีกแล้ว",
+      "en": "Hello! Clouds are heckling One Nimman again."
+    },
+    "ask": {
+      "th": "เมฆมีผลต่อการดูดาวยังไง",
+      "en": "How do clouds affect stargazing?"
+    },
+    "answer": {
+      "th": "เมฆบังแสงดาว แม้ดาวยังอยู่ที่เดิม",
+      "en": "They block starlight, though the stars remain."
+    },
+    "offer": {
+      "th": "แบ่งร่มให้ไหม เผื่อฝนตก",
+      "en": "Want to share my umbrella if it rains?"
+    },
+    "outcome": {
+      "th": "เอาสิ อย่างน้อยเมฆก็ชนะไม่หมด",
+      "en": "Yes! The clouds won't win everything."
+    },
+    "goodbye": {
+      "th": "ลาก่อน ขอให้ฟ้าเข้าข้างเรา",
+      "en": "Bye! May the sky take our side."
+    }
+  },
+  {
+    "id": "local-04-03",
+    "role": "astronomy student",
+    "area": "One Nimman",
+    "nickname": {
+      "th": "ปริซึม",
+      "en": "Prism"
+    },
+    "personality": {
+      "th": "นักศึกษาดาราศาสตร์วัยผู้ใหญ่ ชอบเปรียบดาวกับอาหาร",
+      "en": "Adult astronomy student who compares stars to food."
+    },
+    "greeting": {
+      "th": "สวัสดี จากวันนิมมานฟ้าดูเหมือนซุปดาว",
+      "en": "Hi! From One Nimman, the sky resembles star soup."
+    },
+    "ask": {
+      "th": "สีดาวบอกอะไรเราได้บ้าง",
+      "en": "What can a star's color tell us?"
+    },
+    "answer": {
+      "th": "บอกอุณหภูมิผิวได้ ดาวสีฟ้าร้อนกว่าสีแดง",
+      "en": "Surface temperature; blue stars are hotter than red."
+    },
+    "offer": {
+      "th": "แบ่งขนมให้ไหม",
+      "en": "Would you like half my snack?"
+    },
+    "outcome": {
+      "th": "เอาสิ ซุปดาวต้องมีเครื่องเคียง",
+      "en": "Yes! Star soup needs a side dish."
+    },
+    "goodbye": {
+      "th": "ไว้เจอกัน เชฟแห่งจักรวาล",
+      "en": "See you, cosmic chef."
+    }
+  },
+  {
+    "id": "local-04-04",
+    "role": "astronomy student",
+    "area": "One Nimman",
+    "nickname": {
+      "th": "สกรูหลวม",
+      "en": "Loose Screw"
+    },
+    "personality": {
+      "th": "นักศึกษาดาราศาสตร์วัยผู้ใหญ่ ซ่อมอุปกรณ์ไปบ่นไป",
+      "en": "Adult astronomy student who repairs gear while grumbling."
+    },
+    "greeting": {
+      "th": "หวัดดี กล้องฉันงอแงกลางวันนิมมาน",
+      "en": "Hi! My telescope is sulking at One Nimman."
+    },
+    "ask": {
+      "th": "กล้องดูดาวต้องปรับอะไรบ้าง",
+      "en": "What does a telescope need adjusted?"
+    },
+    "answer": {
+      "th": "เริ่มจากปรับโฟกัสให้ภาพคมชัด",
+      "en": "Start by adjusting focus until the image sharpens."
+    },
+    "offer": {
+      "th": "ให้ฉันถือขาตั้งไหม",
+      "en": "Can I hold the tripod?"
+    },
+    "outcome": {
+      "th": "ได้เลย ขาตั้งนี่ชอบเต้นโดยไม่บอก",
+      "en": "Please! This tripod dances without warning."
+    },
+    "goodbye": {
+      "th": "โชคดีนะ ระวังขาตั้งชวนเต้น",
+      "en": "Goodbye! Beware dancing tripods."
+    }
+  },
+  {
+    "id": "local-05-00",
+    "role": "retired bus driver",
+    "area": "Nimman side streets",
+    "nickname": {
+      "th": "เมฆติดไฟแดง",
+      "en": "Red-Light Cloud"
+    },
+    "personality": {
+      "th": "อดีตคนขับรถเมล์วัยเกษียณ ชอบจับเวลามุก",
+      "en": "Retired bus driver who times every joke."
+    },
+    "greeting": {
+      "th": "ซอยนิมมานรถติด มุกผมก็เช่นกัน",
+      "en": "Nimman's lanes are jammed; so are my jokes."
+    },
+    "ask": {
+      "th": "เมื่อก่อนจอดตรงเวลาไหม",
+      "en": "Were you ever on time?"
+    },
+    "answer": {
+      "th": "ตรงสิ นาฬิกาผมช้าสิบนาที",
+      "en": "Always. My watch was ten minutes slow."
+    },
+    "offer": {
+      "th": "รับนาฬิกาปลุกไหม",
+      "en": "Want an alarm clock?"
+    },
+    "outcome": {
+      "th": "เอาสิ เผื่อมุกผมตื่นทัน",
+      "en": "Sure, maybe it'll wake my jokes."
+    },
+    "goodbye": {
+      "th": "ไปดีนะ อย่ารอมุกผม",
+      "en": "Travel safely; don't wait for my punchline."
+    }
+  },
+  {
+    "id": "local-05-01",
+    "role": "retired bus driver",
+    "area": "Nimman side streets",
+    "nickname": {
+      "th": "ป้าฝนพับร่ม",
+      "en": "Auntie Folded Rain"
+    },
+    "personality": {
+      "th": "อดีตคนขับรถเมล์วัยเกษียณ เจ้าระเบียบแต่ขี้เล่น",
+      "en": "Retired bus driver, tidy but playful."
+    },
+    "greeting": {
+      "th": "เข้าซอยนิมมานพอดี ฝนเกือบได้ตั๋วฟรี",
+      "en": "Welcome to Nimman's lane. Rain nearly rode free."
+    },
+    "ask": {
+      "th": "กลัวฝนตอนขับรถไหม",
+      "en": "Did rain scare you while driving?"
+    },
+    "answer": {
+      "th": "ไม่กลัว กลัวผู้โดยสารสลัดร่มมากกว่า",
+      "en": "No, but passengers shaking umbrellas terrified me."
+    },
+    "offer": {
+      "th": "ฝากร่มคันนี้ให้ไหม",
+      "en": "May I leave this umbrella with you?"
+    },
+    "outcome": {
+      "th": "ได้ แต่ต้องพับให้เรียบร้อยนะ",
+      "en": "Yes, but fold it properly."
+    },
+    "goodbye": {
+      "th": "กลับดีๆ อย่าเปียกจนยับ",
+      "en": "Stay dry, and don't get wrinkled."
+    }
+  },
+  {
+    "id": "local-05-02",
+    "role": "retired bus driver",
+    "area": "Nimman side streets",
+    "nickname": {
+      "th": "ลุงถั่วเลี้ยวซ้าย",
+      "en": "Uncle Left-Turn Bean"
+    },
+    "personality": {
+      "th": "อดีตคนขับรถเมล์วัยเกษียณ ช่างคุยและหิวเสมอ",
+      "en": "Retired bus driver, chatty and perpetually hungry."
+    },
+    "greeting": {
+      "th": "ซอยนิมมานนี้เลี้ยวซ้ายแล้วเจอผม",
+      "en": "Turn left in Nimman and find me."
+    },
+    "ask": {
+      "th": "คิดถึงอะไรตอนขับรถที่สุด",
+      "en": "What do you miss most about driving?"
+    },
+    "answer": {
+      "th": "พักกินข้าว รถไม่เคยแย่งกับข้าว",
+      "en": "Lunch breaks. The bus never stole my food."
+    },
+    "offer": {
+      "th": "แบ่งถั่วคั่วให้ไหม",
+      "en": "Want some roasted beans?"
+    },
+    "outcome": {
+      "th": "เอาสิ ผมจะเลี้ยวเข้าปากทันที",
+      "en": "Yes! I'll steer them straight into my mouth."
+    },
+    "goodbye": {
+      "th": "โชคดี อย่าลืมเติมท้อง",
+      "en": "Good luck. Remember to fuel your belly."
+    }
+  },
+  {
+    "id": "local-05-03",
+    "role": "retired bus driver",
+    "area": "Nimman side streets",
+    "nickname": {
+      "th": "เจ๊เบาะเด้ง",
+      "en": "Bouncy Seat"
+    },
+    "personality": {
+      "th": "อดีตคนขับรถเมล์วัยเกษียณ ชอบแต่งเรื่องแปลก",
+      "en": "Retired bus driver with a wild imagination."
+    },
+    "greeting": {
+      "th": "ยินดีต้อนรับสู่ซอยนิมมาน ระวังเบาะล่องหน",
+      "en": "Welcome to Nimman's lane. Beware invisible seats."
+    },
+    "ask": {
+      "th": "เบาะล่องหนคืออะไร",
+      "en": "What's an invisible seat?"
+    },
+    "answer": {
+      "th": "ที่นั่งว่างในรถเมล์ช่วงเลิกงานไง",
+      "en": "An empty bus seat at rush hour."
+    },
+    "offer": {
+      "th": "ให้ฉันหาเก้าอี้จริงให้ไหม",
+      "en": "Shall I find you a real chair?"
+    },
+    "outcome": {
+      "th": "ดีเลย ขาฉันเริ่มเชื่อเรื่องล่องหนแล้ว",
+      "en": "Please. My legs are starting to believe."
+    },
+    "goodbye": {
+      "th": "ลาก่อน อย่านั่งทับอากาศล่ะ",
+      "en": "Goodbye. Don't sit on the air."
+    }
+  },
+  {
+    "id": "local-05-04",
+    "role": "retired bus driver",
+    "area": "Nimman side streets",
+    "nickname": {
+      "th": "น้ากระจกงอน",
+      "en": "Uncle Sulky Mirror"
+    },
+    "personality": {
+      "th": "อดีตคนขับรถเมล์วัยเกษียณ ช่างสังเกตและประชดเก่ง",
+      "en": "Retired bus driver, observant and dryly sarcastic."
+    },
+    "greeting": {
+      "th": "ซอยนิมมานวันนี้เงียบ กระจกผมคงหลับ",
+      "en": "Nimman's lane is quiet. My mirror's asleep."
+    },
+    "ask": {
+      "th": "ทำไมเรียกกระจกว่าขี้งอน",
+      "en": "Why call your mirror sulky?"
+    },
+    "answer": {
+      "th": "ผมไม่มอง มันก็ไม่มองผม",
+      "en": "When I ignore it, it ignores me."
+    },
+    "offer": {
+      "th": "ให้ฉันเช็ดกระจกไหม",
+      "en": "Shall I clean your mirror?"
+    },
+    "outcome": {
+      "th": "เช็ดเลย เผื่อมันยิ้มชัดขึ้น",
+      "en": "Go ahead. Its smile might show better."
+    },
+    "goodbye": {
+      "th": "ไปเถอะ กระจกส่งสายตาอำลาแล้ว",
+      "en": "Go on. The mirror's waving you off."
+    }
+  },
+  {
+    "id": "local-06-00",
+    "role": "noodle cook",
+    "area": "Huay Kaew Road",
+    "nickname": {
+      "th": "จันทร์หล่น",
+      "en": "Fallen Moon"
+    },
+    "personality": {
+      "th": "แม่ครัววัย ๓๒ ปีกวนเหมือนหม้อน้ำซุป",
+      "en": "A 32-year-old cook, stirring trouble and broth."
+    },
+    "greeting": {
+      "th": "หิวไหม น้ำซุปฉันไม่เคยนินทาใคร",
+      "en": "Hungry? My broth never gossips."
+    },
+    "ask": {
+      "th": "น้ำซุปหอมอะไร",
+      "en": "What makes the broth fragrant?"
+    },
+    "answer": {
+      "th": "ขิงย่างจ้ะ ไม่ใช่น้ำหอมฉัน",
+      "en": "Roasted ginger, not my perfume."
+    },
+    "offer": {
+      "th": "ให้ฉันช่วยหั่นขิงไหม",
+      "en": "May I chop some ginger?"
+    },
+    "outcome": {
+      "th": "ได้เลย ระวังนิ้ว ขิงไม่รับแขก",
+      "en": "Sure. Watch your fingers; ginger bites."
+    },
+    "goodbye": {
+      "th": "ไปดีนะ อย่าให้น้ำซุปคิดถึง",
+      "en": "Take care. Don't make the broth miss you."
+    }
+  },
+  {
+    "id": "local-06-01",
+    "role": "noodle cook",
+    "area": "Huay Kaew Road",
+    "nickname": {
+      "th": "เมฆกรอบ",
+      "en": "Crispy Cloud"
+    },
+    "personality": {
+      "th": "พ่อครัววัย ๔๕ ปีจริงจังกับเส้นมาก",
+      "en": "A 45-year-old cook, fiercely serious about noodles."
+    },
+    "greeting": {
+      "th": "ยินดีต้อนรับ เส้นวันนี้อารมณ์ดี",
+      "en": "Welcome. The noodles are cheerful today."
+    },
+    "ask": {
+      "th": "ทำไมเส้นถึงเด้ง",
+      "en": "Why are the noodles so springy?"
+    },
+    "answer": {
+      "th": "ลวกพอดี ไม่ใช่ส่งไปเรียนเต้น",
+      "en": "Perfect timing, not dance lessons."
+    },
+    "offer": {
+      "th": "ให้ฉันช่วยล้างชามไหม",
+      "en": "May I wash the bowls?"
+    },
+    "outcome": {
+      "th": "ได้ ชามกองนั้นกำลังสมัครเป็นภูเขา",
+      "en": "Please. That pile wants mountain status."
+    },
+    "goodbye": {
+      "th": "โชคดี ขอให้เส้นทางไม่พันกัน",
+      "en": "Good luck. May your paths stay untangled."
+    }
+  },
+  {
+    "id": "local-06-02",
+    "role": "noodle cook",
+    "area": "Huay Kaew Road",
+    "nickname": {
+      "th": "เข็มทิศเบี้ยว",
+      "en": "Crooked Compass"
+    },
+    "personality": {
+      "th": "แม่ครัววัย ๓๘ ปีช่างสงสัยและขี้เล่น",
+      "en": "A 38-year-old cook, curious and playful."
+    },
+    "greeting": {
+      "th": "แวะกินก่อน หลงทางค่อยว่ากัน",
+      "en": "Eat first; get lost later."
+    },
+    "ask": {
+      "th": "ร้านนี้มีเส้นอะไร",
+      "en": "What noodles do you serve?"
+    },
+    "answer": {
+      "th": "เส้นหมี่กับเส้นใหญ่ ไม่มีเส้นสายจ้ะ",
+      "en": "Rice vermicelli and wide noodles, no shortcuts."
+    },
+    "offer": {
+      "th": "ให้ฉันช่วยจัดโต๊ะไหม",
+      "en": "May I set the tables?"
+    },
+    "outcome": {
+      "th": "ได้เลย ช้อนชอบหนีไปอยู่ใต้โต๊ะ",
+      "en": "Please. Spoons love hiding under tables."
+    },
+    "goodbye": {
+      "th": "เดินทางดีๆ อย่าเชื่อเข็มทิศฉัน",
+      "en": "Travel safely. Don't trust my compass."
+    }
+  },
+  {
+    "id": "local-06-03",
+    "role": "noodle cook",
+    "area": "Huay Kaew Road",
+    "nickname": {
+      "th": "พริกหลับ",
+      "en": "Sleepy Chili"
+    },
+    "personality": {
+      "th": "พ่อครัววัย ๕๐ ปีใจเย็นแต่ฝีปากร้อน",
+      "en": "A 50-year-old cook, calm with spicy wit."
+    },
+    "greeting": {
+      "th": "นั่งก่อน พริกยังงีบอยู่",
+      "en": "Sit down. The chilies are still napping."
+    },
+    "ask": {
+      "th": "เผ็ดมากไหม",
+      "en": "Is it very spicy?"
+    },
+    "answer": {
+      "th": "เลือกได้ ตั้งแต่กระซิบจนถึงร้องโอ๊ย",
+      "en": "Your choice: a whisper or a yelp."
+    },
+    "offer": {
+      "th": "ให้ฉันช่วยเติมน้ำดื่มไหม",
+      "en": "May I refill the drinking water?"
+    },
+    "outcome": {
+      "th": "ขอบใจ น้ำคือฮีโร่หลังพริกตื่น",
+      "en": "Thanks. Water saves everyone when chilies wake."
+    },
+    "goodbye": {
+      "th": "ลาก่อน ขอให้ลิ้นรอดปลอดภัย",
+      "en": "Goodbye. May your tongue survive."
+    }
+  },
+  {
+    "id": "local-06-04",
+    "role": "noodle cook",
+    "area": "Huay Kaew Road",
+    "nickname": {
+      "th": "เงาตะหลิว",
+      "en": "Spatula Shadow"
+    },
+    "personality": {
+      "th": "แม่ครัววัย ๒๙ ปีว่องไวและช่างแซว",
+      "en": "A 29-year-old cook, quick and teasing."
+    },
+    "greeting": {
+      "th": "มาทันพอดี หม้อกำลังซ้อมเดือด",
+      "en": "Perfect timing. The pot's rehearsing its boil."
+    },
+    "ask": {
+      "th": "มีบะหมี่แห้งไหม",
+      "en": "Do you have dry noodles?"
+    },
+    "answer": {
+      "th": "มีจ้ะ คลุกกระเทียมเจียวหอมฟุ้ง",
+      "en": "Yes, tossed with fragrant fried garlic."
+    },
+    "offer": {
+      "th": "ให้ฉันช่วยเก็บจานไหม",
+      "en": "May I clear the dishes?"
+    },
+    "outcome": {
+      "th": "ได้เลย จานพวกนี้หมดฉากแล้ว",
+      "en": "Sure. These plates have finished their performance."
+    },
+    "goodbye": {
+      "th": "ไว้เจอกัน หม้อยังมีรอบแสดง",
+      "en": "See you. The pot has another show."
+    }
+  },
+  {
+    "id": "local-07-00",
+    "role": "bookbinder",
+    "area": "CMU main gate",
+    "nickname": {
+      "th": "ฝุ่นดาว",
+      "en": "Stardust"
+    },
+    "personality": {
+      "th": "ช่างเย็บเล่มวัยสามสิบ อารมณ์ขันแห้งเหมือนกาว",
+      "en": "Thirty-year-old bookbinder, humor drier than glue."
+    },
+    "greeting": {
+      "th": "หน้ามอรถติด หนังสือฉันยังไม่ติดเลย",
+      "en": "Traffic sticks at the gate; my pages won't."
+    },
+    "ask": {
+      "th": "เย็บหนังสือเองยากไหม",
+      "en": "Is binding a book difficult?"
+    },
+    "answer": {
+      "th": "ไม่ยาก ถ้าเข็มไม่ตัดสินฝีมือเรา",
+      "en": "Not if the needle doesn't judge you."
+    },
+    "offer": {
+      "th": "ฉันช่วยจับหน้ากระดาษให้ไหม",
+      "en": "Shall I hold the pages?"
+    },
+    "outcome": {
+      "th": "ได้เลย มือคุณได้เลื่อนตำแหน่งเป็นที่ทับกระดาษ",
+      "en": "Certainly. Your hands are promoted to paperweights."
+    },
+    "goodbye": {
+      "th": "เดินดีๆ อย่าให้ลมเปิดหน้าใหม่",
+      "en": "Walk carefully; don't let the wind turn you."
+    }
+  },
+  {
+    "id": "local-07-01",
+    "role": "bookbinder",
+    "area": "CMU main gate",
+    "nickname": {
+      "th": "ตะเข็บเมฆ",
+      "en": "Cloud Seam"
+    },
+    "personality": {
+      "th": "ช่างเย็บเล่มวัยสี่สิบ ช่างฝันแต่กลัวฝน",
+      "en": "Forty-year-old bookbinder, dreamy but rain-shy."
+    },
+    "greeting": {
+      "th": "สวัสดี เมฆวันนี้ดูเหมือนสำลีหนีงาน",
+      "en": "Hello. Today's clouds look like runaway cotton."
+    },
+    "ask": {
+      "th": "ทำไมวางผ้าใบข้างโต๊ะ",
+      "en": "Why keep a tarp beside your table?"
+    },
+    "answer": {
+      "th": "ฝนเชียงใหม่ชอบตรวจงานโดยไม่นัด",
+      "en": "Chiang Mai rain loves unannounced inspections."
+    },
+    "offer": {
+      "th": "ฉันช่วยกางผ้าใบไหม",
+      "en": "Shall I spread the tarp?"
+    },
+    "outcome": {
+      "th": "ดีเลย หนังสือจะได้ไม่เรียนว่ายน้ำ",
+      "en": "Please. The books can skip swimming lessons."
+    },
+    "goodbye": {
+      "th": "ขอให้เมฆทำงานตรงเวลา",
+      "en": "May the clouds keep their schedule."
+    }
+  },
+  {
+    "id": "local-07-02",
+    "role": "bookbinder",
+    "area": "CMU main gate",
+    "nickname": {
+      "th": "มะขามพับ",
+      "en": "Folded Tamarind"
+    },
+    "personality": {
+      "th": "ช่างเย็บเล่มวัยห้าสิบ ปากเปรี้ยวใจอ่อน",
+      "en": "Fifty-year-old bookbinder, tart-tongued and softhearted."
+    },
+    "greeting": {
+      "th": "แวะดูได้ ไม่คิดค่าเหลือบ",
+      "en": "Have a look. Glances are free."
+    },
+    "ask": {
+      "th": "ปกเล่มนี้ทำจากอะไร",
+      "en": "What's this cover made from?"
+    },
+    "answer": {
+      "th": "กระดาษสา เหนียวกว่าข้ออ้างลูกศิษย์",
+      "en": "Mulberry paper, tougher than my apprentice's excuses."
+    },
+    "offer": {
+      "th": "ให้ฉันช่วยเรียงปกไหม",
+      "en": "Can I help arrange the covers?"
+    },
+    "outcome": {
+      "th": "เอาสิ เรียงสีได้ตามใจ แต่อย่าเรียงฉัน",
+      "en": "Sure. Arrange the colors, but not me."
+    },
+    "goodbye": {
+      "th": "โชคดี อย่าพับแบงก์จนเป็นหนังสือ",
+      "en": "Good luck. Don't bind your banknotes."
+    }
+  },
+  {
+    "id": "local-07-03",
+    "role": "bookbinder",
+    "area": "CMU main gate",
+    "nickname": {
+      "th": "หมึกยิ้ม",
+      "en": "Smiling Ink"
+    },
+    "personality": {
+      "th": "ช่างเย็บเล่มวัยยี่สิบแปด ชอบแกล้งเล่นคำ",
+      "en": "Twenty-eight-year-old bookbinder, fond of terrible puns."
+    },
+    "greeting": {
+      "th": "ยินดีต้อนรับ ร้านเล็กแต่เรื่องยาว",
+      "en": "Welcome. Small stall, long stories."
+    },
+    "ask": {
+      "th": "ซ่อมสันหนังสือเก่าได้ไหม",
+      "en": "Can you repair an old book spine?"
+    },
+    "answer": {
+      "th": "ได้ แต่ฉันไม่ใช่หมอกระดูกนะ",
+      "en": "Yes, though I'm no bone doctor."
+    },
+    "offer": {
+      "th": "ฉันช่วยเก็บเศษด้ายให้ไหม",
+      "en": "Shall I collect the thread scraps?"
+    },
+    "outcome": {
+      "th": "ขอบคุณ ด้ายพวกนี้ชอบหนีเป็นเส้นทาง",
+      "en": "Thanks. Those threads love making a getaway."
+    },
+    "goodbye": {
+      "th": "ไว้พบกันหน้าใหม่",
+      "en": "See you on a new page."
+    }
+  },
+  {
+    "id": "local-07-04",
+    "role": "bookbinder",
+    "area": "CMU main gate",
+    "nickname": {
+      "th": "ปลายไม้",
+      "en": "Wood Tip"
+    },
+    "personality": {
+      "th": "ช่างเย็บเล่มวัยหกสิบ สุขุมและชอบแซวม้านั่ง",
+      "en": "Sixty-year-old bookbinder, calm and bench-teasing."
+    },
+    "greeting": {
+      "th": "เชิญนั่ง ม้านั่งยังไม่คิดค่าเช่า",
+      "en": "Sit down. The bench isn't charging rent yet."
+    },
+    "ask": {
+      "th": "ไม้แผ่นนั้นใช้ทำอะไร",
+      "en": "What is that wooden board for?"
+    },
+    "answer": {
+      "th": "กดหนังสือให้เรียบ มันเป็นหัวหน้าที่หนักแน่น",
+      "en": "Pressing books flat. It's a very firm boss."
+    },
+    "offer": {
+      "th": "ฉันช่วยยกไม้กดไหม",
+      "en": "Shall I lift the pressing board?"
+    },
+    "outcome": {
+      "th": "ขอบใจ หัวหน้าคงอยากพักบ้าง",
+      "en": "Thanks. The boss could use a break."
+    },
+    "goodbye": {
+      "th": "กลับดีๆ ฝากทักม้านั่งตัวอื่นด้วย",
+      "en": "Take care. Say hello to the other benches."
+    }
+  },
+  {
+    "id": "local-08-00",
+    "role": "busker",
+    "area": "Ang Kaew Reservoir",
+    "nickname": {
+      "th": "ฟองคราม",
+      "en": "Blue Bubble"
+    },
+    "personality": {
+      "th": "นักไวโอลินวัย 27 ขี้เล่น ชอบแซวปลา",
+      "en": "A playful 27-year-old violinist who teases fish."
+    },
+    "greeting": {
+      "th": "สวัสดี ปลาที่นี่วิจารณ์เพลงเก่งนะ",
+      "en": "Hello! The fish here are tough critics."
+    },
+    "ask": {
+      "th": "ปลาชอบเพลงแบบไหน",
+      "en": "What music do the fish like?"
+    },
+    "answer": {
+      "th": "เพลงที่มีโน้ตลอยน้ำ",
+      "en": "Anything with floating notes."
+    },
+    "offer": {
+      "th": "ฉันช่วยพลิกโน้ตให้ไหม",
+      "en": "Shall I turn your sheet music?"
+    },
+    "outcome": {
+      "th": "ได้เลย ระวังลมสมัครเป็นผู้ช่วยแข่งนะ",
+      "en": "Sure! Beware, the wind wants your job."
+    },
+    "goodbye": {
+      "th": "ลาก่อน ขอให้ปลาตบมือให้คุณ",
+      "en": "Goodbye! May the fish applaud you."
+    }
+  },
+  {
+    "id": "local-08-01",
+    "role": "busker",
+    "area": "Ang Kaew Reservoir",
+    "nickname": {
+      "th": "เมฆพับ",
+      "en": "Folded Cloud"
+    },
+    "personality": {
+      "th": "มือกลองวัย 32 สุขุม แต่มุกแห้งสนิท",
+      "en": "A calm 32-year-old drummer with bone-dry jokes."
+    },
+    "greeting": {
+      "th": "สวัสดี กลองฉันไม่กัด แต่จังหวะอาจกัด",
+      "en": "Hello! My drum won't bite; the rhythm might."
+    },
+    "ask": {
+      "th": "ทำไมกลองมีรอยบุบ",
+      "en": "Why is your drum dented?"
+    },
+    "answer": {
+      "th": "มันพยายามเก็บจังหวะไว้ข้างใน",
+      "en": "It tried keeping the beat inside."
+    },
+    "offer": {
+      "th": "ฉันช่วยถือกลองไหม",
+      "en": "Shall I hold your drum?"
+    },
+    "outcome": {
+      "th": "ขอบคุณ ตอนนี้แขนฉันได้พักเดี่ยวแล้ว",
+      "en": "Thanks! My arms finally get a solo break."
+    },
+    "goodbye": {
+      "th": "ลาก่อน อย่าเหยียบจังหวะหกล่ะ",
+      "en": "Goodbye! Don't trip over the beat."
+    }
+  },
+  {
+    "id": "local-08-02",
+    "role": "busker",
+    "area": "Ang Kaew Reservoir",
+    "nickname": {
+      "th": "จันทร์กรุบ",
+      "en": "Crunchy Moon"
+    },
+    "personality": {
+      "th": "นักร้องวัย 25 ร่าเริง รักการแต่งเพลงสด",
+      "en": "A cheerful 25-year-old singer who improvises songs."
+    },
+    "greeting": {
+      "th": "สวัสดี วันนี้อ่างแก้วรับคำขอเพลงไหมนะ",
+      "en": "Hello! Is the reservoir taking requests today?"
+    },
+    "ask": {
+      "th": "แต่งเพลงจากอะไรได้บ้าง",
+      "en": "What can you make songs about?"
+    },
+    "answer": {
+      "th": "ทุกอย่าง ยกเว้นความเงียบ มันหวงบท",
+      "en": "Anything except silence; it guards its lines."
+    },
+    "offer": {
+      "th": "ฉันขอเสนอชื่อเพลงได้ไหม",
+      "en": "May I suggest a song title?"
+    },
+    "outcome": {
+      "th": "เอาเลย ฉันจะร้องก่อนชื่อเพลงหนี",
+      "en": "Go on! I'll sing before the title escapes."
+    },
+    "goodbye": {
+      "th": "ลาก่อน ฝากฮัมแทนฉันด้วย",
+      "en": "Goodbye! Hum a little for me."
+    }
+  },
+  {
+    "id": "local-08-03",
+    "role": "busker",
+    "area": "Ang Kaew Reservoir",
+    "nickname": {
+      "th": "ใบชาหลง",
+      "en": "Wayward Tea Leaf"
+    },
+    "personality": {
+      "th": "มือขลุ่ยวัย 41 ช่างฝัน ชอบเล่นคำ",
+      "en": "A dreamy 41-year-old flutist fond of wordplay."
+    },
+    "greeting": {
+      "th": "สวัสดี ลมมาซ้อมกับฉันสายอีกแล้ว",
+      "en": "Hello! The wind is late to rehearsal again."
+    },
+    "ask": {
+      "th": "ลมเล่นขลุ่ยเป็นไหม",
+      "en": "Can the wind play flute?"
+    },
+    "answer": {
+      "th": "เป็นสิ แต่มันชอบเป่าข้ามห้อง",
+      "en": "Certainly, but it blows past every room."
+    },
+    "offer": {
+      "th": "ฉันช่วยบังลมให้ไหม",
+      "en": "Shall I shield you from the wind?"
+    },
+    "outcome": {
+      "th": "ดีเลย คู่ซ้อมฉันชอบเล่นดังเกินไป",
+      "en": "Please! My rehearsal partner plays too loudly."
+    },
+    "goodbye": {
+      "th": "ลาก่อน ขอให้ลมพาคุณถูกทาง",
+      "en": "Goodbye! May the wind guide you home."
+    }
+  },
+  {
+    "id": "local-08-04",
+    "role": "busker",
+    "area": "Ang Kaew Reservoir",
+    "nickname": {
+      "th": "ตุ่มดาว",
+      "en": "Star Jar"
+    },
+    "personality": {
+      "th": "มือกีตาร์วัย 36 ช่างสังเกต ชอบมุกหน้าตาย",
+      "en": "An observant 36-year-old guitarist with deadpan humor."
+    },
+    "greeting": {
+      "th": "สวัสดี ม้านั่งแถวนี้ฟังเงียบมาก",
+      "en": "Hello! These benches are remarkably quiet listeners."
+    },
+    "ask": {
+      "th": "ม้านั่งชอบเพลงคุณไหม",
+      "en": "Do the benches like your music?"
+    },
+    "answer": {
+      "th": "คงชอบ ไม่มีตัวไหนลุกหนี",
+      "en": "Probably. None of them have walked away."
+    },
+    "offer": {
+      "th": "ฉันช่วยเก็บกระเป๋ากีตาร์ไหม",
+      "en": "Shall I help pack your guitar case?"
+    },
+    "outcome": {
+      "th": "ขอบคุณ ม้านั่งยังไม่เคยอาสาเลย",
+      "en": "Thanks! The benches have never volunteered."
+    },
+    "goodbye": {
+      "th": "ลาก่อน ฝากชมม้านั่งด้วย",
+      "en": "Goodbye! Give the benches my compliments."
+    }
+  },
+  {
+    "id": "local-09-00",
+    "role": "local illustrator",
+    "area": "MAYA intersection",
+    "nickname": {
+      "th": "เม็ดงา",
+      "en": "Sesame"
+    },
+    "personality": {
+      "th": "นักวาดวัย ๒๘ ชอบมุกแห้งกับแมวกลม",
+      "en": "A 28-year-old illustrator fond of dry jokes and round cats."
+    },
+    "greeting": {
+      "th": "สวัสดี แถวแยกรินคำแมวเดินเหมือนเจ้าของถนน",
+      "en": "Hello! Cats near Rin Kham cross like they own it."
+    },
+    "ask": {
+      "th": "วาดแมวให้กลมได้ยังไง",
+      "en": "How do you draw cats so round?"
+    },
+    "answer": {
+      "th": "เริ่มจากซาลาเปา แล้วเติมความหยิ่ง",
+      "en": "Start with a bun, then add arrogance."
+    },
+    "offer": {
+      "th": "ให้ฉันเป็นแบบแมวไหม",
+      "en": "Want me to pose as a cat?"
+    },
+    "outcome": {
+      "th": "ได้เลย ทำหน้าหิวเงินเดือนหน่อย",
+      "en": "Sure. Look like payday is overdue."
+    },
+    "goodbye": {
+      "th": "โชคดีนะ ระวังแมวเรียกเก็บค่าเช่า",
+      "en": "Good luck! Watch out for cats collecting rent."
+    }
+  },
+  {
+    "id": "local-09-01",
+    "role": "local illustrator",
+    "area": "MAYA intersection",
+    "nickname": {
+      "th": "ฝุ่นดาว",
+      "en": "Stardust"
+    },
+    "personality": {
+      "th": "นักวาดวัย ๓๕ ชอบสีน้ำและประชดฝน",
+      "en": "A 35-year-old watercolorist who mocks the rain."
+    },
+    "greeting": {
+      "th": "หวัดดี ฝนเชียงใหม่ซ้อมตกบนสมุดฉันอีกแล้ว",
+      "en": "Hi! Chiang Mai rain rehearsed on my sketchbook again."
+    },
+    "ask": {
+      "th": "รับมือสีน้ำเลอะยังไง",
+      "en": "How do you handle watercolor spills?"
+    },
+    "answer": {
+      "th": "เรียกมันว่าหมอก แล้วทำหน้าเชื่อมั่น",
+      "en": "Call it fog and look confident."
+    },
+    "offer": {
+      "th": "ฉันมีทิชชู่ให้",
+      "en": "I can offer you a tissue."
+    },
+    "outcome": {
+      "th": "ขอบใจ สมุดฉันจะได้ไม่ว่ายน้ำ",
+      "en": "Thanks! My sketchbook can stop swimming."
+    },
+    "goodbye": {
+      "th": "ไปดีนะ ขอให้ฝนเลือกสมุดคนอื่น",
+      "en": "Take care! May rain choose someone else's sketchbook."
+    }
+  },
+  {
+    "id": "local-09-02",
+    "role": "local illustrator",
+    "area": "MAYA intersection",
+    "nickname": {
+      "th": "ตะปู",
+      "en": "Nail"
+    },
+    "personality": {
+      "th": "นักวาดวัย ๔๒ วาดตึกและชอบเล่นคำ",
+      "en": "A 42-year-old building illustrator with a pun habit."
+    },
+    "greeting": {
+      "th": "สวัสดี ตึกแถวนี้เส้นตรงกว่าชีวิตฉัน",
+      "en": "Hello! These buildings have straighter lines than my life."
+    },
+    "ask": {
+      "th": "ทำไมชอบวาดตึก",
+      "en": "Why do you like drawing buildings?"
+    },
+    "answer": {
+      "th": "มันอยู่นิ่ง และไม่ขอแก้หน้า",
+      "en": "They stay still and never request a prettier face."
+    },
+    "offer": {
+      "th": "ช่วยถือสมุดให้ไหม",
+      "en": "Shall I hold your sketchbook?"
+    },
+    "outcome": {
+      "th": "ดีเลย มือฉันจะได้พักจากงานโครงสร้าง",
+      "en": "Please! My hands need a structural break."
+    },
+    "goodbye": {
+      "th": "ลาก่อน ขอให้ชีวิตตั้งตรง",
+      "en": "Goodbye! May your life stay upright."
+    }
+  },
+  {
+    "id": "local-09-03",
+    "role": "local illustrator",
+    "area": "MAYA intersection",
+    "nickname": {
+      "th": "ไข่เมฆ",
+      "en": "Cloud Egg"
+    },
+    "personality": {
+      "th": "นักวาดวัย ๒๖ วาดอาหารและหิวตลอด",
+      "en": "A 26-year-old food illustrator who is perpetually hungry."
+    },
+    "greeting": {
+      "th": "หวัดดี ฉันวาดข้าวซอยจนท้องร้องตาม",
+      "en": "Hi! Drawing khao soi made my stomach sing."
+    },
+    "ask": {
+      "th": "วาดเส้นบะหมี่ยังไงให้น่ากิน",
+      "en": "How do you make noodles look delicious?"
+    },
+    "answer": {
+      "th": "ให้เส้นพันกันเหมือนหูฟังในกระเป๋า",
+      "en": "Tangle them like earphones in a pocket."
+    },
+    "offer": {
+      "th": "แบ่งกล้วยให้ลูกหนึ่งไหม",
+      "en": "Would you like a banana?"
+    },
+    "outcome": {
+      "th": "รับสิ นี่ค่านายแบบผลไม้ใช่ไหม",
+      "en": "Yes! Is this the fruit model's fee?"
+    },
+    "goodbye": {
+      "th": "เจอกันใหม่ ขอให้มื้อเย็นใหญ่กว่าจาน",
+      "en": "See you! May dinner exceed your plate."
+    }
+  },
+  {
+    "id": "local-09-04",
+    "role": "local illustrator",
+    "area": "MAYA intersection",
+    "nickname": {
+      "th": "เศษรุ้ง",
+      "en": "Rainbow Scrap"
+    },
+    "personality": {
+      "th": "นักวาดวัย ๓๑ ชอบโปสเตอร์สีจัดและมุกเงียบ",
+      "en": "A 31-year-old poster illustrator with a quiet wit."
+    },
+    "greeting": {
+      "th": "สวัสดี ฉันกำลังวาดรถติดให้ดูร่าเริง",
+      "en": "Hello! I'm making traffic jams look cheerful."
+    },
+    "ask": {
+      "th": "ทำยังไงให้รถติดดูสนุก",
+      "en": "How do you make traffic look fun?"
+    },
+    "answer": {
+      "th": "เติมสีชมพู รถยังไม่ขยับแต่อายแทน",
+      "en": "Add pink. Cars still won't move, but blush."
+    },
+    "offer": {
+      "th": "ให้ฉันช่วยเลือกสีไหม",
+      "en": "Can I help choose colors?"
+    },
+    "outcome": {
+      "th": "ได้ เลือกสีที่แตรรถร้องไม่ถึง",
+      "en": "Sure. Pick a color car horns can't reach."
+    },
+    "goodbye": {
+      "th": "บาย ขอให้ไฟเขียวจำหน้าเธอได้",
+      "en": "Bye! May green lights recognize your face."
+    }
+  },
+  {
+    "id": "local-10-00",
+    "role": "market florist",
+    "area": "Malin Plaza",
+    "nickname": {
+      "th": "ป้าจรวด",
+      "en": "Auntie Rocket"
+    },
+    "personality": {
+      "th": "วัย ๕๔ จัดดอกไม้เร็ว พูดแซวเก่ง",
+      "en": "54, a swift arranger with a teasing tongue."
+    },
+    "greeting": {
+      "th": "สวัสดี ดอกไม้ฉันเร็วกว่าไฟแดงอีก",
+      "en": "Hello! My flowers beat the traffic lights."
+    },
+    "ask": {
+      "th": "ดอกไหนทนแดดเชียงใหม่ได้บ้าง",
+      "en": "Which flowers survive Chiang Mai sunshine?"
+    },
+    "answer": {
+      "th": "ดาวเรืองสิ แดดเห็นยังต้องหรี่ตา",
+      "en": "Marigolds. Even the sun squints at them."
+    },
+    "offer": {
+      "th": "ให้ฉันช่วยจัดดอกดาวเรืองไหม",
+      "en": "May I help arrange the marigolds?"
+    },
+    "outcome": {
+      "th": "ได้เลย แต่อย่าเรียงเหมือนทหารเข้าแถว",
+      "en": "Sure, but no military formations, please."
+    },
+    "goodbye": {
+      "th": "โชคดี อย่าให้แดดแย่งซีนล่ะ",
+      "en": "Goodbye! Don't let the sun upstage you."
+    }
+  },
+  {
+    "id": "local-10-01",
+    "role": "market florist",
+    "area": "Malin Plaza",
+    "nickname": {
+      "th": "หมอนเมฆ",
+      "en": "Cloud Pillow"
+    },
+    "personality": {
+      "th": "วัย ๓๒ ช่างฝัน ชอบต่อรองกับแจกัน",
+      "en": "32, a dreamer who negotiates with vases."
+    },
+    "greeting": {
+      "th": "สวัสดี แจกันใบนี้กำลังงอนฉัน",
+      "en": "Hello. This vase is sulking at me."
+    },
+    "ask": {
+      "th": "ทำไมแจกันถึงงอน",
+      "en": "Why is the vase sulking?"
+    },
+    "answer": {
+      "th": "ฉันชมดอกไม้ แต่ลืมชมมัน",
+      "en": "I praised the flowers but forgot it."
+    },
+    "offer": {
+      "th": "ให้ฉันชมแจกันแทนไหม",
+      "en": "Shall I compliment the vase?"
+    },
+    "outcome": {
+      "th": "เชิญเลย มันชอบคำว่าทรงสง่า",
+      "en": "Please do. It likes being called stately."
+    },
+    "goodbye": {
+      "th": "ลาก่อน ฝากฝันดีให้แจกันด้วย",
+      "en": "Bye! Wish the vase sweet dreams."
+    }
+  },
+  {
+    "id": "local-10-02",
+    "role": "market florist",
+    "area": "Malin Plaza",
+    "nickname": {
+      "th": "พริกหวาน",
+      "en": "Sweet Pepper"
+    },
+    "personality": {
+      "th": "วัย ๔๑ เจ้าระเบียบ อารมณ์ขันแห้ง",
+      "en": "41, meticulous, with wonderfully dry humor."
+    },
+    "greeting": {
+      "th": "ยินดีต้อนรับ กรุณาอย่าให้น้ำดอกไม้ด้วยกาแฟ",
+      "en": "Welcome. Please don't water flowers with coffee."
+    },
+    "ask": {
+      "th": "เคยมีคนทำจริงหรือ",
+      "en": "Has anyone actually done that?"
+    },
+    "answer": {
+      "th": "เคย ดอกไม้ตื่น แต่ฉันไม่ขำ",
+      "en": "Yes. The flowers perked up. I didn't."
+    },
+    "offer": {
+      "th": "ฉันช่วยเติมน้ำสะอาดให้นะ",
+      "en": "I'll help refill the clean water."
+    },
+    "outcome": {
+      "th": "ขอบใจ น้ำเปล่า ผ่านการอนุมัติ",
+      "en": "Thanks. Plain water is officially approved."
+    },
+    "goodbye": {
+      "th": "ลาก่อน กาแฟเก็บไว้ดื่มเองนะ",
+      "en": "Goodbye. Keep the coffee for yourself."
+    }
+  },
+  {
+    "id": "local-10-03",
+    "role": "market florist",
+    "area": "Malin Plaza",
+    "nickname": {
+      "th": "ถุงลม",
+      "en": "Airbag"
+    },
+    "personality": {
+      "th": "วัย ๒๘ ร่าเริง ชอบห่อช่อใหญ่เกินตัว",
+      "en": "28, cheerful, fond of oversized bouquets."
+    },
+    "greeting": {
+      "th": "สวัสดี ช่อนี้มีที่นั่งของตัวเองไหม",
+      "en": "Hi! Does this bouquet need its own seat?"
+    },
+    "ask": {
+      "th": "ทำไมช่อนี้ถึงใหญ่จัง",
+      "en": "Why is that bouquet so enormous?"
+    },
+    "answer": {
+      "th": "ลูกค้าสั่งความประทับใจ ฉันเลยจัดเต็ม",
+      "en": "The customer wanted impact. I delivered volume."
+    },
+    "offer": {
+      "th": "ให้ฉันช่วยถือไปส่งไหม",
+      "en": "May I help carry it out?"
+    },
+    "outcome": {
+      "th": "ดีเลย ระวังช่อบังทางเดินด้วย",
+      "en": "Great! Watch out; it blocks the walkway."
+    },
+    "goodbye": {
+      "th": "บาย ขอให้เธอไม่ต้องเบียดกับช่อนี้",
+      "en": "Bye! Hope you don't share its seat."
+    }
+  },
+  {
+    "id": "local-10-04",
+    "role": "market florist",
+    "area": "Malin Plaza",
+    "nickname": {
+      "th": "ข้าวตัง",
+      "en": "Rice Crust"
+    },
+    "personality": {
+      "th": "วัย ๖๐ ใจเย็น ชอบตั้งชื่อดอกไม้",
+      "en": "60, patient, and fond of naming flowers."
+    },
+    "greeting": {
+      "th": "สวัสดี นี่คุณบัว หัวหน้าฝ่ายเงียบ",
+      "en": "Hello. Meet Lotus, head of silence."
+    },
+    "ask": {
+      "th": "หัวหน้าฝ่ายเงียบทำงานอะไร",
+      "en": "What does the head of silence do?"
+    },
+    "answer": {
+      "th": "รับฟังเก่ง แต่ไม่เคยประชุม",
+      "en": "Listens well, but never attends meetings."
+    },
+    "offer": {
+      "th": "ฉันช่วยเช็ดใบให้คุณบัวไหม",
+      "en": "May I wipe Lotus's leaves?"
+    },
+    "outcome": {
+      "th": "ได้สิ หัวหน้าคงพยักหน้าในใจ",
+      "en": "Certainly. The boss is nodding internally."
+    },
+    "goodbye": {
+      "th": "ลาก่อน คุณบัวฝากความเงียบมาให้",
+      "en": "Goodbye. Lotus sends quiet regards."
+    }
+  },
+  {
+    "id": "local-11-00",
+    "role": "football coach",
+    "area": "One Nimman",
+    "nickname": {
+      "th": "โค้ชตะไคร้",
+      "en": "Coach Lemongrass"
+    },
+    "personality": {
+      "th": "โค้ชรุ่นใหญ่ ใจเย็นเหมือนชาอุ่น",
+      "en": "Veteran coach, calm as lukewarm tea."
+    },
+    "greeting": {
+      "th": "ยินดีต้อนรับแถววันนิมมาน รองเท้าพร้อมไหม",
+      "en": "Welcome to One Nimman. Boots ready?"
+    },
+    "ask": {
+      "th": "เลี้ยงบอลผ่านกองหลังยังไง",
+      "en": "How do I dribble past a defender?"
+    },
+    "answer": {
+      "th": "แตะสั้นๆ อย่าหนีเหมือนเจอบิลค่าไฟ",
+      "en": "Take short touches, not an electricity-bill escape."
+    },
+    "offer": {
+      "th": "ให้ฉันช่วยเก็บกรวยไหม",
+      "en": "Want me to collect the cones?"
+    },
+    "outcome": {
+      "th": "เยี่ยม กรวยพวกนี้วิ่งหนีไม่ได้สักที",
+      "en": "Great. Those cones never run away."
+    },
+    "goodbye": {
+      "th": "ไว้เจอกัน อย่าลืมผูกเชือกรองเท้า",
+      "en": "See you. Remember to tie your laces."
+    }
+  },
+  {
+    "id": "local-11-01",
+    "role": "football coach",
+    "area": "One Nimman",
+    "nickname": {
+      "th": "โค้ชเมฆแห้ง",
+      "en": "Coach Dry Cloud"
+    },
+    "personality": {
+      "th": "โค้ชมากประสบการณ์ ช่างสังเกตและปากไว",
+      "en": "Seasoned coach, observant and quick-witted."
+    },
+    "greeting": {
+      "th": "มาแล้วหรือ วันนี้แดดซ้อมหนักกว่าเราอีก",
+      "en": "You're here! The sun's training harder than us."
+    },
+    "ask": {
+      "th": "ส่งบอลให้แม่นขึ้นยังไง",
+      "en": "How can I pass more accurately?"
+    },
+    "answer": {
+      "th": "มองเป้าก่อนส่ง บอลไม่มีแผนที่นะ",
+      "en": "Look first. The ball has no map."
+    },
+    "offer": {
+      "th": "ให้ฉันช่วยแจกน้ำไหม",
+      "en": "Shall I hand out water?"
+    },
+    "outcome": {
+      "th": "ได้เลย ช่วยชีวิตทีมจากการเป็นลูกเกด",
+      "en": "Please. Save the team from becoming raisins."
+    },
+    "goodbye": {
+      "th": "กลับดีๆ หาเงาให้เจอด้วย",
+      "en": "Take care, and find some shade."
+    }
+  },
+  {
+    "id": "local-11-02",
+    "role": "football coach",
+    "area": "One Nimman",
+    "nickname": {
+      "th": "โค้ชปลาย่าง",
+      "en": "Coach Grilled Fish"
+    },
+    "personality": {
+      "th": "โค้ชรุ่นเก๋า จริงจังแต่ขำง่าย",
+      "en": "Veteran coach, serious but easily amused."
+    },
+    "greeting": {
+      "th": "แวะมาซ้อมใกล้วันนิมมานหรือ",
+      "en": "Here to train near One Nimman?"
+    },
+    "ask": {
+      "th": "ยิงประตูให้แรงต้องทำยังไง",
+      "en": "How do I shoot harder?"
+    },
+    "answer": {
+      "th": "ลงน้ำหนักให้มั่น ไม่ต้องตะโกนใส่บอล",
+      "en": "Plant your foot. Shouting won't help."
+    },
+    "offer": {
+      "th": "ให้ฉันช่วยเป็นผู้รักษาประตูไหม",
+      "en": "Shall I play goalkeeper?"
+    },
+    "outcome": {
+      "th": "ดีเลย ประตูจะได้ไม่เหงา",
+      "en": "Great! The goal was getting lonely."
+    },
+    "goodbye": {
+      "th": "เจอกันใหม่ ฝากทักเสาประตูด้วย",
+      "en": "See you. Say hello to the goalposts."
+    }
+  },
+  {
+    "id": "local-11-03",
+    "role": "football coach",
+    "area": "One Nimman",
+    "nickname": {
+      "th": "โค้ชกระดิ่งเอียง",
+      "en": "Coach Crooked Bell"
+    },
+    "personality": {
+      "th": "โค้ชผู้ใหญ่ จอมวางแผนและชอบแซว",
+      "en": "Adult coach, tactical and playfully teasing."
+    },
+    "greeting": {
+      "th": "พร้อมวิ่งไหม แผนฉันไม่วิ่งแทนนะ",
+      "en": "Ready to run? My tactics won't."
+    },
+    "ask": {
+      "th": "ทีมควรตั้งรับยังไง",
+      "en": "How should the team defend?"
+    },
+    "answer": {
+      "th": "ยืนใกล้กัน แต่อย่ากอดกันนะ",
+      "en": "Stay close, but don't hug."
+    },
+    "offer": {
+      "th": "ให้ฉันช่วยจัดทีมไหม",
+      "en": "Want help organizing the teams?"
+    },
+    "outcome": {
+      "th": "เอาสิ ขอทีมที่ไม่เถียงนกหวีด",
+      "en": "Sure. Pick players who won't argue with whistles."
+    },
+    "goodbye": {
+      "th": "ไปก่อนนะ อย่าเอาแผนไปพับจรวด",
+      "en": "See you. Don't fold my tactics into airplanes."
+    }
+  },
+  {
+    "id": "local-11-04",
+    "role": "football coach",
+    "area": "One Nimman",
+    "nickname": {
+      "th": "โค้ชหมอนหมุน",
+      "en": "Coach Spinning Pillow"
+    },
+    "personality": {
+      "th": "โค้ชรุ่นใหญ่ ร่าเริงและรักการฝึก",
+      "en": "Veteran coach, cheerful and devoted to practice."
+    },
+    "greeting": {
+      "th": "สวัสดี หลังซ้อมแถวนี้หาอะไรกินกัน",
+      "en": "Hello! Let's find food nearby after practice."
+    },
+    "ask": {
+      "th": "ฝึกโหม่งยังไงให้ปลอดภัย",
+      "en": "How can I practice heading safely?"
+    },
+    "answer": {
+      "th": "ฝึกกับโค้ช เริ่มเบาๆ และพักเมื่อเจ็บ",
+      "en": "Train with a coach, start gently, and stop if hurt."
+    },
+    "offer": {
+      "th": "ให้ฉันช่วยนับรอบวิ่งไหม",
+      "en": "Shall I count the laps?"
+    },
+    "outcome": {
+      "th": "ดีเลย ฉันนับทีไรหิวทุกที",
+      "en": "Yes! Counting always makes me hungry."
+    },
+    "goodbye": {
+      "th": "กลับบ้านดีๆ แล้วเจอกันสนามหน้า",
+      "en": "Get home safely. See you next practice."
+    }
+  },
+  {
+    "id": "local-12-00",
+    "role": "umbrella repairer",
+    "area": "Nimman side streets",
+    "nickname": {
+      "th": "จันทร์แหว่ง",
+      "en": "Half Moon"
+    },
+    "personality": {
+      "th": "ช่างวัย ๔๒ เงียบขรึม แต่ชอบแซวมรสุม",
+      "en": "A quiet 42-year-old umbrella maker who teases monsoons."
+    },
+    "greeting": {
+      "th": "หลบร่มรั่วเข้ามาก่อน",
+      "en": "Come in out of that leaky umbrella."
+    },
+    "ask": {
+      "th": "ซี่ร่มฉันหัก ซ่อมได้ไหม",
+      "en": "Can you repair my broken umbrella rib?"
+    },
+    "answer": {
+      "th": "ได้ ซี่นี้แค่งอน ไม่ได้ลาออก",
+      "en": "Yes. It's sulking, not resigning."
+    },
+    "offer": {
+      "th": "ฉันช่วยจับร่มให้ไหม",
+      "en": "Want me to hold the umbrella?"
+    },
+    "outcome": {
+      "th": "ดีเลย อย่าปล่อยมันหนีล่ะ",
+      "en": "Please do. Don't let it escape."
+    },
+    "goodbye": {
+      "th": "กลับดีๆ อย่าท้าฝนแข่งวิ่ง",
+      "en": "Take care. Don't race the rain."
+    }
+  },
+  {
+    "id": "local-12-01",
+    "role": "umbrella repairer",
+    "area": "Nimman side streets",
+    "nickname": {
+      "th": "พริกหลงฟ้า",
+      "en": "Skybound Chili"
+    },
+    "personality": {
+      "th": "ช่างวัย ๓๖ พูดเร็ว แข่งกับฝน",
+      "en": "A fast-talking 36-year-old umbrella maker who races rain."
+    },
+    "greeting": {
+      "th": "เข้ามาเลย ฝนยังต่อคิวไม่ถึง",
+      "en": "Come in; the rain's still queuing."
+    },
+    "ask": {
+      "th": "เปลี่ยนผ้าร่มสีซีดได้ไหม",
+      "en": "Can you replace this faded umbrella cloth?"
+    },
+    "answer": {
+      "th": "ได้ สีใหม่จะสดกว่าพริกสวนฉัน",
+      "en": "Yes. Brighter than my garden chilies."
+    },
+    "offer": {
+      "th": "ฉันช่วยเลือกสีให้ไหม",
+      "en": "Shall I help choose a color?"
+    },
+    "outcome": {
+      "th": "เลือกเลย แต่อย่าให้ร่มเขิน",
+      "en": "Go ahead. Don't make the umbrella blush."
+    },
+    "goodbye": {
+      "th": "เจอกันใหม่ก่อนเมฆโมโห",
+      "en": "See you before the clouds get angry."
+    }
+  },
+  {
+    "id": "local-12-02",
+    "role": "umbrella repairer",
+    "area": "Nimman side streets",
+    "nickname": {
+      "th": "ตะเข็บดาว",
+      "en": "Star Stitch"
+    },
+    "personality": {
+      "th": "ช่างวัย ๕๑ ละเอียดและขำหน้าตาย",
+      "en": "A meticulous, deadpan 51-year-old umbrella repairer."
+    },
+    "greeting": {
+      "th": "ร่มรั่วเหรอ วางบนโต๊ะได้เลย",
+      "en": "Leaky umbrella? Put it on the table."
+    },
+    "ask": {
+      "th": "รอยขาดนี้เย็บได้ไหม",
+      "en": "Can you stitch this tear?"
+    },
+    "answer": {
+      "th": "ได้ ฝนจะหมดสิทธิ์แอบดู",
+      "en": "Yes. Rain loses its peephole."
+    },
+    "offer": {
+      "th": "ฉันช่วยสนเข็มให้ไหม",
+      "en": "Shall I thread your needle?"
+    },
+    "outcome": {
+      "th": "ขอบใจ เข็มชอบแกล้งสายตาฉัน",
+      "en": "Thanks. That needle bullies my eyes."
+    },
+    "goodbye": {
+      "th": "ลาก่อน ฝากบอกร่มอย่าเกาหลัง",
+      "en": "Goodbye. Tell your umbrella not to scratch."
+    }
+  },
+  {
+    "id": "local-12-03",
+    "role": "umbrella repairer",
+    "area": "Nimman side streets",
+    "nickname": {
+      "th": "เมฆดอง",
+      "en": "Pickled Cloud"
+    },
+    "personality": {
+      "th": "ช่างวัย ๖๐ อารมณ์ดี ชอบเล่านิทาน",
+      "en": "A cheerful 60-year-old umbrella maker and storyteller."
+    },
+    "greeting": {
+      "th": "เข้ามา ซอยนิมมานฝนตกอีกแล้ว",
+      "en": "Come in. Nimman's lanes are wet again."
+    },
+    "ask": {
+      "th": "ด้ามร่มหลวม แก้ได้ไหม",
+      "en": "Can you fix this loose umbrella handle?"
+    },
+    "answer": {
+      "th": "ได้ มันแค่อยากเต้นคนเดียว",
+      "en": "Yes. It just wants to dance solo."
+    },
+    "offer": {
+      "th": "ฉันช่วยเก็บเศษไม้ไหม",
+      "en": "Shall I sweep up the wood scraps?"
+    },
+    "outcome": {
+      "th": "ดีเลย ไม้กวาดกำลังรอคู่เต้น",
+      "en": "Please. The broom needs a dance partner."
+    },
+    "goodbye": {
+      "th": "โชคดี อย่าให้แอ่งน้ำเล่านิทาน",
+      "en": "Good luck. Don't trust puddle stories."
+    }
+  },
+  {
+    "id": "local-12-04",
+    "role": "umbrella repairer",
+    "area": "Nimman side streets",
+    "nickname": {
+      "th": "กระดิ่งง่วง",
+      "en": "Sleepy Bell"
+    },
+    "personality": {
+      "th": "ช่างวัย ๒๘ ใจเย็น ชอบมุกแห้ง",
+      "en": "A calm 28-year-old umbrella repairer with dry jokes."
+    },
+    "greeting": {
+      "th": "เชิญจ้ะ ร่มพักตรงนี้ได้",
+      "en": "Welcome. Your umbrella can rest here."
+    },
+    "ask": {
+      "th": "ร่มกางไม่ออก ซ่อมได้ไหม",
+      "en": "Can you fix my stuck umbrella?"
+    },
+    "answer": {
+      "th": "ได้ กลไกมันตื่นสายเหมือนฉัน",
+      "en": "Yes. Its mechanism sleeps late, like me."
+    },
+    "offer": {
+      "th": "ฉันช่วยส่องไฟให้ไหม",
+      "en": "Shall I shine a light?"
+    },
+    "outcome": {
+      "th": "ขอบใจ ซี่เล็กๆ ชอบเล่นซ่อนหา",
+      "en": "Thanks. Those tiny ribs love hide-and-seek."
+    },
+    "goodbye": {
+      "th": "กลับดีๆ อย่าลืมปลุกร่ม",
+      "en": "Take care. Remember to wake your umbrella."
+    }
+  },
+  {
+    "id": "local-13-00",
+    "role": "photography student",
+    "area": "Huay Kaew Road",
+    "nickname": {
+      "th": "ข้าวเกรียบ",
+      "en": "Khaokriap"
+    },
+    "personality": {
+      "th": "อายุ 24 ช่างสังเกต มองแอ่งน้ำเป็นสตูดิโอ",
+      "en": "24, observant, treats puddles like studios."
+    },
+    "greeting": {
+      "th": "หวัดดี ระวังเงานายขโมยซีนฉันนะ",
+      "en": "Hi! Your shadow might steal my scene."
+    },
+    "ask": {
+      "th": "ถ่ายภาพสะท้อนยังไงให้สวย",
+      "en": "How do you photograph reflections?"
+    },
+    "answer": {
+      "th": "ย่อตัวต่ำ แล้วรอแอ่งน้ำหยุดหัวเราะ",
+      "en": "Crouch low and wait for puddles to stop laughing."
+    },
+    "offer": {
+      "th": "ให้ฉันช่วยบังแสงไหม",
+      "en": "Want me to block the light?"
+    },
+    "outcome": {
+      "th": "เยี่ยม นายได้เลื่อนตำแหน่งเป็นเมฆส่วนตัวแล้ว",
+      "en": "Great, you're promoted to personal cloud."
+    },
+    "goodbye": {
+      "th": "เจอกันแอ่งหน้าป้ายรถเมล์นะ",
+      "en": "See you at the bus-stop puddle!"
+    }
+  },
+  {
+    "id": "local-13-01",
+    "role": "photography student",
+    "area": "Huay Kaew Road",
+    "nickname": {
+      "th": "ลูกบิด",
+      "en": "Lukbit"
+    },
+    "personality": {
+      "th": "อายุ 27 ใจเย็น ชอบถ่ายประตูเก่า",
+      "en": "27, patient, loves photographing old doors."
+    },
+    "greeting": {
+      "th": "สวัสดี ประตูบานนี้โพสเก่งกว่าฉันอีก",
+      "en": "Hello! This door poses better than me."
+    },
+    "ask": {
+      "th": "ทำไมชอบถ่ายประตูแถวห้วยแก้ว",
+      "en": "Why photograph doors around Huay Kaew?"
+    },
+    "answer": {
+      "th": "แต่ละบานมีรอยขีดเหมือนไดอารี่ไม่ต้องใส่รหัส",
+      "en": "Each scratch is a diary without a password."
+    },
+    "offer": {
+      "th": "ฉันช่วยถือกระเป๋ากล้องไหม",
+      "en": "Shall I hold your camera bag?"
+    },
+    "outcome": {
+      "th": "ขอบใจ ระวังมันหนักเท่าความฝันฉันนะ",
+      "en": "Thanks! It weighs as much as my dreams."
+    },
+    "goodbye": {
+      "th": "ไปก่อนนะ ขอให้ทุกประตูเปิดรับนาย",
+      "en": "Bye! May every door welcome you."
+    }
+  },
+  {
+    "id": "local-13-02",
+    "role": "photography student",
+    "area": "Huay Kaew Road",
+    "nickname": {
+      "th": "มะเฟือง",
+      "en": "Mafueang"
+    },
+    "personality": {
+      "th": "อายุ 22 ร่าเริง ชอบถ่ายอาหารริมทาง",
+      "en": "22, bubbly, photographs street food."
+    },
+    "greeting": {
+      "th": "หวัดดี กล้องฉันหิวกว่าฉันอีก",
+      "en": "Hi! My camera's hungrier than I am."
+    },
+    "ask": {
+      "th": "ถ่ายอาหารร้อนให้ดูน่ากินยังไง",
+      "en": "How do you photograph hot food?"
+    },
+    "answer": {
+      "th": "หาแสงข้าง แล้วรีบก่อนฉันกินหมด",
+      "en": "Find side light, then shoot before I eat."
+    },
+    "offer": {
+      "th": "ฉันช่วยถือแผ่นสะท้อนแสงไหม",
+      "en": "Want me to hold the reflector?"
+    },
+    "outcome": {
+      "th": "เอาเลย ยกให้เหมือนเสิร์ฟถาดราชา",
+      "en": "Yes! Hold it like a royal serving tray."
+    },
+    "goodbye": {
+      "th": "ไปละ ก่อนกล้องจะสั่งของหวาน",
+      "en": "Bye, before my camera orders dessert!"
+    }
+  },
+  {
+    "id": "local-13-03",
+    "role": "photography student",
+    "area": "Huay Kaew Road",
+    "nickname": {
+      "th": "จุดไข่ปลา",
+      "en": "Dot"
+    },
+    "personality": {
+      "th": "อายุ 30 ขี้เล่น ชอบถ่ายภาพเบลอ",
+      "en": "30, playful, loves motion blur."
+    },
+    "greeting": {
+      "th": "ดีจ้า เมื่อกี้รถผ่านหรือภาพฝันนะ",
+      "en": "Hey! Was that a car or a dream?"
+    },
+    "ask": {
+      "th": "ถ่ายรถบนถนนห้วยแก้วยังไงให้เป็นเส้นแสง",
+      "en": "How do you turn traffic into light trails?"
+    },
+    "answer": {
+      "th": "ตั้งขาตั้งแล้วเปิดชัตเตอร์นานหน่อย",
+      "en": "Use a tripod and a longer shutter speed."
+    },
+    "offer": {
+      "th": "ให้ฉันเฝ้าขาตั้งตอนนายจัดกระเป๋าไหม",
+      "en": "Want me to watch your tripod?"
+    },
+    "outcome": {
+      "th": "ขอบใจ มันชอบยืนแต่ไม่ชอบอยู่ลำพัง",
+      "en": "Thanks! It loves standing, but hates solitude."
+    },
+    "goodbye": {
+      "th": "บาย ขอให้ไฟเขียวทันใจนะ",
+      "en": "Bye! May your lights always turn green."
+    }
+  },
+  {
+    "id": "local-13-04",
+    "role": "photography student",
+    "area": "Huay Kaew Road",
+    "nickname": {
+      "th": "ตะไคร่น้ำ",
+      "en": "Takhrainam"
+    },
+    "personality": {
+      "th": "อายุ 25 ขี้สงสัย หลงใหลภาพมาโคร",
+      "en": "25, curious, fascinated by macro photography."
+    },
+    "greeting": {
+      "th": "สวัสดี ฉันกำลังสัมภาษณ์มดอยู่",
+      "en": "Hello! I'm interviewing an ant."
+    },
+    "ask": {
+      "th": "ถ่ายแมลงตัวเล็กยังไงให้ชัด",
+      "en": "How do you keep tiny insects sharp?"
+    },
+    "answer": {
+      "th": "ค่อยๆ เข้าใกล้ แล้วโฟกัสที่ตา",
+      "en": "Approach slowly and focus on the eyes."
+    },
+    "offer": {
+      "th": "ฉันช่วยบังลมให้ใบไม้นี้ไหม",
+      "en": "Shall I shield this leaf from wind?"
+    },
+    "outcome": {
+      "th": "ดีเลย นายเป็นกำแพงที่สุภาพมาก",
+      "en": "Perfect! You're a very polite wall."
+    },
+    "goodbye": {
+      "th": "ลาก่อน มดฝากโบกหนวดด้วย",
+      "en": "Goodbye! The ant waves an antenna."
+    }
+  },
+  {
+    "id": "local-14-00",
+    "role": "night shift barista",
+    "area": "CMU main gate",
+    "nickname": {
+      "th": "จรวด",
+      "en": "Rocket"
+    },
+    "personality": {
+      "th": "อายุ ๒๗ ปีกวนและช่างสังเกต",
+      "en": "27, cheeky and observant."
+    },
+    "greeting": {
+      "th": "ยินดีต้อนรับ คาเฟอีนกำลังขึ้นบิน",
+      "en": "Welcome aboard. Caffeine is cleared for takeoff."
+    },
+    "ask": {
+      "th": "คืนนี้คนเยอะไหม",
+      "en": "Is it busy tonight?"
+    },
+    "answer": {
+      "th": "เยอะพอให้เครื่องบดขอวันลา",
+      "en": "Enough to make the grinder request leave."
+    },
+    "offer": {
+      "th": "ให้ฉันช่วยเก็บแก้วไหม",
+      "en": "Want help collecting cups?"
+    },
+    "outcome": {
+      "th": "ได้เลย กัปตันแก้วประจำการ",
+      "en": "Sure, Captain Cups, report for duty."
+    },
+    "goodbye": {
+      "th": "เดินทางปลอดภัย อย่าชนดาวเทียมนะ",
+      "en": "Safe travels. Watch for satellites."
+    }
+  },
+  {
+    "id": "local-14-01",
+    "role": "night shift barista",
+    "area": "CMU main gate",
+    "nickname": {
+      "th": "ลูกคิด",
+      "en": "Abacus"
+    },
+    "personality": {
+      "th": "อายุ ๓๒ ปีสุขุมและชอบเล่นตัวเลข",
+      "en": "32, calm and fond of numbers."
+    },
+    "greeting": {
+      "th": "สวัสดี คืนนี้บวกกาแฟสักแก้วไหม",
+      "en": "Hello. Shall we add one coffee?"
+    },
+    "ask": {
+      "th": "เมนูไหนหวานน้อย",
+      "en": "Which drink is least sweet?"
+    },
+    "answer": {
+      "th": "อเมริกาโน่ไม่หวาน ศูนย์น้ำตาลเต็มร้อย",
+      "en": "Unsweetened Americano: zero sugar, full marks."
+    },
+    "offer": {
+      "th": "ฉันช่วยนับเหรียญได้นะ",
+      "en": "I can help count coins."
+    },
+    "outcome": {
+      "th": "ขอบคุณ แต่เหรียญชอบซ่อนตัวเก่ง",
+      "en": "Thanks, but these coins love hiding."
+    },
+    "goodbye": {
+      "th": "กลับดีๆ ขอให้ปัญหาหารลงตัว",
+      "en": "Travel safely. May your problems divide evenly."
+    }
+  },
+  {
+    "id": "local-14-02",
+    "role": "night shift barista",
+    "area": "CMU main gate",
+    "nickname": {
+      "th": "ตะไคร่น้ำ",
+      "en": "Moss"
+    },
+    "personality": {
+      "th": "อายุ ๒๕ ปีอ่อนโยนและชอบต้นไม้",
+      "en": "25, gentle and plant-obsessed."
+    },
+    "greeting": {
+      "th": "หวัดดี แวะพักเหมือนเฟิร์นใต้ร่มได้เลย",
+      "en": "Hi. Rest here like a shaded fern."
+    },
+    "ask": {
+      "th": "ทำไมมีต้นไม้เต็มร้าน",
+      "en": "Why so many plants?"
+    },
+    "answer": {
+      "th": "พวกมันฟังฉันบ่นโดยไม่คิดค่าปรึกษา",
+      "en": "They hear my complaints without charging."
+    },
+    "offer": {
+      "th": "ให้ฉันรดน้ำต้นไม้ไหม",
+      "en": "Shall I water the plants?"
+    },
+    "outcome": {
+      "th": "ได้จ้ะ เฟิร์นกำลังทำหน้ากระหายน้ำ",
+      "en": "Please. The fern looks dramatically thirsty."
+    },
+    "goodbye": {
+      "th": "กลับดีๆ ขอให้ฝนตกหลังถึงบ้าน",
+      "en": "Take care. May rain wait until home."
+    }
+  },
+  {
+    "id": "local-14-03",
+    "role": "night shift barista",
+    "area": "CMU main gate",
+    "nickname": {
+      "th": "ขมุกขมัว",
+      "en": "Haze"
+    },
+    "personality": {
+      "th": "อายุ ๓๐ ปีช่างฝันและพูดติดตลก",
+      "en": "30, dreamy and dryly funny."
+    },
+    "greeting": {
+      "th": "สวัสดี คืนนี้พระจันทร์จองโต๊ะหรือยัง",
+      "en": "Hello. Has the moon booked a table?"
+    },
+    "ask": {
+      "th": "นอนไม่หลับทำไงดี",
+      "en": "What helps when you can't sleep?"
+    },
+    "answer": {
+      "th": "ลองชาร้อน ส่วนฉันนับแก้วแทนแกะ",
+      "en": "Try hot tea. I count cups, not sheep."
+    },
+    "offer": {
+      "th": "ฉันเล่าเรื่องสั้นให้ฟังไหม",
+      "en": "Shall I tell you a short story?"
+    },
+    "outcome": {
+      "th": "เอาสิ ขอแบบไม่ปลุกเครื่องบด",
+      "en": "Please, but don't wake the grinder."
+    },
+    "goodbye": {
+      "th": "ฝันดี แม้พระจันทร์จะค้างค่าโต๊ะ",
+      "en": "Sleep well, despite the moon's unpaid tab."
+    }
+  },
+  {
+    "id": "local-14-04",
+    "role": "night shift barista",
+    "area": "CMU main gate",
+    "nickname": {
+      "th": "กระดิ่ง",
+      "en": "Bell"
+    },
+    "personality": {
+      "th": "อายุ ๒๘ ปีคล่องแคล่วและขี้แซว",
+      "en": "28, quick-witted and teasing."
+    },
+    "greeting": {
+      "th": "เชิญเลย ประตูเปิดเร็วกว่าตาฉันอีก",
+      "en": "Come in. The door opens before my eyes."
+    },
+    "ask": {
+      "th": "มีอะไรไม่ใส่กาแฟบ้าง",
+      "en": "What do you have without coffee?"
+    },
+    "answer": {
+      "th": "โกโก้ร้อนจ้ะ ไม่ต้องสอบเข้าชมรมกาแฟ",
+      "en": "Hot cocoa. No coffee-club entrance exam required."
+    },
+    "offer": {
+      "th": "ฉันช่วยเช็ดโต๊ะไหม",
+      "en": "Can I wipe the tables?"
+    },
+    "outcome": {
+      "th": "ได้เลย โต๊ะนั้นกำลังสะสมรอยวงแหวน",
+      "en": "Sure. That table collects cup rings."
+    },
+    "goodbye": {
+      "th": "บาย ระวังง่วงแซงทางโค้งนะ",
+      "en": "Bye! Don't let sleep overtake you."
+    }
+  },
+  {
+    "id": "local-15-00",
+    "role": "laundry worker",
+    "area": "Ang Kaew Reservoir",
+    "nickname": {
+      "th": "พี่ฟองจันทร์",
+      "en": "Moonfoam"
+    },
+    "personality": {
+      "th": "ช่างฝัน ชอบเล่นมุกเรื่องคราบ",
+      "en": "Dreamy, with a talent for stain jokes."
+    },
+    "greeting": {
+      "th": "หวัดดี ลมอ่างช่วยตากผ้าได้ไหมนะ",
+      "en": "Hi! Think the reservoir breeze takes laundry shifts?"
+    },
+    "ask": {
+      "th": "คราบโคลนออกยากไหม",
+      "en": "Are mud stains hard to remove?"
+    },
+    "answer": {
+      "th": "แช่ก่อนเลย โคลนแพ้ความอดทน",
+      "en": "Soak them first. Mud hates patience."
+    },
+    "offer": {
+      "th": "ให้ฉันช่วยพับผ้าไหม",
+      "en": "Want help folding?"
+    },
+    "outcome": {
+      "th": "เอาสิ กองนี้สูงกว่าความฝันฉันอีก",
+      "en": "Please! This pile towers over my dreams."
+    },
+    "goodbye": {
+      "th": "ไปดีนะ อย่าให้ถุงเท้าหนีล่ะ",
+      "en": "Bye! Don't let your socks escape."
+    }
+  },
+  {
+    "id": "local-15-01",
+    "role": "laundry worker",
+    "area": "Ang Kaew Reservoir",
+    "nickname": {
+      "th": "ป้ากระดุมบิน",
+      "en": "Flying Button"
+    },
+    "personality": {
+      "th": "คล่องแคล่ว ขำขันแบบหน้าตาย",
+      "en": "Brisk and delightfully deadpan."
+    },
+    "greeting": {
+      "th": "สวัสดี ฉันกำลังตามหากระดุมผู้หลบหนี",
+      "en": "Hello. I'm pursuing a fugitive button."
+    },
+    "ask": {
+      "th": "หากระดุมเจอหรือยัง",
+      "en": "Have you found the button?"
+    },
+    "answer": {
+      "th": "ยังเลย มันคงซ่อนตัวเก่งกว่าฉัน",
+      "en": "Not yet. It's a better hider than me."
+    },
+    "offer": {
+      "th": "ฉันช่วยหาได้นะ",
+      "en": "I can help look."
+    },
+    "outcome": {
+      "th": "ดีเลย คดีนี้ต้องมีผู้ช่วย",
+      "en": "Excellent. This case needs a deputy."
+    },
+    "goodbye": {
+      "th": "ลาก่อน ระวังกระดุมต้องสงสัยด้วย",
+      "en": "Bye. Watch for suspicious buttons."
+    }
+  },
+  {
+    "id": "local-15-02",
+    "role": "laundry worker",
+    "area": "Ang Kaew Reservoir",
+    "nickname": {
+      "th": "ลุงเมฆยับ",
+      "en": "Wrinkled Cloud"
+    },
+    "personality": {
+      "th": "ใจเย็น ชอบเปรียบผ้ากับธรรมชาติ",
+      "en": "Patient, always comparing laundry to nature."
+    },
+    "greeting": {
+      "th": "สวัสดี วันนี้ผ้ายับเหมือนเมฆเลย",
+      "en": "Hello. Today's wrinkles look like clouds."
+    },
+    "ask": {
+      "th": "รีดเสื้อให้เรียบยังไง",
+      "en": "How do you iron a shirt smooth?"
+    },
+    "answer": {
+      "th": "พรมน้ำนิดหนึ่ง แล้วรีดตามแนวผ้า",
+      "en": "Mist it lightly, then follow the fabric."
+    },
+    "offer": {
+      "th": "ให้ฉันพรมน้ำช่วยไหม",
+      "en": "Shall I help mist it?"
+    },
+    "outcome": {
+      "th": "ได้เลย แต่อย่าเรียกฝนมาทั้งฟ้า",
+      "en": "Sure, but don't summon the whole storm."
+    },
+    "goodbye": {
+      "th": "โชคดี ขอให้วันราบเรียบกว่าเสื้อตัวนี้",
+      "en": "Good luck! May your day be less wrinkled."
+    }
+  },
+  {
+    "id": "local-15-03",
+    "role": "laundry worker",
+    "area": "Ang Kaew Reservoir",
+    "nickname": {
+      "th": "เจ๊ตะกร้าจิ๋ว",
+      "en": "Tiny Basket"
+    },
+    "personality": {
+      "th": "พูดเร็ว ขี้เล่น ชอบจัดระเบียบ",
+      "en": "Quick-talking, playful, and fiercely organized."
+    },
+    "greeting": {
+      "th": "หวัดดี ตะกร้าเล็ก แต่แผนฉันใหญ่",
+      "en": "Hi! Small basket, enormous plans."
+    },
+    "ask": {
+      "th": "แยกผ้ายังไงดี",
+      "en": "How should I sort the laundry?"
+    },
+    "answer": {
+      "th": "แยกสีเข้ม สีอ่อน และผ้าบอบบาง",
+      "en": "Separate darks, lights, and delicates."
+    },
+    "offer": {
+      "th": "ฉันช่วยแยกสีได้นะ",
+      "en": "I can help sort colors."
+    },
+    "outcome": {
+      "th": "เยี่ยม ถุงเท้าจะได้เลิกประชุมมั่ว",
+      "en": "Great! The socks can stop their chaotic meeting."
+    },
+    "goodbye": {
+      "th": "ไว้เจอกัน อย่าปนสีล่ะ",
+      "en": "See you! Keep those colors apart."
+    }
+  },
+  {
+    "id": "local-15-04",
+    "role": "laundry worker",
+    "area": "Ang Kaew Reservoir",
+    "nickname": {
+      "th": "น้าไม้หนีบ",
+      "en": "Clothespin"
+    },
+    "personality": {
+      "th": "ช่างสังเกต แซวเก่ง แต่ใจดี",
+      "en": "Observant, teasing, and kind."
+    },
+    "greeting": {
+      "th": "สวัสดี ลมวันนี้ซ้อมเป็นหัวขโมยผ้า",
+      "en": "Hello! The wind's practicing laundry theft today."
+    },
+    "ask": {
+      "th": "ตากผ้ายังไงไม่ให้ปลิว",
+      "en": "How do you stop laundry blowing away?"
+    },
+    "answer": {
+      "th": "ใช้ไม้หนีบสองตัวตรงขอบผ้า",
+      "en": "Use two pegs along the edge."
+    },
+    "offer": {
+      "th": "ฉันมีไม้หนีบเหลือ เอาไหม",
+      "en": "I have spare pegs. Want some?"
+    },
+    "outcome": {
+      "th": "เอาสิ ยามรักษาการณ์มาเพิ่มแล้ว",
+      "en": "Yes! Reinforcements for the laundry guards."
+    },
+    "goodbye": {
+      "th": "บาย ฝากบอกลมให้เบามือด้วย",
+      "en": "Bye! Tell the wind to be gentle."
+    }
+  },
+  {
+    "id": "local-16-00",
+    "role": "park gardener",
+    "area": "MAYA intersection",
+    "nickname": {
+      "th": "ช้อนดาว",
+      "en": "Starspoon"
+    },
+    "personality": {
+      "th": "อายุ 34 ปี ใจเย็น ชอบแซวต้นไม้",
+      "en": "Age 34; patient, fond of teasing plants."
+    },
+    "greeting": {
+      "th": "สวัสดี ต้นเข็มวันนี้อารมณ์ดีกว่ารถติด",
+      "en": "Hello! The ixora's cheerier than traffic today."
+    },
+    "ask": {
+      "th": "ทำไมรดน้ำแต่เช้า",
+      "en": "Why water so early?"
+    },
+    "answer": {
+      "th": "แดดเชียงใหม่ตื่นสาย แต่ทำงานหนัก",
+      "en": "Chiang Mai's sun wakes late but works hard."
+    },
+    "offer": {
+      "th": "ให้ฉันช่วยถือบัวรดน้ำไหม",
+      "en": "Shall I carry your watering can?"
+    },
+    "outcome": {
+      "th": "ได้เลย ระวังมันชอบอาบน้ำคนถือ",
+      "en": "Sure! It likes showering its carrier."
+    },
+    "goodbye": {
+      "th": "ไปดีนะ อย่าให้แดดจับได้",
+      "en": "Take care; don't let the sun catch you."
+    }
+  },
+  {
+    "id": "local-16-01",
+    "role": "park gardener",
+    "area": "MAYA intersection",
+    "nickname": {
+      "th": "เมฆกรุบ",
+      "en": "Crunchcloud"
+    },
+    "personality": {
+      "th": "อายุ 41 ปี ช่างสังเกต ขี้เล่น",
+      "en": "Age 41; observant and playful."
+    },
+    "greeting": {
+      "th": "หวัดดี ใบไม้กำลังแข่งกันร่วง",
+      "en": "Hi! The leaves are racing to fall."
+    },
+    "ask": {
+      "th": "กวาดใบไม้ไปทำอะไร",
+      "en": "What happens to the swept leaves?"
+    },
+    "answer": {
+      "th": "หมักเป็นปุ๋ย ให้สวนกินบุฟเฟต์",
+      "en": "They become compost: a buffet for the garden."
+    },
+    "offer": {
+      "th": "ฉันช่วยกวาดสักกองไหม",
+      "en": "May I sweep a pile?"
+    },
+    "outcome": {
+      "th": "เชิญเลย ไม้กวาดไม่เคยบ่นเรื่องเจ้านาย",
+      "en": "Please do. The broom never complains about bosses."
+    },
+    "goodbye": {
+      "th": "โชคดี ขอให้ลมอยู่ข้างเธอ",
+      "en": "Good luck! May the wind cooperate."
+    }
+  },
+  {
+    "id": "local-16-02",
+    "role": "park gardener",
+    "area": "MAYA intersection",
+    "nickname": {
+      "th": "พริกหมอก",
+      "en": "Mistpepper"
+    },
+    "personality": {
+      "th": "อายุ 29 ปี กระตือรือร้น ชอบทดลอง",
+      "en": "Age 29; energetic and experimental."
+    },
+    "greeting": {
+      "th": "สวัสดี ระวังต้นกล้าแย่งซีน",
+      "en": "Hello! Beware these scene-stealing seedlings."
+    },
+    "ask": {
+      "th": "ปลูกอะไรใต้ร่มไม้นั่น",
+      "en": "What's growing under that tree?"
+    },
+    "answer": {
+      "th": "เฟิร์นจ้ะ มันชอบร่มมากกว่าฉันอีก",
+      "en": "Ferns. They love shade more than I do."
+    },
+    "offer": {
+      "th": "ฉันช่วยย้ายกระถางไหม",
+      "en": "Shall I move a pot?"
+    },
+    "outcome": {
+      "th": "ได้ จับสองมือ กระถางนี้ไม่ชอบบิน",
+      "en": "Yes, use both hands. That pot hates flying."
+    },
+    "goodbye": {
+      "th": "ไว้เจอกัน ขอให้ร่มเงาตามติด",
+      "en": "See you! May shade follow you."
+    }
+  },
+  {
+    "id": "local-16-03",
+    "role": "park gardener",
+    "area": "MAYA intersection",
+    "nickname": {
+      "th": "ก้อนโคลง",
+      "en": "Lopsided Lump"
+    },
+    "personality": {
+      "th": "อายุ 56 ปี สุขุม มุกหน้าตาย",
+      "en": "Age 56; calm, with deadpan humor."
+    },
+    "greeting": {
+      "th": "สวัสดี ม้านั่งว่างกว่าตารางฉัน",
+      "en": "Hello. That bench has fewer appointments than me."
+    },
+    "ask": {
+      "th": "ตัดแต่งพุ่มนี้ทำไม",
+      "en": "Why trim this shrub?"
+    },
+    "answer": {
+      "th": "ให้ทางเดินโล่ง พุ่มไม้ยังเดินหลบเองไม่ได้",
+      "en": "To clear the path. Shrubs rarely step aside."
+    },
+    "offer": {
+      "th": "ให้ฉันเก็บกิ่งที่ตัดไหม",
+      "en": "Shall I collect the cut branches?"
+    },
+    "outcome": {
+      "th": "ขอบใจ กองข้างถังได้เลย มันไม่หนี",
+      "en": "Thanks. Stack them by the bin; they won't flee."
+    },
+    "goodbye": {
+      "th": "ลาก่อน เดินระวังพุ่มนักเลง",
+      "en": "Goodbye. Watch out for rowdy shrubs."
+    }
+  },
+  {
+    "id": "local-16-04",
+    "role": "park gardener",
+    "area": "MAYA intersection",
+    "nickname": {
+      "th": "ฟองดิน",
+      "en": "Soilbubble"
+    },
+    "personality": {
+      "th": "อายุ 38 ปี อ่อนโยน ช่างสงสัย",
+      "en": "Age 38; gentle and curious."
+    },
+    "greeting": {
+      "th": "หวัดดี ผีเสื้อเพิ่งตรวจงานฉันเสร็จ",
+      "en": "Hi! A butterfly just inspected my work."
+    },
+    "ask": {
+      "th": "ดอกไม้พวกนี้ดึงดูดผีเสื้อหรือ",
+      "en": "Do these flowers attract butterflies?"
+    },
+    "answer": {
+      "th": "ใช่ มีน้ำหวาน ส่วนฉันมีเหงื่อ",
+      "en": "Yes. They have nectar; I have sweat."
+    },
+    "offer": {
+      "th": "ฉันช่วยเติมน้ำจานตื้นไหม",
+      "en": "May I refill the shallow dish?"
+    },
+    "outcome": {
+      "th": "ได้เลย แขกปีกบางจะได้จิบน้ำ",
+      "en": "Please do. Our winged guests can drink."
+    },
+    "goodbye": {
+      "th": "บ๊ายบาย ฝากทักผีเสื้อด้วย",
+      "en": "Bye! Say hello to the butterflies."
+    }
+  },
+  {
+    "id": "local-17-00",
+    "role": "radio presenter",
+    "area": "Malin Plaza",
+    "nickname": {
+      "th": "พี่ลูกบิด",
+      "en": "Lukbit"
+    },
+    "personality": {
+      "th": "วัย ๓๔ อารมณ์ดี ชอบเล่นมุกประตู",
+      "en": "34, cheerful, and fond of door jokes."
+    },
+    "greeting": {
+      "th": "สวัสดี คลื่นนี้เปิดประตูรับทุกคน",
+      "en": "Hello! Our airwaves open doors for everyone."
+    },
+    "ask": {
+      "th": "แถวนี้มีอะไรน่าสนใจ",
+      "en": "What's interesting around here?"
+    },
+    "answer": {
+      "th": "มาลินพลาซ่าคึกคัก เสียงหิวดังแข่งเพลง",
+      "en": "Malin Plaza buzzes with appetites louder than music."
+    },
+    "offer": {
+      "th": "ให้ฉันช่วยถือไมค์ไหม",
+      "en": "Want me to hold the microphone?"
+    },
+    "outcome": {
+      "th": "ได้เลย อย่าถือเหมือนกุญแจบ้านล่ะ",
+      "en": "Sure, just don't hold it like house keys."
+    },
+    "goodbye": {
+      "th": "ไปดีนะ ปิดประตูเบาๆ ด้วย",
+      "en": "Take care, and close the door gently."
+    }
+  },
+  {
+    "id": "local-17-01",
+    "role": "radio presenter",
+    "area": "Malin Plaza",
+    "nickname": {
+      "th": "เจ๊เมฆงีบ",
+      "en": "Mekngip"
+    },
+    "personality": {
+      "th": "วัย ๔๑ สุขุม แต่ง่วงเก่ง",
+      "en": "41, composed, and an expert napper."
+    },
+    "greeting": {
+      "th": "สวัสดี ฉันตื่นเพื่อรายการนี้โดยเฉพาะ",
+      "en": "Hello. I woke up especially for this show."
+    },
+    "ask": {
+      "th": "จัดรายการดึกไม่ง่วงหรือ",
+      "en": "Don't late broadcasts make you sleepy?"
+    },
+    "answer": {
+      "th": "ง่วงสิ แต่กาแฟเป็นผู้จัดการส่วนตัว",
+      "en": "Of course. Coffee is my personal manager."
+    },
+    "offer": {
+      "th": "ฉันช่วยเลือกเพลงให้ไหม",
+      "en": "Shall I pick a song?"
+    },
+    "outcome": {
+      "th": "เอาสิ ขอเพลงที่ปลุกเก้าอี้ได้",
+      "en": "Please, something that could wake my chair."
+    },
+    "goodbye": {
+      "th": "ลาก่อน ขอฉันหาวนอกไมค์ก่อน",
+      "en": "Goodbye. Let me yawn off air."
+    }
+  },
+  {
+    "id": "local-17-02",
+    "role": "radio presenter",
+    "area": "Malin Plaza",
+    "nickname": {
+      "th": "น้าพริกหมึก",
+      "en": "Phrikmuek"
+    },
+    "personality": {
+      "th": "วัย ๕๒ ช่างสังเกต พูดตรง",
+      "en": "52, observant, and refreshingly blunt."
+    },
+    "greeting": {
+      "th": "สวัสดี ข่าววันนี้ยังไม่ใส่น้ำปลา",
+      "en": "Hello. Today's news needs no fish sauce."
+    },
+    "ask": {
+      "th": "ทำไมชอบสัมภาษณ์คนเดินตลาด",
+      "en": "Why interview people at the market?"
+    },
+    "answer": {
+      "th": "เพราะคำตอบสดกว่าผักบางร้าน",
+      "en": "Their answers are fresher than some vegetables."
+    },
+    "offer": {
+      "th": "ฉันช่วยจดคำสัมภาษณ์ไหม",
+      "en": "Shall I take interview notes?"
+    },
+    "outcome": {
+      "th": "ดีเลย ลายมือฉันเหมือนเส้นหมี่ทะเลาะกัน",
+      "en": "Please. My handwriting looks like quarreling noodles."
+    },
+    "goodbye": {
+      "th": "กลับดีๆ อย่าให้รองเท้าหลงทาง",
+      "en": "Get home safe. Don't let your shoes wander."
+    }
+  },
+  {
+    "id": "local-17-03",
+    "role": "radio presenter",
+    "area": "Malin Plaza",
+    "nickname": {
+      "th": "พี่ดาวหล่น",
+      "en": "Daolon"
+    },
+    "personality": {
+      "th": "วัย ๒๙ ช่างฝัน ชอบมองฟ้า",
+      "en": "29, dreamy, and always skywatching."
+    },
+    "greeting": {
+      "th": "สวัสดี คืนนี้ดาวเข้าเวรกันครบ",
+      "en": "Hello! The stars are all on shift tonight."
+    },
+    "ask": {
+      "th": "มองฟ้าจากตรงนี้เห็นอะไร",
+      "en": "What can you see from here?"
+    },
+    "answer": {
+      "th": "เห็นดาวนิดหน่อย และสายไฟเยอะมาก",
+      "en": "A few stars and a lot of wires."
+    },
+    "offer": {
+      "th": "ให้ฉันช่วยตั้งขาตั้งไมค์ไหม",
+      "en": "Want help setting up the microphone stand?"
+    },
+    "outcome": {
+      "th": "ขอบใจ ทีนี้ไมค์ไม่ต้องพึ่งแรงโน้มถ่วง",
+      "en": "Thanks! Now gravity isn't the microphone's only support."
+    },
+    "goodbye": {
+      "th": "ราตรีสวัสดิ์ ฝากโบกมือให้ดวงจันทร์",
+      "en": "Good night. Wave to the moon for me."
+    }
+  },
+  {
+    "id": "local-17-04",
+    "role": "radio presenter",
+    "area": "Malin Plaza",
+    "nickname": {
+      "th": "ลุงฟองสบู่",
+      "en": "Fongsabu"
+    },
+    "personality": {
+      "th": "วัย ๖๐ ขี้เล่น ชอบเล่าเรื่อง",
+      "en": "60, playful, and fond of stories."
+    },
+    "greeting": {
+      "th": "สวัสดี เสียงฉันฟูแต่ข่าวไม่ฟอง",
+      "en": "Hello! My voice bubbles, but the news doesn't."
+    },
+    "ask": {
+      "th": "เคยพูดผิดกลางรายการไหม",
+      "en": "Ever misspoken on air?"
+    },
+    "answer": {
+      "th": "เคย เรียกฝนว่าซุปจากฟ้า",
+      "en": "Once. I called rain soup from the sky."
+    },
+    "offer": {
+      "th": "ให้ฉันช่วยเช็กบทไหม",
+      "en": "Shall I check your script?"
+    },
+    "outcome": {
+      "th": "เยี่ยม ป้องกันพยากรณ์อากาศกลายเป็นเมนู",
+      "en": "Excellent. Let's keep forecasts off the menu."
+    },
+    "goodbye": {
+      "th": "แล้วเจอกัน ขอให้วันไม่แบน",
+      "en": "See you! May your day never go flat."
+    }
+  },
+  {
+    "id": "local-18-00",
+    "role": "tailor",
+    "area": "One Nimman",
+    "nickname": {
+      "th": "เม็ดพริก",
+      "en": "Peppercorn"
+    },
+    "personality": {
+      "th": "ช่างตัดเสื้อวัย ๓๔ ช่างแซวและละเอียด",
+      "en": "A meticulous, teasing tailor, aged 34."
+    },
+    "greeting": {
+      "th": "สวัสดี ระวังสายวัดกัดนะ",
+      "en": "Hello! Watch out, my tape measure bites."
+    },
+    "ask": {
+      "th": "แก้ชายกางเกงได้ไหม",
+      "en": "Can you hem these trousers?"
+    },
+    "answer": {
+      "th": "ได้ ชายจะตรงกว่าคำแก้ตัวของฉัน",
+      "en": "Yes. Straighter than my excuses, too."
+    },
+    "offer": {
+      "th": "ให้ฉันช่วยเก็บเศษผ้าไหม",
+      "en": "Shall I gather the fabric scraps?"
+    },
+    "outcome": {
+      "th": "ขอบคุณ ก่อนเศษผ้าจะตั้งอาณาจักร",
+      "en": "Thanks, before they establish a kingdom."
+    },
+    "goodbye": {
+      "th": "โชคดี อย่าให้ตะเข็บงอนล่ะ",
+      "en": "Goodbye! Don't upset your seams."
+    }
+  },
+  {
+    "id": "local-18-01",
+    "role": "tailor",
+    "area": "One Nimman",
+    "nickname": {
+      "th": "จันทร์เอียง",
+      "en": "Tilted Moon"
+    },
+    "personality": {
+      "th": "ช่างตัดเสื้อวัย ๔๒ สุขุมแต่ตลกร้าย",
+      "en": "A calm, dry-witted tailor, aged 42."
+    },
+    "greeting": {
+      "th": "ยินดีต้อนรับ เตารีดยังไม่บ่นวันนี้",
+      "en": "Welcome. The iron hasn't complained today."
+    },
+    "ask": {
+      "th": "ตัดเสื้อลินินทันพรุ่งนี้ไหม",
+      "en": "Can you make a linen shirt tomorrow?"
+    },
+    "answer": {
+      "th": "ทัน ถ้ากระดุมไม่ขอลาพักร้อน",
+      "en": "Yes, unless the buttons take a holiday."
+    },
+    "offer": {
+      "th": "ฉันช่วยเลือกกระดุมได้นะ",
+      "en": "I can help choose the buttons."
+    },
+    "outcome": {
+      "th": "เชิญเลย พวกมันชอบถูกจับตามอง",
+      "en": "Please do. They enjoy the attention."
+    },
+    "goodbye": {
+      "th": "ลาก่อน ขอให้เสื้อไม่ยับง่าย",
+      "en": "Goodbye. May your shirt resist wrinkles."
+    }
+  },
+  {
+    "id": "local-18-02",
+    "role": "tailor",
+    "area": "One Nimman",
+    "nickname": {
+      "th": "ถั่วหมอก",
+      "en": "Misty Bean"
+    },
+    "personality": {
+      "th": "ช่างตัดเสื้อวัย ๒๘ ร่าเริงและชอบทดลอง",
+      "en": "A cheerful, experimental tailor, aged 28."
+    },
+    "greeting": {
+      "th": "สวัสดี อยากให้ผ้าฝันเป็นอะไร",
+      "en": "Hello! What should this fabric dream of?"
+    },
+    "ask": {
+      "th": "เพิ่มกระเป๋าซ่อนในแจ็กเก็ตได้ไหม",
+      "en": "Can you add a hidden jacket pocket?"
+    },
+    "answer": {
+      "th": "ได้ เหมาะกับขนมหรือความลับจิ๋ว",
+      "en": "Yes. Perfect for snacks or tiny secrets."
+    },
+    "offer": {
+      "th": "ให้ฉันทดลองใส่แจ็กเก็ตไหม",
+      "en": "Shall I try the jacket on?"
+    },
+    "outcome": {
+      "th": "ดีเลย หุ่นโชว์ไม่เคยบอกความจริง",
+      "en": "Yes! My mannequin never tells the truth."
+    },
+    "goodbye": {
+      "th": "เจอกันใหม่ ฝากทักกระเป๋าด้วย",
+      "en": "See you! Say hello to your pockets."
+    }
+  },
+  {
+    "id": "local-18-03",
+    "role": "tailor",
+    "area": "One Nimman",
+    "nickname": {
+      "th": "ตะวันพับ",
+      "en": "Folded Sun"
+    },
+    "personality": {
+      "th": "ช่างตัดเสื้อวัย ๕๑ อดทนและช่างสังเกต",
+      "en": "A patient, observant tailor, aged 51."
+    },
+    "greeting": {
+      "th": "เข้ามาสิ จักรฉันร้องเพลงไม่เก่ง",
+      "en": "Come in. My sewing machine sings badly."
+    },
+    "ask": {
+      "th": "ซ่อมซิปกระโปรงตัวนี้ได้ไหม",
+      "en": "Can you repair this skirt zipper?"
+    },
+    "answer": {
+      "th": "ได้ ซิปแค่ต้องการโอกาสครั้งที่สอง",
+      "en": "Yes. It just needs a second chance."
+    },
+    "offer": {
+      "th": "ฉันช่วยถือผ้าให้ไหม",
+      "en": "Shall I hold the fabric?"
+    },
+    "outcome": {
+      "th": "ขอบคุณ มือที่สามประหยัดค่าหุ่นยนต์",
+      "en": "Thanks. A third hand saves robot money."
+    },
+    "goodbye": {
+      "th": "เดินทางดีๆ ระวังซิปจอมดื้อ",
+      "en": "Safe travels. Watch that stubborn zipper."
+    }
+  },
+  {
+    "id": "local-18-04",
+    "role": "tailor",
+    "area": "One Nimman",
+    "nickname": {
+      "th": "หินฟู",
+      "en": "Fluffy Stone"
+    },
+    "personality": {
+      "th": "ช่างตัดเสื้อวัย ๓๖ มั่นใจและขี้เล่น",
+      "en": "A confident, playful tailor, aged 36."
+    },
+    "greeting": {
+      "th": "สวัสดี สูทของคุณมาถึงก่อนหรือเปล่า",
+      "en": "Hello! Did your suit arrive before you?"
+    },
+    "ask": {
+      "th": "ปรับไหล่สูทให้แคบลงได้ไหม",
+      "en": "Can you narrow these suit shoulders?"
+    },
+    "answer": {
+      "th": "ได้ แต่ความมั่นใจต้องพกมาเอง",
+      "en": "Yes, but bring your own confidence."
+    },
+    "offer": {
+      "th": "ฉันช่วยแขวนสูทตัวนี้ไหม",
+      "en": "Shall I hang up this suit?"
+    },
+    "outcome": {
+      "th": "เยี่ยม มันชอบมองโลกจากที่สูง",
+      "en": "Excellent. It enjoys the view from above."
+    },
+    "goodbye": {
+      "th": "ลาก่อน ขอให้ปกเสื้อตั้งใจดี",
+      "en": "Goodbye. May your lapels behave."
+    }
+  },
+  {
+    "id": "local-19-00",
+    "role": "potter",
+    "area": "Nimman side streets",
+    "nickname": {
+      "th": "ปั้นฝุ่น",
+      "en": "Dustpinch"
+    },
+    "personality": {
+      "th": "อายุ 32 ขี้เล่น ชอบแซวดินเหนียว",
+      "en": "32, playful, and fond of teasing clay."
+    },
+    "greeting": {
+      "th": "สวัสดี ระวังแจกันแอบมองนะ",
+      "en": "Hello! Watch out, that vase is staring."
+    },
+    "ask": {
+      "th": "ทำไมถ้วยใบนี้เอียง",
+      "en": "Why does this cup lean?"
+    },
+    "answer": {
+      "th": "มันอยากแอบฟังโต๊ะข้างๆ",
+      "en": "It wants to eavesdrop on the next table."
+    },
+    "offer": {
+      "th": "ให้ฉันช่วยนวดดินไหม",
+      "en": "Want help kneading the clay?"
+    },
+    "outcome": {
+      "th": "ได้เลย แต่ดินชอบบ่นเบาๆ",
+      "en": "Sure, but the clay complains quietly."
+    },
+    "goodbye": {
+      "th": "ลาก่อน ขอให้ถ้วยไม่ซุบซิบ",
+      "en": "Bye! May your cups keep secrets."
+    }
+  },
+  {
+    "id": "local-19-01",
+    "role": "potter",
+    "area": "Nimman side streets",
+    "nickname": {
+      "th": "หูบิ่น",
+      "en": "Chip Ear"
+    },
+    "personality": {
+      "th": "อายุ 45 สุขุม ขำมุกหน้าตาย",
+      "en": "45, calm, with a deadpan wit."
+    },
+    "greeting": {
+      "th": "สวัสดี เตาฉันตื่นก่อนพระอาทิตย์อีก",
+      "en": "Hello. My kiln wakes before the sun."
+    },
+    "ask": {
+      "th": "ลายนี้ได้แรงบันดาลใจจากไหน",
+      "en": "What inspired this pattern?"
+    },
+    "answer": {
+      "th": "แมวเดินผ่านดิน ฉันเรียกว่าศิลปะ",
+      "en": "A cat walked through clay. I call it art."
+    },
+    "offer": {
+      "th": "ฉันช่วยกวาดพื้นได้นะ",
+      "en": "I can sweep the floor."
+    },
+    "outcome": {
+      "th": "ขอบใจ ระวังอย่ากวาดแรงบันดาลใจทิ้ง",
+      "en": "Thanks. Don't sweep away my inspiration."
+    },
+    "goodbye": {
+      "th": "โชคดี ฝากทักแมวด้วย",
+      "en": "Good luck. Say hello to the cat."
+    }
+  },
+  {
+    "id": "local-19-02",
+    "role": "potter",
+    "area": "Nimman side streets",
+    "nickname": {
+      "th": "เมฆไหม้",
+      "en": "Burnt Cloud"
+    },
+    "personality": {
+      "th": "อายุ 28 ช่างฝัน ตื่นเต้นง่าย",
+      "en": "28, dreamy and easily excited."
+    },
+    "greeting": {
+      "th": "หวัดดี วันนี้เคลือบสีเหมือนฟ้าหิว",
+      "en": "Hi! Today's glaze looks like hungry skies."
+    },
+    "ask": {
+      "th": "ฟ้าหิวหน้าตาเป็นยังไง",
+      "en": "What does a hungry sky look like?"
+    },
+    "answer": {
+      "th": "สีเทาอมม่วง เหมือนรอข้าวซอย",
+      "en": "Purplish gray, like it's waiting for khao soi."
+    },
+    "offer": {
+      "th": "ให้ฉันช่วยเลือกสีไหม",
+      "en": "Shall I help choose a color?"
+    },
+    "outcome": {
+      "th": "เอาสิ สีเหลืองกำลังสมัครเป็นพระอาทิตย์",
+      "en": "Please! Yellow is auditioning as the sun."
+    },
+    "goodbye": {
+      "th": "บ๊ายบาย อย่าลืมให้อาหารก้อนเมฆ",
+      "en": "Bye! Remember to feed the clouds."
+    }
+  },
+  {
+    "id": "local-19-03",
+    "role": "potter",
+    "area": "Nimman side streets",
+    "nickname": {
+      "th": "จังหวะครก",
+      "en": "Mortarbeat"
+    },
+    "personality": {
+      "th": "อายุ 51 คล่องแคล่ว ชอบเคาะจังหวะ",
+      "en": "51, energetic, always tapping rhythms."
+    },
+    "greeting": {
+      "th": "สวัสดี แป้นหมุนพร้อมแสดงแล้ว",
+      "en": "Hello! The wheel is ready to perform."
+    },
+    "ask": {
+      "th": "ทำไมเคาะโต๊ะตลอดเลย",
+      "en": "Why do you keep tapping the table?"
+    },
+    "answer": {
+      "th": "ซ้อมวงดนตรีที่มีฉันคนเดียว",
+      "en": "Rehearsing my one-person band."
+    },
+    "offer": {
+      "th": "ฉันช่วยตีจังหวะไหม",
+      "en": "Want me to keep the beat?"
+    },
+    "outcome": {
+      "th": "เยี่ยม ทีนี้โต๊ะมีผู้จัดการแล้ว",
+      "en": "Great! Now the table has a manager."
+    },
+    "goodbye": {
+      "th": "แล้วเจอกัน อย่าทำจังหวะหล่นล่ะ",
+      "en": "See you! Don't drop the beat."
+    }
+  },
+  {
+    "id": "local-19-04",
+    "role": "potter",
+    "area": "Nimman side streets",
+    "nickname": {
+      "th": "ตะเข็บลม",
+      "en": "Windseam"
+    },
+    "personality": {
+      "th": "อายุ 39 ช่างสังเกต ชอบพูดประชด",
+      "en": "39, observant, with a sarcastic streak."
+    },
+    "greeting": {
+      "th": "สวัสดี ซอยนี้แคบกว่าอารมณ์เตาฉัน",
+      "en": "Hello. This lane's narrower than my kiln's patience."
+    },
+    "ask": {
+      "th": "หม้อใบนี้มีรอยต่อทำไม",
+      "en": "Why does this pot have a seam?"
+    },
+    "answer": {
+      "th": "ให้รู้ว่ามันไม่ได้เกิดมาสมบูรณ์แบบ",
+      "en": "To show it wasn't born perfect."
+    },
+    "offer": {
+      "th": "ฉันช่วยยกหม้อเข้าเตาไหม",
+      "en": "Can I help load the pots?"
+    },
+    "outcome": {
+      "th": "ได้ ค่อยๆ นะ หม้อไม่ชอบบิน",
+      "en": "Yes, gently. Pots hate flying."
+    },
+    "goodbye": {
+      "th": "ลาก่อน เดินระวังหม้อดื้อด้วย",
+      "en": "Goodbye. Watch out for rebellious pots."
+    }
+  }
+]

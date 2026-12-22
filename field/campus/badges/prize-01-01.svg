@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>helmet • 2</title>
+<defs><linearGradient id="edge" x2=".75" y2="1"><stop stop-color="#fffce3"/><stop offset=".45" stop-color="#dfd3ba"/><stop offset="1" stop-color="#714326"/></linearGradient></defs>
+<polygon points="128.00,5.00 207.06,33.78 249.13,106.64 234.52,189.50 170.07,243.58 85.93,243.58 21.48,189.50 6.87,106.64 48.94,33.78" fill="url(#edge)" stroke="#392c4c" stroke-width="6"/>
+<polygon points="128.00,20.00 197.42,45.27 234.36,109.25 221.53,182.00 164.94,229.49 91.06,229.49 34.47,182.00 21.64,109.25 58.58,45.27" fill="#392c4c"/>
+<circle cx="128" cy="128" r="75" fill="none" stroke="#dfd3ba" stroke-width="3"/>
+<circle cx="128" cy="128" r="67" fill="none" stroke="#dfd3ba" stroke-width="1.8" stroke-dasharray="2 5"/>
+<circle cx="104.71" cy="41.07" r="5" fill="#dfd3ba"/><circle cx="151.29" cy="41.07" r="5" fill="#dfd3ba"/>
+<path d="M-43 21V0A43 43 0 0 1 43 0V12L15 14L28 32H-31ZM43-11H-5L5 14H16M-26-11h2" transform="translate(128 128)" fill="none" stroke="#dfd3ba" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="101" y="205" width="54" height="29" rx="13" fill="#dfd3ba"/>
+<text x="128" y="226" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#392c4c">02</text>
+</svg>

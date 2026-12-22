@@ -1,0 +1,2552 @@
+[
+  {
+    "id": "prize-00-00",
+    "family": "lantern",
+    "tier": 1,
+    "title": {
+      "th": "แสงแรก",
+      "en": "First Glow"
+    },
+    "goal": {
+      "th": "เก็บโคมให้ครบ 1 ดวง",
+      "en": "Collect 1 lantern."
+    },
+    "reward": {
+      "th": "เข็มกลัดแสงจิ๋ว",
+      "en": "Tiny glow pin."
+    }
+  },
+  {
+    "id": "prize-00-01",
+    "family": "lantern",
+    "tier": 2,
+    "title": {
+      "th": "แสงคู่ทาง",
+      "en": "Guiding Glow"
+    },
+    "goal": {
+      "th": "เก็บโคมให้ครบ 3 ดวง",
+      "en": "Collect 3 lanterns."
+    },
+    "reward": {
+      "th": "กรอบรูปเปลวเทียน",
+      "en": "Candle-flame portrait frame."
+    }
+  },
+  {
+    "id": "prize-00-02",
+    "family": "lantern",
+    "tier": 3,
+    "title": {
+      "th": "สายลมโคม",
+      "en": "Lantern Breeze"
+    },
+    "goal": {
+      "th": "เก็บโคมให้ครบ 6 ดวง",
+      "en": "Collect 6 lanterns."
+    },
+    "reward": {
+      "th": "ผ้าพันคอลายโคม",
+      "en": "Lantern-patterned scarf."
+    }
+  },
+  {
+    "id": "prize-00-03",
+    "family": "lantern",
+    "tier": 4,
+    "title": {
+      "th": "แสงริมรั้ว",
+      "en": "Fence-side Glow"
+    },
+    "goal": {
+      "th": "เก็บโคมให้ครบ 10 ดวง",
+      "en": "Collect 10 lanterns."
+    },
+    "reward": {
+      "th": "ลายกระเป๋าแสงอุ่น",
+      "en": "Warm-glow backpack pattern."
+    }
+  },
+  {
+    "id": "prize-00-04",
+    "family": "lantern",
+    "tier": 5,
+    "title": {
+      "th": "ดาวเหนือโคม",
+      "en": "Lantern Star"
+    },
+    "goal": {
+      "th": "เก็บโคมให้ครบ 15 ดวง",
+      "en": "Collect 15 lanterns."
+    },
+    "reward": {
+      "th": "ต่างหูดาวกระดาษ",
+      "en": "Paper-star earrings."
+    }
+  },
+  {
+    "id": "prize-00-05",
+    "family": "lantern",
+    "tier": 6,
+    "title": {
+      "th": "โคมลอยใจ",
+      "en": "Drifting Light"
+    },
+    "goal": {
+      "th": "เก็บโคมให้ครบ 21 ดวง",
+      "en": "Collect 21 lanterns."
+    },
+    "reward": {
+      "th": "เอฟเฟกต์ประกายลอย",
+      "en": "Floating sparkles effect."
+    }
+  },
+  {
+    "id": "prize-00-06",
+    "family": "lantern",
+    "tier": 7,
+    "title": {
+      "th": "แสงเหนือดอย",
+      "en": "Mountain Glow"
+    },
+    "goal": {
+      "th": "เก็บโคมให้ครบ 28 ดวง",
+      "en": "Collect 28 lanterns."
+    },
+    "reward": {
+      "th": "เสื้อคลุมลายเงาดอย",
+      "en": "Mountain-silhouette cloak."
+    }
+  },
+  {
+    "id": "prize-00-07",
+    "family": "lantern",
+    "tier": 8,
+    "title": {
+      "th": "ร้อยแสง",
+      "en": "Woven Lights"
+    },
+    "goal": {
+      "th": "เก็บโคมให้ครบ 36 ดวง",
+      "en": "Collect 36 lanterns."
+    },
+    "reward": {
+      "th": "ทรงผมถักเส้นแสง",
+      "en": "Light-thread braid hairstyle."
+    }
+  },
+  {
+    "id": "prize-00-08",
+    "family": "lantern",
+    "tier": 9,
+    "title": {
+      "th": "ฟ้าพราวโคม",
+      "en": "Lantern Sky"
+    },
+    "goal": {
+      "th": "เก็บโคมให้ครบ 45 ดวง",
+      "en": "Collect 45 lanterns."
+    },
+    "reward": {
+      "th": "ฉากหลังฟ้าโคม",
+      "en": "Lantern-sky profile background."
+    }
+  },
+  {
+    "id": "prize-00-09",
+    "family": "lantern",
+    "tier": 10,
+    "title": {
+      "th": "ขอบฟ้าสีทอง",
+      "en": "Golden Horizon"
+    },
+    "goal": {
+      "th": "เก็บโคมให้ครบ 55 ดวง",
+      "en": "Collect 55 lanterns."
+    },
+    "reward": {
+      "th": "รัศมีโคมทอง",
+      "en": "Golden lantern halo."
+    }
+  },
+  {
+    "id": "prize-01-00",
+    "family": "helmet",
+    "tier": 1,
+    "title": {
+      "th": "หมวกใบแรก",
+      "en": "First Helmet"
+    },
+    "goal": {
+      "th": "สวมหมวกจบทริป 1 ครั้ง",
+      "en": "Complete 1 ride wearing a helmet."
+    },
+    "reward": {
+      "th": "สติกเกอร์หมอก",
+      "en": "Mist sticker"
+    }
+  },
+  {
+    "id": "prize-01-01",
+    "family": "helmet",
+    "tier": 2,
+    "title": {
+      "th": "ล้อรับลม",
+      "en": "Breezy Wheels"
+    },
+    "goal": {
+      "th": "สวมหมวกจบทริป 3 ครั้ง",
+      "en": "Complete 3 rides wearing a helmet."
+    },
+    "reward": {
+      "th": "สายรัดสีฟ้า",
+      "en": "Blue chinstrap"
+    }
+  },
+  {
+    "id": "prize-01-02",
+    "family": "helmet",
+    "tier": 3,
+    "title": {
+      "th": "ทางดอกไม้",
+      "en": "Blossom Trail"
+    },
+    "goal": {
+      "th": "สวมหมวกจบทริป 5 ครั้ง",
+      "en": "Complete 5 rides wearing a helmet."
+    },
+    "reward": {
+      "th": "ลายดอกเสี้ยว",
+      "en": "Orchid tree blossom pattern"
+    }
+  },
+  {
+    "id": "prize-01-03",
+    "family": "helmet",
+    "tier": 4,
+    "title": {
+      "th": "นักปั่นลานกว้าง",
+      "en": "Courtyard Rider"
+    },
+    "goal": {
+      "th": "สวมหมวกจบทริป 10 ครั้ง",
+      "en": "Complete 10 rides wearing a helmet."
+    },
+    "reward": {
+      "th": "ขอบหมวกสีหยก",
+      "en": "Jade helmet trim"
+    }
+  },
+  {
+    "id": "prize-01-04",
+    "family": "helmet",
+    "tier": 5,
+    "title": {
+      "th": "เงาใต้ร่มไม้",
+      "en": "Canopy Shadow"
+    },
+    "goal": {
+      "th": "สวมหมวกจบทริป 20 ครั้ง",
+      "en": "Complete 20 rides wearing a helmet."
+    },
+    "reward": {
+      "th": "ลายใบไม้พลิ้ว",
+      "en": "Drifting leaf pattern"
+    }
+  },
+  {
+    "id": "prize-01-05",
+    "family": "helmet",
+    "tier": 6,
+    "title": {
+      "th": "สายลมเหนือ",
+      "en": "Northern Breeze"
+    },
+    "goal": {
+      "th": "สวมหมวกจบทริป 35 ครั้ง",
+      "en": "Complete 35 rides wearing a helmet."
+    },
+    "reward": {
+      "th": "พู่หมวกสีคราม",
+      "en": "Indigo helmet tassel"
+    }
+  },
+  {
+    "id": "prize-01-06",
+    "family": "helmet",
+    "tier": 7,
+    "title": {
+      "th": "ดาวประจำทาง",
+      "en": "Route Star"
+    },
+    "goal": {
+      "th": "สวมหมวกจบทริป 50 ครั้ง",
+      "en": "Complete 50 rides wearing a helmet."
+    },
+    "reward": {
+      "th": "ดาวเคลือบด้าน",
+      "en": "Matte star decal"
+    }
+  },
+  {
+    "id": "prize-01-07",
+    "family": "helmet",
+    "tier": 8,
+    "title": {
+      "th": "ขุนเขาเรียกหา",
+      "en": "Mountain Calling"
+    },
+    "goal": {
+      "th": "สวมหมวกจบทริป 75 ครั้ง",
+      "en": "Complete 75 rides wearing a helmet."
+    },
+    "reward": {
+      "th": "ลายแนวเขาสีเงิน",
+      "en": "Silver mountain silhouette"
+    }
+  },
+  {
+    "id": "prize-01-08",
+    "family": "helmet",
+    "tier": 9,
+    "title": {
+      "th": "ร้อยทางปลอดภัย",
+      "en": "Hundred Safe Paths"
+    },
+    "goal": {
+      "th": "สวมหมวกจบทริป 100 ครั้ง",
+      "en": "Complete 100 rides wearing a helmet."
+    },
+    "reward": {
+      "th": "สกินหมวกสีรุ่งอรุณ",
+      "en": "Dawn-colored helmet skin"
+    }
+  },
+  {
+    "id": "prize-01-09",
+    "family": "helmet",
+    "tier": 10,
+    "title": {
+      "th": "ตำนานหมวกเหนือ",
+      "en": "Northern Helmet Legend"
+    },
+    "goal": {
+      "th": "สวมหมวกจบทริป 150 ครั้ง",
+      "en": "Complete 150 rides wearing a helmet."
+    },
+    "reward": {
+      "th": "ลายหมอกดาวสีทอง",
+      "en": "Golden starmist pattern"
+    }
+  },
+  {
+    "id": "prize-02-00",
+    "family": "market",
+    "tier": 1,
+    "title": {
+      "th": "ก้าวแรกกลางกาด",
+      "en": "First Market Steps"
+    },
+    "goal": {
+      "th": "ทำภารกิจในกาดให้สำเร็จ 1 ครั้ง",
+      "en": "Complete 1 market errand."
+    },
+    "reward": {
+      "th": "เข็มกลัดใบเมี่ยง",
+      "en": "Miang leaf pin"
+    }
+  },
+  {
+    "id": "prize-02-01",
+    "family": "market",
+    "tier": 2,
+    "title": {
+      "th": "เพื่อนแม่ค้า",
+      "en": "Stallside Friend"
+    },
+    "goal": {
+      "th": "ทำภารกิจในกาดให้สำเร็จ 3 ครั้ง",
+      "en": "Complete 3 market errands."
+    },
+    "reward": {
+      "th": "โบผ้าลายตะกร้า",
+      "en": "Basket-pattern ribbon"
+    }
+  },
+  {
+    "id": "prize-02-02",
+    "family": "market",
+    "tier": 3,
+    "title": {
+      "th": "นักเดินกาด",
+      "en": "Market Wanderer"
+    },
+    "goal": {
+      "th": "ทำภารกิจในกาดให้สำเร็จ 5 ครั้ง",
+      "en": "Complete 5 market errands."
+    },
+    "reward": {
+      "th": "หมวกใบตองพับ",
+      "en": "Folded banana-leaf hat"
+    }
+  },
+  {
+    "id": "prize-02-03",
+    "family": "market",
+    "tier": 4,
+    "title": {
+      "th": "มือไวในกาด",
+      "en": "Market Quickhand"
+    },
+    "goal": {
+      "th": "ทำภารกิจในกาดให้สำเร็จ 8 ครั้ง",
+      "en": "Complete 8 market errands."
+    },
+    "reward": {
+      "th": "ผ้าพันคอลายเข่ง",
+      "en": "Produce-basket scarf"
+    }
+  },
+  {
+    "id": "prize-02-04",
+    "family": "market",
+    "tier": 5,
+    "title": {
+      "th": "รู้ทางทุกแผง",
+      "en": "Stall Navigator"
+    },
+    "goal": {
+      "th": "ทำภารกิจในกาดให้สำเร็จ 12 ครั้ง",
+      "en": "Complete 12 market errands."
+    },
+    "reward": {
+      "th": "พวงห้อยกระเป๋ารูปโคมจิ๋ว",
+      "en": "Tiny lantern backpack charm"
+    }
+  },
+  {
+    "id": "prize-02-05",
+    "family": "market",
+    "tier": 6,
+    "title": {
+      "th": "ขาประจำกาด",
+      "en": "Market Regular"
+    },
+    "goal": {
+      "th": "ทำภารกิจในกาดให้สำเร็จ 17 ครั้ง",
+      "en": "Complete 17 market errands."
+    },
+    "reward": {
+      "th": "เสื้อคลุมลายผ้าทอ",
+      "en": "Woven-pattern cape"
+    }
+  },
+  {
+    "id": "prize-02-06",
+    "family": "market",
+    "tier": 7,
+    "title": {
+      "th": "ดาวเด่นริมแผง",
+      "en": "Stallside Star"
+    },
+    "goal": {
+      "th": "ทำภารกิจในกาดให้สำเร็จ 23 ครั้ง",
+      "en": "Complete 23 market errands."
+    },
+    "reward": {
+      "th": "มงกุฎดอกไม้กระดาษ",
+      "en": "Paper-flower crown"
+    }
+  },
+  {
+    "id": "prize-02-07",
+    "family": "market",
+    "tier": 8,
+    "title": {
+      "th": "ผู้ชำนาญกาด",
+      "en": "Market Maven"
+    },
+    "goal": {
+      "th": "ทำภารกิจในกาดให้สำเร็จ 30 ครั้ง",
+      "en": "Complete 30 market errands."
+    },
+    "reward": {
+      "th": "รอยเท้ากลีบดอกเอื้อง",
+      "en": "Orchid-petal footsteps"
+    }
+  },
+  {
+    "id": "prize-02-08",
+    "family": "market",
+    "tier": 9,
+    "title": {
+      "th": "ขวัญใจกาด",
+      "en": "Market Favorite"
+    },
+    "goal": {
+      "th": "ทำภารกิจในกาดให้สำเร็จ 40 ครั้ง",
+      "en": "Complete 40 market errands."
+    },
+    "reward": {
+      "th": "ร่มกระดาษลายแผงกาด",
+      "en": "Market-stall paper parasol"
+    }
+  },
+  {
+    "id": "prize-02-09",
+    "family": "market",
+    "tier": 10,
+    "title": {
+      "th": "ตำนานกาดมหาลัย",
+      "en": "Campus Market Legend"
+    },
+    "goal": {
+      "th": "ทำภารกิจในกาดให้สำเร็จ 50 ครั้ง",
+      "en": "Complete 50 market errands."
+    },
+    "reward": {
+      "th": "ออร่าโคมลอยจิ๋ว",
+      "en": "Floating lantern aura"
+    }
+  },
+  {
+    "id": "prize-03-00",
+    "family": "wildlife",
+    "tier": 1,
+    "title": {
+      "th": "เพื่อนนก",
+      "en": "Bird Friend"
+    },
+    "goal": {
+      "th": "บันทึกสัตว์ 1 ครั้ง",
+      "en": "Log 1 wildlife sighting."
+    },
+    "reward": {
+      "th": "เข็มกลัดขนนก",
+      "en": "Feather pin"
+    }
+  },
+  {
+    "id": "prize-03-01",
+    "family": "wildlife",
+    "tier": 2,
+    "title": {
+      "th": "หางกระรอก",
+      "en": "Squirrel Tail"
+    },
+    "goal": {
+      "th": "บันทึกสัตว์ 3 ครั้ง",
+      "en": "Log 3 wildlife sightings."
+    },
+    "reward": {
+      "th": "พวงกุญแจหางฟู",
+      "en": "Fluffy tail keychain"
+    }
+  },
+  {
+    "id": "prize-03-02",
+    "family": "wildlife",
+    "tier": 3,
+    "title": {
+      "th": "ปีกผีเสื้อ",
+      "en": "Butterfly Wings"
+    },
+    "goal": {
+      "th": "บันทึกสัตว์ 5 ครั้ง",
+      "en": "Log 5 wildlife sightings."
+    },
+    "reward": {
+      "th": "โบปีกสีรุ้ง",
+      "en": "Rainbow wing bow"
+    }
+  },
+  {
+    "id": "prize-03-03",
+    "family": "wildlife",
+    "tier": 4,
+    "title": {
+      "th": "เสียงจิ้งหรีด",
+      "en": "Cricket Song"
+    },
+    "goal": {
+      "th": "บันทึกสัตว์ 8 ครั้ง",
+      "en": "Log 8 wildlife sightings."
+    },
+    "reward": {
+      "th": "กรอบโปรไฟล์ใบหญ้า",
+      "en": "Grass-blade profile frame"
+    }
+  },
+  {
+    "id": "prize-03-04",
+    "family": "wildlife",
+    "tier": 5,
+    "title": {
+      "th": "กบใบบัว",
+      "en": "Lotus Frog"
+    },
+    "goal": {
+      "th": "บันทึกสัตว์ 12 ครั้ง",
+      "en": "Log 12 wildlife sightings."
+    },
+    "reward": {
+      "th": "หมวกใบบัว",
+      "en": "Lotus-leaf hat"
+    }
+  },
+  {
+    "id": "prize-03-05",
+    "family": "wildlife",
+    "tier": 6,
+    "title": {
+      "th": "ผึ้งขยัน",
+      "en": "Busy Bee"
+    },
+    "goal": {
+      "th": "บันทึกสัตว์ 18 ครั้ง",
+      "en": "Log 18 wildlife sightings."
+    },
+    "reward": {
+      "th": "ลายกระเป๋ารวงผึ้ง",
+      "en": "Honeycomb backpack pattern"
+    }
+  },
+  {
+    "id": "prize-03-06",
+    "family": "wildlife",
+    "tier": 7,
+    "title": {
+      "th": "เงาจิ้งจก",
+      "en": "Gecko Shadow"
+    },
+    "goal": {
+      "th": "บันทึกสัตว์ 25 ครั้ง",
+      "en": "Log 25 wildlife sightings."
+    },
+    "reward": {
+      "th": "ผ้าพันคอลายจิ้งจก",
+      "en": "Gecko-print scarf"
+    }
+  },
+  {
+    "id": "prize-03-07",
+    "family": "wildlife",
+    "tier": 8,
+    "title": {
+      "th": "นกฮูกยามค่ำ",
+      "en": "Night Owl"
+    },
+    "goal": {
+      "th": "บันทึกสัตว์ 35 ครั้ง",
+      "en": "Log 35 wildlife sightings."
+    },
+    "reward": {
+      "th": "แว่นตานกฮูก",
+      "en": "Owl-eye glasses"
+    }
+  },
+  {
+    "id": "prize-03-08",
+    "family": "wildlife",
+    "tier": 9,
+    "title": {
+      "th": "กวางสายหมอก",
+      "en": "Misty Deer"
+    },
+    "goal": {
+      "th": "บันทึกสัตว์ 50 ครั้ง",
+      "en": "Log 50 wildlife sightings."
+    },
+    "reward": {
+      "th": "มงกุฎเขากวางหมอก",
+      "en": "Misty antler crown"
+    }
+  },
+  {
+    "id": "prize-03-09",
+    "family": "wildlife",
+    "tier": 10,
+    "title": {
+      "th": "ผู้พิทักษ์พงไพร",
+      "en": "Wildlife Guardian"
+    },
+    "goal": {
+      "th": "บันทึกสัตว์ 75 ครั้ง",
+      "en": "Log 75 wildlife sightings."
+    },
+    "reward": {
+      "th": "ผ้าคลุมลายป่า",
+      "en": "Forest-pattern cloak"
+    }
+  },
+  {
+    "id": "prize-04-00",
+    "family": "noodle bowl",
+    "tier": 1,
+    "title": {
+      "th": "เส้นแรก",
+      "en": "First Noodle"
+    },
+    "goal": {
+      "th": "เก็บชามก๋วยเตี๋ยวในแคมปัส 1 ชาม",
+      "en": "Collect 1 campus noodle bowl."
+    },
+    "reward": {
+      "th": "ไอคอนตะเกียบไม้",
+      "en": "Wooden chopstick icon."
+    }
+  },
+  {
+    "id": "prize-04-01",
+    "family": "noodle bowl",
+    "tier": 2,
+    "title": {
+      "th": "ชิมน้ำซุป",
+      "en": "Broth Taster"
+    },
+    "goal": {
+      "th": "เก็บชามก๋วยเตี๋ยวในแคมปัส 3 ชาม",
+      "en": "Collect 3 campus noodle bowls."
+    },
+    "reward": {
+      "th": "กรอบโปรไฟล์ลายไอน้ำ",
+      "en": "Steam-pattern profile frame."
+    }
+  },
+  {
+    "id": "prize-04-02",
+    "family": "noodle bowl",
+    "tier": 3,
+    "title": {
+      "th": "คู่หูตะเกียบ",
+      "en": "Chopstick Companion"
+    },
+    "goal": {
+      "th": "เก็บชามก๋วยเตี๋ยวในแคมปัส 5 ชาม",
+      "en": "Collect 5 campus noodle bowls."
+    },
+    "reward": {
+      "th": "ป้ายชื่อลายเส้นหมี่",
+      "en": "Rice-noodle nameplate."
+    }
+  },
+  {
+    "id": "prize-04-03",
+    "family": "noodle bowl",
+    "tier": 4,
+    "title": {
+      "th": "ชามอุ่นใจ",
+      "en": "Cozy Bowl"
+    },
+    "goal": {
+      "th": "เก็บชามก๋วยเตี๋ยวในแคมปัส 10 ชาม",
+      "en": "Collect 10 campus noodle bowls."
+    },
+    "reward": {
+      "th": "หมวกชามเคลือบดิน",
+      "en": "Glazed bowl hat."
+    }
+  },
+  {
+    "id": "prize-04-04",
+    "family": "noodle bowl",
+    "tier": 5,
+    "title": {
+      "th": "ลัดเลาะโรงอาหาร",
+      "en": "Canteen Explorer"
+    },
+    "goal": {
+      "th": "เก็บชามก๋วยเตี๋ยวในแคมปัส 20 ชาม",
+      "en": "Collect 20 campus noodle bowls."
+    },
+    "reward": {
+      "th": "ผ้าพันคอลายเส้นบะหมี่",
+      "en": "Noodle-pattern scarf."
+    }
+  },
+  {
+    "id": "prize-04-05",
+    "family": "noodle bowl",
+    "tier": 6,
+    "title": {
+      "th": "สายหมอกน้ำซุป",
+      "en": "Broth Mist"
+    },
+    "goal": {
+      "th": "เก็บชามก๋วยเตี๋ยวในแคมปัส 35 ชาม",
+      "en": "Collect 35 campus noodle bowls."
+    },
+    "reward": {
+      "th": "เอฟเฟกต์ไอน้ำรอบตัว",
+      "en": "Floating steam aura."
+    }
+  },
+  {
+    "id": "prize-04-06",
+    "family": "noodle bowl",
+    "tier": 7,
+    "title": {
+      "th": "จอมซดแห่งดอย",
+      "en": "Mountain Slurper"
+    },
+    "goal": {
+      "th": "เก็บชามก๋วยเตี๋ยวในแคมปัส 55 ชาม",
+      "en": "Collect 55 campus noodle bowls."
+    },
+    "reward": {
+      "th": "เสื้อคลุมลายชามกับภูเขา",
+      "en": "Bowl-and-mountain cape."
+    }
+  },
+  {
+    "id": "prize-04-07",
+    "family": "noodle bowl",
+    "tier": 8,
+    "title": {
+      "th": "เส้นสายล้านนา",
+      "en": "Lanna Noodle Weaver"
+    },
+    "goal": {
+      "th": "เก็บชามก๋วยเตี๋ยวในแคมปัส 80 ชาม",
+      "en": "Collect 80 campus noodle bowls."
+    },
+    "reward": {
+      "th": "กรอบโปรไฟล์ลายเส้นถัก",
+      "en": "Woven-noodle profile frame."
+    }
+  },
+  {
+    "id": "prize-04-08",
+    "family": "noodle bowl",
+    "tier": 9,
+    "title": {
+      "th": "ดาวเหนือชาม",
+      "en": "Star Over the Bowl"
+    },
+    "goal": {
+      "th": "เก็บชามก๋วยเตี๋ยวในแคมปัส 120 ชาม",
+      "en": "Collect 120 campus noodle bowls."
+    },
+    "reward": {
+      "th": "รอยเท้าประกายรูปชาม",
+      "en": "Sparkling bowl-shaped footsteps."
+    }
+  },
+  {
+    "id": "prize-04-09",
+    "family": "noodle bowl",
+    "tier": 10,
+    "title": {
+      "th": "ตำนานชามเมืองเหนือ",
+      "en": "Northern Bowl Legend"
+    },
+    "goal": {
+      "th": "เก็บชามก๋วยเตี๋ยวในแคมปัส 200 ชาม",
+      "en": "Collect 200 campus noodle bowls."
+    },
+    "reward": {
+      "th": "มงกุฎชามดาวลอย",
+      "en": "Floating star-bowl crown."
+    }
+  },
+  {
+    "id": "prize-05-00",
+    "family": "courier",
+    "tier": 1,
+    "title": {
+      "th": "พัสดุชิ้นแรก",
+      "en": "First Parcel"
+    },
+    "goal": {
+      "th": "ส่งของในมหาวิทยาลัยครบ 1 ครั้ง",
+      "en": "Complete 1 campus delivery"
+    },
+    "reward": {
+      "th": "สติกเกอร์รองเท้าแต่งกระเป๋า",
+      "en": "Shoe sticker for your bag"
+    }
+  },
+  {
+    "id": "prize-05-01",
+    "family": "courier",
+    "tier": 2,
+    "title": {
+      "th": "ลัดเลาะร่มไม้",
+      "en": "Shady Shortcut"
+    },
+    "goal": {
+      "th": "ส่งของในมหาวิทยาลัยครบ 5 ครั้ง",
+      "en": "Complete 5 campus deliveries"
+    },
+    "reward": {
+      "th": "พวงกุญแจใบไม้",
+      "en": "Leaf keychain"
+    }
+  },
+  {
+    "id": "prize-05-02",
+    "family": "courier",
+    "tier": 3,
+    "title": {
+      "th": "ลมส่งของ",
+      "en": "Delivery Breeze"
+    },
+    "goal": {
+      "th": "ส่งของในมหาวิทยาลัยครบ 10 ครั้ง",
+      "en": "Complete 10 campus deliveries"
+    },
+    "reward": {
+      "th": "ผ้าพันคอลายสายลม",
+      "en": "Breeze-patterned scarf"
+    }
+  },
+  {
+    "id": "prize-05-03",
+    "family": "courier",
+    "tier": 4,
+    "title": {
+      "th": "ผู้ส่งริมคู",
+      "en": "Moat Messenger"
+    },
+    "goal": {
+      "th": "ส่งของในมหาวิทยาลัยครบ 20 ครั้ง",
+      "en": "Complete 20 campus deliveries"
+    },
+    "reward": {
+      "th": "ลายกระเป๋าคลื่นน้ำ",
+      "en": "Ripple-patterned bag skin"
+    }
+  },
+  {
+    "id": "prize-05-04",
+    "family": "courier",
+    "tier": 5,
+    "title": {
+      "th": "นักเดินทางดอย",
+      "en": "Mountain Traveler"
+    },
+    "goal": {
+      "th": "ส่งของในมหาวิทยาลัยครบ 35 ครั้ง",
+      "en": "Complete 35 campus deliveries"
+    },
+    "reward": {
+      "th": "หมวกปีกลายภูเขา",
+      "en": "Mountain-patterned brimmed hat"
+    }
+  },
+  {
+    "id": "prize-05-05",
+    "family": "courier",
+    "tier": 6,
+    "title": {
+      "th": "ปีกแห่งเวียง",
+      "en": "City Wings"
+    },
+    "goal": {
+      "th": "ส่งของในมหาวิทยาลัยครบ 55 ครั้ง",
+      "en": "Complete 55 campus deliveries"
+    },
+    "reward": {
+      "th": "ปีกผ้าประดับหลัง",
+      "en": "Decorative fabric wings"
+    }
+  },
+  {
+    "id": "prize-05-06",
+    "family": "courier",
+    "tier": 7,
+    "title": {
+      "th": "แสงโคม",
+      "en": "Lantern Glow"
+    },
+    "goal": {
+      "th": "ส่งของในมหาวิทยาลัยครบ 80 ครั้ง",
+      "en": "Complete 80 campus deliveries"
+    },
+    "reward": {
+      "th": "โคมจิ๋วห้อยกระเป๋า",
+      "en": "Miniature lantern bag charm"
+    }
+  },
+  {
+    "id": "prize-05-07",
+    "family": "courier",
+    "tier": 8,
+    "title": {
+      "th": "เมฆเหนือดอย",
+      "en": "Clouds Above the Mountain"
+    },
+    "goal": {
+      "th": "ส่งของในมหาวิทยาลัยครบ 110 ครั้ง",
+      "en": "Complete 110 campus deliveries"
+    },
+    "reward": {
+      "th": "เสื้อคลุมลายเมฆ",
+      "en": "Cloud-patterned cloak"
+    }
+  },
+  {
+    "id": "prize-05-08",
+    "family": "courier",
+    "tier": 9,
+    "title": {
+      "th": "ดาวนักส่ง",
+      "en": "Courier Star"
+    },
+    "goal": {
+      "th": "ส่งของในมหาวิทยาลัยครบ 150 ครั้ง",
+      "en": "Complete 150 campus deliveries"
+    },
+    "reward": {
+      "th": "รอยเท้าประกายดาว",
+      "en": "Sparkling star footsteps"
+    }
+  },
+  {
+    "id": "prize-05-09",
+    "family": "courier",
+    "tier": 10,
+    "title": {
+      "th": "ตำนานนักส่ง",
+      "en": "Courier Legend"
+    },
+    "goal": {
+      "th": "ส่งของในมหาวิทยาลัยครบ 200 ครั้ง",
+      "en": "Complete 200 campus deliveries"
+    },
+    "reward": {
+      "th": "กรอบโปรไฟล์ลายดอยทอง",
+      "en": "Golden mountain profile frame"
+    }
+  },
+  {
+    "id": "prize-06-00",
+    "family": "sunrise",
+    "tier": 1,
+    "title": {
+      "th": "ฟ้าเริ่มสาง",
+      "en": "Daybreak"
+    },
+    "goal": {
+      "th": "เข้ามหาวิทยาลัยก่อนพระอาทิตย์ขึ้นหนึ่งครั้ง",
+      "en": "Enter campus before sunrise once"
+    },
+    "reward": {
+      "th": "เข็มกลัดขอบฟ้าสีชมพู",
+      "en": "Pink horizon pin"
+    }
+  },
+  {
+    "id": "prize-06-01",
+    "family": "sunrise",
+    "tier": 2,
+    "title": {
+      "th": "ก้าวรุ่งสาง",
+      "en": "Dawn Steps"
+    },
+    "goal": {
+      "th": "เดินครบ 500 ก้าวก่อนพระอาทิตย์ขึ้น",
+      "en": "Walk 500 steps before sunrise"
+    },
+    "reward": {
+      "th": "รอยเท้าแสงอรุณ",
+      "en": "Dawn-glow footprints"
+    }
+  },
+  {
+    "id": "prize-06-02",
+    "family": "sunrise",
+    "tier": 3,
+    "title": {
+      "th": "ชมฟ้า",
+      "en": "Sky Watcher"
+    },
+    "goal": {
+      "th": "ชมพระอาทิตย์ขึ้นจากจุดชมวิวสองแห่ง",
+      "en": "Watch sunrise from two viewpoints"
+    },
+    "reward": {
+      "th": "กรอบภาพเมฆสีพีช",
+      "en": "Peach cloud portrait frame"
+    }
+  },
+  {
+    "id": "prize-06-03",
+    "family": "sunrise",
+    "tier": 4,
+    "title": {
+      "th": "สะสมอรุณ",
+      "en": "Dawn Collector"
+    },
+    "goal": {
+      "th": "เก็บประกายอรุณห้าดวงในมหาวิทยาลัย",
+      "en": "Collect five campus dawn sparks"
+    },
+    "reward": {
+      "th": "พู่ห้อยกระเป๋ารูปตะวัน",
+      "en": "Sun-shaped bag tassel"
+    }
+  },
+  {
+    "id": "prize-06-04",
+    "family": "sunrise",
+    "tier": 5,
+    "title": {
+      "th": "ทางดอยทอง",
+      "en": "Golden Mountain Path"
+    },
+    "goal": {
+      "th": "เดินเส้นทางชมดอยครบสามสายในยามเช้า",
+      "en": "Complete three morning mountain-view routes"
+    },
+    "reward": {
+      "th": "ผ้าคลุมลายสันดอยสีทอง",
+      "en": "Golden mountain-ridge cape"
+    }
+  },
+  {
+    "id": "prize-06-05",
+    "family": "sunrise",
+    "tier": 6,
+    "title": {
+      "th": "เพื่อนรับวัน",
+      "en": "Daybreak Friends"
+    },
+    "goal": {
+      "th": "ชมพระอาทิตย์ขึ้นกับเพื่อนสามครั้ง",
+      "en": "Watch sunrise with friends three times"
+    },
+    "reward": {
+      "th": "ท่าโบกมือรับตะวัน",
+      "en": "Sunrise wave emote"
+    }
+  },
+  {
+    "id": "prize-06-06",
+    "family": "sunrise",
+    "tier": 7,
+    "title": {
+      "th": "นักสำรวจเช้า",
+      "en": "Morning Explorer"
+    },
+    "goal": {
+      "th": "เยือนจุดชมวิวห้าแห่งก่อนเจ็ดโมง",
+      "en": "Visit five viewpoints before seven a.m."
+    },
+    "reward": {
+      "th": "หมวกลายเมฆเหนือดอย",
+      "en": "Mountain-cloud patterned hat"
+    }
+  },
+  {
+    "id": "prize-06-07",
+    "family": "sunrise",
+    "tier": 8,
+    "title": {
+      "th": "เจ็ดอรุณ",
+      "en": "Seven Dawns"
+    },
+    "goal": {
+      "th": "ชมพระอาทิตย์ขึ้นเจ็ดวันต่างกัน",
+      "en": "Watch sunrise on seven different days"
+    },
+    "reward": {
+      "th": "วงแหวนแสงสีส้มอ่อน",
+      "en": "Soft orange halo"
+    }
+  },
+  {
+    "id": "prize-06-08",
+    "family": "sunrise",
+    "tier": 9,
+    "title": {
+      "th": "ผู้พิทักษ์รุ่ง",
+      "en": "Dawn Guardian"
+    },
+    "goal": {
+      "th": "ทำภารกิจเช้าสำเร็จสิบครั้ง",
+      "en": "Complete ten morning quests"
+    },
+    "reward": {
+      "th": "ปีกผีเสื้อสีฟ้ารุ่งสาง",
+      "en": "Dawn-blue butterfly wings"
+    }
+  },
+  {
+    "id": "prize-06-09",
+    "family": "sunrise",
+    "tier": 10,
+    "title": {
+      "th": "ตำนานตะวัน",
+      "en": "Sunrise Legend"
+    },
+    "goal": {
+      "th": "รับเหรียญอรุณอีกเก้าเหรียญทั้งหมด",
+      "en": "Earn all nine other dawn badges"
+    },
+    "reward": {
+      "th": "มงกุฎแสงเหนือดอย",
+      "en": "Mountain sunrise crown"
+    }
+  },
+  {
+    "id": "prize-07-00",
+    "family": "radio",
+    "tier": 1,
+    "title": {
+      "th": "คลื่นแรก",
+      "en": "First Wave"
+    },
+    "goal": {
+      "th": "ฟังรายการวิทยุในมหาวิทยาลัยครบ 1 รายการ",
+      "en": "Listen to 1 campus radio broadcast."
+    },
+    "reward": {
+      "th": "เข็มกลัดรูปคลื่นสีฟ้า",
+      "en": "Blue wave pin"
+    }
+  },
+  {
+    "id": "prize-07-01",
+    "family": "radio",
+    "tier": 2,
+    "title": {
+      "th": "หูไว",
+      "en": "Keen Ears"
+    },
+    "goal": {
+      "th": "ฟังรายการวิทยุในมหาวิทยาลัยครบ 3 รายการ",
+      "en": "Listen to 3 campus radio broadcasts."
+    },
+    "reward": {
+      "th": "สติกเกอร์หูฟังใบไม้",
+      "en": "Leaf headphones sticker"
+    }
+  },
+  {
+    "id": "prize-07-02",
+    "family": "radio",
+    "tier": 3,
+    "title": {
+      "th": "นักจูน",
+      "en": "Tuner"
+    },
+    "goal": {
+      "th": "ฟังรายการวิทยุในมหาวิทยาลัยครบ 6 รายการ",
+      "en": "Listen to 6 campus radio broadcasts."
+    },
+    "reward": {
+      "th": "กรอบโปรไฟล์หน้าปัดวิทยุ",
+      "en": "Radio dial profile frame"
+    }
+  },
+  {
+    "id": "prize-07-03",
+    "family": "radio",
+    "tier": 4,
+    "title": {
+      "th": "เสียงเหนือ",
+      "en": "Northern Voice"
+    },
+    "goal": {
+      "th": "ฟังรายการวิทยุในมหาวิทยาลัยครบ 10 รายการ",
+      "en": "Listen to 10 campus radio broadcasts."
+    },
+    "reward": {
+      "th": "ผ้าพันคอลายเส้นสัญญาณ",
+      "en": "Signal-line scarf"
+    }
+  },
+  {
+    "id": "prize-07-04",
+    "family": "radio",
+    "tier": 5,
+    "title": {
+      "th": "คลื่นดอย",
+      "en": "Mountain Wave"
+    },
+    "goal": {
+      "th": "ฟังรายการวิทยุในมหาวิทยาลัยครบ 15 รายการ",
+      "en": "Listen to 15 campus radio broadcasts."
+    },
+    "reward": {
+      "th": "หมวกลายคลื่นเหนือดอย",
+      "en": "Mountain-wave hat"
+    }
+  },
+  {
+    "id": "prize-07-05",
+    "family": "radio",
+    "tier": 6,
+    "title": {
+      "th": "นักสะสมเสียง",
+      "en": "Sound Collector"
+    },
+    "goal": {
+      "th": "ฟังรายการวิทยุในมหาวิทยาลัยครบ 21 รายการ",
+      "en": "Listen to 21 campus radio broadcasts."
+    },
+    "reward": {
+      "th": "เป้ลายเทปสายรุ้ง",
+      "en": "Rainbow cassette backpack"
+    }
+  },
+  {
+    "id": "prize-07-06",
+    "family": "radio",
+    "tier": 7,
+    "title": {
+      "th": "จังหวะยามค่ำ",
+      "en": "Night Rhythm"
+    },
+    "goal": {
+      "th": "ฟังรายการวิทยุในมหาวิทยาลัยครบ 28 รายการ",
+      "en": "Listen to 28 campus radio broadcasts."
+    },
+    "reward": {
+      "th": "เอฟเฟกต์โน้ตเรืองแสง",
+      "en": "Glowing note effect"
+    }
+  },
+  {
+    "id": "prize-07-07",
+    "family": "radio",
+    "tier": 8,
+    "title": {
+      "th": "เสียงทั่วรั้ว",
+      "en": "Campus Echo"
+    },
+    "goal": {
+      "th": "ฟังรายการวิทยุในมหาวิทยาลัยครบ 36 รายการ",
+      "en": "Listen to 36 campus radio broadcasts."
+    },
+    "reward": {
+      "th": "แจ็กเก็ตลายคลื่นสะท้อน",
+      "en": "Echo-wave jacket"
+    }
+  },
+  {
+    "id": "prize-07-08",
+    "family": "radio",
+    "tier": 9,
+    "title": {
+      "th": "สายลมส่งเสียง",
+      "en": "Windborne Signal"
+    },
+    "goal": {
+      "th": "ฟังรายการวิทยุในมหาวิทยาลัยครบ 45 รายการ",
+      "en": "Listen to 45 campus radio broadcasts."
+    },
+    "reward": {
+      "th": "ผ้าคลุมลายเสาอากาศ",
+      "en": "Antenna-patterned cape"
+    }
+  },
+  {
+    "id": "prize-07-09",
+    "family": "radio",
+    "tier": 10,
+    "title": {
+      "th": "ตำนานคลื่น",
+      "en": "Wave Legend"
+    },
+    "goal": {
+      "th": "ฟังรายการวิทยุในมหาวิทยาลัยครบ 55 รายการ",
+      "en": "Listen to 55 campus radio broadcasts."
+    },
+    "reward": {
+      "th": "ออร่าคลื่นดาวเหนือดอย",
+      "en": "Starwave aura over mountains"
+    }
+  },
+  {
+    "id": "prize-08-00",
+    "family": "rivalry",
+    "tier": 1,
+    "title": {
+      "th": "คู่แข่งหน้าใหม่",
+      "en": "New Rival"
+    },
+    "goal": {
+      "th": "ชนะศึกคู่แข่ง 1 ครั้ง",
+      "en": "Win 1 rivalry match"
+    },
+    "reward": {
+      "th": "เข็มกลัดใบสักฟรี",
+      "en": "Free teak-leaf pin"
+    }
+  },
+  {
+    "id": "prize-08-01",
+    "family": "rivalry",
+    "tier": 2,
+    "title": {
+      "th": "ท้าทายใต้ต้นสัก",
+      "en": "Teakwood Challenger"
+    },
+    "goal": {
+      "th": "ชนะศึกคู่แข่ง 2 ครั้ง",
+      "en": "Win 2 rivalry matches"
+    },
+    "reward": {
+      "th": "ผ้าพันข้อมือลายใบไม้ฟรี",
+      "en": "Free leaf-pattern wristband"
+    }
+  },
+  {
+    "id": "prize-08-02",
+    "family": "rivalry",
+    "tier": 3,
+    "title": {
+      "th": "สายลมในรั้ว",
+      "en": "Campus Breeze"
+    },
+    "goal": {
+      "th": "ชนะศึกคู่แข่ง 3 ครั้ง",
+      "en": "Win 3 rivalry matches"
+    },
+    "reward": {
+      "th": "ผ้าพันคอลายลมฟรี",
+      "en": "Free wind-pattern scarf"
+    }
+  },
+  {
+    "id": "prize-08-03",
+    "family": "rivalry",
+    "tier": 4,
+    "title": {
+      "th": "เงาแห่งดอย",
+      "en": "Mountain Shadow"
+    },
+    "goal": {
+      "th": "ชนะศึกคู่แข่ง 5 ครั้ง",
+      "en": "Win 5 rivalry matches"
+    },
+    "reward": {
+      "th": "หมวกเงาดอยฟรี",
+      "en": "Free mountain-shadow cap"
+    }
+  },
+  {
+    "id": "prize-08-04",
+    "family": "rivalry",
+    "tier": 5,
+    "title": {
+      "th": "ประกายโคม",
+      "en": "Lantern Spark"
+    },
+    "goal": {
+      "th": "ชนะศึกคู่แข่ง 8 ครั้ง",
+      "en": "Win 8 rivalry matches"
+    },
+    "reward": {
+      "th": "เครื่องประดับโคมกระดาษฟรี",
+      "en": "Free paper-lantern charm"
+    }
+  },
+  {
+    "id": "prize-08-05",
+    "family": "rivalry",
+    "tier": 6,
+    "title": {
+      "th": "นักสู้ริมปิง",
+      "en": "Ping River Fighter"
+    },
+    "goal": {
+      "th": "ชนะศึกคู่แข่ง 12 ครั้ง",
+      "en": "Win 12 rivalry matches"
+    },
+    "reward": {
+      "th": "เสื้อคลุมลายคลื่นฟรี",
+      "en": "Free ripple-pattern cape"
+    }
+  },
+  {
+    "id": "prize-08-06",
+    "family": "rivalry",
+    "tier": 7,
+    "title": {
+      "th": "หมอกเหนือสนาม",
+      "en": "Mist Over Campus"
+    },
+    "goal": {
+      "th": "ชนะศึกคู่แข่ง 18 ครั้ง",
+      "en": "Win 18 rivalry matches"
+    },
+    "reward": {
+      "th": "กรอบโปรไฟล์หมอกฟรี",
+      "en": "Free misty profile frame"
+    }
+  },
+  {
+    "id": "prize-08-07",
+    "family": "rivalry",
+    "tier": 8,
+    "title": {
+      "th": "ดาวเหนือดอย",
+      "en": "Star Above Doi"
+    },
+    "goal": {
+      "th": "ชนะศึกคู่แข่ง 25 ครั้ง",
+      "en": "Win 25 rivalry matches"
+    },
+    "reward": {
+      "th": "มงกุฎดาวกระดาษฟรี",
+      "en": "Free paper-star crown"
+    }
+  },
+  {
+    "id": "prize-08-08",
+    "family": "rivalry",
+    "tier": 9,
+    "title": {
+      "th": "จ้าวแห่งลาน",
+      "en": "Courtyard Champion"
+    },
+    "goal": {
+      "th": "ชนะศึกคู่แข่ง 35 ครั้ง",
+      "en": "Win 35 rivalry matches"
+    },
+    "reward": {
+      "th": "ธงลายอิฐแดงฟรี",
+      "en": "Free red-brick banner"
+    }
+  },
+  {
+    "id": "prize-08-09",
+    "family": "rivalry",
+    "tier": 10,
+    "title": {
+      "th": "ตำนานคู่แข่ง",
+      "en": "Rivalry Legend"
+    },
+    "goal": {
+      "th": "ชนะศึกคู่แข่ง 50 ครั้ง",
+      "en": "Win 50 rivalry matches"
+    },
+    "reward": {
+      "th": "รัศมีโคมดาวฟรี",
+      "en": "Free star-lantern aura"
+    }
+  },
+  {
+    "id": "prize-09-00",
+    "family": "discovery",
+    "tier": 1,
+    "title": {
+      "th": "ดินแดนใหม่",
+      "en": "New Ground"
+    },
+    "goal": {
+      "th": "ค้นพบจุดสำรวจ 1 แห่ง",
+      "en": "Discover 1 landmark."
+    },
+    "reward": {
+      "th": "เข็มกลัดรอยเท้า",
+      "en": "Footprint pin."
+    }
+  },
+  {
+    "id": "prize-09-01",
+    "family": "discovery",
+    "tier": 2,
+    "title": {
+      "th": "ใต้ร่มไม้",
+      "en": "Canopy Seeker"
+    },
+    "goal": {
+      "th": "ค้นพบจุดสำรวจ 2 แห่ง",
+      "en": "Discover 2 landmarks."
+    },
+    "reward": {
+      "th": "กรอบโปรไฟล์ใบไม้",
+      "en": "Leaf profile frame."
+    }
+  },
+  {
+    "id": "prize-09-02",
+    "family": "discovery",
+    "tier": 3,
+    "title": {
+      "th": "นักสังเกต",
+      "en": "Keen Eye"
+    },
+    "goal": {
+      "th": "ค้นพบจุดสำรวจ 3 แห่ง",
+      "en": "Discover 3 landmarks."
+    },
+    "reward": {
+      "th": "ผ้าพันคอลายเมฆ",
+      "en": "Cloud-patterned scarf."
+    }
+  },
+  {
+    "id": "prize-09-03",
+    "family": "discovery",
+    "tier": 4,
+    "title": {
+      "th": "รอยทางเหนือ",
+      "en": "Northern Trail"
+    },
+    "goal": {
+      "th": "ค้นพบจุดสำรวจ 5 แห่ง",
+      "en": "Discover 5 landmarks."
+    },
+    "reward": {
+      "th": "ลายกระเป๋าภูเขา",
+      "en": "Mountain backpack pattern."
+    }
+  },
+  {
+    "id": "prize-09-04",
+    "family": "discovery",
+    "tier": 5,
+    "title": {
+      "th": "ผู้ตามแสง",
+      "en": "Light Chaser"
+    },
+    "goal": {
+      "th": "ค้นพบจุดสำรวจ 8 แห่ง",
+      "en": "Discover 8 landmarks."
+    },
+    "reward": {
+      "th": "เอฟเฟกต์ประกายหิ่งห้อย",
+      "en": "Firefly sparkle effect."
+    }
+  },
+  {
+    "id": "prize-09-05",
+    "family": "discovery",
+    "tier": 6,
+    "title": {
+      "th": "นักอ่านเมือง",
+      "en": "City Reader"
+    },
+    "goal": {
+      "th": "ค้นพบจุดสำรวจ 12 แห่ง",
+      "en": "Discover 12 landmarks."
+    },
+    "reward": {
+      "th": "กรอบโปรไฟล์กระดาษสา",
+      "en": "Mulberry-paper profile frame."
+    }
+  },
+  {
+    "id": "prize-09-06",
+    "family": "discovery",
+    "tier": 7,
+    "title": {
+      "th": "ลัดเลาะลาน",
+      "en": "Courtyard Roamer"
+    },
+    "goal": {
+      "th": "ค้นพบจุดสำรวจ 17 แห่ง",
+      "en": "Discover 17 landmarks."
+    },
+    "reward": {
+      "th": "หมวกลายดอกไม้",
+      "en": "Floral hat."
+    }
+  },
+  {
+    "id": "prize-09-07",
+    "family": "discovery",
+    "tier": 8,
+    "title": {
+      "th": "ผู้ไขแผนที่",
+      "en": "Map Unfolder"
+    },
+    "goal": {
+      "th": "ค้นพบจุดสำรวจ 23 แห่ง",
+      "en": "Discover 23 landmarks."
+    },
+    "reward": {
+      "th": "ท่าทางกางแผนที่",
+      "en": "Map-unfolding emote."
+    }
+  },
+  {
+    "id": "prize-09-08",
+    "family": "discovery",
+    "tier": 9,
+    "title": {
+      "th": "นักนำทางจุดสำคัญ",
+      "en": "Landmark Navigator"
+    },
+    "goal": {
+      "th": "ค้นพบจุดสำรวจ 30 แห่ง",
+      "en": "Discover 30 landmarks."
+    },
+    "reward": {
+      "th": "รอยเท้าลายดาว",
+      "en": "Starry footprint trail."
+    }
+  },
+  {
+    "id": "prize-09-09",
+    "family": "discovery",
+    "tier": 10,
+    "title": {
+      "th": "ตำนานนักค้น",
+      "en": "Discovery Legend"
+    },
+    "goal": {
+      "th": "ค้นพบจุดสำรวจ 40 แห่ง",
+      "en": "Discover 40 landmarks."
+    },
+    "reward": {
+      "th": "เสื้อคลุมลายขุนเขา",
+      "en": "Mountain-motif cloak."
+    }
+  },
+  {
+    "id": "prize-10-00",
+    "family": "krathong",
+    "tier": 1,
+    "title": {
+      "th": "กระทงใบแรก",
+      "en": "First Float"
+    },
+    "goal": {
+      "th": "ลอยกระทงเสมือน 1 ใบ",
+      "en": "Float 1 virtual krathong."
+    },
+    "reward": {
+      "th": "เข็มกลัดแสงเทียน",
+      "en": "Candlelight pin"
+    }
+  },
+  {
+    "id": "prize-10-01",
+    "family": "krathong",
+    "tier": 2,
+    "title": {
+      "th": "สายธารน้อย",
+      "en": "Little Current"
+    },
+    "goal": {
+      "th": "ลอยกระทงเสมือน 3 ใบ",
+      "en": "Float 3 virtual krathongs."
+    },
+    "reward": {
+      "th": "ริบบิ้นลายระลอกน้ำ",
+      "en": "Ripple-pattern ribbon"
+    }
+  },
+  {
+    "id": "prize-10-02",
+    "family": "krathong",
+    "tier": 3,
+    "title": {
+      "th": "กลีบบนสายน้ำ",
+      "en": "Petal Afloat"
+    },
+    "goal": {
+      "th": "ลอยกระทงเสมือน 5 ใบ",
+      "en": "Float 5 virtual krathongs."
+    },
+    "reward": {
+      "th": "กิ๊บกลีบบัวเรืองแสง",
+      "en": "Glowing lotus-petal clip"
+    }
+  },
+  {
+    "id": "prize-10-03",
+    "family": "krathong",
+    "tier": 4,
+    "title": {
+      "th": "ดาวริมฝั่ง",
+      "en": "Shoreline Star"
+    },
+    "goal": {
+      "th": "ลอยกระทงเสมือน 10 ใบ",
+      "en": "Float 10 virtual krathongs."
+    },
+    "reward": {
+      "th": "ผ้าพันคอลายดาวริมน้ำ",
+      "en": "Riverside-star scarf"
+    }
+  },
+  {
+    "id": "prize-10-04",
+    "family": "krathong",
+    "tier": 5,
+    "title": {
+      "th": "แสงจันทร์ลอย",
+      "en": "Floating Moonlight"
+    },
+    "goal": {
+      "th": "ลอยกระทงเสมือน 20 ใบ",
+      "en": "Float 20 virtual krathongs."
+    },
+    "reward": {
+      "th": "หมวกจันทร์เสี้ยวประดับใบตอง",
+      "en": "Banana-leaf crescent hat"
+    }
+  },
+  {
+    "id": "prize-10-05",
+    "family": "krathong",
+    "tier": 6,
+    "title": {
+      "th": "ลำนำสายน้ำ",
+      "en": "River Melody"
+    },
+    "goal": {
+      "th": "ลอยกระทงเสมือน 35 ใบ",
+      "en": "Float 35 virtual krathongs."
+    },
+    "reward": {
+      "th": "กระเป๋าลายคลื่นจันทร์",
+      "en": "Moonwave satchel"
+    }
+  },
+  {
+    "id": "prize-10-06",
+    "family": "krathong",
+    "tier": 7,
+    "title": {
+      "th": "ประกายล้านนา",
+      "en": "Lanna Sparkle"
+    },
+    "goal": {
+      "th": "ลอยกระทงเสมือน 55 ใบ",
+      "en": "Float 55 virtual krathongs."
+    },
+    "reward": {
+      "th": "เสื้อคลุมลายดอกคำ",
+      "en": "Golden-flower cloak"
+    }
+  },
+  {
+    "id": "prize-10-07",
+    "family": "krathong",
+    "tier": 8,
+    "title": {
+      "th": "สายรุ้งเหนือคู",
+      "en": "Moat Rainbow"
+    },
+    "goal": {
+      "th": "ลอยกระทงเสมือน 80 ใบ",
+      "en": "Float 80 virtual krathongs."
+    },
+    "reward": {
+      "th": "รอยเท้าสีรุ้งบนผิวน้ำ",
+      "en": "Rainbow-ripple footsteps"
+    }
+  },
+  {
+    "id": "prize-10-08",
+    "family": "krathong",
+    "tier": 9,
+    "title": {
+      "th": "จันทร์เต็มคู",
+      "en": "Full Moon Moat"
+    },
+    "goal": {
+      "th": "ลอยกระทงเสมือน 120 ใบ",
+      "en": "Float 120 virtual krathongs."
+    },
+    "reward": {
+      "th": "รัศมีจันทร์ล้อมกลีบบัว",
+      "en": "Lotus-ringed moon halo"
+    }
+  },
+  {
+    "id": "prize-10-09",
+    "family": "krathong",
+    "tier": 10,
+    "title": {
+      "th": "ธารดาวนิรันดร์",
+      "en": "Eternal Starstream"
+    },
+    "goal": {
+      "th": "ลอยกระทงเสมือน 180 ใบ",
+      "en": "Float 180 virtual krathongs."
+    },
+    "reward": {
+      "th": "ขบวนกระทงจิ๋วลอยตามตัว",
+      "en": "Trailing miniature krathong parade"
+    }
+  },
+  {
+    "id": "prize-11-00",
+    "family": "splash",
+    "tier": 1,
+    "title": {
+      "th": "หยดแรก",
+      "en": "First Drop"
+    },
+    "goal": {
+      "th": "สาดเป้าหมายครบ 1 ครั้ง",
+      "en": "Splash targets 1 time."
+    },
+    "reward": {
+      "th": "เข็มกลัดหยดน้ำ",
+      "en": "Droplet pin"
+    }
+  },
+  {
+    "id": "prize-11-01",
+    "family": "splash",
+    "tier": 2,
+    "title": {
+      "th": "ละอองลาน",
+      "en": "Courtyard Mist"
+    },
+    "goal": {
+      "th": "สาดเป้าหมายครบ 5 ครั้ง",
+      "en": "Splash targets 5 times."
+    },
+    "reward": {
+      "th": "ริบบิ้นละอองฟ้า",
+      "en": "Blue mist ribbon"
+    }
+  },
+  {
+    "id": "prize-11-02",
+    "family": "splash",
+    "tier": 3,
+    "title": {
+      "th": "คลื่นน้อย",
+      "en": "Little Wave"
+    },
+    "goal": {
+      "th": "สาดเป้าหมายครบ 10 ครั้ง",
+      "en": "Splash targets 10 times."
+    },
+    "reward": {
+      "th": "ลายรองเท้าเกลียวคลื่น",
+      "en": "Wave shoe pattern"
+    }
+  },
+  {
+    "id": "prize-11-03",
+    "family": "splash",
+    "tier": 4,
+    "title": {
+      "th": "สายฝนเหนือ",
+      "en": "Northern Rain"
+    },
+    "goal": {
+      "th": "สาดเป้าหมายครบ 20 ครั้ง",
+      "en": "Splash targets 20 times."
+    },
+    "reward": {
+      "th": "หมวกเมฆฝน",
+      "en": "Rain cloud hat"
+    }
+  },
+  {
+    "id": "prize-11-04",
+    "family": "splash",
+    "tier": 5,
+    "title": {
+      "th": "ธารร่มรื่น",
+      "en": "Shaded Stream"
+    },
+    "goal": {
+      "th": "สาดเป้าหมายครบ 35 ครั้ง",
+      "en": "Splash targets 35 times."
+    },
+    "reward": {
+      "th": "ผ้าพันคอลายธาร",
+      "en": "Stream-patterned scarf"
+    }
+  },
+  {
+    "id": "prize-11-05",
+    "family": "splash",
+    "tier": 6,
+    "title": {
+      "th": "น้ำวนสนาม",
+      "en": "Campus Whirl"
+    },
+    "goal": {
+      "th": "สาดเป้าหมายครบ 55 ครั้ง",
+      "en": "Splash targets 55 times."
+    },
+    "reward": {
+      "th": "กระเป๋าลายน้ำวน",
+      "en": "Whirlpool-patterned bag"
+    }
+  },
+  {
+    "id": "prize-11-06",
+    "family": "splash",
+    "tier": 7,
+    "title": {
+      "th": "ฝอยน้ำดอย",
+      "en": "Mountain Spray"
+    },
+    "goal": {
+      "th": "สาดเป้าหมายครบ 80 ครั้ง",
+      "en": "Splash targets 80 times."
+    },
+    "reward": {
+      "th": "เสื้อคลุมหมอกดอย",
+      "en": "Mountain mist cape"
+    }
+  },
+  {
+    "id": "prize-11-07",
+    "family": "splash",
+    "tier": 8,
+    "title": {
+      "th": "ม่านสายธาร",
+      "en": "Stream Veil"
+    },
+    "goal": {
+      "th": "สาดเป้าหมายครบ 110 ครั้ง",
+      "en": "Splash targets 110 times."
+    },
+    "reward": {
+      "th": "รัศมีสายน้ำ",
+      "en": "Flowing water halo"
+    }
+  },
+  {
+    "id": "prize-11-08",
+    "family": "splash",
+    "tier": 9,
+    "title": {
+      "th": "ระลอกเวียง",
+      "en": "City Ripples"
+    },
+    "goal": {
+      "th": "สาดเป้าหมายครบ 150 ครั้ง",
+      "en": "Splash targets 150 times."
+    },
+    "reward": {
+      "th": "รอยเท้าระลอกน้ำ",
+      "en": "Ripple footprint effect"
+    }
+  },
+  {
+    "id": "prize-11-09",
+    "family": "splash",
+    "tier": 10,
+    "title": {
+      "th": "มหานที",
+      "en": "Grand Cascade"
+    },
+    "goal": {
+      "th": "สาดเป้าหมายครบ 200 ครั้ง",
+      "en": "Splash targets 200 times."
+    },
+    "reward": {
+      "th": "มงกุฎสายน้ำ",
+      "en": "Cascade crown"
+    }
+  },
+  {
+    "id": "prize-12-00",
+    "family": "friendship",
+    "tier": 1,
+    "title": {
+      "th": "ยิ้มแรก",
+      "en": "First Smile"
+    },
+    "goal": {
+      "th": "ทำภารกิจคู่กับเพื่อนสำเร็จ 1 ครั้ง",
+      "en": "Complete 1 co-op task with a friend."
+    },
+    "reward": {
+      "th": "เข็มกลัดรอยยิ้ม",
+      "en": "Smile pin"
+    }
+  },
+  {
+    "id": "prize-12-01",
+    "family": "friendship",
+    "tier": 2,
+    "title": {
+      "th": "เพื่อนร่วมทาง",
+      "en": "Campus Companions"
+    },
+    "goal": {
+      "th": "ทำภารกิจคู่กับเพื่อนสำเร็จ 3 ครั้ง",
+      "en": "Complete 3 co-op tasks with friends."
+    },
+    "reward": {
+      "th": "ริบบิ้นรองเท้าสีชา",
+      "en": "Tea-colored shoe ribbons"
+    }
+  },
+  {
+    "id": "prize-12-02",
+    "family": "friendship",
+    "tier": 3,
+    "title": {
+      "th": "สายใยเหนือ",
+      "en": "Northern Ties"
+    },
+    "goal": {
+      "th": "ทำภารกิจคู่กับเพื่อนสำเร็จ 6 ครั้ง",
+      "en": "Complete 6 co-op tasks with friends."
+    },
+    "reward": {
+      "th": "ผ้าพันคอลายเมฆเหนือ",
+      "en": "Northern cloud scarf"
+    }
+  },
+  {
+    "id": "prize-12-03",
+    "family": "friendship",
+    "tier": 4,
+    "title": {
+      "th": "เพื่อนใต้ร่มไม้",
+      "en": "Shade Sharers"
+    },
+    "goal": {
+      "th": "ทำภารกิจคู่กับเพื่อนสำเร็จ 10 ครั้ง",
+      "en": "Complete 10 co-op tasks with friends."
+    },
+    "reward": {
+      "th": "หมวกใบไม้คู่",
+      "en": "Twin-leaf hat"
+    }
+  },
+  {
+    "id": "prize-12-04",
+    "family": "friendship",
+    "tier": 5,
+    "title": {
+      "th": "ดาวริมปิง",
+      "en": "Ping River Stars"
+    },
+    "goal": {
+      "th": "ทำภารกิจคู่กับเพื่อนสำเร็จ 15 ครั้ง",
+      "en": "Complete 15 co-op tasks with friends."
+    },
+    "reward": {
+      "th": "ต่างหูดาวสายน้ำ",
+      "en": "River-star earrings"
+    }
+  },
+  {
+    "id": "prize-12-05",
+    "family": "friendship",
+    "tier": 6,
+    "title": {
+      "th": "วงเพื่อนอบอุ่น",
+      "en": "Warm Circle"
+    },
+    "goal": {
+      "th": "ทำภารกิจคู่กับเพื่อนสำเร็จ 21 ครั้ง",
+      "en": "Complete 21 co-op tasks with friends."
+    },
+    "reward": {
+      "th": "เสื้อคลุมลายวงแสง",
+      "en": "Halo-patterned cape"
+    }
+  },
+  {
+    "id": "prize-12-06",
+    "family": "friendship",
+    "tier": 7,
+    "title": {
+      "th": "โคมเคียงใจ",
+      "en": "Lantern Friends"
+    },
+    "goal": {
+      "th": "ทำภารกิจคู่กับเพื่อนสำเร็จ 28 ครั้ง",
+      "en": "Complete 28 co-op tasks with friends."
+    },
+    "reward": {
+      "th": "กระเป๋ารูปโคมคู่",
+      "en": "Twin-lantern backpack"
+    }
+  },
+  {
+    "id": "prize-12-07",
+    "family": "friendship",
+    "tier": 8,
+    "title": {
+      "th": "ยอดดอยด้วยกัน",
+      "en": "Peaks Together"
+    },
+    "goal": {
+      "th": "ทำภารกิจคู่กับเพื่อนสำเร็จ 36 ครั้ง",
+      "en": "Complete 36 co-op tasks with friends."
+    },
+    "reward": {
+      "th": "มงกุฎยอดดอยกระดาษ",
+      "en": "Paper mountain crown"
+    }
+  },
+  {
+    "id": "prize-12-08",
+    "family": "friendship",
+    "tier": 9,
+    "title": {
+      "th": "ฟ้าเดียวกัน",
+      "en": "Shared Sky"
+    },
+    "goal": {
+      "th": "ทำภารกิจคู่กับเพื่อนสำเร็จ 45 ครั้ง",
+      "en": "Complete 45 co-op tasks with friends."
+    },
+    "reward": {
+      "th": "เอฟเฟกต์ดาวโคจรคู่",
+      "en": "Orbiting twin-star effect"
+    }
+  },
+  {
+    "id": "prize-12-09",
+    "family": "friendship",
+    "tier": 10,
+    "title": {
+      "th": "มิตรภาพนิรันดร์",
+      "en": "Everlasting Friendship"
+    },
+    "goal": {
+      "th": "ทำภารกิจคู่กับเพื่อนสำเร็จ 55 ครั้ง",
+      "en": "Complete 55 co-op tasks with friends."
+    },
+    "reward": {
+      "th": "ออร่าดอกไม้เมืองเหนือ",
+      "en": "Northern flower aura"
+    }
+  },
+  {
+    "id": "prize-13-00",
+    "family": "racing",
+    "tier": 1,
+    "title": {
+      "th": "ออกตัว",
+      "en": "First Start"
+    },
+    "goal": {
+      "th": "จบการแข่งขัน 1 ครั้ง",
+      "en": "Finish 1 race"
+    },
+    "reward": {
+      "th": "ป้ายผ้าลายล้อ",
+      "en": "Wheel-pattern cloth badge"
+    }
+  },
+  {
+    "id": "prize-13-01",
+    "family": "racing",
+    "tier": 2,
+    "title": {
+      "th": "ล้อหมุน",
+      "en": "Rolling Wheels"
+    },
+    "goal": {
+      "th": "จบการแข่งขัน 3 ครั้ง",
+      "en": "Finish 3 races"
+    },
+    "reward": {
+      "th": "สติกเกอร์ลายทางโค้ง",
+      "en": "Curved-track sticker"
+    }
+  },
+  {
+    "id": "prize-13-02",
+    "family": "racing",
+    "tier": 3,
+    "title": {
+      "th": "สายลมวันแข่ง",
+      "en": "Race Day Breeze"
+    },
+    "goal": {
+      "th": "จบการแข่งขัน 5 ครั้ง",
+      "en": "Finish 5 races"
+    },
+    "reward": {
+      "th": "ผ้าพันคอลายลม",
+      "en": "Wind-pattern scarf"
+    }
+  },
+  {
+    "id": "prize-13-03",
+    "family": "racing",
+    "tier": 4,
+    "title": {
+      "th": "นักซิ่งคลองคด",
+      "en": "Canal Racer"
+    },
+    "goal": {
+      "th": "จบการแข่งขัน 10 ครั้ง",
+      "en": "Finish 10 races"
+    },
+    "reward": {
+      "th": "ลายรถคลื่นคลอง",
+      "en": "Canal-wave vehicle paint"
+    }
+  },
+  {
+    "id": "prize-13-04",
+    "family": "racing",
+    "tier": 5,
+    "title": {
+      "th": "นักแข่งเงา",
+      "en": "Shadow Racer"
+    },
+    "goal": {
+      "th": "จบการแข่งขัน 20 ครั้ง",
+      "en": "Finish 20 races"
+    },
+    "reward": {
+      "th": "หมวกยอดดอย",
+      "en": "Mountain-peak hat"
+    }
+  },
+  {
+    "id": "prize-13-05",
+    "family": "racing",
+    "tier": 6,
+    "title": {
+      "th": "แสงเหนือทาง",
+      "en": "Northern Gleam"
+    },
+    "goal": {
+      "th": "จบการแข่งขัน 35 ครั้ง",
+      "en": "Finish 35 races"
+    },
+    "reward": {
+      "th": "รอยล้อแสงสีทอง",
+      "en": "Golden-glow tire trail"
+    }
+  },
+  {
+    "id": "prize-13-06",
+    "family": "racing",
+    "tier": 7,
+    "title": {
+      "th": "สนามภูเขา",
+      "en": "Mountain Circuit"
+    },
+    "goal": {
+      "th": "จบการแข่งขัน 50 ครั้ง",
+      "en": "Finish 50 races"
+    },
+    "reward": {
+      "th": "เสื้อคลุมลายขุนเขา",
+      "en": "Mountain-pattern cape"
+    }
+  },
+  {
+    "id": "prize-13-07",
+    "family": "racing",
+    "tier": 8,
+    "title": {
+      "th": "ดาวสนาม",
+      "en": "Track Star"
+    },
+    "goal": {
+      "th": "จบการแข่งขัน 75 ครั้ง",
+      "en": "Finish 75 races"
+    },
+    "reward": {
+      "th": "กรอบชื่อดาวเหนือ",
+      "en": "Northern-star nameplate frame"
+    }
+  },
+  {
+    "id": "prize-13-08",
+    "family": "racing",
+    "tier": 9,
+    "title": {
+      "th": "ร้อยรอบรั้ว",
+      "en": "Campus Century"
+    },
+    "goal": {
+      "th": "จบการแข่งขัน 100 ครั้ง",
+      "en": "Finish 100 races"
+    },
+    "reward": {
+      "th": "ธงท้ายรถลายร้อยวง",
+      "en": "Hundred-ring vehicle flag"
+    }
+  },
+  {
+    "id": "prize-13-09",
+    "family": "racing",
+    "tier": 10,
+    "title": {
+      "th": "ตำนานเส้นทาง",
+      "en": "Track Legend"
+    },
+    "goal": {
+      "th": "จบการแข่งขัน 150 ครั้ง",
+      "en": "Finish 150 races"
+    },
+    "reward": {
+      "th": "เอฟเฟกต์เข้าเส้นชัยกลีบดอก",
+      "en": "Blossom-petal finish effect"
+    }
+  },
+  {
+    "id": "prize-14-00",
+    "family": "night sky",
+    "tier": 1,
+    "title": {
+      "th": "ดาวแรก",
+      "en": "First Star"
+    },
+    "goal": {
+      "th": "เก็บโทเคนฟ้า 1 ชิ้นยามค่ำ",
+      "en": "Collect 1 sky token at night."
+    },
+    "reward": {
+      "th": "เข็มกลัดดาวน้อย",
+      "en": "Little star pin"
+    }
+  },
+  {
+    "id": "prize-14-01",
+    "family": "night sky",
+    "tier": 2,
+    "title": {
+      "th": "แสงสามดวง",
+      "en": "Triple Glow"
+    },
+    "goal": {
+      "th": "เก็บโทเคนฟ้า 3 ชิ้นยามค่ำ",
+      "en": "Collect 3 sky tokens at night."
+    },
+    "reward": {
+      "th": "ริบบิ้นแสงดาว",
+      "en": "Starlight ribbon"
+    }
+  },
+  {
+    "id": "prize-14-02",
+    "family": "night sky",
+    "tier": 3,
+    "title": {
+      "th": "จันทร์เสี้ยว",
+      "en": "Crescent Moon"
+    },
+    "goal": {
+      "th": "เก็บโทเคนฟ้า 6 ชิ้นยามค่ำ",
+      "en": "Collect 6 sky tokens at night."
+    },
+    "reward": {
+      "th": "ต่างหูจันทร์เสี้ยว",
+      "en": "Crescent earrings"
+    }
+  },
+  {
+    "id": "prize-14-03",
+    "family": "night sky",
+    "tier": 4,
+    "title": {
+      "th": "หมู่ดาว",
+      "en": "Star Cluster"
+    },
+    "goal": {
+      "th": "เก็บโทเคนฟ้า 10 ชิ้นยามค่ำ",
+      "en": "Collect 10 sky tokens at night."
+    },
+    "reward": {
+      "th": "ผ้าพันคอลายดาว",
+      "en": "Star-patterned scarf"
+    }
+  },
+  {
+    "id": "prize-14-04",
+    "family": "night sky",
+    "tier": 5,
+    "title": {
+      "th": "ทางช้างเผือก",
+      "en": "Milky Way"
+    },
+    "goal": {
+      "th": "เก็บโทเคนฟ้า 15 ชิ้นยามค่ำ",
+      "en": "Collect 15 sky tokens at night."
+    },
+    "reward": {
+      "th": "เสื้อคลุมทางช้างเผือก",
+      "en": "Milky Way cape"
+    }
+  },
+  {
+    "id": "prize-14-05",
+    "family": "night sky",
+    "tier": 6,
+    "title": {
+      "th": "ดาวหาง",
+      "en": "Comet Trail"
+    },
+    "goal": {
+      "th": "เก็บโทเคนฟ้า 21 ชิ้นยามค่ำ",
+      "en": "Collect 21 sky tokens at night."
+    },
+    "reward": {
+      "th": "หางแสงดาวหาง",
+      "en": "Comet-light trail"
+    }
+  },
+  {
+    "id": "prize-14-06",
+    "family": "night sky",
+    "tier": 7,
+    "title": {
+      "th": "ม่านเนบิวลา",
+      "en": "Nebula Veil"
+    },
+    "goal": {
+      "th": "เก็บโทเคนฟ้า 28 ชิ้นยามค่ำ",
+      "en": "Collect 28 sky tokens at night."
+    },
+    "reward": {
+      "th": "หน้ากากหมอกสีม่วง",
+      "en": "Violet mist mask"
+    }
+  },
+  {
+    "id": "prize-14-07",
+    "family": "night sky",
+    "tier": 8,
+    "title": {
+      "th": "จันทร์เต็มดวง",
+      "en": "Full Moon"
+    },
+    "goal": {
+      "th": "เก็บโทเคนฟ้า 36 ชิ้นยามค่ำ",
+      "en": "Collect 36 sky tokens at night."
+    },
+    "reward": {
+      "th": "หมวกจันทร์เต็มดวง",
+      "en": "Full moon hat"
+    }
+  },
+  {
+    "id": "prize-14-08",
+    "family": "night sky",
+    "tier": 9,
+    "title": {
+      "th": "ฟ้าพราว",
+      "en": "Sky Ablaze"
+    },
+    "goal": {
+      "th": "เก็บโทเคนฟ้า 45 ชิ้นยามค่ำ",
+      "en": "Collect 45 sky tokens at night."
+    },
+    "reward": {
+      "th": "ปีกประกายฟ้า",
+      "en": "Sky-sparkle wings"
+    }
+  },
+  {
+    "id": "prize-14-09",
+    "family": "night sky",
+    "tier": 10,
+    "title": {
+      "th": "มงกุฎราตรี",
+      "en": "Night Crown"
+    },
+    "goal": {
+      "th": "เก็บโทเคนฟ้า 55 ชิ้นยามค่ำ",
+      "en": "Collect 55 sky tokens at night."
+    },
+    "reward": {
+      "th": "มงกุฎกลุ่มดาว",
+      "en": "Constellation crown"
+    }
+  }
+]

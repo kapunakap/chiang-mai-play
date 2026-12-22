@@ -1,0 +1,602 @@
+[
+  {
+    "id": "damage-00-0",
+    "name": "radial cracked windscreen",
+    "severity": 1,
+    "blend": "screen"
+  },
+  {
+    "id": "damage-00-1",
+    "name": "radial cracked windscreen",
+    "severity": 2,
+    "blend": "screen"
+  },
+  {
+    "id": "damage-00-2",
+    "name": "radial cracked windscreen",
+    "severity": 3,
+    "blend": "screen"
+  },
+  {
+    "id": "damage-00-3",
+    "name": "radial cracked windscreen",
+    "severity": 4,
+    "blend": "screen"
+  },
+  {
+    "id": "damage-00-4",
+    "name": "radial cracked windscreen",
+    "severity": 5,
+    "blend": "screen"
+  },
+  {
+    "id": "damage-00-5",
+    "name": "radial cracked windscreen",
+    "severity": 1,
+    "blend": "screen"
+  },
+  {
+    "id": "damage-00-6",
+    "name": "radial cracked windscreen",
+    "severity": 2,
+    "blend": "screen"
+  },
+  {
+    "id": "damage-00-7",
+    "name": "radial cracked windscreen",
+    "severity": 3,
+    "blend": "screen"
+  },
+  {
+    "id": "damage-00-8",
+    "name": "radial cracked windscreen",
+    "severity": 4,
+    "blend": "screen"
+  },
+  {
+    "id": "damage-00-9",
+    "name": "radial cracked windscreen",
+    "severity": 5,
+    "blend": "screen"
+  },
+  {
+    "id": "damage-01-0",
+    "name": "side-window shattered safety glass",
+    "severity": 1,
+    "blend": "screen"
+  },
+  {
+    "id": "damage-01-1",
+    "name": "side-window shattered safety glass",
+    "severity": 2,
+    "blend": "screen"
+  },
+  {
+    "id": "damage-01-2",
+    "name": "side-window shattered safety glass",
+    "severity": 3,
+    "blend": "screen"
+  },
+  {
+    "id": "damage-01-3",
+    "name": "side-window shattered safety glass",
+    "severity": 4,
+    "blend": "screen"
+  },
+  {
+    "id": "damage-01-4",
+    "name": "side-window shattered safety glass",
+    "severity": 5,
+    "blend": "screen"
+  },
+  {
+    "id": "damage-01-5",
+    "name": "side-window shattered safety glass",
+    "severity": 1,
+    "blend": "screen"
+  },
+  {
+    "id": "damage-01-6",
+    "name": "side-window shattered safety glass",
+    "severity": 2,
+    "blend": "screen"
+  },
+  {
+    "id": "damage-01-7",
+    "name": "side-window shattered safety glass",
+    "severity": 3,
+    "blend": "screen"
+  },
+  {
+    "id": "damage-01-8",
+    "name": "side-window shattered safety glass",
+    "severity": 4,
+    "blend": "screen"
+  },
+  {
+    "id": "damage-01-9",
+    "name": "side-window shattered safety glass",
+    "severity": 5,
+    "blend": "screen"
+  },
+  {
+    "id": "damage-02-0",
+    "name": "thin branching windshield crack",
+    "severity": 1,
+    "blend": "screen"
+  },
+  {
+    "id": "damage-02-1",
+    "name": "thin branching windshield crack",
+    "severity": 2,
+    "blend": "screen"
+  },
+  {
+    "id": "damage-02-2",
+    "name": "thin branching windshield crack",
+    "severity": 3,
+    "blend": "screen"
+  },
+  {
+    "id": "damage-02-3",
+    "name": "thin branching windshield crack",
+    "severity": 4,
+    "blend": "screen"
+  },
+  {
+    "id": "damage-02-4",
+    "name": "thin branching windshield crack",
+    "severity": 5,
+    "blend": "screen"
+  },
+  {
+    "id": "damage-02-5",
+    "name": "thin branching windshield crack",
+    "severity": 1,
+    "blend": "screen"
+  },
+  {
+    "id": "damage-02-6",
+    "name": "thin branching windshield crack",
+    "severity": 2,
+    "blend": "screen"
+  },
+  {
+    "id": "damage-02-7",
+    "name": "thin branching windshield crack",
+    "severity": 3,
+    "blend": "screen"
+  },
+  {
+    "id": "damage-02-8",
+    "name": "thin branching windshield crack",
+    "severity": 4,
+    "blend": "screen"
+  },
+  {
+    "id": "damage-02-9",
+    "name": "thin branching windshield crack",
+    "severity": 5,
+    "blend": "screen"
+  },
+  {
+    "id": "damage-03-0",
+    "name": "chipped red car paint",
+    "severity": 1,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-03-1",
+    "name": "chipped red car paint",
+    "severity": 2,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-03-2",
+    "name": "chipped red car paint",
+    "severity": 3,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-03-3",
+    "name": "chipped red car paint",
+    "severity": 4,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-03-4",
+    "name": "chipped red car paint",
+    "severity": 5,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-03-5",
+    "name": "chipped red car paint",
+    "severity": 1,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-03-6",
+    "name": "chipped red car paint",
+    "severity": 2,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-03-7",
+    "name": "chipped red car paint",
+    "severity": 3,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-03-8",
+    "name": "chipped red car paint",
+    "severity": 4,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-03-9",
+    "name": "chipped red car paint",
+    "severity": 5,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-04-0",
+    "name": "scraped white enamel",
+    "severity": 1,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-04-1",
+    "name": "scraped white enamel",
+    "severity": 2,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-04-2",
+    "name": "scraped white enamel",
+    "severity": 3,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-04-3",
+    "name": "scraped white enamel",
+    "severity": 4,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-04-4",
+    "name": "scraped white enamel",
+    "severity": 5,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-04-5",
+    "name": "scraped white enamel",
+    "severity": 1,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-04-6",
+    "name": "scraped white enamel",
+    "severity": 2,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-04-7",
+    "name": "scraped white enamel",
+    "severity": 3,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-04-8",
+    "name": "scraped white enamel",
+    "severity": 4,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-04-9",
+    "name": "scraped white enamel",
+    "severity": 5,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-05-0",
+    "name": "crumpled steel panel",
+    "severity": 1,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-05-1",
+    "name": "crumpled steel panel",
+    "severity": 2,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-05-2",
+    "name": "crumpled steel panel",
+    "severity": 3,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-05-3",
+    "name": "crumpled steel panel",
+    "severity": 4,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-05-4",
+    "name": "crumpled steel panel",
+    "severity": 5,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-05-5",
+    "name": "crumpled steel panel",
+    "severity": 1,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-05-6",
+    "name": "crumpled steel panel",
+    "severity": 2,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-05-7",
+    "name": "crumpled steel panel",
+    "severity": 3,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-05-8",
+    "name": "crumpled steel panel",
+    "severity": 4,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-05-9",
+    "name": "crumpled steel panel",
+    "severity": 5,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-06-0",
+    "name": "black tire skid marks on asphalt",
+    "severity": 1,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-06-1",
+    "name": "black tire skid marks on asphalt",
+    "severity": 2,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-06-2",
+    "name": "black tire skid marks on asphalt",
+    "severity": 3,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-06-3",
+    "name": "black tire skid marks on asphalt",
+    "severity": 4,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-06-4",
+    "name": "black tire skid marks on asphalt",
+    "severity": 5,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-06-5",
+    "name": "black tire skid marks on asphalt",
+    "severity": 1,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-06-6",
+    "name": "black tire skid marks on asphalt",
+    "severity": 2,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-06-7",
+    "name": "black tire skid marks on asphalt",
+    "severity": 3,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-06-8",
+    "name": "black tire skid marks on asphalt",
+    "severity": 4,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-06-9",
+    "name": "black tire skid marks on asphalt",
+    "severity": 5,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-07-0",
+    "name": "motorbike rubber scuff streak",
+    "severity": 1,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-07-1",
+    "name": "motorbike rubber scuff streak",
+    "severity": 2,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-07-2",
+    "name": "motorbike rubber scuff streak",
+    "severity": 3,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-07-3",
+    "name": "motorbike rubber scuff streak",
+    "severity": 4,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-07-4",
+    "name": "motorbike rubber scuff streak",
+    "severity": 5,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-07-5",
+    "name": "motorbike rubber scuff streak",
+    "severity": 1,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-07-6",
+    "name": "motorbike rubber scuff streak",
+    "severity": 2,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-07-7",
+    "name": "motorbike rubber scuff streak",
+    "severity": 3,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-07-8",
+    "name": "motorbike rubber scuff streak",
+    "severity": 4,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-07-9",
+    "name": "motorbike rubber scuff streak",
+    "severity": 5,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-08-0",
+    "name": "dented bumper plastic",
+    "severity": 1,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-08-1",
+    "name": "dented bumper plastic",
+    "severity": 2,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-08-2",
+    "name": "dented bumper plastic",
+    "severity": 3,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-08-3",
+    "name": "dented bumper plastic",
+    "severity": 4,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-08-4",
+    "name": "dented bumper plastic",
+    "severity": 5,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-08-5",
+    "name": "dented bumper plastic",
+    "severity": 1,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-08-6",
+    "name": "dented bumper plastic",
+    "severity": 2,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-08-7",
+    "name": "dented bumper plastic",
+    "severity": 3,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-08-8",
+    "name": "dented bumper plastic",
+    "severity": 4,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-08-9",
+    "name": "dented bumper plastic",
+    "severity": 5,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-09-0",
+    "name": "gravel impact chips",
+    "severity": 1,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-09-1",
+    "name": "gravel impact chips",
+    "severity": 2,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-09-2",
+    "name": "gravel impact chips",
+    "severity": 3,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-09-3",
+    "name": "gravel impact chips",
+    "severity": 4,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-09-4",
+    "name": "gravel impact chips",
+    "severity": 5,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-09-5",
+    "name": "gravel impact chips",
+    "severity": 1,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-09-6",
+    "name": "gravel impact chips",
+    "severity": 2,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-09-7",
+    "name": "gravel impact chips",
+    "severity": 3,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-09-8",
+    "name": "gravel impact chips",
+    "severity": 4,
+    "blend": "surface"
+  },
+  {
+    "id": "damage-09-9",
+    "name": "gravel impact chips",
+    "severity": 5,
+    "blend": "surface"
+  }
+]

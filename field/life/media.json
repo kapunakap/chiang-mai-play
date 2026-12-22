@@ -1,0 +1,3902 @@
+[
+  {
+    "id": "press-00-00",
+    "format": "social",
+    "area": "CMU main gate",
+    "title": {
+      "th": "เช็กเสียงรับดอย",
+      "en": "Soundcheck for the mountain"
+    },
+    "body": {
+      "th": "ช่างเสียงหน้า มช. ลองเบสจนเพื่อนบ้านแซวว่าดอยสุเทพพยักหน้าตามแล้ว",
+      "en": "A bass test near the main gate has neighbours joking that Doi Suthep is nodding along."
+    }
+  },
+  {
+    "id": "press-03-00",
+    "format": "social",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "ดอยเป็นนาฬิกา",
+      "en": "The Mountain Clock"
+    },
+    "body": {
+      "th": "ไรเดอร์แถวมาลินรู้ว่าใกล้ฝนตก เมื่อดอยสุเทพเริ่มสวมหมวกเมฆ",
+      "en": "Couriers near Malin know rain is close when Doi Suthep puts on its cloud hat."
+    }
+  },
+  {
+    "id": "press-06-00",
+    "format": "social",
+    "area": "Huay Kaew Road",
+    "title": {
+      "th": "หมอกกับหม้อก๋วยเตี๋ยว",
+      "en": "Mist and the Noodle Pot"
+    },
+    "body": {
+      "th": "เช้านี้หมอกลงถนนห้วยแก้วจนป้าข้างบ้านทักหม้อน้ำซุปแทนแม่ค้า",
+      "en": "Mist covered Huay Kaew Road so thickly this morning that the neighbour greeted the soup pot instead of the cook."
+    }
+  },
+  {
+    "id": "press-09-00",
+    "format": "social",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "ดอยเป็นนางแบบ",
+      "en": "Mountain Muse"
+    },
+    "body": {
+      "th": "นักวาดแถวแยกรินคำวาดดอยสุเทพสิบรอบ ก่อนเพื่อนบ้านบอกว่าหมอกเปลี่ยนชุดอีกแล้ว",
+      "en": "An illustrator near Rin Kham drew Doi Suthep ten times before a neighbour noted the mist had changed outfits again."
+    }
+  },
+  {
+    "id": "press-12-00",
+    "format": "social",
+    "area": "Nimman side streets",
+    "title": {
+      "th": "ซี่ร่มยามเช้า",
+      "en": "Morning spokes"
+    },
+    "body": {
+      "th": "ช่างร่มท้ายซอยนิมมานซ่อมซี่หัก ส่วนป้าข้างบ้านนับเมฆเก่งกว่านับเงินทอน",
+      "en": "The umbrella repairer fixes broken spokes while the neighbour counts clouds better than change."
+    }
+  },
+  {
+    "id": "press-15-00",
+    "format": "social",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "ลมอ่างแก้วทำงานไว",
+      "en": "Ang Kaew’s speedy breeze"
+    },
+    "body": {
+      "th": "พี่ซักผ้าเพิ่งหนีบเสร็จ ลมอ่างแก้วก็รีบช่วยจนถุงเท้าปลิวไปทักบ้านข้างๆ",
+      "en": "The Ang Kaew breeze helped so eagerly that a sock flew over to greet the neighbours."
+    }
+  },
+  {
+    "id": "press-00-01",
+    "format": "social",
+    "area": "CMU main gate",
+    "title": {
+      "th": "รถแดงคุมจังหวะ",
+      "en": "Red truck rhythm"
+    },
+    "body": {
+      "th": "ช่างเสียงกำลังตั้งไมค์หน้าประตูหลัก ส่วนเสียงรถแดงช่วยนับจังหวะโดยไม่คิดค่าตัว",
+      "en": "A sound engineer sets a mic near the main gate while a red truck provides an unpaid count-in."
+    }
+  },
+  {
+    "id": "press-03-01",
+    "format": "social",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "ลมปากซอย",
+      "en": "Soi-Side Forecast"
+    },
+    "body": {
+      "th": "ป้าในซอยบอกไรเดอร์ให้พกร่ม เพราะลมเย็นมาเร็วกว่าพยากรณ์อีก",
+      "en": "An auntie tells the courier to pack an umbrella; the cool wind beat the forecast again."
+    }
+  },
+  {
+    "id": "press-06-01",
+    "format": "social",
+    "area": "Huay Kaew Road",
+    "title": {
+      "th": "เสียงจากดอย",
+      "en": "News from the Mountain"
+    },
+    "body": {
+      "th": "พ่อครัวดูดอยสุเทพไม่เห็นเลยเติมพริกเพิ่ม บอกว่าอย่างน้อยชามนี้ต้องมีหมอก",
+      "en": "The cook couldn't see Doi Suthep, so he added chilli: at least the bowl would have its own haze."
+    }
+  },
+  {
+    "id": "press-09-01",
+    "format": "social",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "แมวตรวจงาน",
+      "en": "The Feline Critic"
+    },
+    "body": {
+      "th": "แมวบ้านข้างๆ เดินผ่านภาพสีน้ำบนถนนห้วยแก้ว ทิ้งรอยเท้าไว้เหมือนเซ็นรับรอง",
+      "en": "A neighbour’s cat crossed a watercolour on Huay Kaew Road, leaving paw prints that looked suspiciously like approval."
+    }
+  },
+  {
+    "id": "press-12-01",
+    "format": "social",
+    "area": "Nimman side streets",
+    "title": {
+      "th": "ฝนไม่เคยนัด",
+      "en": "Rain never books"
+    },
+    "body": {
+      "th": "ฝนลงก่อนเที่ยง ช่างร่มเลยได้คิวด่วนจากเพื่อนบ้านที่เพิ่งตากผ้าหน้าซอย",
+      "en": "A noon shower brings the repairer a rush job from a neighbour who just hung out laundry."
+    }
+  },
+  {
+    "id": "press-15-01",
+    "format": "social",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "เวรตากผ้ายามเช้า",
+      "en": "Morning drying shift"
+    },
+    "body": {
+      "th": "คนซักผ้ากางราวรับแดดเช้า ส่วนเพื่อนบ้านกางเก้าอี้รับข่าวประจำซอย",
+      "en": "Laundry workers set out the morning racks while neighbours set out chairs for the daily lane gossip."
+    }
+  },
+  {
+    "id": "press-00-02",
+    "format": "social",
+    "area": "CMU main gate",
+    "title": {
+      "th": "ซ้อมเบากว่าฝน",
+      "en": "Quieter than the rain"
+    },
+    "body": {
+      "th": "ฝนห้วยแก้วตกดังจนช่างเสียงกับเพื่อนบ้านตกลงเลื่อนการทดสอบลำโพงไปก่อน",
+      "en": "Huay Kaew rain gets so loud that the sound crew and neighbours agree to postpone the speaker test."
+    }
+  },
+  {
+    "id": "press-03-02",
+    "format": "social",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "ไฟแดงห้วยแก้ว",
+      "en": "Huay Kaew Red Light"
+    },
+    "body": {
+      "th": "ไรเดอร์กับลุงขายผลไม้แข่งกันเดาว่าไฟแดงห้วยแก้วจะยาวกี่คำบ่น",
+      "en": "A courier and a fruit seller bet on how many grumbles the Huay Kaew red light will last."
+    }
+  },
+  {
+    "id": "press-06-02",
+    "format": "social",
+    "area": "Huay Kaew Road",
+    "title": {
+      "th": "คิวแดงริมทาง",
+      "en": "The Red Queue"
+    },
+    "body": {
+      "th": "คนข้างบ้านนับรถแดงระหว่างรอเส้นลวก พอนับถึงสามคันก็ได้กินพอดี",
+      "en": "The neighbour counted red songthaews while waiting for noodles and got her bowl at number three."
+    }
+  },
+  {
+    "id": "press-09-02",
+    "format": "social",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "ร่มแดงแรงบันดาลใจ",
+      "en": "Red Umbrella Inspiration"
+    },
+    "body": {
+      "th": "นักวาดนิมมานฯ ยืมร่มแดงเพื่อนบ้านไปสเก็ตช์ฝน สุดท้ายได้ภาพร่มมากกว่าฝน",
+      "en": "A Nimman illustrator borrowed a neighbour’s red umbrella to sketch the rain and ended up drawing mostly umbrella."
+    }
+  },
+  {
+    "id": "press-12-02",
+    "format": "social",
+    "area": "Nimman side streets",
+    "title": {
+      "th": "เสียงจากใต้ร่ม",
+      "en": "Under the umbrella"
+    },
+    "body": {
+      "th": "ช่างร่มข้างกำแพงเตี้ยบอกว่าซี่ลวดก็เหมือนเพื่อนบ้าน ต้องค่อย ๆ ดัดให้เข้ากัน",
+      "en": "The repairer by the low wall says spokes are like neighbours: getting them aligned takes patience."
+    }
+  },
+  {
+    "id": "press-15-02",
+    "format": "social",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "ฝนเหนือไม่บอกก่อน",
+      "en": "Northern rain gives no warning"
+    },
+    "body": {
+      "th": "ฝนตั้งเค้าเหนือดอยสุเทพปุ๊บ คนซักผ้ากับเพื่อนบ้านก็วิ่งเก็บผ้าปั๊บ",
+      "en": "Clouds gathered over Doi Suthep, and laundry workers and neighbours instantly raced to rescue the washing."
+    }
+  },
+  {
+    "id": "press-00-03",
+    "format": "social",
+    "area": "CMU main gate",
+    "title": {
+      "th": "เบสกับข้าวซอย",
+      "en": "Bass and khao soi"
+    },
+    "body": {
+      "th": "ช่างเสียงลดเบสให้เพื่อนบ้านกินข้าวซอยได้โดยน้ำแกงไม่สั่น",
+      "en": "The sound engineer turns down the bass so a neighbour can eat khao soi without rippling the broth."
+    }
+  },
+  {
+    "id": "press-03-03",
+    "format": "social",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "แมวเจ้าถิ่น",
+      "en": "The Local Inspector"
+    },
+    "body": {
+      "th": "แมวหน้าหอพักตรวจกล่องส่งของทุกใบ แต่ไม่เคยให้คะแนนห้าดาว",
+      "en": "The dorm cat inspects every delivery box but has never awarded five stars."
+    }
+  },
+  {
+    "id": "press-06-03",
+    "format": "social",
+    "area": "Huay Kaew Road",
+    "title": {
+      "th": "ฝนมา เส้นนิ่ม",
+      "en": "Rain and Soft Noodles"
+    },
+    "body": {
+      "th": "ฝนห้วยแก้วเทลงมา แม่ค้าจึงย้ายหม้อหลบชายคาเพื่อนบ้านพร้อมแถมลูกชิ้นหนึ่งลูกเป็นค่าเช่า",
+      "en": "When rain hit Huay Kaew, the cook sheltered her pot under a neighbour's awning, paying rent in one meatball."
+    }
+  },
+  {
+    "id": "press-09-03",
+    "format": "social",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "รถแดงมาแล้ว",
+      "en": "Red Truck on Cue"
+    },
+    "body": {
+      "th": "เพื่อนบ้านโบกรถแดงตรงแยกรินคำพอดี นักวาดเลยได้เส้นเคลื่อนไหวที่ไม่ต้องแต่งเพิ่ม",
+      "en": "A neighbour flagged a red songthaew at Rin Kham just in time to give an illustrator’s sketch some natural motion."
+    }
+  },
+  {
+    "id": "press-12-03",
+    "format": "social",
+    "area": "Nimman side streets",
+    "title": {
+      "th": "คิวหน้าฝน",
+      "en": "Rainy-season queue"
+    },
+    "body": {
+      "th": "ร่มสามคันรอซ่อมใต้ชายคา ส่วนเจ้าของยืนเถียงกันว่าเมฆก้อนไหนมาจากดอย",
+      "en": "Three umbrellas wait under the eaves while their owners debate which cloud came from the mountain."
+    }
+  },
+  {
+    "id": "press-15-03",
+    "format": "social",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "ถุงเท้าคู่ใหม่",
+      "en": "A new sock pairing"
+    },
+    "body": {
+      "th": "ถุงเท้าคนละลายจากบ้านติดกันมาเจอกันบนราวจนคนซักผ้าตั้งชื่อให้ว่าคู่ปรับ",
+      "en": "Two mismatched socks met on the shared rack, and the laundry worker named them the rivals."
+    }
+  },
+  {
+    "id": "press-00-04",
+    "format": "social",
+    "area": "CMU main gate",
+    "title": {
+      "th": "แมวข้างรั้วเป็นกรรมการ",
+      "en": "Fence-side feline judge"
+    },
+    "body": {
+      "th": "แมวข้างรั้วหอพักเดินหนีตอนเช็กไมค์ ช่างเสียงเลยถือว่าเสียงแหลมผ่านการประเมินแล้ว",
+      "en": "A dorm neighbour’s cat walks away during mic check, which the engineer takes as a verdict on the treble."
+    }
+  },
+  {
+    "id": "press-03-04",
+    "format": "social",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "ทางลัดหลังหอ",
+      "en": "The Dorm Shortcut"
+    },
+    "body": {
+      "th": "ไรเดอร์รู้ทางลัดหลังหอ ส่วนเพื่อนบ้านรู้ว่าเขาจะโผล่มาตอนข้าวสุกพอดี",
+      "en": "The courier knows the dorm shortcut, and neighbors know he'll appear just as their rice is ready."
+    }
+  },
+  {
+    "id": "press-06-04",
+    "format": "social",
+    "area": "Huay Kaew Road",
+    "title": {
+      "th": "ศึกพริกคั่ว",
+      "en": "The Chilli Debate"
+    },
+    "body": {
+      "th": "เพื่อนบ้านบอกพริกคั่วเผ็ดไป แม่ค้าเลยยื่นน้ำซุปให้แล้วถามว่าเมื่อกี้ใครขอพิเศษ",
+      "en": "The neighbour called the roasted chilli too hot; the cook offered broth and asked who had ordered extra."
+    }
+  },
+  {
+    "id": "press-09-04",
+    "format": "social",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "ลำไยเต็มหน้า",
+      "en": "Longan Takeover"
+    },
+    "body": {
+      "th": "เพื่อนบ้านยื่นลำไยให้นักวาดแถวสุเทพ จนสมุดสเก็ตช์มีเมล็ดกลมมากกว่าหน้าคน",
+      "en": "A neighbour offered longan to a Suthep illustrator, whose sketchbook now has more round seeds than faces."
+    }
+  },
+  {
+    "id": "press-12-04",
+    "format": "social",
+    "area": "Nimman side streets",
+    "title": {
+      "th": "ลมเข้าซอย",
+      "en": "A gust down the lane"
+    },
+    "body": {
+      "th": "ลมพลิกร่มหน้าบ้าน ช่างร่มจึงได้งาน ส่วนเพื่อนบ้านได้เรื่องเล่าถึงเย็น",
+      "en": "A gust flips an umbrella, giving the repairer work and the neighbours a story until evening."
+    }
+  },
+  {
+    "id": "press-15-04",
+    "format": "social",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "หมอกกับผ้าขาว",
+      "en": "Mist meets white sheets"
+    },
+    "body": {
+      "th": "เช้านี้หมอกบางแถวอ่างแก้วทำคนซักผ้านึกว่าผ้าขาวของเพื่อนบ้านลอยได้",
+      "en": "This morning’s mist near Ang Kaew made a laundry worker think the neighbour’s white sheets could float."
+    }
+  },
+  {
+    "id": "press-00-05",
+    "format": "social",
+    "area": "CMU main gate",
+    "title": {
+      "th": "สายเคเบิลสายบุญ",
+      "en": "The considerate cable"
+    },
+    "body": {
+      "th": "ช่างเสียงเก็บสายพ้นทางหน้าประตูหลักจนเพื่อนบ้านยกให้เป็นฮีโร่ทางเท้าประจำวัน",
+      "en": "A sound engineer clears cables from the main-gate walkway and earns the neighbours’ sidewalk hero award."
+    }
+  },
+  {
+    "id": "press-03-05",
+    "format": "social",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "รถแดงกับจักรยาน",
+      "en": "Red Truck Diplomacy"
+    },
+    "body": {
+      "th": "คนขับรถแดงพยักหน้าให้ไรเดอร์ ทั้งคู่ต่างรู้ว่าซอยนี้ต้องผลัดกันใจเย็น",
+      "en": "A red truck driver nods to a courier; both know this soi requires taking turns being patient."
+    }
+  },
+  {
+    "id": "press-06-06",
+    "format": "social",
+    "area": "Huay Kaew Road",
+    "title": {
+      "th": "ลมเหนือหม้อ",
+      "en": "A Breeze over the Pot"
+    },
+    "body": {
+      "th": "ลมเย็นพัดจากทางดอยจนเพื่อนบ้านขอซุปเพิ่ม แม่ค้าบอกว่าฤดูหนาวเพิ่งมาถึงโต๊ะนี้",
+      "en": "A cool mountain breeze sent the neighbour asking for extra broth; the cook declared winter had reached that table."
+    }
+  },
+  {
+    "id": "press-09-05",
+    "format": "social",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "เงาสายไฟ",
+      "en": "Wire Shadows"
+    },
+    "body": {
+      "th": "นักวาดถนนห้วยแก้วตามวาดเงาสายไฟ ส่วนเพื่อนบ้านทายว่าเส้นไหนจะถึงหน้าบ้านก่อน",
+      "en": "An illustrator traced cable shadows on Huay Kaew Road while neighbours guessed which line would reach home first."
+    }
+  },
+  {
+    "id": "press-12-05",
+    "format": "social",
+    "area": "Nimman side streets",
+    "title": {
+      "th": "เก้าอี้ตัวโปรด",
+      "en": "The favourite chair"
+    },
+    "body": {
+      "th": "ช่างร่มยืมเก้าอี้เพื่อนบ้านมานั่งซ่อม แล้วคืนพร้อมซี่ร่มที่ตรงกว่าเดิม",
+      "en": "The repairer borrows a neighbour’s chair and returns it with the umbrella spokes straighter than before."
+    }
+  },
+  {
+    "id": "press-15-05",
+    "format": "social",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "แจ่วผ้าหาย",
+      "en": "The missing-cloth bulletin"
+    },
+    "body": {
+      "th": "คนซักผ้าตะโกนถามหาผ้าเช็ดหน้า ก่อนเพื่อนบ้านชี้ว่ามันอยู่บนไหล่เจ้าตัว",
+      "en": "A laundry worker called out for a missing handkerchief until a neighbour pointed to their shoulder."
+    }
+  },
+  {
+    "id": "press-00-06",
+    "format": "social",
+    "area": "CMU main gate",
+    "title": {
+      "th": "ลมหนาวทดสอบไมค์",
+      "en": "Cool-season mic test"
+    },
+    "body": {
+      "th": "ลมหนาวหน้า มช. พัดเข้าฟองน้ำไมค์จนเพื่อนบ้านถามว่ามีวงดนตรีเล่นเสียงลมด้วยก่อ",
+      "en": "Cool-season wind hits the mic cover, and a neighbour asks whether the band has added a wind solo."
+    }
+  },
+  {
+    "id": "press-03-06",
+    "format": "social",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "เช้าหน้ารั้วมอ",
+      "en": "Morning by the Campus Wall"
+    },
+    "body": {
+      "th": "นักศึกษารอข้าวเช้า ส่วนไรเดอร์รอให้ฝูงนกพิราบเลิกประชุมกลางทาง",
+      "en": "Students await breakfast while a courier waits for the pigeons to end their meeting in the road."
+    }
+  },
+  {
+    "id": "press-06-07",
+    "format": "social",
+    "area": "Huay Kaew Road",
+    "title": {
+      "th": "ผักชีข้ามรั้ว",
+      "en": "Coriander over the Fence"
+    },
+    "body": {
+      "th": "แม่ค้าขอยืมผักชีหลังรั้ว เพื่อนบ้านส่งมาให้พร้อมชามเปล่าที่บังเอิญถืออยู่",
+      "en": "The cook borrowed coriander over the fence; the neighbour supplied it along with a conveniently empty bowl."
+    }
+  },
+  {
+    "id": "press-09-06",
+    "format": "social",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "จักรยานจอดนิ่ง",
+      "en": "A Patient Bicycle"
+    },
+    "body": {
+      "th": "จักรยานของเพื่อนบ้านจอดในซอยนิมมานฯ นานพอให้นักวาดเก็บรายละเอียดครบทุกซี่ล้อ",
+      "en": "A neighbour’s bicycle stayed parked in a Nimman lane long enough for an illustrator to capture every spoke."
+    }
+  },
+  {
+    "id": "press-12-06",
+    "format": "social",
+    "area": "Nimman side streets",
+    "title": {
+      "th": "ร่มสีส้ม",
+      "en": "The orange umbrella"
+    },
+    "body": {
+      "th": "ร่มสีส้มซ่อมเสร็จแล้ว แต่เพื่อนบ้านยังจำไม่ได้ว่าของใครจนฝนตก",
+      "en": "The orange umbrella is fixed, but nobody remembers whose it is until the rain starts."
+    }
+  },
+  {
+    "id": "press-15-06",
+    "format": "social",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "แข่งพับก่อนข้าวซอย",
+      "en": "Fold before khao soi"
+    },
+    "body": {
+      "th": "คนซักผ้าท้าบ้านข้างๆ แข่งพับผ้าให้เสร็จก่อนข้าวซอยจะเย็น",
+      "en": "A laundry worker challenged the neighbours to finish folding before the khao soi got cold."
+    }
+  },
+  {
+    "id": "press-00-07",
+    "format": "social",
+    "area": "CMU main gate",
+    "title": {
+      "th": "จอแจแต่แจ๋ว",
+      "en": "Traffic in the mix"
+    },
+    "body": {
+      "th": "ช่างเสียงอัดบรรยากาศถนนห้วยแก้ว ส่วนเพื่อนบ้านทายถูกทุกครั้งว่าเสียงไหนคือรถติด",
+      "en": "An engineer records Huay Kaew Road ambience, and neighbours correctly identify every sound of traffic standing still."
+    }
+  },
+  {
+    "id": "press-03-07",
+    "format": "social",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "ฝนแรกหน้าฝน",
+      "en": "First Rain Maneuver"
+    },
+    "body": {
+      "th": "เพื่อนบ้านช่วยไรเดอร์ดึงผ้าใบหลบฝน แล้วทุกคนก็ย้ายเข้ามาอยู่ใต้ชายคาเดียวกัน",
+      "en": "Neighbors help a courier pull out a tarp, then everyone crowds under the same awning."
+    }
+  },
+  {
+    "id": "press-06-08",
+    "format": "social",
+    "area": "Huay Kaew Road",
+    "title": {
+      "th": "เส้นเล็กเรื่องใหญ่",
+      "en": "A Small Noodle Dispute"
+    },
+    "body": {
+      "th": "เพื่อนบ้านสั่งเส้นเล็กแต่ชี้ชามเส้นใหญ่ พ่อครัวเลยบอกว่าเอาให้ใจตรงกับนิ้วก่อน",
+      "en": "The neighbour ordered thin noodles while pointing at wide ones; the cook suggested a meeting between finger and heart."
+    }
+  },
+  {
+    "id": "press-09-07",
+    "format": "social",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "ใบไม้เป็นพู่กัน",
+      "en": "Leaf Brush"
+    },
+    "body": {
+      "th": "นักวาดใกล้คลองชลประทานใช้ใบไม้แต้มสี เพื่อนบ้านเลยเอาใบที่สวยที่สุดมาส่งประกวด",
+      "en": "An illustrator near the irrigation canal painted with leaves, prompting neighbours to submit their finest specimens."
+    }
+  },
+  {
+    "id": "press-12-07",
+    "format": "social",
+    "area": "Nimman side streets",
+    "title": {
+      "th": "แมวเฝ้าอะไหล่",
+      "en": "Parts supervisor"
+    },
+    "body": {
+      "th": "แมวบ้านติดกันนอนทับกล่องอะไหล่ ช่างร่มเลยต้องเจรจาก่อนเริ่มงาน",
+      "en": "The neighbour’s cat naps on the parts box, so the repairer must negotiate before starting work."
+    }
+  },
+  {
+    "id": "press-15-07",
+    "format": "social",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "ราวผ้าชมดอย",
+      "en": "A rack with a mountain view"
+    },
+    "body": {
+      "th": "เพื่อนบ้านย้ายราวผ้าให้เห็นดอยสุเทพ คนซักผ้าบอกว่าเสื้อคงชอบวิว",
+      "en": "A neighbour moved the rack to face Doi Suthep, and the laundry worker hoped the shirts liked the view."
+    }
+  },
+  {
+    "id": "press-00-08",
+    "format": "social",
+    "area": "CMU main gate",
+    "title": {
+      "th": "ประชุมเรื่องความเงียบ",
+      "en": "A meeting about quiet"
+    },
+    "body": {
+      "th": "ช่างเสียงนัดคุยกับเพื่อนบ้านเรื่องเวลาซ้อม แล้วทุกคนพูดพร้อมกันจนต้องขอเช็กไมค์",
+      "en": "Engineers meet neighbours to discuss rehearsal hours, then everyone talks at once and asks for a mic check."
+    }
+  },
+  {
+    "id": "press-03-08",
+    "format": "social",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "เสียงกระดิ่งสุภาพ",
+      "en": "The Polite Bell"
+    },
+    "body": {
+      "th": "ไรเดอร์กดกระดิ่งเบาๆ ให้คนรดน้ำต้นไม้รู้ว่าเขาผ่าน ไม่ใช่มาขอรดด้วย",
+      "en": "A courier rings gently to pass a neighbor watering plants, not to volunteer for a shift."
+    }
+  },
+  {
+    "id": "press-06-09",
+    "format": "social",
+    "area": "Huay Kaew Road",
+    "title": {
+      "th": "เช้ารถติด",
+      "en": "Morning Traffic"
+    },
+    "body": {
+      "th": "รถติดหน้าซอยห้วยแก้วจนพ่อครัวลวกเส้นได้สองรอบ เพื่อนบ้านบอกว่าต้มไข่รอก็ยังทัน",
+      "en": "Traffic outside the Huay Kaew lane stalled through two batches of noodles; the neighbour reckoned there was time to boil eggs."
+    }
+  },
+  {
+    "id": "press-09-08",
+    "format": "social",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "เช้าบนฟุตบาท",
+      "en": "Sidewalk Morning"
+    },
+    "body": {
+      "th": "เพื่อนบ้านกวาดใบไม้หน้านักวาดแถวรินคำ จนภาพเช้ามีฉากแอ็กชันโดยไม่ตั้งใจ",
+      "en": "A neighbour swept leaves past an illustrator near Rin Kham, giving the morning sketch an unexpected action scene."
+    }
+  },
+  {
+    "id": "press-12-08",
+    "format": "social",
+    "area": "Nimman side streets",
+    "title": {
+      "th": "แดดออกหลังซ่อม",
+      "en": "Sun after repairs"
+    },
+    "body": {
+      "th": "ช่างเพิ่งเย็บผ้าร่มเสร็จ แดดก็ออกจนเพื่อนบ้านแซวว่าซ่อมเก่งเกินไป",
+      "en": "The sun appears as soon as the canopy is stitched, and the neighbours say the repair worked too well."
+    }
+  },
+  {
+    "id": "press-15-08",
+    "format": "social",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "เสียงกบหลังฝน",
+      "en": "Frogs after rain"
+    },
+    "body": {
+      "th": "หลังฝนตก กบร้องรับกันข้างซอยจนคนซักผ้ากับเพื่อนบ้านพับผ้าไปฮัมตามไป",
+      "en": "After the rain, frogs called across the lane while laundry workers and neighbours hummed along over folding."
+    }
+  },
+  {
+    "id": "press-00-09",
+    "format": "social",
+    "area": "CMU main gate",
+    "title": {
+      "th": "เสียงอ่างแก้ว",
+      "en": "Ang Kaew ambience"
+    },
+    "body": {
+      "th": "ช่างเสียงกลับจากอัดบรรยากาศอ่างแก้วพร้อมเสียงนก ส่วนเพื่อนบ้านขอฟังเฉพาะท่อนที่ไม่มีเสียงรองเท้า",
+      "en": "An engineer returns from Ang Kaew with birdsong recordings; neighbours request the version without squeaky shoes."
+    }
+  },
+  {
+    "id": "press-03-09",
+    "format": "social",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "กลิ่นข้าวนึ่ง",
+      "en": "Sticky Rice Timing"
+    },
+    "body": {
+      "th": "กลิ่นข้าวนึ่งจากบ้านข้างทางทำไรเดอร์รู้ว่ากะเช้าผ่านไปครึ่งหนึ่งแล้ว",
+      "en": "The smell of steaming sticky rice from a roadside home tells the courier the morning shift is halfway done."
+    }
+  },
+  {
+    "id": "press-06-10",
+    "format": "social",
+    "area": "Huay Kaew Road",
+    "title": {
+      "th": "แมวตรวจคุณภาพ",
+      "en": "The Feline Inspector"
+    },
+    "body": {
+      "th": "แมวบ้านข้าง ๆ นั่งเฝ้าหม้อน้ำซุปทุกเช้า แต่พ่อครัวยังไม่ยอมจ้างเพราะมันหลับกลางกะ",
+      "en": "The neighbour's cat supervises the broth every morning, but the cook won't hire an inspector who naps on shift."
+    }
+  },
+  {
+    "id": "press-09-09",
+    "format": "social",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "ฝนเลือกสี",
+      "en": "Rain Picks the Palette"
+    },
+    "body": {
+      "th": "นักวาดซอยนิมมานฯ ขอความเห็นเรื่องสีฟ้า เพื่อนบ้านชี้ท้องฟ้าแล้วรีบเก็บผ้า",
+      "en": "A Nimman lane illustrator asked about shades of blue; a neighbour pointed skyward and hurried to rescue the laundry."
+    }
+  },
+  {
+    "id": "press-12-09",
+    "format": "social",
+    "area": "Nimman side streets",
+    "title": {
+      "th": "ร่มหลงทาง",
+      "en": "A wandering umbrella"
+    },
+    "body": {
+      "th": "ร่มคันหนึ่งเดินทางผ่านสามบ้านในซอย ก่อนกลับมาหาช่างพร้อมด้ามหลวม",
+      "en": "One umbrella travels through three houses in the lane before returning to the repairer with a loose handle."
+    }
+  },
+  {
+    "id": "press-15-09",
+    "format": "social",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "ไม้หนีบคนละสี",
+      "en": "Clips of many colours"
+    },
+    "body": {
+      "th": "เพื่อนบ้านแบ่งไม้หนีบหลากสีให้คนซักผ้า จนราวผ้าดูเหมือนขบวนพาเหรดจิ๋ว",
+      "en": "Neighbours shared colourful pegs with the laundry worker, turning the rack into a tiny parade."
+    }
+  },
+  {
+    "id": "press-00-10",
+    "format": "social",
+    "area": "CMU main gate",
+    "title": {
+      "th": "มอเตอร์ไซค์รับเชิญ",
+      "en": "The motorcycle guest"
+    },
+    "body": {
+      "th": "เพื่อนบ้านช่วยช่างเสียงรอจังหวะถนนโล่ง แต่รถมอเตอร์ไซค์คันสุดท้ายเหมือนยังไม่อยากจบเพลง",
+      "en": "Neighbours help an engineer wait for a quiet road, but the last motorcycle seems unwilling to end its solo."
+    }
+  },
+  {
+    "id": "press-03-10",
+    "format": "social",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "หมาหน้าปากซอย",
+      "en": "Soi Security"
+    },
+    "body": {
+      "th": "หมาหน้าปากซอยจำไรเดอร์ได้แล้ว วันนี้เลยเห่าแค่พอเป็นพิธี",
+      "en": "The soi dog recognizes the courier now, so today's barking is strictly ceremonial."
+    }
+  },
+  {
+    "id": "press-06-11",
+    "format": "social",
+    "area": "Huay Kaew Road",
+    "title": {
+      "th": "ชามริมคลอง",
+      "en": "A Bowl by the Canal"
+    },
+    "body": {
+      "th": "ลมจากคลองพัดใบไม้ลงโต๊ะ เพื่อนบ้านรีบเก็บก่อนแม่ค้าจะประกาศว่าเป็นเครื่องเคียง",
+      "en": "A canal breeze dropped a leaf on the table; the neighbour grabbed it before the cook declared it a garnish."
+    }
+  },
+  {
+    "id": "press-09-10",
+    "format": "social",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "หมานอนเป็นแบบ",
+      "en": "Sleeping Model"
+    },
+    "body": {
+      "th": "หมาของเพื่อนบ้านหลับหน้านักวาดแถวสุเทพนานมาก จนภาพเหมือนได้พักกลางวันด้วย",
+      "en": "A neighbour’s dog slept so long in front of a Suthep illustrator that even the portrait seemed to nap."
+    }
+  },
+  {
+    "id": "press-12-11",
+    "format": "social",
+    "area": "Nimman side streets",
+    "title": {
+      "th": "น้ำหยดหน้าบ้าน",
+      "en": "Drips at the doorstep"
+    },
+    "body": {
+      "th": "ช่างร่มตั้งขันรับน้ำจากชายคา ส่วนเพื่อนบ้านบอกว่าจังหวะหยดเข้ากับเสียงฝนพอดี",
+      "en": "The repairer sets a bowl beneath the eaves, and a neighbour says the drips keep time with the rain."
+    }
+  },
+  {
+    "id": "press-15-10",
+    "format": "social",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "แดดหลบหลังดอย",
+      "en": "Sun behind the mountain"
+    },
+    "body": {
+      "th": "พอแดดหลบหลังดอย คนซักผ้าก็ย้ายราวหนีเงาโดยมีเพื่อนบ้านคอยบอกทาง",
+      "en": "As the sun slipped behind the mountain, a neighbour guided the laundry worker’s rack away from the shade."
+    }
+  },
+  {
+    "id": "press-00-11",
+    "format": "social",
+    "area": "CMU main gate",
+    "title": {
+      "th": "เช็กหนึ่งสองสามแต๊ๆ",
+      "en": "One, two, three, tae tae"
+    },
+    "body": {
+      "th": "ช่างเสียงลองไมค์ด้วยคำเมืองจนเพื่อนบ้านหน้าประตูหลักหัวเราะและขอให้เช็กอีกรอบ",
+      "en": "An engineer tests a mic with Northern Thai phrases, making neighbours by the main gate request an encore."
+    }
+  },
+  {
+    "id": "press-03-11",
+    "format": "social",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "โค้งคลองชล",
+      "en": "Canal Road Corner"
+    },
+    "body": {
+      "th": "ไรเดอร์ชะลอที่โค้งริมคลองชล เพราะลุงเดินออกกำลังชอบทักก่อนเห็นหน้า",
+      "en": "The courier slows at the canal-road bend because a walking uncle likes to greet people before seeing them."
+    }
+  },
+  {
+    "id": "press-06-12",
+    "format": "social",
+    "area": "Huay Kaew Road",
+    "title": {
+      "th": "นักศึกษาหิวเช้า",
+      "en": "Hungry Morning Scholars"
+    },
+    "body": {
+      "th": "นักศึกษาที่เช่าบ้านข้างร้านมองหม้อน้ำซุปเหมือนข้อสอบ พ่อครัวเลยบอกว่าเลือกเส้นก่อนค่อยคิด",
+      "en": "The student next door stared at the broth pot like an exam; the cook advised choosing noodles before thinking."
+    }
+  },
+  {
+    "id": "press-09-11",
+    "format": "social",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "ข้าวเหนียวพักก่อน",
+      "en": "Sticky Rice Break"
+    },
+    "body": {
+      "th": "นักวาดใกล้แยกรินคำพักมือกินข้าวเหนียว ส่วนเพื่อนบ้านเตือนให้ล้างมือก่อนจับสมุด",
+      "en": "An illustrator near Rin Kham paused for sticky rice, and a neighbour advised washing up before touching the sketchbook."
+    }
+  },
+  {
+    "id": "press-12-12",
+    "format": "social",
+    "area": "Nimman side streets",
+    "title": {
+      "th": "ร่มคู่บ้าน",
+      "en": "The household pair"
+    },
+    "body": {
+      "th": "บ้านข้าง ๆ ส่งร่มมาซ่อมสองคัน เพราะคันหนึ่งเสียและอีกคันไม่อยากอยู่ลำพัง",
+      "en": "The neighbours bring two umbrellas: one is broken, and the other apparently dislikes being alone."
+    }
+  },
+  {
+    "id": "press-15-11",
+    "format": "social",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "ตะกร้าหลงซอย",
+      "en": "Basket in the wrong lane"
+    },
+    "body": {
+      "th": "ตะกร้าผ้ากลิ้งลงซอยใกล้อ่างแก้ว ก่อนเพื่อนบ้านรับไว้ได้อย่างกับผู้รักษาประตู",
+      "en": "A laundry basket rolled down a lane near Ang Kaew, where a neighbour caught it like a goalkeeper."
+    }
+  },
+  {
+    "id": "press-00-12",
+    "format": "social",
+    "area": "CMU main gate",
+    "title": {
+      "th": "เมนูวันนี้คือเสียงเบา",
+      "en": "Today’s special: softer sound"
+    },
+    "body": {
+      "th": "เพื่อนบ้านยกจานน้ำพริกหนุ่มมาให้ช่างเสียง แล้วขอแลกกับการหรี่ลำโพงอีกนิด",
+      "en": "A neighbour brings nam prik num to the sound crew and trades it for a slightly quieter speaker."
+    }
+  },
+  {
+    "id": "press-03-12",
+    "format": "social",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "วันซักผ้า",
+      "en": "Laundry Day Traffic"
+    },
+    "body": {
+      "th": "ไรเดอร์จอดรอใต้ราวผ้า ขณะเพื่อนบ้านเก็บเสื้อก่อนเมฆเหนือสุเทพจะตัดสินใจ",
+      "en": "A courier waits by the laundry line while neighbors rescue shirts before the clouds over Suthep decide."
+    }
+  },
+  {
+    "id": "press-06-13",
+    "format": "social",
+    "area": "Huay Kaew Road",
+    "title": {
+      "th": "ร่มหนึ่งคัน",
+      "en": "One Umbrella"
+    },
+    "body": {
+      "th": "เพื่อนบ้านกางร่มให้พ่อครัวเดินส่งชามข้ามซอย สุดท้ายทั้งคู่เปียกแต่ก๋วยเตี๋ยวแห้งรอด",
+      "en": "A neighbour held an umbrella while the cook carried noodles across the lane; both got wet, but the dry noodles survived."
+    }
+  },
+  {
+    "id": "press-09-12",
+    "format": "social",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "ดอกไม้หน้ารั้ว",
+      "en": "Fence Flowers"
+    },
+    "body": {
+      "th": "เพื่อนบ้านชวนดูดอกไม้ริมรั้วในซอยห้วยแก้ว นักวาดเลยกลับบ้านพร้อมภาพสวนขนาดพกพา",
+      "en": "A neighbour showed off fence flowers in a Huay Kaew lane, and an illustrator went home with a pocket-sized garden."
+    }
+  },
+  {
+    "id": "press-12-13",
+    "format": "social",
+    "area": "Nimman side streets",
+    "title": {
+      "th": "โต๊ะซ่อมเล็ก ๆ",
+      "en": "A little repair table"
+    },
+    "body": {
+      "th": "โต๊ะซ่อมร่มริมซอยเล็กจนเพื่อนบ้านต้องผลัดกันวางแก้วน้ำ",
+      "en": "The repair table is so small that neighbours take turns setting down their drinks."
+    }
+  },
+  {
+    "id": "press-15-12",
+    "format": "social",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "กลิ่นสบู่กับลมเย็น",
+      "en": "Soap and a cool breeze"
+    },
+    "body": {
+      "th": "ลมเย็นพากลิ่นสบู่ผ่านหน้าบ้าน จนเพื่อนบ้านทักคนซักผ้าว่าวันนี้ซอยหอมเป็นพิเศษ",
+      "en": "A cool breeze carried soap past the neighbours, who told the laundry worker the lane smelled especially fresh."
+    }
+  },
+  {
+    "id": "press-00-13",
+    "format": "social",
+    "area": "CMU main gate",
+    "title": {
+      "th": "ปลั๊กไม่พอแต่เพื่อนพอ",
+      "en": "Short on outlets, rich in neighbours"
+    },
+    "body": {
+      "th": "ช่างเสียงหาปลั๊กสำหรับอุปกรณ์ไม่เจอ เพื่อนบ้านเลยช่วยชี้จนการซ้อมเริ่มก่อนฟ้ามืด",
+      "en": "A sound engineer cannot find an outlet, so neighbours point one out before rehearsal loses the daylight."
+    }
+  },
+  {
+    "id": "press-03-13",
+    "format": "social",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "หอพักจำเสียงได้",
+      "en": "The Dorm Knows That Bell"
+    },
+    "body": {
+      "th": "เสียงกระดิ่งจักรยานดังทีไร คนในหอชะโงกหน้าพร้อมกันเหมือนซ้อมมา",
+      "en": "Whenever the bike bell rings, dorm residents lean out in unison like they've rehearsed it."
+    }
+  },
+  {
+    "id": "press-06-14",
+    "format": "social",
+    "area": "Huay Kaew Road",
+    "title": {
+      "th": "พริกหายไปไหน",
+      "en": "The Missing Chilli"
+    },
+    "body": {
+      "th": "แม่ค้าหากระปุกพริกทั่วโต๊ะ ก่อนเพื่อนบ้านยกให้ดูจากมือเธอเอง",
+      "en": "The cook searched every table for the chilli jar until her neighbour pointed to the one in her hand."
+    }
+  },
+  {
+    "id": "press-09-13",
+    "format": "social",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "มุมดอยของแต่ละบ้าน",
+      "en": "Everyone’s Mountain View"
+    },
+    "body": {
+      "th": "นักวาดนิมมานฯ ขอวาดดอยจากหน้าบ้านเพื่อนบ้าน แล้วพบว่าแต่ละประตูมีภูเขาคนละทรง",
+      "en": "A Nimman illustrator sketched Doi Suthep from neighbours’ doorways and found a different mountain shape at each one."
+    }
+  },
+  {
+    "id": "press-12-14",
+    "format": "social",
+    "area": "Nimman side streets",
+    "title": {
+      "th": "ฝนทดสอบงาน",
+      "en": "Rain checks the work"
+    },
+    "body": {
+      "th": "ช่างกางร่มที่เพิ่งซ่อมให้เพื่อนบ้านดู แล้วฝนก็ตกเหมือนมาช่วยตรวจงาน",
+      "en": "The repairer opens a newly fixed umbrella for a neighbour, and rain arrives as if to inspect the work."
+    }
+  },
+  {
+    "id": "press-15-13",
+    "format": "social",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "ผ้าปูที่นอนใบยักษ์",
+      "en": "The giant bedsheet"
+    },
+    "body": {
+      "th": "คนซักผ้ากับเพื่อนบ้านช่วยกันพับผ้าปูที่นอนผืนใหญ่ แต่พับไปพับมาคนหายอยู่ข้างใน",
+      "en": "A laundry worker and neighbour folded a giant bedsheet, only for one of them to disappear inside."
+    }
+  },
+  {
+    "id": "press-00-14",
+    "format": "social",
+    "area": "CMU main gate",
+    "title": {
+      "th": "ผ้าม่านกันก้อง",
+      "en": "Curtains against echo"
+    },
+    "body": {
+      "th": "ช่างเสียงกับเพื่อนบ้านลองรูดม่านในห้องซ้อม แล้วพบว่าผ้าม่านทำงานเก่งกว่าคนง่วง",
+      "en": "An engineer and neighbours close the rehearsal-room curtains and find the fabric works harder than sleepy humans."
+    }
+  },
+  {
+    "id": "press-03-14",
+    "format": "social",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "ฤดูม่วงข้างทาง",
+      "en": "Purple Season"
+    },
+    "body": {
+      "th": "ดอกเสี้ยวร่วงข้างทางจนไรเดอร์บอกเพื่อนบ้านว่าเชียงใหม่ปูพรมรับกะเช้า",
+      "en": "Fallen purple blossoms line the road, and a courier tells neighbors Chiang Mai rolled out the morning carpet."
+    }
+  },
+  {
+    "id": "press-06-15",
+    "format": "social",
+    "area": "Huay Kaew Road",
+    "title": {
+      "th": "เย็นนี้กินอะไร",
+      "en": "What's for Dinner?"
+    },
+    "body": {
+      "th": "เพื่อนบ้านถามพ่อครัวว่าเย็นนี้กินอะไร ทั้งที่ยืนถือชามก๋วยเตี๋ยวอยู่แล้ว",
+      "en": "The neighbour asked the cook what was for dinner while already holding a bowl of noodles."
+    }
+  },
+  {
+    "id": "press-09-14",
+    "format": "social",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "เสียงครกจังหวะวาด",
+      "en": "Mortar Beat"
+    },
+    "body": {
+      "th": "เสียงตำส้มตำจากบ้านข้างๆ กลายเป็นจังหวะให้นักวาดแถวรินคำลงเส้นเร็วขึ้น",
+      "en": "The sound of a neighbour pounding som tam gave an illustrator near Rin Kham a faster drawing rhythm."
+    }
+  },
+  {
+    "id": "press-12-15",
+    "format": "social",
+    "area": "Nimman side streets",
+    "title": {
+      "th": "หมุดตัวจิ๋ว",
+      "en": "The tiny pin"
+    },
+    "body": {
+      "th": "หมุดร่มหล่นบนพื้นซีเมนต์ เพื่อนบ้านทั้งแถวเลยช่วยกันมองจนเจอมันข้างรองเท้าช่าง",
+      "en": "An umbrella pin falls on the concrete, and neighbours search until it turns up beside the repairer’s shoe."
+    }
+  },
+  {
+    "id": "press-15-14",
+    "format": "social",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "ประชุมหน้าราว",
+      "en": "Meeting at the clothesline"
+    },
+    "body": {
+      "th": "เพื่อนบ้านมาคุยหน้าราวผ้าจนคนซักผ้าขอให้ช่วยถือมุมผ้าระหว่างเล่าข่าว",
+      "en": "Neighbours gathered to chat at the clothesline, so the laundry worker gave each a corner to hold."
+    }
+  },
+  {
+    "id": "press-00-15",
+    "format": "social",
+    "area": "CMU main gate",
+    "title": {
+      "th": "หมอกไม่ใช่ควันเครื่อง",
+      "en": "Fog, not stage effects"
+    },
+    "body": {
+      "th": "เช้าหนาวใกล้ประตูหลักมีหมอกบางจนเพื่อนบ้านแซวช่างเสียงว่าเปิดเอฟเฟกต์ก่อนเวลา",
+      "en": "Morning fog near the main gate prompts neighbours to tease the sound crew about starting the effects early."
+    }
+  },
+  {
+    "id": "press-03-15",
+    "format": "social",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "จอดพักใต้ต้นไม้",
+      "en": "Shade Sharing"
+    },
+    "body": {
+      "th": "ไรเดอร์แบ่งร่มไม้กับลุงกวาดใบไม้ โดยไม่มีใครรีบพูดว่าใครมาถึงก่อน",
+      "en": "A courier shares tree shade with a leaf-sweeping uncle; neither insists on who arrived first."
+    }
+  },
+  {
+    "id": "press-06-16",
+    "format": "social",
+    "area": "Huay Kaew Road",
+    "title": {
+      "th": "น้ำซุปพยากรณ์",
+      "en": "Broth Forecast"
+    },
+    "body": {
+      "th": "แม่ค้าบอกว่าถ้าฝนตกอีกจะเติมน้ำซุปให้ เพื่อนบ้านจึงย้ายเก้าอี้ไปนั่งรับเมฆ",
+      "en": "The cook promised extra broth if it rained again, so the neighbour moved his chair under the clouds."
+    }
+  },
+  {
+    "id": "press-09-15",
+    "format": "social",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "มอเตอร์ไซค์สีใหม่",
+      "en": "A New Shade of Scooter"
+    },
+    "body": {
+      "th": "นักวาดแถวสุเทพผสมสีรถเพื่อนบ้านอยู่นาน เจ้าของบอกสั้นๆ ว่าเรียกสีฝุ่นก็ได้",
+      "en": "A Suthep illustrator laboured over a neighbour’s scooter colour; its owner suggested simply calling it dust."
+    }
+  },
+  {
+    "id": "press-12-16",
+    "format": "social",
+    "area": "Nimman side streets",
+    "title": {
+      "th": "พักใต้ชายคา",
+      "en": "Shelter under the eaves"
+    },
+    "body": {
+      "th": "ระหว่างรอร่มซ่อมเสร็จ เพื่อนบ้านได้ฟังพยากรณ์อากาศฉบับดูยอดไม้ไหว",
+      "en": "While waiting for an umbrella repair, a neighbour gets a weather forecast based on swaying treetops."
+    }
+  },
+  {
+    "id": "press-15-15",
+    "format": "social",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "น้ำค้างบนไม้หนีบ",
+      "en": "Dew on the pegs"
+    },
+    "body": {
+      "th": "เช้าใกล้อ่างแก้วมีน้ำค้างเกาะไม้หนีบ เพื่อนบ้านเลยช่วยคนซักผ้าเช็ดก่อนเริ่มงาน",
+      "en": "Dew coated the pegs near Ang Kaew, so a neighbour helped the laundry worker wipe them dry."
+    }
+  },
+  {
+    "id": "press-00-16",
+    "format": "social",
+    "area": "CMU main gate",
+    "title": {
+      "th": "ซ้อมจบก่อนนอน",
+      "en": "Rehearsal ends before bedtime"
+    },
+    "body": {
+      "th": "ช่างเสียงติดป้ายเวลาซ้อมไว้หน้าห้องจนเพื่อนบ้านรู้ว่าเมื่อไรจะได้ยินเสียงจิ้งหรีดอีกครั้ง",
+      "en": "The sound crew posts rehearsal hours, so neighbours know when the crickets can reclaim the evening."
+    }
+  },
+  {
+    "id": "press-03-16",
+    "format": "social",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "น้ำใจวันร้อน",
+      "en": "A Hot-Day Refill"
+    },
+    "body": {
+      "th": "เพื่อนบ้านเติมน้ำเย็นให้ไรเดอร์ แล้วแซวว่าขวดนี้วิ่งรอบมาลินเก่งกว่าเจ้าของอีก",
+      "en": "A neighbor refills a courier's water bottle and jokes that it circles Malin more than its owner."
+    }
+  },
+  {
+    "id": "press-06-17",
+    "format": "social",
+    "area": "Huay Kaew Road",
+    "title": {
+      "th": "มะนาวลูกสุดท้าย",
+      "en": "The Last Lime"
+    },
+    "body": {
+      "th": "เหลือมะนาวลูกเดียว พ่อครัวแบ่งกับเพื่อนบ้านคนละครึ่งแล้วเถียงกันต่อว่าซีกไหนเปรี้ยวกว่า",
+      "en": "With one lime left, the cook split it with the neighbour; they continued arguing over which half was sourer."
+    }
+  },
+  {
+    "id": "press-09-16",
+    "format": "social",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "โคมหน้าบ้าน",
+      "en": "The Porch Lantern"
+    },
+    "body": {
+      "th": "เพื่อนบ้านแขวนโคมหน้าบ้านในซอยนิมมานฯ นักวาดเลยได้ซ้อมวาดแสงอุ่นโดยไม่ต้องออกจากซอย",
+      "en": "A neighbour hung a lantern in a Nimman lane, giving an illustrator a warm glow to practise without leaving the street."
+    }
+  },
+  {
+    "id": "press-01-00",
+    "format": "newspaper",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "ชาหอมท้าหมอก",
+      "en": "Tea Challenges the Mist"
+    },
+    "body": {
+      "th": "เจ้าของแผงชาริมอ่างแก้วต้มชาร้อนจนเพื่อนบ้านแซวว่าหมอกยามเช้าขอเติมน้ำ",
+      "en": "A tea seller near Ang Kaew brewed so much hot tea that neighbours joked the morning mist wanted a refill."
+    }
+  },
+  {
+    "id": "press-04-00",
+    "format": "newspaper",
+    "area": "One Nimman",
+    "title": {
+      "th": "ดาวตกข้างถังขยะ",
+      "en": "A Meteor by the Bins"
+    },
+    "body": {
+      "th": "นักศึกษาดาราศาสตร์ย่านนิมมานฯ ชวนเพื่อนบ้านดูดาวตก แต่ทุกคนเผลออธิษฐานให้รถเก็บขยะมาตรงเวลา",
+      "en": "Astronomy students and neighbours watched a meteor near Nimman and wished the rubbish truck would arrive on time."
+    }
+  },
+  {
+    "id": "press-07-00",
+    "format": "newspaper",
+    "area": "CMU main gate",
+    "title": {
+      "th": "ช่างเย็บปกแพ้เสียงฝน",
+      "en": "Rain Outscores the Binder"
+    },
+    "body": {
+      "th": "ฝนหน้า มช. ดังจนช่างเย็บปกกับเพื่อนบ้านต้องใช้ท่ามือเถียงกันเรื่องน้ำชา",
+      "en": "Rain at the CMU main gate drowned out a binder and neighbor arguing over tea."
+    }
+  },
+  {
+    "id": "press-10-00",
+    "format": "newspaper",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "กุหลาบหลบฝน",
+      "en": "Roses Dodge the Rain"
+    },
+    "body": {
+      "th": "แม่ค้าดอกไม้ย้ายกุหลาบหนีฝนห้วยแก้ว ส่วนร้านข้าวข้างกันรีบกางร่มให้ราวกับเป็นแขกวีไอพี",
+      "en": "A florist sheltered her roses from Huay Kaew rain, while her rice-selling neighbor offered them a VIP umbrella."
+    }
+  },
+  {
+    "id": "press-13-00",
+    "format": "newspaper",
+    "area": "Huay Kaew Road",
+    "title": {
+      "th": "ดอยหายหลังหมอก",
+      "en": "Mountain Vanishes Behind Mist"
+    },
+    "body": {
+      "th": "นักศึกษาถ่ายภาพตั้งขาตั้งรอดอยสุเทพ ก่อนเพื่อนบ้านชี้ว่าหมอกมาเร็วกว่ารถแดงเสียอีก",
+      "en": "Photography students set up for Doi Suthep, but a neighbour noted that fog arrived faster than a red truck."
+    }
+  },
+  {
+    "id": "press-16-00",
+    "format": "newspaper",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "บัวบกยึดทางเท้า",
+      "en": "Pennywort Claims the Pavement"
+    },
+    "body": {
+      "th": "คนสวนใกล้แยกรินคำตัดบัวบกคืนทางเดิน หลังเพื่อนบ้านแซวว่าต้นไม้กำลังขยายเขตเทศบาล",
+      "en": "A gardener near Rin Kham trimmed back pennywort after neighbors joked the plants were expanding municipal borders."
+    }
+  },
+  {
+    "id": "press-01-01",
+    "format": "newspaper",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "เป็ดตรวจบัญชี",
+      "en": "Duck Audits the Books"
+    },
+    "body": {
+      "th": "เป็ดข้างอ่างแก้วเดินผ่านแผงชาทุกเช้า จนเพื่อนบ้านตั้งฉายาว่าเจ้าหน้าที่ตรวจขนม",
+      "en": "A duck waddles past an Ang Kaew tea stall every morning, earning the neighbours’ nickname of snack inspector."
+    }
+  },
+  {
+    "id": "press-04-01",
+    "format": "newspaper",
+    "area": "One Nimman",
+    "title": {
+      "th": "กล้องดูดาวเจอแมว",
+      "en": "Telescope Finds a Cat"
+    },
+    "body": {
+      "th": "กล้องของนักศึกษาดาราศาสตร์บนดาดฟ้าย่านนิมมานฯ จับภาพแมวบ้านข้าง ๆ ได้ชัดกว่าดาวเสาร์",
+      "en": "An astronomy student's rooftop telescope near Nimman captured the neighbour's cat more clearly than Saturn."
+    }
+  },
+  {
+    "id": "press-07-01",
+    "format": "newspaper",
+    "area": "CMU main gate",
+    "title": {
+      "th": "รถแดงรับสมุดก่อนคน",
+      "en": "Notebook Beats Passenger to Red Truck"
+    },
+    "body": {
+      "th": "สมุดทำมือของช่างเข้าเล่มได้ที่นั่งบนรถแดงก่อนเพื่อนบ้านเจ้าของสมุดเสียอีก",
+      "en": "A binder’s handmade notebook claimed a red truck seat before its owner, the neighbor."
+    }
+  },
+  {
+    "id": "press-10-01",
+    "format": "newspaper",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "ดาวเรืองรับปริญญา",
+      "en": "Marigolds Graduate"
+    },
+    "body": {
+      "th": "ช่อดาวเรืองหน้าตลาดขายดีช่วงรับปริญญา จนร้านน้ำข้างกันแซวว่าดอกไม้คงได้เกียรตินิยม",
+      "en": "Graduation bouquets sold so briskly that the neighboring drink vendor joked the marigolds deserved honors."
+    }
+  },
+  {
+    "id": "press-13-01",
+    "format": "newspaper",
+    "area": "Huay Kaew Road",
+    "title": {
+      "th": "แมวตรวจองค์ประกอบ",
+      "en": "Cat Inspects Composition"
+    },
+    "body": {
+      "th": "แมวบ้านข้าง ๆ เดินตัดเฟรมริมถนนห้วยแก้วจนกลายเป็นตัวเอกของงานส่งนักศึกษา",
+      "en": "A neighbour’s cat crossed a student’s frame near Huay Kaew Road and became the star of the assignment."
+    }
+  },
+  {
+    "id": "press-16-01",
+    "format": "newspaper",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "กระรอกขโมยป้าย",
+      "en": "Squirrel Steals the Sign"
+    },
+    "body": {
+      "th": "คนสวนริมถนนห้วยแก้วพบป้ายแปลงดอกไม้อยู่บนต้นไม้ โดยมีกระรอกนั่งเฝ้าเหมือนเป็นเจ้าของ",
+      "en": "A Huai Kaeo Road gardener found a flowerbed sign in a tree, guarded by a squirrel acting like the landlord."
+    }
+  },
+  {
+    "id": "press-01-02",
+    "format": "newspaper",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "ฝนดอยมาไว",
+      "en": "Mountain Rain Arrives Early"
+    },
+    "body": {
+      "th": "เจ้าของแผงชากับเพื่อนบ้านรีบกางผ้าใบรับฝนจากดอยสุเทพ แต่กาน้ำได้อาบน้ำก่อนใคร",
+      "en": "A tea seller and neighbours rushed to raise a tarp against Doi Suthep rain, but the kettle bathed first."
+    }
+  },
+  {
+    "id": "press-04-02",
+    "format": "newspaper",
+    "area": "One Nimman",
+    "title": {
+      "th": "จันทร์เต็มดวงแพ้โคมไฟ",
+      "en": "Full Moon Outshone"
+    },
+    "body": {
+      "th": "เพื่อนบ้านช่วยนักศึกษาดาราศาสตร์หรี่ไฟหน้าบ้าน จนดวงจันทร์กลับมาเป็นพระเอกของซอยนิมมานฯ",
+      "en": "Neighbours dimmed their porch lights for astronomy students, making the moon the star of their Nimman lane again."
+    }
+  },
+  {
+    "id": "press-07-02",
+    "format": "newspaper",
+    "area": "CMU main gate",
+    "title": {
+      "th": "หมาหน้าร้านรับตำแหน่งใหม่",
+      "en": "Shopfront Dog Gets Promoted"
+    },
+    "body": {
+      "th": "ช่างเข้าเล่มกับแม่ค้าข้างบ้านแต่งตั้งหมานอนเฝ้าประตูเป็นหัวหน้าฝ่ายต้อนรับโดยไม่ปลุกมัน",
+      "en": "A binder and neighboring vendor named their sleeping doorway dog head of reception without waking it."
+    }
+  },
+  {
+    "id": "press-10-02",
+    "format": "newspaper",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "แมวตรวจแผง",
+      "en": "Cat Inspects the Stall"
+    },
+    "body": {
+      "th": "แมวแผงผลไม้เดินตรวจดอกเบญจมาศทุกเช้า แต่ยังไม่ยอมจ่ายค่าดมสักบาท",
+      "en": "The fruit stall's cat inspects the chrysanthemums every morning but has yet to pay a sniffing fee."
+    }
+  },
+  {
+    "id": "press-13-02",
+    "format": "newspaper",
+    "area": "Huay Kaew Road",
+    "title": {
+      "th": "ร่มเหลืองกลางฝน",
+      "en": "Yellow Umbrella Steals the Rain"
+    },
+    "body": {
+      "th": "นักศึกษาถ่ายภาพเจอสีสันวันฝนตก เมื่อเพื่อนบ้านเดินผ่านแอ่งน้ำพร้อมร่มเหลืองใบโต",
+      "en": "Photography students found their rainy-day colour when a neighbour passed a puddle carrying an enormous yellow umbrella."
+    }
+  },
+  {
+    "id": "press-16-02",
+    "format": "newspaper",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "ฝนมา บัวรดน้ำพัก",
+      "en": "Rain Gives Watering Can a Break"
+    },
+    "body": {
+      "th": "ฝนแรกแถวแยกรินคำช่วยคนสวนรดต้นไม้ จนเพื่อนบ้านยกบัวรดน้ำไปนั่งพักใต้ชายคา",
+      "en": "The first rain near Rin Kham watered the garden, so neighbors gave the watering can a rest under the eaves."
+    }
+  },
+  {
+    "id": "press-01-03",
+    "format": "newspaper",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "เก้าอี้ชมดอย",
+      "en": "A Chair with a Mountain View"
+    },
+    "body": {
+      "th": "เพื่อนบ้านย้ายเก้าอี้หน้าแผงชาให้มองเห็นดอยสุเทพ ก่อนพบว่าแมวจองวิวไว้แล้ว",
+      "en": "Neighbours moved a chair outside a tea stall for a Doi Suthep view, only to find a cat had claimed it."
+    }
+  },
+  {
+    "id": "press-04-03",
+    "format": "newspaper",
+    "area": "One Nimman",
+    "title": {
+      "th": "หมอกแย่งซีนดาว",
+      "en": "Fog Steals the Stars"
+    },
+    "body": {
+      "th": "หมอกเช้าริมถนนห้วยแก้วซ่อนท้องฟ้าไว้ นักศึกษาดาราศาสตร์กับเพื่อนบ้านจึงแข่งกันวาดดาวแทน",
+      "en": "Fog hid the sky near Huay Kaew Road, so astronomy students and neighbours held a star-drawing contest instead."
+    }
+  },
+  {
+    "id": "press-07-03",
+    "format": "newspaper",
+    "area": "CMU main gate",
+    "title": {
+      "th": "ปกหนังสือสีข้าวซอย",
+      "en": "Khao Soi Inspires a Cover"
+    },
+    "body": {
+      "th": "ช่างเข้าเล่มทำปกสีเหลืองแกงจนเพื่อนบ้านหิวก่อนเปิดอ่านหน้าแรก",
+      "en": "A binder made a curry-yellow cover that left the neighbor hungry before page one."
+    }
+  },
+  {
+    "id": "press-10-03",
+    "format": "newspaper",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "มะลิกับหมอกเช้า",
+      "en": "Jasmine Meets Morning Mist"
+    },
+    "body": {
+      "th": "คนขายมะลิเปิดแผงแต่เช้า โดยมีเพื่อนบ้านร้านโจ๊กช่วยทักหมอกบางที่ลอยมาจากทางดอยสุเทพ",
+      "en": "A jasmine seller opened early, joining her porridge-selling neighbor in greeting mist drifting from Doi Suthep."
+    }
+  },
+  {
+    "id": "press-13-03",
+    "format": "newspaper",
+    "area": "Huay Kaew Road",
+    "title": {
+      "th": "ข้าวเหนียวพักเบรก",
+      "en": "Sticky Rice Breaks the Shoot"
+    },
+    "body": {
+      "th": "เพื่อนบ้านแบ่งข้าวเหนียวให้นักศึกษาหลังถ่ายแสงเช้าริมคลองชลประทานจนทุกคนลืมนับชัตเตอร์",
+      "en": "A neighbour shared sticky rice after the students’ canal-side sunrise shoot, and everyone forgot to count shutter clicks."
+    }
+  },
+  {
+    "id": "press-16-03",
+    "format": "newspaper",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "ม้านั่งได้ร่มเงา",
+      "en": "Bench Finally Gets Shade"
+    },
+    "body": {
+      "th": "คนสวนกับเพื่อนบ้านปลูกต้นโมกข้างม้านั่งย่านนิมมานฯ แล้วตกลงผลัดกันรอร่มเงา",
+      "en": "A gardener and neighbors planted orange jasmine beside a Nimman bench and agreed to take turns waiting for shade."
+    }
+  },
+  {
+    "id": "press-01-04",
+    "format": "newspaper",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "ลมรับออร์เดอร์",
+      "en": "The Wind Takes an Order"
+    },
+    "body": {
+      "th": "ลมริมอ่างแก้วพัดใบชาเข้าตักเพื่อนบ้าน เจ้าของแผงจึงบอกว่าวันนี้มีบริการถึงที่",
+      "en": "Ang Kaew’s breeze blew tea leaves onto a neighbour’s lap, prompting the seller to announce doorstep service."
+    }
+  },
+  {
+    "id": "press-04-04",
+    "format": "newspaper",
+    "area": "One Nimman",
+    "title": {
+      "th": "สุริยุปราคาบนกระดาษ",
+      "en": "An Eclipse on Paper"
+    },
+    "body": {
+      "th": "นักศึกษาดาราศาสตร์สอนเพื่อนบ้านย่านนิมมานฯ ทำเครื่องฉายรูเข็ม ก่อนเงาแมวจะมาบังคราสจำลอง",
+      "en": "Nimman neighbours learned to make pinhole projectors from astronomy students before a cat's shadow eclipsed the demonstration."
+    }
+  },
+  {
+    "id": "press-07-04",
+    "format": "newspaper",
+    "area": "CMU main gate",
+    "title": {
+      "th": "ลมดอยช่วยพลิกหน้า",
+      "en": "Mountain Breeze Turns the Page"
+    },
+    "body": {
+      "th": "ลมจากดอยสุเทพพัดต้นฉบับช่างเข้าเล่มไปถึงบ้านข้างๆ ซึ่งอ่านจบก่อนส่งคืน",
+      "en": "A Doi Suthep breeze sent a binder’s manuscript next door, where the neighbor finished it before returning it."
+    }
+  },
+  {
+    "id": "press-10-04",
+    "format": "newspaper",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "ช่อดอกไม้แลกฟักทอง",
+      "en": "A Bouquet for a Pumpkin"
+    },
+    "body": {
+      "th": "คนขายดอกไม้แลกดอกบานชื่นกับฟักทองจากแผงผักข้างกัน ทั้งคู่บอกว่าคุ้มคนละสี",
+      "en": "A florist traded zinnias for a neighboring vegetable seller's pumpkin, and both declared the colors a fair exchange."
+    }
+  },
+  {
+    "id": "press-13-04",
+    "format": "newspaper",
+    "area": "Huay Kaew Road",
+    "title": {
+      "th": "เงาจักรยานยาวกว่าคัน",
+      "en": "Bicycle Shadow Outgrows Bicycle"
+    },
+    "body": {
+      "th": "นักศึกษาถ่ายภาพกับเพื่อนบ้านแข่งกันทายว่าเงาจักรยานยามเย็นจะยาวถึงเสาไฟหรือไม่",
+      "en": "Photography students and neighbours guessed whether a bicycle’s evening shadow would reach the next lamppost."
+    }
+  },
+  {
+    "id": "press-16-04",
+    "format": "newspaper",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "ใบไม้ไปกองผิดบ้าน",
+      "en": "Leaves Choose the Wrong Yard"
+    },
+    "body": {
+      "th": "ลมจากถนนห้วยแก้วพาใบไม้กองหน้าบ้านเพื่อนบ้าน คนสวนจึงหอบไม้กวาดไปขอโทษ",
+      "en": "Wind from Huai Kaeo Road piled leaves outside a neighbor’s house, prompting the gardener to apologize with a broom."
+    }
+  },
+  {
+    "id": "press-01-05",
+    "format": "newspaper",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "เงียบจนได้ยินกาน้ำ",
+      "en": "Quiet Enough to Hear the Kettle"
+    },
+    "body": {
+      "th": "เช้าวันอาทิตย์เงียบจนเพื่อนบ้านได้ยินกาน้ำเดือด แล้วเดินมาถามว่าเปิดประชุมหรือยัง",
+      "en": "Sunday was so quiet that neighbours heard the kettle boil and asked whether the meeting had started."
+    }
+  },
+  {
+    "id": "press-04-05",
+    "format": "newspaper",
+    "area": "One Nimman",
+    "title": {
+      "th": "ดาวอังคารเหนือดอย",
+      "en": "Mars Above the Mountain"
+    },
+    "body": {
+      "th": "นักศึกษาดาราศาสตร์ชี้ดาวอังคารเหนือดอยสุเทพให้เพื่อนบ้านชม ก่อนยุงจะยึดพื้นที่สังเกตการณ์",
+      "en": "Astronomy students showed neighbours Mars above Doi Suthep before mosquitoes claimed the observation spot."
+    }
+  },
+  {
+    "id": "press-07-05",
+    "format": "newspaper",
+    "area": "CMU main gate",
+    "title": {
+      "th": "จักรยานติดกาว",
+      "en": "A Sticky Bicycle Situation"
+    },
+    "body": {
+      "th": "ช่างเข้าเล่มขอยืมจักรยานเพื่อนบ้าน แต่ต้องล้างกาวออกจากมือก่อนรับแฮนด์",
+      "en": "A binder borrowed a neighbor’s bicycle but had to wash the glue off before touching the handlebars."
+    }
+  },
+  {
+    "id": "press-10-05",
+    "format": "newspaper",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "ริบบิ้นวิ่งเล่น",
+      "en": "Runaway Ribbon"
+    },
+    "body": {
+      "th": "ลมบ่ายพัดริบบิ้นจากแผงดอกไม้ไปพันตะกร้าร้านไข่ จนเพื่อนบ้านได้ของตกแต่งโดยไม่ตั้งใจ",
+      "en": "An afternoon gust carried a florist's ribbon onto a neighboring egg basket, creating an accidental decoration."
+    }
+  },
+  {
+    "id": "press-13-05",
+    "format": "newspaper",
+    "area": "Huay Kaew Road",
+    "title": {
+      "th": "ใบไม้รับบทนายแบบ",
+      "en": "Leaf Lands Modelling Role"
+    },
+    "body": {
+      "th": "ใบไม้ปลิวติดเสื้อเพื่อนบ้านพอดี ทำให้นักศึกษาถ่ายภาพได้ภาพบุคคลที่แต่งตัวโดยลม",
+      "en": "A leaf landed on a neighbour’s shirt, giving photography students a portrait styled by the wind."
+    }
+  },
+  {
+    "id": "press-16-05",
+    "format": "newspaper",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "แปลงผักรับหมอก",
+      "en": "Vegetable Patch Welcomes Mist"
+    },
+    "body": {
+      "th": "เช้านี้คนสวนใกล้แยกรินคำคลุมผักกันหนาว ส่วนเพื่อนบ้านห่มผ้าหนาแล้วมายืนให้กำลังใจ",
+      "en": "This morning a Rin Kham gardener covered vegetables against the chill while bundled-up neighbors offered encouragement."
+    }
+  },
+  {
+    "id": "press-01-06",
+    "format": "newspaper",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "ร่มหนึ่งคันแบ่งกันสามคน",
+      "en": "One Umbrella, Three Neighbours"
+    },
+    "body": {
+      "th": "เจ้าของแผงชาแบ่งร่มกับเพื่อนบ้านสองคนริมอ่างแก้ว ส่วนกาน้ำได้ที่ใต้ชายคา",
+      "en": "A tea seller shared an umbrella with two neighbours near Ang Kaew, while the kettle got the roof."
+    }
+  },
+  {
+    "id": "press-04-06",
+    "format": "newspaper",
+    "area": "One Nimman",
+    "title": {
+      "th": "ปฏิทินจันทร์ฉบับซอย",
+      "en": "A Lane's Lunar Calendar"
+    },
+    "body": {
+      "th": "นักศึกษาดาราศาสตร์กับเพื่อนบ้านย่านนิมมานฯ ทำปฏิทินข้างขึ้นข้างแรม โดยวาดข้าวเหนียวแทนดวงจันทร์",
+      "en": "Astronomy students and Nimman neighbours made a lunar calendar illustrated with sticky rice moons."
+    }
+  },
+  {
+    "id": "press-07-06",
+    "format": "newspaper",
+    "area": "CMU main gate",
+    "title": {
+      "th": "ส้มตำสะเทือนโต๊ะเย็บปก",
+      "en": "Papaya Pounding Rattles the Bindery"
+    },
+    "body": {
+      "th": "เสียงครกบ้านข้างๆ ทำช่างเย็บปกนับฝีเข็มผิด แต่กลับได้ลายใหม่พอดี",
+      "en": "A neighbor’s papaya-salad pounding made a binder miscount stitches and accidentally create a new pattern."
+    }
+  },
+  {
+    "id": "press-10-06",
+    "format": "newspaper",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "พวงมาลัยขึ้นรถแดง",
+      "en": "Garlands Catch a Red Truck"
+    },
+    "body": {
+      "th": "คนขับรถแดงแวะซื้อพวงมาลัยก่อนขึ้นทางดอย โดยมีคนขายผลไม้ข้างแผงโบกมือลาให้ดอกไม้ด้วย",
+      "en": "A red-truck driver bought garlands before heading uphill, and the neighboring fruit seller waved the flowers goodbye."
+    }
+  },
+  {
+    "id": "press-13-06",
+    "format": "newspaper",
+    "area": "Huay Kaew Road",
+    "title": {
+      "th": "แอ่งน้ำมีดอยสองลูก",
+      "en": "Puddle Doubles the Mountain"
+    },
+    "body": {
+      "th": "นักศึกษาถ่ายภาพหมอบข้างแอ่งน้ำจนเพื่อนบ้านมาช่วยกันดูดอยสุเทพกลับหัว",
+      "en": "Photography students crouched beside a puddle, inviting neighbours to admire Doi Suthep upside down."
+    }
+  },
+  {
+    "id": "press-16-06",
+    "format": "newspaper",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "บัวลอยน้ำหนีฝน",
+      "en": "Lotus Floats Away From Rain"
+    },
+    "body": {
+      "th": "ฝนเทลงอ่างบัวหลังสวนใกล้ถนนห้วยแก้วจนดอกเอียง เพื่อนบ้านจึงเรียกว่าเรือจิ๋วประจำซอย",
+      "en": "Rain tilted a lotus in a garden basin near Huai Kaeo Road, earning it the nickname “the lane’s little boat.”"
+    }
+  },
+  {
+    "id": "press-01-07",
+    "format": "newspaper",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "จักรยานขอพัก",
+      "en": "Bicycle Takes a Break"
+    },
+    "body": {
+      "th": "เพื่อนบ้านจอดจักรยานข้างแผงชาหลังปั่นรอบอ่างแก้ว แล้วบอกว่าคนปั่นต้องพักก่อนล้อ",
+      "en": "A neighbour parked beside a tea stall after circling Ang Kaew, saying the rider needed rest before the wheels."
+    }
+  },
+  {
+    "id": "press-04-07",
+    "format": "newspaper",
+    "area": "One Nimman",
+    "title": {
+      "th": "เสียงไก่ปลุกนักดูดาว",
+      "en": "Rooster Ends Stargazing"
+    },
+    "body": {
+      "th": "ไก่ของเพื่อนบ้านขันกลางวงดูดาวย่านนิมมานฯ เตือนนักศึกษาดาราศาสตร์ว่าพระอาทิตย์ใกล้เข้างานแล้ว",
+      "en": "A neighbour's rooster interrupted Nimman stargazing, reminding astronomy students that the sun's shift was about to begin."
+    }
+  },
+  {
+    "id": "press-07-07",
+    "format": "newspaper",
+    "area": "CMU main gate",
+    "title": {
+      "th": "ไฟดับแต่เรื่องยังสว่าง",
+      "en": "A Bright Tale in a Blackout"
+    },
+    "body": {
+      "th": "ไฟดับแถวประตู มช. ช่างเข้าเล่มจึงเล่าเนื้อหาให้เพื่อนบ้านฟังแทนการอวดปก",
+      "en": "During a blackout near CMU’s gate, a binder told the neighbor the story instead of showing off its cover."
+    }
+  },
+  {
+    "id": "press-10-07",
+    "format": "newspaper",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "กลิ่นแข่งกัน",
+      "en": "A Fragrant Rivalry"
+    },
+    "body": {
+      "th": "กลิ่นลิลลี่จากแผงดอกไม้ลอยชนกลิ่นกล้วยปิ้งข้างทาง ลูกค้าตัดสินด้วยการซื้อทั้งสองอย่าง",
+      "en": "Lilies and grilled bananas competed for attention beside the road, so customers settled the matter by buying both."
+    }
+  },
+  {
+    "id": "press-13-07",
+    "format": "newspaper",
+    "area": "Huay Kaew Road",
+    "title": {
+      "th": "นกพิราบไม่รอคิว",
+      "en": "Pigeon Refuses to Queue"
+    },
+    "body": {
+      "th": "ระหว่างนักศึกษาจัดภาพหน้าบ้านแถวห้วยแก้ว นกพิราบบินเข้ากลางเฟรมก่อนเพื่อนบ้านจะยิ้มทัน",
+      "en": "As students arranged a doorstep portrait near Huay Kaew, a pigeon entered the frame before the neighbour could smile."
+    }
+  },
+  {
+    "id": "press-16-07",
+    "format": "newspaper",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "จักจั่นซ้อมเสียง",
+      "en": "Cicada Rehearses Loudly"
+    },
+    "body": {
+      "th": "คนสวนย่านนิมมานฯ หยุดตัดกิ่งไม้ชั่วคราว เมื่อจักจั่นเริ่มร้องจนเพื่อนบ้านนึกว่ามีงานดนตรี",
+      "en": "A Nimman gardener paused pruning when a cicada sang so loudly that neighbors thought a concert had started."
+    }
+  },
+  {
+    "id": "press-01-08",
+    "format": "newspaper",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "ใบไม้เลือกโต๊ะ",
+      "en": "Leaves Choose Their Table"
+    },
+    "body": {
+      "th": "ใบไม้ปลิวลงโต๊ะแผงชาริมอ่างแก้วจนเพื่อนบ้านแซวว่าแขกชุดแรกไม่สั่งน้ำ",
+      "en": "Leaves landed on a tea stall table near Ang Kaew, and neighbours joked that the first guests ordered nothing."
+    }
+  },
+  {
+    "id": "press-04-08",
+    "format": "newspaper",
+    "area": "One Nimman",
+    "title": {
+      "th": "ฝนดาวตกกับฝนจริง",
+      "en": "Meteors Meet Monsoon"
+    },
+    "body": {
+      "th": "ฝนเชียงใหม่เทลงมาก่อนฝนดาวตก นักศึกษาดาราศาสตร์กับเพื่อนบ้านจึงนับฟ้าแลบจากใต้ชายคา",
+      "en": "Chiang Mai rain arrived before the meteor shower, so astronomy students and neighbours counted lightning flashes under an eave."
+    }
+  },
+  {
+    "id": "press-07-08",
+    "format": "newspaper",
+    "area": "CMU main gate",
+    "title": {
+      "th": "แมวจองกระดาษ",
+      "en": "Cat Reserves the Paper"
+    },
+    "body": {
+      "th": "แมวบ้านข้างๆ นอนทับกระดาษทำปกจนช่างเข้าเล่มต้องประกาศพักเที่ยงก่อนเวลา",
+      "en": "A neighbor’s cat slept on the cover paper, prompting the binder to declare an early lunch."
+    }
+  },
+  {
+    "id": "press-10-08",
+    "format": "newspaper",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "ดอกไม้พักเที่ยง",
+      "en": "Flowers Take Lunch"
+    },
+    "body": {
+      "th": "คนขายดอกไม้ฝากแผงไว้กับเพื่อนบ้านร้านขนมครกชั่วครู่ และกลับมาพบดอกไม้ยังอยู่ครบไม่มีใครแอบกิน",
+      "en": "A florist left her stall with a coconut-pancake seller and returned to find every flower uneaten."
+    }
+  },
+  {
+    "id": "press-13-08",
+    "format": "newspaper",
+    "area": "Huay Kaew Road",
+    "title": {
+      "th": "สายไฟวาดเส้นบนฟ้า",
+      "en": "Wires Sketch the Sky"
+    },
+    "body": {
+      "th": "นักศึกษาถ่ายภาพชวนเพื่อนบ้านมองสายไฟเหนือซอยเป็นลายเส้น ก่อนเมฆจะมาลบฉากหลัง",
+      "en": "Photography students invited neighbours to see lane-side wires as drawings before clouds erased the backdrop."
+    }
+  },
+  {
+    "id": "press-16-08",
+    "format": "newspaper",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "ฟักทองข้ามรั้ว",
+      "en": "Pumpkin Crosses the Fence"
+    },
+    "body": {
+      "th": "เถาฟักทองจากสวนใกล้แยกรินคำเลื้อยข้ามรั้ว เพื่อนบ้านจึงเสนอแบ่งผลผลิตตามฝั่งที่ลูกตก",
+      "en": "A pumpkin vine crossed a fence near Rin Kham, prompting neighbors to suggest dividing the harvest by landing side."
+    }
+  },
+  {
+    "id": "press-01-09",
+    "format": "newspaper",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "ชาเย็นรับแดด",
+      "en": "Iced Tea Meets the Sun"
+    },
+    "body": {
+      "th": "แดดเชียงใหม่ส่องแผงชาจนเพื่อนบ้านช่วยขยับร่ม และเจ้าของบอกว่าชาเย็นรอดแล้ว",
+      "en": "Chiang Mai sunshine reached a tea stall, so neighbours shifted the umbrella and the owner declared the iced tea safe."
+    }
+  },
+  {
+    "id": "press-04-09",
+    "format": "newspaper",
+    "area": "One Nimman",
+    "title": {
+      "th": "เงาตึกบอกเวลา",
+      "en": "A Building's Timely Shadow"
+    },
+    "body": {
+      "th": "นักศึกษาดาราศาสตร์ใช้เงาตึกย่านนิมมานฯ สอนเพื่อนบ้านเรื่องนาฬิกาแดด แม้เมฆจะขัดจังหวะบ่อย",
+      "en": "Astronomy students used a building's shadow near Nimman to teach neighbours about sundials, despite frequent cloudy interruptions."
+    }
+  },
+  {
+    "id": "press-07-09",
+    "format": "newspaper",
+    "area": "CMU main gate",
+    "title": {
+      "th": "ร่มเล่มเดียวแบ่งสองบ้าน",
+      "en": "One Umbrella, Two Doorways"
+    },
+    "body": {
+      "th": "ช่างเข้าเล่มกับเพื่อนบ้านผลัดกันถือร่มขนหนังสือข้ามซอยเปียกๆ หลังประตู มช.",
+      "en": "A binder and neighbor took turns holding an umbrella while carrying books across a wet lane near CMU’s gate."
+    }
+  },
+  {
+    "id": "press-10-09",
+    "format": "newspaper",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "เบญจมาศรับลมหนาว",
+      "en": "Chrysanthemums Greet the Chill"
+    },
+    "body": {
+      "th": "เช้าอากาศเย็น คนขายเบญจมาศยืมเก้าอี้เพื่อนบ้านร้านชา มานั่งตากแดดพร้อมถังดอกไม้",
+      "en": "On a chilly morning, a chrysanthemum seller borrowed a tea vendor's chair and sat in the sun beside her buckets."
+    }
+  },
+  {
+    "id": "press-13-09",
+    "format": "newspaper",
+    "area": "Huay Kaew Road",
+    "title": {
+      "th": "หมานอนเฝ้าแสง",
+      "en": "Dog Guards a Patch of Sun"
+    },
+    "body": {
+      "th": "สุนัขของเพื่อนบ้านนอนนิ่งในแสงแดดหน้าบ้านจนได้เป็นแบบฝึกถ่ายภาพที่ไม่คิดค่าตัว",
+      "en": "A neighbour’s dog slept in a sunny doorway, becoming a photography student’s most affordable model."
+    }
+  },
+  {
+    "id": "press-16-09",
+    "format": "newspaper",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "ทางเดินใหม่ของมด",
+      "en": "Ants Get a New Walkway"
+    },
+    "body": {
+      "th": "คนสวนริมถนนห้วยแก้วย้ายก้อนอิฐให้พ้นแปลงดอกไม้ และพบว่ามดใช้เป็นทางด่วนไปแล้ว",
+      "en": "A Huai Kaeo Road gardener moved a brick from a flowerbed and discovered ants had already made it their expressway."
+    }
+  },
+  {
+    "id": "press-01-10",
+    "format": "newspaper",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "นกเอี้ยงฟังข่าว",
+      "en": "Myna Hears the News"
+    },
+    "body": {
+      "th": "นกเอี้ยงเกาะรั้วใกล้แผงชา ขณะเพื่อนบ้านเล่าเรื่องฝนเมื่อคืนราวกับมีนักข่าวมาฟัง",
+      "en": "A myna perched by a tea stall fence while neighbours described last night’s rain as if addressing a reporter."
+    }
+  },
+  {
+    "id": "press-04-10",
+    "format": "newspaper",
+    "area": "One Nimman",
+    "title": {
+      "th": "ทางช้างเผือกฉบับชอล์ก",
+      "en": "The Chalk Milky Way"
+    },
+    "body": {
+      "th": "เมื่อแสงเมืองกลบทางช้างเผือก นักศึกษาดาราศาสตร์กับเพื่อนบ้านจึงวาดกาแล็กซีด้วยชอล์กบนลาน",
+      "en": "When city lights hid the Milky Way, astronomy students and neighbours drew their own galaxy in chalk."
+    }
+  },
+  {
+    "id": "press-07-10",
+    "format": "newspaper",
+    "area": "CMU main gate",
+    "title": {
+      "th": "สมุดจดรถติด",
+      "en": "A Notebook for Traffic"
+    },
+    "body": {
+      "th": "เพื่อนบ้านขอให้ช่างเข้าเล่มทำสมุดจดรถติดบนถนนห้วยแก้ว โดยเผื่อหน้าไว้ทั้งปี",
+      "en": "A neighbor asked a binder for a Huay Kaew Road traffic diary with enough pages for the year."
+    }
+  },
+  {
+    "id": "press-10-10",
+    "format": "newspaper",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "สงกรานต์ไม่ลืมดอก",
+      "en": "Flowers Included in Songkran"
+    },
+    "body": {
+      "th": "ช่วงสงกรานต์ ร้านดอกไม้กับแผงผักข้างกันช่วยกันย้ายของหนีน้ำ ก่อนหัวเราะเมื่อทั้งคู่เปียกแทน",
+      "en": "During Songkran, a florist and vegetable seller moved their goods away from splashes, only to get soaked themselves."
+    }
+  },
+  {
+    "id": "press-13-10",
+    "format": "newspaper",
+    "area": "Huay Kaew Road",
+    "title": {
+      "th": "รถแดงผ่านพอดี",
+      "en": "Red Truck Makes an Entrance"
+    },
+    "body": {
+      "th": "นักศึกษาถ่ายภาพกำลังรอฉากหลังสีสด เมื่อรถแดงผ่านซอยและเพื่อนบ้านยกนิ้วให้จังหวะพอดี",
+      "en": "Students waited for a splash of colour as a red truck passed and a neighbour applauded its timing."
+    }
+  },
+  {
+    "id": "press-16-10",
+    "format": "newspaper",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "ดอกเข็มรอรถแดง",
+      "en": "Ixora Waits for a Red Truck"
+    },
+    "body": {
+      "th": "เพื่อนบ้านย้ายกระถางเข็มหลบขอบถนนใกล้แยกรินคำ หลังแซวว่าดอกไม้ยืนรอรถแดงนานเกินไป",
+      "en": "Neighbors moved an ixora pot away from the curb near Rin Kham, joking it had waited too long for a red truck."
+    }
+  },
+  {
+    "id": "press-01-11",
+    "format": "newspaper",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "ถ้วยสุดท้ายของเช้า",
+      "en": "The Morning’s Last Cup"
+    },
+    "body": {
+      "th": "เจ้าของแผงชาริมอ่างแก้วเหลือชาถ้วยสุดท้าย เพื่อนบ้านจึงแบ่งกันจิบโดยไม่ต้องจับสลาก",
+      "en": "An Ang Kaew tea seller had one cup left, so neighbours shared it without drawing lots."
+    }
+  },
+  {
+    "id": "press-04-11",
+    "format": "newspaper",
+    "area": "One Nimman",
+    "title": {
+      "th": "ดาวศุกร์มาเยือนมื้อเย็น",
+      "en": "Venus Joins Dinner"
+    },
+    "body": {
+      "th": "เพื่อนบ้านย่านนิมมานฯ ยกเก้าอี้ออกมาชมดาวศุกร์ตามคำชวนของนักศึกษาดาราศาสตร์ จนมื้อเย็นเย็นจริง ๆ",
+      "en": "Nimman neighbours joined astronomy students to watch Venus, leaving dinner to get cold indoors."
+    }
+  },
+  {
+    "id": "press-07-11",
+    "format": "newspaper",
+    "area": "CMU main gate",
+    "title": {
+      "th": "ชาเย็นเป็นที่ทับกระดาษ",
+      "en": "Iced Tea Holds the Fort"
+    },
+    "body": {
+      "th": "ช่างเข้าเล่มยืมแก้วชาเย็นเพื่อนบ้านทับกระดาษ ก่อนพบว่าหยดน้ำทิ้งวงกลมเป็นลายปก",
+      "en": "A binder borrowed a neighbor’s iced tea as a paperweight and found its condensation had decorated the cover."
+    }
+  },
+  {
+    "id": "press-10-11",
+    "format": "newspaper",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "โคมเหนือช่อบัว",
+      "en": "Lantern Above the Lotus"
+    },
+    "body": {
+      "th": "ก่อนยี่เป็ง เพื่อนบ้านร้านโคมแขวนโคมกระดาษเหนือถังบัว ทำให้แผงดอกไม้ดูเหมือนแต่งตัวไปงาน",
+      "en": "Before Yi Peng, a lantern seller hung a paper lantern above a florist's lotuses, dressing the stall for festivities."
+    }
+  },
+  {
+    "id": "press-13-11",
+    "format": "newspaper",
+    "area": "Huay Kaew Road",
+    "title": {
+      "th": "กระถางขยับเข้าหาแสง",
+      "en": "Pots Chase the Light"
+    },
+    "body": {
+      "th": "เพื่อนบ้านขยับกระถางหน้าบ้านให้นักศึกษาถ่ายภาพ ก่อนสารภาพว่าต้นไม้ก็อยากได้มุมดี",
+      "en": "A neighbour moved doorstep plants for photography students, admitting that plants deserve good angles too."
+    }
+  },
+  {
+    "id": "press-16-11",
+    "format": "newspaper",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "สวนเล็กแข่งแดด",
+      "en": "Tiny Garden Races the Sun"
+    },
+    "body": {
+      "th": "คนสวนย่านนิมมานฯ ชวนเพื่อนบ้านเลื่อนกระถางรับแดดเช้า จนลานบ้านดูเหมือนกำลังเล่นหมากรุก",
+      "en": "A Nimman gardener recruited neighbors to move pots into morning sunlight, making the courtyard look like a chessboard."
+    }
+  },
+  {
+    "id": "press-01-12",
+    "format": "newspaper",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "ทางเดินสายหยุดพัก",
+      "en": "The Path of Pauses"
+    },
+    "body": {
+      "th": "เพื่อนบ้านที่เดินออกกำลังผ่านแผงชาพร้อมกัน จนเจ้าของสงสัยว่าจุดพักมีเวลานัดด้วย",
+      "en": "Neighbours on their exercise walks reached the tea stall together, making its owner wonder whether breaks had appointments."
+    }
+  },
+  {
+    "id": "press-04-12",
+    "format": "newspaper",
+    "area": "One Nimman",
+    "title": {
+      "th": "กระถางบังขั้วฟ้า",
+      "en": "A Pot Blocks the Pole"
+    },
+    "body": {
+      "th": "นักศึกษาดาราศาสตร์ย้ายกล้องสามขา หลังเพื่อนบ้านยกกระถางขึ้นดาดฟ้ามาบังทิศเหนือพอดี",
+      "en": "An astronomy student moved a tripod after a neighbour's rooftop plant blocked the view north."
+    }
+  },
+  {
+    "id": "press-07-12",
+    "format": "newspaper",
+    "area": "CMU main gate",
+    "title": {
+      "th": "เสียงกริ่งกับจังหวะเย็บ",
+      "en": "Bicycle Bell Sets the Beat"
+    },
+    "body": {
+      "th": "เสียงกริ่งจักรยานเพื่อนบ้านกลายเป็นจังหวะประจำวันของช่างเย็บปกในซอยหน้า มช.",
+      "en": "A neighbor’s bicycle bell became the daily rhythm for a binder in a lane near CMU’s gate."
+    }
+  },
+  {
+    "id": "press-10-12",
+    "format": "newspaper",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "ดอกไม้กับจักรยาน",
+      "en": "Flowers and a Bicycle"
+    },
+    "body": {
+      "th": "ช่างจักรยานข้างตลาดซ่อมกระดิ่งให้คนขายดอกไม้ และได้รับดอกทานตะวันติดแฮนด์เป็นรางวัล",
+      "en": "A bicycle mechanic fixed a florist's bell and received a sunflower for the handlebars."
+    }
+  },
+  {
+    "id": "press-13-12",
+    "format": "newspaper",
+    "area": "Huay Kaew Road",
+    "title": {
+      "th": "จักจั่นแย่งความสนใจ",
+      "en": "Cicada Interrupts Portrait"
+    },
+    "body": {
+      "th": "นักศึกษาถ่ายภาพกับเพื่อนบ้านหยุดจัดท่ากลางซอยห้วยแก้ว เพื่อฟังจักจั่นร้องแข่งกับเสียงรถ",
+      "en": "Photography students and a neighbour paused their lane-side portrait to hear a cicada compete with traffic."
+    }
+  },
+  {
+    "id": "press-16-12",
+    "format": "newspaper",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "กบครองถังน้ำ",
+      "en": "Frog Takes Over Water Bucket"
+    },
+    "body": {
+      "th": "คนสวนใกล้ถนนห้วยแก้วพบกบในถังน้ำ เพื่อนบ้านจึงช่วยย้ายมันไปมุมชื้นก่อนรดต้นไม้",
+      "en": "A gardener near Huai Kaeo Road found a frog in a water bucket, and neighbors moved it somewhere damp before watering."
+    }
+  },
+  {
+    "id": "press-01-13",
+    "format": "newspaper",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "ช้อนหายใต้ผ้า",
+      "en": "Spoon Found Under Cloth"
+    },
+    "body": {
+      "th": "เพื่อนบ้านช่วยเจ้าของแผงชาหาช้อนอยู่ครู่ใหญ่ ก่อนพบว่าผ้าเช็ดโต๊ะเก็บความลับไว้",
+      "en": "Neighbours helped a tea seller search for a spoon until the tablecloth surrendered its secret."
+    }
+  },
+  {
+    "id": "press-04-13",
+    "format": "newspaper",
+    "area": "One Nimman",
+    "title": {
+      "th": "ดาวเทียมหรือโคมลอย",
+      "en": "Satellite or Lantern?"
+    },
+    "body": {
+      "th": "นักศึกษาดาราศาสตร์กับเพื่อนบ้านย่านนิมมานฯ แยกดาวเทียมจากโคมลอยด้วยความเร็ว ก่อนต่างฝ่ายจะเล่าเรื่องโปรดบนฟ้า",
+      "en": "Astronomy students and Nimman neighbours distinguished a satellite from a lantern by its speed, then shared favourite sky stories."
+    }
+  },
+  {
+    "id": "press-07-13",
+    "format": "newspaper",
+    "area": "CMU main gate",
+    "title": {
+      "th": "ที่คั่นหนังสือจากใบลำไย",
+      "en": "A Longan-Leaf Bookmark"
+    },
+    "body": {
+      "th": "ช่างเข้าเล่มทำที่คั่นจากใบลำไยแห้งที่เพื่อนบ้านกวาดมาให้ พร้อมแถมคำเตือนว่าอย่าเผลอกิน",
+      "en": "A binder made bookmarks from leaves a neighbor swept up, adding a warning not to eat them."
+    }
+  },
+  {
+    "id": "press-10-13",
+    "format": "newspaper",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "ใบตองช่วยชีวิตช่อ",
+      "en": "Banana Leaf Saves a Bouquet"
+    },
+    "body": {
+      "th": "เมื่อกระดาษห่อหมด เพื่อนบ้านแผงผักส่งใบตองมาให้ คนขายดอกไม้จึงห่อช่อใหม่ได้ทัน",
+      "en": "When wrapping paper ran out, a vegetable seller supplied banana leaves, and the florist finished the bouquet in time."
+    }
+  },
+  {
+    "id": "press-13-13",
+    "format": "newspaper",
+    "area": "Huay Kaew Road",
+    "title": {
+      "th": "เสื้อผ้าตากลมเป็นฉาก",
+      "en": "Laundry Becomes a Backdrop"
+    },
+    "body": {
+      "th": "เพื่อนบ้านอนุญาตให้นักศึกษาถ่ายภาพหน้าราวผ้า ซึ่งปลิวสวยกว่านางแบบที่เตรียมโพสท่า",
+      "en": "A neighbour let students photograph the laundry line, whose fluttering nearly outperformed their posing model."
+    }
+  },
+  {
+    "id": "press-16-13",
+    "format": "newspaper",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "ดินใหม่กลิ่นแรง",
+      "en": "Fresh Compost Makes an Entrance"
+    },
+    "body": {
+      "th": "คนสวนใกล้แยกรินคำเปิดถุงปุ๋ยหมัก เพื่อนบ้านรู้ข่าวก่อนเห็นถุงเสียอีก",
+      "en": "A gardener near Rin Kham opened a bag of compost, and neighbors noticed before they saw it."
+    }
+  },
+  {
+    "id": "press-01-14",
+    "format": "newspaper",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "เสียงกบหลังฝน",
+      "en": "Frogs Sing After Rain"
+    },
+    "body": {
+      "th": "หลังฝนตกใกล้อ่างแก้ว เสียงกบดังจนเพื่อนบ้านบอกเจ้าของแผงชาว่าคืนนี้มีวงเปิด",
+      "en": "After rain near Ang Kaew, frogs sang so loudly that neighbours told the tea seller there was an opening act."
+    }
+  },
+  {
+    "id": "press-04-14",
+    "format": "newspaper",
+    "area": "One Nimman",
+    "title": {
+      "th": "แผนที่ดาวกันลม",
+      "en": "A Windproof Star Chart"
+    },
+    "body": {
+      "th": "เพื่อนบ้านช่วยนักศึกษาดาราศาสตร์หนีบแผนที่ดาวกับราวดาดฟ้า หลังลมเย็นจากดอยสุเทพพัดจนเกือบปลิว",
+      "en": "Neighbours clipped astronomy students' star chart to a rooftop rail after a breeze from Doi Suthep nearly carried it away."
+    }
+  },
+  {
+    "id": "press-07-14",
+    "format": "newspaper",
+    "area": "CMU main gate",
+    "title": {
+      "th": "ขนมครกแลกมุมปก",
+      "en": "Coconut Cakes for Corner Tips"
+    },
+    "body": {
+      "th": "เพื่อนบ้านเอาขนมครกมาแลกเคล็ดลับหุ้มมุมปก ส่วนช่างเข้าเล่มขอชิมก่อนสอน",
+      "en": "A neighbor traded coconut griddle cakes for cover-corner tips, and the binder insisted on tasting first."
+    }
+  },
+  {
+    "id": "press-10-14",
+    "format": "newspaper",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "แผงดอกไม้ยืมเวลา",
+      "en": "The Florist Borrows Time"
+    },
+    "body": {
+      "th": "นาฬิกาแผงดอกไม้หยุดเดิน คนขายผลไม้ข้างกันจึงตะโกนบอกเวลาให้จนตลาดเย็น",
+      "en": "When the florist's clock stopped, the neighboring fruit seller called out the time until evening."
+    }
+  },
+  {
+    "id": "press-13-14",
+    "format": "newspaper",
+    "area": "Huay Kaew Road",
+    "title": {
+      "th": "เงาไม้แบ่งเวลา",
+      "en": "Tree Shadow Marks the Hours"
+    },
+    "body": {
+      "th": "นักศึกษาถ่ายภาพกลับมาซอยเดิมสามรอบ โดยมีเพื่อนบ้านช่วยดูว่าเงาต้นไม้เดินไปถึงไหน",
+      "en": "Photography students returned to the same lane three times, with a neighbour tracking the tree’s travelling shadow."
+    }
+  },
+  {
+    "id": "press-16-14",
+    "format": "newspaper",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "กระถางรอสงกรานต์",
+      "en": "Flowerpots Await Songkran"
+    },
+    "body": {
+      "th": "ก่อนสงกรานต์คนสวนย่านนิมมานฯ ย้ายกระถางพ้นทางเดิน ส่วนเพื่อนบ้านบอกว่าต้นไม้คงเสียดายน้ำ",
+      "en": "Before Songkran, a Nimman gardener moved pots off the walkway, while neighbors joked the plants would miss the water."
+    }
+  },
+  {
+    "id": "press-01-15",
+    "format": "newspaper",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "เงาดอยในถ้วยชา",
+      "en": "Mountain Shadow in a Teacup"
+    },
+    "body": {
+      "th": "เพื่อนบ้านชี้เงาดอยสุเทพบนผิวน้ำชา และเจ้าของแผงขอให้รีบดูก่อนคน",
+      "en": "A neighbour spotted Doi Suthep’s reflection in a teacup, and the seller urged everyone to look before stirring."
+    }
+  },
+  {
+    "id": "press-04-15",
+    "format": "newspaper",
+    "area": "One Nimman",
+    "title": {
+      "th": "วงแหวนดาวเสาร์ในบะหมี่",
+      "en": "Saturn's Noodle Rings"
+    },
+    "body": {
+      "th": "หลังดูดาวเสาร์ นักศึกษาดาราศาสตร์กับเพื่อนบ้านย่านนิมมานฯ พบว่าเส้นบะหมี่ก็สร้างวงแหวนที่กินได้",
+      "en": "After viewing Saturn, astronomy students and Nimman neighbours discovered that noodles make edible rings."
+    }
+  },
+  {
+    "id": "press-07-15",
+    "format": "newspaper",
+    "area": "CMU main gate",
+    "title": {
+      "th": "สมุดพกหลงตลาด",
+      "en": "Pocket Notebook Takes a Market Trip"
+    },
+    "body": {
+      "th": "สมุดพกของช่างเข้าเล่มหล่นในตลาดใกล้ มช. แล้วกลับบ้านพร้อมรายการผักของเพื่อนบ้าน",
+      "en": "A binder’s pocket notebook fell at a market near CMU and returned with a neighbor’s vegetable list."
+    }
+  },
+  {
+    "id": "press-10-15",
+    "format": "newspaper",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "กุหลาบสีไหนชนะ",
+      "en": "Which Rose Wins?"
+    },
+    "body": {
+      "th": "แม่ค้าสองแผงเถียงกันว่ากุหลาบสีไหนสวยกว่า สุดท้ายลูกค้าซื้อสีชมพูและทำให้เสมอกัน",
+      "en": "Two neighboring vendors debated rose colors until a customer bought pink, leaving their contest unresolved."
+    }
+  },
+  {
+    "id": "press-13-15",
+    "format": "newspaper",
+    "area": "Huay Kaew Road",
+    "title": {
+      "th": "ใบตองสะท้อนแดด",
+      "en": "Banana Leaf Catches the Sun"
+    },
+    "body": {
+      "th": "เพื่อนบ้านถือใบตองช่วยสะท้อนแสงให้นักศึกษาถ่ายภาพ ก่อนหัวเราะว่าอุปกรณ์ชิ้นนี้พับเก็บง่าย",
+      "en": "A neighbour held a banana leaf to bounce light for students, joking that this equipment folds easily."
+    }
+  },
+  {
+    "id": "press-16-15",
+    "format": "newspaper",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "แมวหลับกลางแปลง",
+      "en": "Cat Naps in the Flowerbed"
+    },
+    "body": {
+      "th": "คนสวนใกล้แยกรินคำเว้นช่องว่างในแปลงไว้ให้แมวจร หลังเพื่อนบ้านเห็นมันนอนตรงนั้นทุกบ่าย",
+      "en": "A gardener near Rin Kham left a gap in a flowerbed after neighbors noticed a stray cat napping there every afternoon."
+    }
+  },
+  {
+    "id": "press-01-16",
+    "format": "newspaper",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "ผ้าใบปลิวแต่ชาไม่หก",
+      "en": "Tarp Flies, Tea Stays"
+    },
+    "body": {
+      "th": "ลมยกผ้าใบแผงชาขึ้นชั่วครู่ เพื่อนบ้านช่วยจับไว้ทันและยกย่องถ้วยที่ไม่หก",
+      "en": "Wind briefly lifted a tea stall’s tarp; neighbours caught it and praised the cup that never spilled."
+    }
+  },
+  {
+    "id": "press-04-16",
+    "format": "newspaper",
+    "area": "One Nimman",
+    "title": {
+      "th": "เมฆเปิดทางให้ดาวพฤหัส",
+      "en": "Clouds Part for Jupiter"
+    },
+    "body": {
+      "th": "เมฆแหวกเหนือย่านนิมมานฯ พอดีให้นักศึกษาดาราศาสตร์กับเพื่อนบ้านเห็นดาวพฤหัสก่อนเก็บเก้าอี้",
+      "en": "Clouds parted over Nimman just long enough for astronomy students and neighbours to see Jupiter before packing up."
+    }
+  },
+  {
+    "id": "press-07-16",
+    "format": "newspaper",
+    "area": "CMU main gate",
+    "title": {
+      "th": "งานเล่มหนีแดด",
+      "en": "Books Seek Shade"
+    },
+    "body": {
+      "th": "ช่างเข้าเล่มย้ายโต๊ะหลบแดดไปหน้าบ้านเพื่อนบ้าน จนทั้งคู่มีชมรมร่มเงาโดยไม่ได้ตั้งใจ",
+      "en": "A binder moved the worktable into a neighbor’s shade, accidentally founding a two-person shade club."
+    }
+  },
+  {
+    "id": "press-10-16",
+    "format": "newspaper",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "ดอกไม้รอรถติด",
+      "en": "Flowers Wait Out Traffic"
+    },
+    "body": {
+      "th": "รถติดบนถนนห้วยแก้วทำให้ช่อดอกไม้ส่งช้า คนขายขนมข้างแผงจึงเล่าเรื่องขำขันให้ลูกค้ารอฟัง",
+      "en": "Huay Kaew traffic delayed a bouquet delivery, so a neighboring snack seller entertained the waiting customer with jokes."
+    }
+  },
+  {
+    "id": "press-02-00",
+    "format": "advert",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "น็อตแน่น แหนมอุ่น",
+      "en": "Tight Bolts, Warm Naem"
+    },
+    "body": {
+      "th": "ช่างสกู๊ตเตอร์แถวแยกรินคำขันน็อตให้แน่น ส่วนเพื่อนบ้านนึ่งแหนมให้หอม",
+      "en": "Near Rin Kham intersection, the scooter mechanic tightens bolts while the neighbour steams fragrant naem."
+    }
+  },
+  {
+    "id": "press-05-00",
+    "format": "advert",
+    "area": "Nimman side streets",
+    "title": {
+      "th": "ถอยรถเข้าซอย",
+      "en": "Backing into the Soi"
+    },
+    "body": {
+      "th": "อดีตคนขับรถเมล์กับเพื่อนบ้านย่านนิมมานเปิดวงสอนถอยรถ โดยมีกระถางต้นไม้เป็นกรรมการ",
+      "en": "A retired bus driver and Nimman neighbours teach reversing, with potted plants acting as judges."
+    }
+  },
+  {
+    "id": "press-08-00",
+    "format": "advert",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "กีตาร์รับลมอ่างแก้ว",
+      "en": "Guitar on the Ang Kaew Breeze"
+    },
+    "body": {
+      "th": "แวะฟังนักดนตรีริมอ่างแก้วตอนเย็น เพื่อนบ้านขอเพลงเบาๆ ให้เป็ดหลับสบาย",
+      "en": "Catch an evening guitarist by Ang Kaew; the neighbors request lullabies for the ducks."
+    }
+  },
+  {
+    "id": "press-11-00",
+    "format": "advert",
+    "area": "One Nimman",
+    "title": {
+      "th": "โค้ชซอยห้า",
+      "en": "Soi Five Coach"
+    },
+    "body": {
+      "th": "โค้ชฟุตบอลแถวนิมมานเปิดคลาสส่งบอล โดยมีเพื่อนบ้านช่วยส่งเสียงเชียร์แทนนกหวีด",
+      "en": "A Nimman football coach offers passing lessons, with neighbors cheering louder than any whistle."
+    }
+  },
+  {
+    "id": "press-14-00",
+    "format": "advert",
+    "area": "CMU main gate",
+    "title": {
+      "th": "ลาเต้รับรถแดง",
+      "en": "Latte for the Red Truck"
+    },
+    "body": {
+      "th": "บาริสต้ากะดึกหน้ามช. ชวนคนข้างบ้านแวะจิบลาเต้ก่อนรถแดงเที่ยวเช้า",
+      "en": "The night-shift barista by CMU's main gate invites neighbors for lattes before the morning red trucks."
+    }
+  },
+  {
+    "id": "press-17-00",
+    "format": "advert",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "ดีเจรับฝากร่ม",
+      "en": "The DJ's Umbrella Watch"
+    },
+    "body": {
+      "th": "ฝากร่มกับดีเจข้างมาลินพลาซ่าได้ ฝนซาเมื่อไรเพื่อนบ้านจะเคาะเรียกเอง",
+      "en": "Leave your umbrella with the DJ near Malin Plaza; her neighbour will knock when the rain stops."
+    }
+  },
+  {
+    "id": "press-02-01",
+    "format": "advert",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "ยางแบนไม่แบนแต๊ดแต๋",
+      "en": "Flat Tyre, High Spirits"
+    },
+    "body": {
+      "th": "แวะปะยางสกู๊ตเตอร์ก่อนขึ้นนิมมาน แล้วฟังเพื่อนบ้านเล่าเรื่องรถติดแบบม่วน ๆ",
+      "en": "Patch your scooter tyre before Nimman, then hear the neighbour make traffic sound entertaining."
+    }
+  },
+  {
+    "id": "press-05-01",
+    "format": "advert",
+    "area": "Nimman side streets",
+    "title": {
+      "th": "เก้าอี้รอรถสายลม",
+      "en": "Waiting for the Breeze"
+    },
+    "body": {
+      "th": "อดีตคนขับรถเมล์ชวนเพื่อนบ้านซอยนิมมานนั่งรับลม ใครลุกก่อนช่วยรดน้ำต้นไม้",
+      "en": "A retired bus driver invites Nimman neighbours to catch the breeze; the first to leave waters the plants."
+    }
+  },
+  {
+    "id": "press-08-01",
+    "format": "advert",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "ข้าวเหนียวแลกเพลง",
+      "en": "Sticky Rice for a Song"
+    },
+    "body": {
+      "th": "เพื่อนบ้านชวนแลกข้าวเหนียวห่อเล็กกับเพลงสั้นๆ ริมทางเดินอ่างแก้ว",
+      "en": "A neighbor offers a little packet of sticky rice for a short song beside the reservoir path."
+    }
+  },
+  {
+    "id": "press-11-01",
+    "format": "advert",
+    "area": "One Nimman",
+    "title": {
+      "th": "เตะก่อนรถแดงมา",
+      "en": "Kick Before the Red Truck"
+    },
+    "body": {
+      "th": "โค้ชใกล้วันนิมมานชวนเพื่อนบ้านฝึกแตะบอลยามเช้า ก่อนรถแดงคันแรกจะผ่าน",
+      "en": "A coach near One Nimman invites neighbors to morning ball drills before the first red truck rolls by."
+    }
+  },
+  {
+    "id": "press-14-01",
+    "format": "advert",
+    "area": "CMU main gate",
+    "title": {
+      "th": "กาแฟแลกมะม่วง",
+      "en": "Coffee for Mangoes"
+    },
+    "body": {
+      "th": "บาริสต้ากะดึกรับมะม่วงจากรั้วข้างบ้าน แลกกาแฟเย็นแก้วหอมแบบเพื่อนบ้าน",
+      "en": "The night-shift barista trades iced coffee for mangoes from the neighbor's fence."
+    }
+  },
+  {
+    "id": "press-17-01",
+    "format": "advert",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "ติวคำเมืองหลังไมค์",
+      "en": "Northern Thai After the Mic"
+    },
+    "body": {
+      "th": "ดีเจกับป้าข้างห้องชวนฝึกคำเมือง รับรองว่าอู้ม่วนกว่าตอนรถติดหน้า มช.",
+      "en": "Practise Northern Thai with a presenter and her neighbour, and sound livelier than traffic outside the university."
+    }
+  },
+  {
+    "id": "press-02-02",
+    "format": "advert",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "เบรกดี มะม่วงไม่ช้ำ",
+      "en": "Good Brakes, Happy Mangoes"
+    },
+    "body": {
+      "th": "ช่างใกล้แยกรินคำเช็กเบรกให้หยุดนุ่มพอสำหรับตะกร้ามะม่วงของเพื่อนบ้าน",
+      "en": "Our Rin Kham mechanic checks brakes gently enough for the neighbour's basket of mangoes."
+    }
+  },
+  {
+    "id": "press-05-02",
+    "format": "advert",
+    "area": "Nimman side streets",
+    "title": {
+      "th": "ป้ายหยุดตรงต้นมะม่วง",
+      "en": "Stop at the Mango Tree"
+    },
+    "body": {
+      "th": "เพื่อนบ้านกับอดีตคนขับรถเมล์นัดแลกมะม่วงท้ายซอยนิมมาน รถไม่จอดแต่บทสนทนายาว",
+      "en": "Neighbours and a retired bus driver swap mangoes in a Nimman lane, where buses no longer stop but conversations do."
+    }
+  },
+  {
+    "id": "press-08-02",
+    "format": "advert",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "จังหวะก่อนฝนดอย",
+      "en": "A Beat Before the Mountain Rain"
+    },
+    "body": {
+      "th": "มือกลองข้างอ่างแก้วเล่นรอบสั้นก่อนฝนลง เพื่อนบ้านรับรองว่าจบรอบก่อนรองเท้าเปียก",
+      "en": "A drummer plays a quick set near Ang Kaew; neighbors promise it ends before your shoes get wet."
+    }
+  },
+  {
+    "id": "press-11-02",
+    "format": "advert",
+    "area": "One Nimman",
+    "title": {
+      "th": "โค้ชกับร่มเงาจามจุรี",
+      "en": "Coach Under the Rain Tree"
+    },
+    "body": {
+      "th": "โค้ชฟุตบอลชวนเพื่อนบ้านย่านนิมมานฝึกเลี้ยงบอลใต้ร่มจามจุรี พักเมื่อใบไม้ขอร่วมทีม",
+      "en": "A Nimman football coach invites neighbors to dribble under a rain tree, with leaf breaks included."
+    }
+  },
+  {
+    "id": "press-14-02",
+    "format": "advert",
+    "area": "CMU main gate",
+    "title": {
+      "th": "โฟมนมรูปแมว",
+      "en": "Cat-Shaped Foam"
+    },
+    "body": {
+      "th": "คืนนี้บาริสต้ากะดึกหน้ามช. วาดแมวบ้านข้างๆ ลงบนฟองนมฟรี",
+      "en": "Tonight, the night-shift barista near CMU's main gate draws the neighbor's cat in free milk foam."
+    }
+  },
+  {
+    "id": "press-17-02",
+    "format": "advert",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "ข้าวเหนียวเช้าเวรดึก",
+      "en": "Sticky Rice for the Night Shift"
+    },
+    "body": {
+      "th": "เพื่อนบ้านดีเจกะดึกแบ่งข้าวเหนียวหมูปิ้งให้อิ่มก่อนแดดขึ้นเหนือสุเทพ",
+      "en": "A night-shift presenter's neighbour shares sticky rice and grilled pork before sunrise over Suthep."
+    }
+  },
+  {
+    "id": "press-02-03",
+    "format": "advert",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "ไฟหน้าสู้ฝน",
+      "en": "Headlights Against the Rain"
+    },
+    "body": {
+      "th": "เปลี่ยนไฟหน้าสกู๊ตเตอร์ก่อนฝนเชียงใหม่มา ส่วนเพื่อนบ้านเตรียมร่มไว้ลุ้น",
+      "en": "Replace your scooter headlight before Chiang Mai rain arrives; the neighbour has an umbrella ready."
+    }
+  },
+  {
+    "id": "press-05-03",
+    "format": "advert",
+    "area": "Nimman side streets",
+    "title": {
+      "th": "กระดิ่งเตือนข้าวเหนียว",
+      "en": "Sticky Rice Bell"
+    },
+    "body": {
+      "th": "อดีตคนขับรถเมล์กับเพื่อนบ้านซอยนิมมานเคาะกระดิ่งเรียกกินข้าวเหนียว ใครมาช่วยปั้นได้ลูกใหญ่",
+      "en": "A retired bus driver and Nimman neighbours ring for sticky rice; helpers get the biggest balls."
+    }
+  },
+  {
+    "id": "press-08-03",
+    "format": "advert",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "เพลงพักขานักวิ่ง",
+      "en": "A Runner’s Rest Stop Song"
+    },
+    "body": {
+      "th": "พักขาริมอ่างแก้วกับเพลงอะคูสติก โดยมีเพื่อนบ้านคอยเชียร์แทนนาฬิกาจับเวลา",
+      "en": "Rest your legs by Ang Kaew with acoustic tunes and neighbors cheering instead of timing you."
+    }
+  },
+  {
+    "id": "press-11-03",
+    "format": "advert",
+    "area": "One Nimman",
+    "title": {
+      "th": "ซ้อมรับลมสุเทพ",
+      "en": "Train in the Suthep Breeze"
+    },
+    "body": {
+      "th": "โค้ชฟุตบอลเปิดซ้อมกับเพื่อนบ้านใกล้นิมมาน รับลมจากดอยสุเทพและรับบอลให้ทัน",
+      "en": "A football coach trains Nimman neighbors to catch the Suthep breeze and the ball."
+    }
+  },
+  {
+    "id": "press-14-03",
+    "format": "advert",
+    "area": "CMU main gate",
+    "title": {
+      "th": "ร่มพักฝน",
+      "en": "Umbrella Stop"
+    },
+    "body": {
+      "th": "ฝนลงดอยเมื่อไร บาริสต้ากะดึกกับเพื่อนบ้านเตรียมร่มให้ยืมพร้อมกาแฟอุ่น",
+      "en": "When rain rolls off the mountain, the night-shift barista and neighbors offer loaner umbrellas and warm coffee."
+    }
+  },
+  {
+    "id": "press-17-03",
+    "format": "advert",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "เปิดเพลงให้ต้นไม้",
+      "en": "Tunes for Houseplants"
+    },
+    "body": {
+      "th": "ฝากต้นไม้ไว้กับดีเจและเพื่อนบ้านผู้เชื่อว่าเฟิร์นชอบฟังรายการเช้า",
+      "en": "Leave your plants with a presenter and a neighbour convinced ferns prefer breakfast radio."
+    }
+  },
+  {
+    "id": "press-02-04",
+    "format": "advert",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "โซ่เงียบ เจ๊าะแจ๊ะดัง",
+      "en": "Quiet Chain, Lively Chatter"
+    },
+    "body": {
+      "th": "ช่างหล่อลื่นโซ่ให้เงียบ เหลือแต่เสียงเพื่อนบ้านคุยกันหน้าแยกรินคำ",
+      "en": "Our mechanic quiets your chain, leaving only the neighbours chatting near Rin Kham intersection."
+    }
+  },
+  {
+    "id": "press-05-04",
+    "format": "advert",
+    "area": "Nimman side streets",
+    "title": {
+      "th": "ทางโค้งของคนรักแมว",
+      "en": "Cat-Lover's Curve"
+    },
+    "body": {
+      "th": "เพื่อนบ้านชวนอดีตคนขับรถเมล์ทำป้ายเตือนแมวนอนตรงโค้งซอยนิมมาน เพราะเจ้าถิ่นไม่รีบไปไหน",
+      "en": "Neighbours and a retired bus driver make cat-warning signs for a Nimman bend, where the locals refuse to hurry."
+    }
+  },
+  {
+    "id": "press-08-04",
+    "format": "advert",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "ซอคลอแสงเย็น",
+      "en": "Fiddle at Sundown"
+    },
+    "body": {
+      "th": "ฟังเสียงซอริมอ่างแก้วยามเย็น พร้อมม้านั่งที่เพื่อนบ้านช่วยกันจัดไว้ชมดอย",
+      "en": "Hear a fiddle by Ang Kaew at dusk, with neighbor-arranged seating for mountain views."
+    }
+  },
+  {
+    "id": "press-11-04",
+    "format": "advert",
+    "area": "One Nimman",
+    "title": {
+      "th": "ลูกโค้งหน้าบ้าน",
+      "en": "Curveballs by the House"
+    },
+    "body": {
+      "th": "โค้ชย่านนิมมานสอนเพื่อนบ้านเตะลูกโค้ง โดยตั้งเป้าให้บอลเลี้ยวนุ่มกว่ารถในซอย",
+      "en": "A Nimman coach teaches neighbors to curve shots more gracefully than traffic turns into the soi."
+    }
+  },
+  {
+    "id": "press-14-04",
+    "format": "advert",
+    "area": "CMU main gate",
+    "title": {
+      "th": "เอสเปรสโซ่เสียงเบา",
+      "en": "Quiet Espresso"
+    },
+    "body": {
+      "th": "บาริสต้ากะดึกหน้ามช. เสิร์ฟเอสเปรสโซ่เบาเสียง ให้บ้านข้างๆ ได้นอนเต็มอิ่ม",
+      "en": "Near CMU's main gate, the night-shift barista serves espresso quietly so the neighbors can sleep."
+    }
+  },
+  {
+    "id": "press-17-04",
+    "format": "advert",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "ช่างซ่อมพัดลมข้างห้อง",
+      "en": "The Neighbour's Fan Fix"
+    },
+    "body": {
+      "th": "เพื่อนบ้านดีเจรับซ่อมพัดลม ส่วนดีเจรับบรรยายเสียงลมฟรี",
+      "en": "The presenter's neighbour repairs fans; the presenter supplies complimentary wind commentary."
+    }
+  },
+  {
+    "id": "press-02-05",
+    "format": "advert",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "ลมยางกับลมเย็น",
+      "en": "Tyre Air and Cool Air"
+    },
+    "body": {
+      "th": "เติมลมยางก่อนเลี้ยวเข้าซอย แล้วรับลมเย็นใต้ต้นไม้บ้านข้าง ๆ",
+      "en": "Fill your tyres before turning into the soi, then catch a breeze under the neighbour's tree."
+    }
+  },
+  {
+    "id": "press-05-05",
+    "format": "advert",
+    "area": "Nimman side streets",
+    "title": {
+      "th": "กระถางตามสาย",
+      "en": "Pots on the Route"
+    },
+    "body": {
+      "th": "อดีตคนขับรถเมล์กับเพื่อนบ้านซอยนิมมานแลกกิ่งไม้ปลูกต่อ จอดคุยนานเท่าไรก็ไม่มีใครเป่านกหวีด",
+      "en": "A retired bus driver and Nimman neighbours swap cuttings; linger as long as you like, nobody blows a whistle."
+    }
+  },
+  {
+    "id": "press-08-05",
+    "format": "advert",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "นักร้องกับช่างซ่อมร่ม",
+      "en": "The Singer and the Umbrella Fixer"
+    },
+    "body": {
+      "th": "นักร้องริมอ่างแก้วจับคู่กับเพื่อนบ้านผู้ซ่อมร่ม เพลงกันเหงา ส่วนร่มกันฝน",
+      "en": "An Ang Kaew singer joins a neighbor who fixes umbrellas: songs for loneliness, umbrellas for rain."
+    }
+  },
+  {
+    "id": "press-11-05",
+    "format": "advert",
+    "area": "One Nimman",
+    "title": {
+      "th": "พักครึ่งกับข้าวซอย",
+      "en": "Khao Soi Halftime"
+    },
+    "body": {
+      "th": "โค้ชฟุตบอลใกล้วันนิมมานชวนเพื่อนบ้านซ้อมยิงประตู แล้วค่อยเถียงกันเรื่องเครื่องเคียงข้าวซอย",
+      "en": "A coach near One Nimman offers neighbors shooting practice followed by a lively khao soi garnish debate."
+    }
+  },
+  {
+    "id": "press-14-05",
+    "format": "advert",
+    "area": "CMU main gate",
+    "title": {
+      "th": "ข้าวเหนียวคู่คาปู",
+      "en": "Sticky Rice Meets Cappuccino"
+    },
+    "body": {
+      "th": "เพื่อนบ้านห่อข้าวเหนียว บาริสต้ากะดึกชงคาปูชิโน่ มื้อเช้าหน้ามช. จึงเริ่มตั้งแต่ฟ้ายังมืด",
+      "en": "A neighbor wraps sticky rice, the night-shift barista makes cappuccinos, and breakfast starts before dawn."
+    }
+  },
+  {
+    "id": "press-17-05",
+    "format": "advert",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "ฝึกเล่านิทานริมคลอง",
+      "en": "Canal-Side Story Practice"
+    },
+    "body": {
+      "th": "มาฝึกเล่านิทานกับดีเจและเพื่อนบ้านริมคลองชลประทาน ยุงเข้าฟังฟรี",
+      "en": "Practise storytelling with a presenter and neighbour by the irrigation canal; mosquitoes attend free."
+    }
+  },
+  {
+    "id": "press-02-06",
+    "format": "advert",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "สตาร์ตติดก่อนกาแฟหมด",
+      "en": "Start Before the Coffee's Gone"
+    },
+    "body": {
+      "th": "ช่างเช็กหัวเทียนสกู๊ตเตอร์ ขณะที่เพื่อนบ้านจิบกาแฟยามเช้าริมทาง",
+      "en": "Our mechanic checks scooter spark plugs while the neighbour sips morning coffee nearby."
+    }
+  },
+  {
+    "id": "press-05-06",
+    "format": "advert",
+    "area": "Nimman side streets",
+    "title": {
+      "th": "ร่มคันสุดท้าย",
+      "en": "The Last Umbrella"
+    },
+    "body": {
+      "th": "เพื่อนบ้านกับอดีตคนขับรถเมล์รวมร่มเผื่อฝนในซอยนิมมาน ยืมได้แต่ฝากแห้งก่อนคืน",
+      "en": "Neighbours and a retired bus driver pool umbrellas in a Nimman lane; borrow one and return it dry."
+    }
+  },
+  {
+    "id": "press-08-06",
+    "format": "advert",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "ฮัมเพลงแลกต้นกล้า",
+      "en": "Hum for a Seedling"
+    },
+    "body": {
+      "th": "เพื่อนบ้านใกล้อ่างแก้วแจกต้นกล้าให้นักฮัมเพลง ไม่ต้องเพราะ ขอแค่กล้าร้อง",
+      "en": "A neighbor near Ang Kaew offers seedlings to humming visitors; courage counts more than pitch."
+    }
+  },
+  {
+    "id": "press-11-06",
+    "format": "advert",
+    "area": "One Nimman",
+    "title": {
+      "th": "เพื่อนบ้านตั้งกำแพง",
+      "en": "Neighbors Form the Wall"
+    },
+    "body": {
+      "th": "โค้ชนิมมานชวนเพื่อนบ้านฝึกฟรีคิก กำแพงครั้งนี้ขยับได้และหัวเราะเป็น",
+      "en": "A Nimman coach offers free-kick practice with a neighborly wall that can move and laugh."
+    }
+  },
+  {
+    "id": "press-14-06",
+    "format": "advert",
+    "area": "CMU main gate",
+    "title": {
+      "th": "ดูดาวก่อนกลับบ้าน",
+      "en": "Stars Before Home"
+    },
+    "body": {
+      "th": "บาริสต้ากะดึกชวนเพื่อนบ้านหน้ามช. จิบกาแฟดูดาวก่อนแสงเช้ามาแย่งซีน",
+      "en": "The night-shift barista invites neighbors near CMU's main gate to sip coffee under the stars."
+    }
+  },
+  {
+    "id": "press-17-06",
+    "format": "advert",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "แลกหนังสือก่อนเข้ารายการ",
+      "en": "Books Before Broadcast"
+    },
+    "body": {
+      "th": "ดีเจย่านมาลินกับเพื่อนบ้านตั้งมุมแลกหนังสือ คืนช้าหน่อยยังดีกว่าสปอยล์ตอนจบ",
+      "en": "A Malin-area presenter and neighbour swap books; late returns beat spoiled endings."
+    }
+  },
+  {
+    "id": "press-02-07",
+    "format": "advert",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "กระจกมองหลัง มองดอย",
+      "en": "Mirrors and Mountain Views"
+    },
+    "body": {
+      "th": "ตั้งกระจกให้พอดีก่อนขี่จากแยกรินคำ ส่วนวิวดอยให้เพื่อนบ้านช่วยชม",
+      "en": "Adjust your mirrors before leaving Rin Kham intersection, and let the neighbours admire the mountain view."
+    }
+  },
+  {
+    "id": "press-05-07",
+    "format": "advert",
+    "area": "Nimman side streets",
+    "title": {
+      "th": "นับนกก่อนออกตัว",
+      "en": "Bird Count Before Departure"
+    },
+    "body": {
+      "th": "อดีตคนขับรถเมล์ชวนเพื่อนบ้านซอยนิมมานนับนกยามเช้า สายนกเอี้ยงมาแน่นทุกวัน",
+      "en": "A retired bus driver invites Nimman neighbours to count morning birds; the myna route is always crowded."
+    }
+  },
+  {
+    "id": "press-08-07",
+    "format": "advert",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "พิณพักเที่ยง",
+      "en": "Lunchtime Lute"
+    },
+    "body": {
+      "th": "หลบแดดใกล้อ่างแก้วมาฟังพิณพักเที่ยง เพื่อนบ้านเตรียมเสื่อไว้ แต่ไม่รับจองหมอน",
+      "en": "Escape the midday sun near Ang Kaew for lute music; neighbors provide mats, but pillows are unreserved."
+    }
+  },
+  {
+    "id": "press-11-07",
+    "format": "advert",
+    "area": "One Nimman",
+    "title": {
+      "th": "ซ้อมสั้นซอยเก้า",
+      "en": "Quick Drills on Soi Nine"
+    },
+    "body": {
+      "th": "โค้ชฟุตบอลชวนเพื่อนบ้านซอยเก้าฝึกจ่ายบอลสั้น เหมาะกับวันที่เวลาน้อยแต่พลังเหลือ",
+      "en": "A football coach offers Soi Nine neighbors short passing drills for days when time is short but energy isn't."
+    }
+  },
+  {
+    "id": "press-14-07",
+    "format": "advert",
+    "area": "CMU main gate",
+    "title": {
+      "th": "ถ้วยอุ่นมือหนาว",
+      "en": "Warm Cups for Cold Hands"
+    },
+    "body": {
+      "th": "ลมหนาวลงจากดอย บาริสต้ากะดึกก็ชวนเพื่อนบ้านมาซบแก้วโกโก้อุ่น",
+      "en": "When cool air comes down the mountain, the night-shift barista invites neighbors to cradle warm cocoa."
+    }
+  },
+  {
+    "id": "press-17-07",
+    "format": "advert",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "ล้างจักรยานรับหน้าฝน",
+      "en": "Rainy-Season Bicycle Wash"
+    },
+    "body": {
+      "th": "ให้เพื่อนบ้านดีเจช่วยล้างจักรยาน ส่วนดีเจจะประกาศว่าคราบโคลนแพ้ราบคาบ",
+      "en": "Let a presenter's neighbour wash your bicycle while the presenter announces mud's decisive defeat."
+    }
+  },
+  {
+    "id": "press-02-08",
+    "format": "advert",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "น้ำมันเครื่องกับน้ำพริก",
+      "en": "Engine Oil and Chilli Dip"
+    },
+    "body": {
+      "th": "ช่างเปลี่ยนน้ำมันเครื่องให้ลื่น ส่วนเพื่อนบ้านตำน้ำพริกจนหอมข้ามรั้ว",
+      "en": "Our mechanic changes your engine oil while the neighbour pounds chilli dip fragrant enough to cross the fence."
+    }
+  },
+  {
+    "id": "press-05-08",
+    "format": "advert",
+    "area": "Nimman side streets",
+    "title": {
+      "th": "ล้างซอยไม่ล้างเรื่อง",
+      "en": "Clean Lane, Good Gossip"
+    },
+    "body": {
+      "th": "เพื่อนบ้านกับอดีตคนขับรถเมล์นัดกวาดซอยนิมมาน ใบไม้ไปกองเดียว ข่าวสารไปทั่วซอย",
+      "en": "Neighbours and a retired bus driver sweep a Nimman lane; leaves gather in one pile, news travels everywhere."
+    }
+  },
+  {
+    "id": "press-08-08",
+    "format": "advert",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "เพลงช้าให้จักรยาน",
+      "en": "Slow Songs for Bicycles"
+    },
+    "body": {
+      "th": "นักดนตรีริมอ่างแก้วเล่นเพลงช้าให้คนจูงจักรยาน โดยมีเพื่อนบ้านตบมือเป็นกระดิ่งจำเป็น",
+      "en": "An Ang Kaew busker plays slow songs for people walking bicycles, with neighbors clapping as makeshift bells."
+    }
+  },
+  {
+    "id": "press-11-08",
+    "format": "advert",
+    "area": "One Nimman",
+    "title": {
+      "th": "รองเท้าพร้อม ลุยเลย",
+      "en": "Laces Up, Let's Play"
+    },
+    "body": {
+      "th": "โค้ชแถวนิมมานรับสอนพื้นฐานฟุตบอลให้เพื่อนบ้านมือใหม่ ผูกเชือกรองเท้าเป็นก็เริ่มได้",
+      "en": "A Nimman coach teaches football basics to beginners next door; knowing how to tie your laces is enough."
+    }
+  },
+  {
+    "id": "press-14-08",
+    "format": "advert",
+    "area": "CMU main gate",
+    "title": {
+      "th": "ลาเต้หลังซ้อมดนตรี",
+      "en": "Lattes After Practice"
+    },
+    "body": {
+      "th": "เพื่อนบ้านซ้อมดนตรีเสร็จแล้ว แวะรับลาเต้จากบาริสต้ากะดึกหน้ามช. ได้เลย",
+      "en": "After music practice, neighbors can collect lattes from the night-shift barista near CMU's main gate."
+    }
+  },
+  {
+    "id": "press-17-08",
+    "format": "advert",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "ซ้อมอ่านข่าวกับแมว",
+      "en": "News Practice with a Cat"
+    },
+    "body": {
+      "th": "ดีเจกับเพื่อนบ้านชวนซ้อมอ่านข่าว โดยมีแมวหน้าซอยเป็นกรรมการเงียบ",
+      "en": "Practise reading news with a presenter and neighbour, judged silently by the lane's resident cat."
+    }
+  },
+  {
+    "id": "press-02-09",
+    "format": "advert",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "เบาะนุ่มกว่าแคบหมู",
+      "en": "A Seat Softer Than Pork Rinds"
+    },
+    "body": {
+      "th": "ซ่อมเบาะสกู๊ตเตอร์ใกล้นิมมาน แล้วนั่งพักฟังเพื่อนบ้านคุยเรื่องของกิน",
+      "en": "Repair your scooter seat near Nimman, then rest while neighbours debate local snacks."
+    }
+  },
+  {
+    "id": "press-05-09",
+    "format": "advert",
+    "area": "Nimman side streets",
+    "title": {
+      "th": "โต๊ะหมากรุกป้ายสุดท้าย",
+      "en": "Last-Stop Chess"
+    },
+    "body": {
+      "th": "อดีตคนขับรถเมล์ตั้งวงหมากรุกกับเพื่อนบ้านในซอยนิมมาน เดินช้าได้แต่ห้ามหลับคากระดาน",
+      "en": "A retired bus driver plays chess with Nimman neighbours; slow moves are fine, sleeping on the board isn't."
+    }
+  },
+  {
+    "id": "press-08-09",
+    "format": "advert",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "ชาร้อนกับท่อนฮุก",
+      "en": "Hot Tea and a Chorus"
+    },
+    "body": {
+      "th": "เพื่อนบ้านชวนจิบชาร้อนใกล้อ่างแก้วระหว่างฟังนักร้องแต่งท่อนฮุกสดๆ",
+      "en": "A neighbor invites you to sip hot tea near Ang Kaew while a singer makes up choruses."
+    }
+  },
+  {
+    "id": "press-11-09",
+    "format": "advert",
+    "area": "One Nimman",
+    "title": {
+      "th": "เตะหลบแอ่งฝน",
+      "en": "Dodge the Puddles"
+    },
+    "body": {
+      "th": "โค้ชฟุตบอลใกล้วันนิมมานชวนเพื่อนบ้านฝึกฟุตเวิร์กหน้าฝน แอ่งน้ำช่วยเพิ่มความท้าทายฟรี",
+      "en": "A coach near One Nimman offers neighbors rainy-season footwork practice, with puddles as free obstacles."
+    }
+  },
+  {
+    "id": "press-14-09",
+    "format": "advert",
+    "area": "CMU main gate",
+    "title": {
+      "th": "กาแฟกับข่าวฝน",
+      "en": "Coffee and Rain Reports"
+    },
+    "body": {
+      "th": "บาริสต้ากะดึกชวนเพื่อนบ้านแลกข่าวฝนบนถนนสุเทพ พร้อมกาแฟร้อนหนึ่งแก้ว",
+      "en": "The night-shift barista invites neighbors to swap Suthep Road rain reports over hot coffee."
+    }
+  },
+  {
+    "id": "press-17-09",
+    "format": "advert",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "แบ่งกล้าพริกหลังหอ",
+      "en": "Chilli Seedlings Behind the Flats"
+    },
+    "body": {
+      "th": "เพื่อนบ้านดีเจแบ่งกล้าพริกหลังหอ แถมคำแนะนำที่เผ็ดน้อยกว่าผลผลิต",
+      "en": "A presenter's neighbour shares chilli seedlings behind the flats, plus advice milder than the harvest."
+    }
+  },
+  {
+    "id": "press-02-10",
+    "format": "advert",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "แตรดังแบบพอดี",
+      "en": "A Horn with Manners"
+    },
+    "body": {
+      "th": "ช่างเช็กแตรให้พร้อมใช้โดยไม่แย่งเสียงไก่ของเพื่อนบ้าน",
+      "en": "Our mechanic checks your horn without competing with the neighbour's rooster."
+    }
+  },
+  {
+    "id": "press-05-10",
+    "format": "advert",
+    "area": "Nimman side streets",
+    "title": {
+      "th": "ขนมครกรอบเช้า",
+      "en": "Morning Coconut Cakes"
+    },
+    "body": {
+      "th": "เพื่อนบ้านกับอดีตคนขับรถเมล์ชวนกันทำขนมครกในซอยนิมมาน ฝาไหนเกรียมถือเป็นรสนิยมส่วนตัว",
+      "en": "Neighbours and a retired bus driver make coconut cakes in a Nimman lane; burnt edges are a personal preference."
+    }
+  },
+  {
+    "id": "press-08-10",
+    "format": "advert",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "หมอกบางและเสียงขลุ่ย",
+      "en": "Flute Through the Mist"
+    },
+    "body": {
+      "th": "เช้านี้ริมอ่างแก้วมีเสียงขลุ่ยกับเพื่อนบ้านผู้เชี่ยวชาญการชี้ดูหมอก",
+      "en": "This morning brings flute music to Ang Kaew, plus a neighbor expertly pointing out the mist."
+    }
+  },
+  {
+    "id": "press-11-10",
+    "format": "advert",
+    "area": "One Nimman",
+    "title": {
+      "th": "โค้ชสายคลอง",
+      "en": "Canal-Side Coach"
+    },
+    "body": {
+      "th": "โค้ชฟุตบอลแถวถนนเลียบคลองชลประทานชวนเพื่อนบ้านฝึกส่งบอลบนลาน ให้ลูกวิ่งแทนเราไปก่อน",
+      "en": "A canal-road football coach invites neighbors to practice passing on a court and let the ball do the running."
+    }
+  },
+  {
+    "id": "press-14-10",
+    "format": "advert",
+    "area": "CMU main gate",
+    "title": {
+      "th": "แก้วเก่ามาเล่าใหม่",
+      "en": "Old Mugs, New Stories"
+    },
+    "body": {
+      "th": "เอาแก้วคู่ใจมาให้บาริสต้ากะดึกเติมกาแฟ แล้วนั่งฟังเรื่องเล่าจากบ้านข้างๆ",
+      "en": "Bring your favorite mug for a night-shift refill and stories from the neighbors."
+    }
+  },
+  {
+    "id": "press-17-10",
+    "format": "advert",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "รับฟังเรื่องรถติด",
+      "en": "Traffic Tale Hotline"
+    },
+    "body": {
+      "th": "แวะเล่าเรื่องรถติดหน้ามหาวิทยาลัยให้ดีเจกับเพื่อนบ้านฟัง รับรองไม่ขัดจังหวะตอนเด็ด",
+      "en": "Tell a presenter and neighbour your university traffic tale; they promise not to interrupt the best part."
+    }
+  },
+  {
+    "id": "press-02-11",
+    "format": "advert",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "สายเบรกไม่เกรงแดด",
+      "en": "Brake Cable, Meet Sunshine"
+    },
+    "body": {
+      "th": "เปลี่ยนสายเบรกแถวแยกรินคำ แล้วพักใต้ชายคาที่เพื่อนบ้านแบ่งร่มให้",
+      "en": "Replace your brake cable near Rin Kham intersection, then share the neighbour's shady eaves."
+    }
+  },
+  {
+    "id": "press-05-11",
+    "format": "advert",
+    "area": "Nimman side streets",
+    "title": {
+      "th": "เบาะเก่ามีเรื่องเล่า",
+      "en": "Old Cushions, New Stories"
+    },
+    "body": {
+      "th": "อดีตคนขับรถเมล์กับเพื่อนบ้านซอยนิมมานซ่อมเบาะนั่งเก่า พร้อมเล่าเรื่องทางอ้อมที่ไม่มีในแผนที่",
+      "en": "A retired bus driver and Nimman neighbours mend old cushions and share detours missing from every map."
+    }
+  },
+  {
+    "id": "press-08-11",
+    "format": "advert",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "วงเล็กไม่ปลุกปลา",
+      "en": "The Fish-Friendly Band"
+    },
+    "body": {
+      "th": "วงริมอ่างแก้วเล่นเบาๆ ตามคำขอเพื่อนบ้าน เพราะปลาก็น่าจะชอบวันพักผ่อน",
+      "en": "A little band plays softly by Ang Kaew at the neighbors’ request; fish probably enjoy days off too."
+    }
+  },
+  {
+    "id": "press-11-11",
+    "format": "advert",
+    "area": "One Nimman",
+    "title": {
+      "th": "ทีมเล็กเสียงใหญ่",
+      "en": "Small Team, Big Cheers"
+    },
+    "body": {
+      "th": "โค้ชนิมมานจัดซ้อมทีมเล็กให้เพื่อนบ้าน เพราะกองเชียร์ข้างสนามก็อยากมีส่วนร่วม",
+      "en": "A Nimman coach organizes small-sided games so neighbors on the sidelines can join the action."
+    }
+  },
+  {
+    "id": "press-14-11",
+    "format": "advert",
+    "area": "CMU main gate",
+    "title": {
+      "th": "ชงเข้มก่อนเปิดแผง",
+      "en": "Strong Brews Before Setup"
+    },
+    "body": {
+      "th": "บาริสต้ากะดึกหน้ามช. ชงกาแฟเข้มให้เพื่อนบ้านที่กำลังเตรียมแผงยามเช้า",
+      "en": "The night-shift barista near CMU's main gate brews strong coffee for neighbors setting up morning stalls."
+    }
+  },
+  {
+    "id": "press-17-11",
+    "format": "advert",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "เย็บกระเป๋าผ้าคู่หู",
+      "en": "The Tote-Bag Duo"
+    },
+    "body": {
+      "th": "เพื่อนบ้านเย็บถุงผ้าให้ดีเจใช้จ่ายตลาด และยินดีสอนคนที่เย็บตรงได้แค่ในฝัน",
+      "en": "A neighbour stitches the presenter's market totes and teaches anyone whose straight seams are purely imaginary."
+    }
+  },
+  {
+    "id": "press-02-12",
+    "format": "advert",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "ล้างคาร์บู ดูข้าวซอย",
+      "en": "Clean Carburettor, Watch Khao Soi"
+    },
+    "body": {
+      "th": "ช่างล้างคาร์บูให้เดินเรียบ ส่วนเพื่อนบ้านคอยคนหม้อข้าวซอย",
+      "en": "Our mechanic cleans carburettors while the neighbour keeps an eye on a pot of khao soi."
+    }
+  },
+  {
+    "id": "press-05-12",
+    "format": "advert",
+    "area": "Nimman side streets",
+    "title": {
+      "th": "พัดมือประจำซอย",
+      "en": "Lane-Side Fans"
+    },
+    "body": {
+      "th": "เพื่อนบ้านชวนอดีตคนขับรถเมล์สานพัดในซอยนิมมาน ลมแรงแค่ไหนขึ้นอยู่กับความขยัน",
+      "en": "Neighbours and a retired bus driver weave fans in a Nimman lane; the breeze depends on your effort."
+    }
+  },
+  {
+    "id": "press-08-12",
+    "format": "advert",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "กลอนสดหน้าทางเดิน",
+      "en": "Fresh Verses by the Path"
+    },
+    "body": {
+      "th": "แวะฟังกวีข้างอ่างแก้วแต่งกลอนจากคำที่เพื่อนบ้านส่งมา ยิ่งแปลกยิ่งได้ลุ้น",
+      "en": "Hear an Ang Kaew poet improvise with neighbors’ suggested words; stranger prompts make livelier verses."
+    }
+  },
+  {
+    "id": "press-11-12",
+    "format": "advert",
+    "area": "One Nimman",
+    "title": {
+      "th": "โหม่งรับวันใหม่",
+      "en": "Head Into the Morning"
+    },
+    "body": {
+      "th": "โค้ชฟุตบอลใกล้วันนิมมานชวนเพื่อนบ้านฝึกโหม่งด้วยบอลนุ่ม เริ่มเช้าแบบไม่ต้องพึ่งกาแฟแก้วที่สอง",
+      "en": "A coach near One Nimman offers neighbors soft-ball heading practice to wake up without a second coffee."
+    }
+  },
+  {
+    "id": "press-14-12",
+    "format": "advert",
+    "area": "CMU main gate",
+    "title": {
+      "th": "ขนมปังแบ่งกัน",
+      "en": "Bread for Sharing"
+    },
+    "body": {
+      "th": "เพื่อนบ้านยกขนมปังมา บาริสต้ากะดึกเติมกาแฟให้ แล้วชวนทั้งซอยแบ่งกัน",
+      "en": "A neighbor brings bread, the night-shift barista pours coffee, and the whole lane is invited."
+    }
+  },
+  {
+    "id": "press-17-12",
+    "format": "advert",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "กาแฟก่อนเสียงแรก",
+      "en": "Coffee Before the First Cue"
+    },
+    "body": {
+      "th": "ดีเจเช้ากับเพื่อนบ้านชวนชงกาแฟใต้หอ ก่อนเสียงรถแดงจะปลุกทั้งซอย",
+      "en": "Brew coffee with a morning presenter and neighbour downstairs before red trucks wake the lane."
+    }
+  },
+  {
+    "id": "press-02-13",
+    "format": "advert",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "โช้คนุ่ม หลุมสะดุ้ง",
+      "en": "Soft Shocks, Startled Potholes"
+    },
+    "body": {
+      "th": "เช็กโช้คก่อนเข้าซอยใกล้แยกรินคำ ที่เพื่อนบ้านจำหลุมได้ทุกหลุม",
+      "en": "Check your shocks before the soi near Rin Kham, where neighbours know every pothole."
+    }
+  },
+  {
+    "id": "press-05-13",
+    "format": "advert",
+    "area": "Nimman side streets",
+    "title": {
+      "th": "คืนหม้อให้ตรงป้าย",
+      "en": "Return Pots to the Right Stop"
+    },
+    "body": {
+      "th": "อดีตคนขับรถเมล์กับเพื่อนบ้านซอยนิมมานตั้งจุดคืนหม้อที่ยืมกัน ฝาหายยังคุยกันได้",
+      "en": "A retired bus driver and Nimman neighbours set up a borrowed-pot return; missing lids are negotiable."
+    }
+  },
+  {
+    "id": "press-08-13",
+    "format": "advert",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "อูคูเลเล่ใต้ร่มไม้",
+      "en": "Ukulele Under the Trees"
+    },
+    "body": {
+      "th": "หลบร้อนใกล้อ่างแก้วกับอูคูเลเล่และเพื่อนบ้านผู้แบ่งพัดกระดาษให้ยืม",
+      "en": "Cool off near Ang Kaew with ukulele tunes and paper fans lent by a neighbor."
+    }
+  },
+  {
+    "id": "press-11-13",
+    "format": "advert",
+    "area": "One Nimman",
+    "title": {
+      "th": "ประตูนี้มีเพื่อน",
+      "en": "A Goal With Friends"
+    },
+    "body": {
+      "th": "โค้ชย่านนิมมานสอนเพื่อนบ้านเป็นผู้รักษาประตู เซฟได้หนึ่งลูกก็คุยได้ทั้งซอย",
+      "en": "A Nimman coach teaches neighbors goalkeeping; one good save can be soi gossip all week."
+    }
+  },
+  {
+    "id": "press-14-13",
+    "format": "advert",
+    "area": "CMU main gate",
+    "title": {
+      "th": "มุมอ่านหนังสือดึก",
+      "en": "Late-Night Reading Corner"
+    },
+    "body": {
+      "th": "หน้ามช. บาริสต้ากะดึกจัดมุมอ่านเงียบๆ จากหนังสือที่เพื่อนบ้านแบ่งกันมา",
+      "en": "Near CMU's main gate, a night-shift barista sets out a quiet reading corner with neighbors' books."
+    }
+  },
+  {
+    "id": "press-17-13",
+    "format": "advert",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "คลินิกตั้งชื่อปลาทอง",
+      "en": "Goldfish Naming Clinic"
+    },
+    "body": {
+      "th": "ดีเจกับเพื่อนบ้านช่วยตั้งชื่อปลาทอง ขอเพียงเจ้าของไม่เผลอเรียกผิดตัว",
+      "en": "A presenter and neighbour will name your goldfish, provided you can tell them apart."
+    }
+  },
+  {
+    "id": "press-02-14",
+    "format": "advert",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "แบตมีแรง แมวมีที่นอน",
+      "en": "Charged Battery, Sleeping Cat"
+    },
+    "body": {
+      "th": "ช่างตรวจแบตสกู๊ตเตอร์อย่างเบามือ ไม่ปลุกแมวบ้านข้าง ๆ",
+      "en": "Our mechanic checks scooter batteries quietly, sparing the neighbour's sleeping cat."
+    }
+  },
+  {
+    "id": "press-05-14",
+    "format": "advert",
+    "area": "Nimman side streets",
+    "title": {
+      "th": "น้ำพริกเลี้ยวซ้าย",
+      "en": "Left-Turn Chili Dip"
+    },
+    "body": {
+      "th": "เพื่อนบ้านกับอดีตคนขับรถเมล์ชวนตำพริกในซอยนิมมาน เผ็ดแค่ไหนให้คนชิมเป็นผู้กำหนดเส้นทาง",
+      "en": "Neighbours and a retired bus driver pound chili dip in a Nimman lane; tasters choose the heat."
+    }
+  },
+  {
+    "id": "press-08-14",
+    "format": "advert",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "ร้องเพลงรอแดดอ่อน",
+      "en": "Singing Until the Sun Softens"
+    },
+    "body": {
+      "th": "นักร้องริมอ่างแก้วชวนเพื่อนบ้านร้องประสานเสียงระหว่างรอแดดเย็น ไม่มีใครต้องสอบผ่าน",
+      "en": "An Ang Kaew singer invites neighbors to harmonize while the sun cools; no auditions required."
+    }
+  },
+  {
+    "id": "press-11-14",
+    "format": "advert",
+    "area": "One Nimman",
+    "title": {
+      "th": "ซ้อมบอลก่อนมื้อเย็น",
+      "en": "Football Before Dinner"
+    },
+    "body": {
+      "th": "โค้ชใกล้ถนนห้วยแก้วชวนเพื่อนบ้านออกกำลังกับลูกบอลก่อนมื้อเย็น หิวอย่างมีชั้นเชิง",
+      "en": "A coach near Huay Kaew Road offers neighbors pre-dinner football drills for a tactically earned appetite."
+    }
+  },
+  {
+    "id": "press-14-14",
+    "format": "advert",
+    "area": "CMU main gate",
+    "title": {
+      "th": "กาแฟคนตื่นเช้า",
+      "en": "Coffee for Early Risers"
+    },
+    "body": {
+      "th": "บาริสต้ากะดึกส่งต่อกาแฟให้เพื่อนบ้านที่ตื่นมาเดินรับลมก่อนดอยสุเทพสว่าง",
+      "en": "The night-shift barista offers coffee to neighbors walking before dawn lights up Doi Suthep."
+    }
+  },
+  {
+    "id": "press-17-14",
+    "format": "advert",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "ซ้อมพูดหน้าห้อง",
+      "en": "Presentation Practice Next Door"
+    },
+    "body": {
+      "th": "ซ้อมพรีเซนต์กับดีเจและเพื่อนบ้านใกล้มาลินพลาซ่า คนฟังไม่หักคะแนนสำเนียง",
+      "en": "Rehearse your presentation with a presenter and neighbour near Malin Plaza; accents lose no points."
+    }
+  },
+  {
+    "id": "press-02-15",
+    "format": "advert",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "ขาตั้งมั่น ต้นไม้ไม่ล้ม",
+      "en": "Steady Stand, Safe Plants"
+    },
+    "body": {
+      "th": "ซ่อมขาตั้งให้จอดมั่นคง ห่างกระถางโหระพาของเพื่อนบ้านอย่างปลอดภัย",
+      "en": "Fix your kickstand and park steadily, safely away from the neighbour's basil pots."
+    }
+  },
+  {
+    "id": "press-05-15",
+    "format": "advert",
+    "area": "Nimman side streets",
+    "title": {
+      "th": "แผนที่เงาต้นไม้",
+      "en": "Map of the Shade"
+    },
+    "body": {
+      "th": "อดีตคนขับรถเมล์กับเพื่อนบ้านวาดแผนที่ร่มไม้ในซอยนิมมาน สำหรับคนเดินที่ไม่อยากแข่งกับแดด",
+      "en": "A retired bus driver and neighbours map shady spots in Nimman lanes for walkers avoiding a race with the sun."
+    }
+  },
+  {
+    "id": "press-08-15",
+    "format": "advert",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "ไวโอลินกับขนมกล้วย",
+      "en": "Violin and Banana Treats"
+    },
+    "body": {
+      "th": "ฟังไวโอลินใกล้อ่างแก้ว แล้วชิมขนมกล้วยจากเพื่อนบ้านที่บอกว่าหวานกว่าตัวโน้ต",
+      "en": "Hear violin near Ang Kaew and taste a neighbor’s banana treats, supposedly sweeter than the notes."
+    }
+  },
+  {
+    "id": "press-11-15",
+    "format": "advert",
+    "area": "One Nimman",
+    "title": {
+      "th": "ส่งบอลส่งยิ้ม",
+      "en": "Passes and Smiles"
+    },
+    "body": {
+      "th": "โค้ชฟุตบอลแถวนิมมานเปิดคลาสคู่เพื่อนบ้าน ฝึกส่งแม่นโดยไม่ต้องส่งเสียงดัง",
+      "en": "A Nimman football coach offers neighbor pairs a passing class where accuracy beats shouting."
+    }
+  },
+  {
+    "id": "press-14-15",
+    "format": "advert",
+    "area": "CMU main gate",
+    "title": {
+      "th": "ฟองนมทายเมฆ",
+      "en": "Cloud Forecast Foam"
+    },
+    "body": {
+      "th": "บาริสต้ากะดึกหน้ามช. วาดฟองนมตามเมฆที่เพื่อนบ้านทายว่าจะลอยมาพรุ่งนี้",
+      "en": "Near CMU's main gate, the night-shift barista draws tomorrow's clouds as predicted by neighbors."
+    }
+  },
+  {
+    "id": "press-17-15",
+    "format": "advert",
+    "area": "Malin Plaza",
+    "title": {
+      "th": "จับคู่ถุงเท้าหลังรายการ",
+      "en": "Post-Show Sock Matching"
+    },
+    "body": {
+      "th": "ดีเจกับเพื่อนบ้านชวนจับคู่ถุงเท้าหลงทางก่อนราวตากผ้าจะกินไปอีกข้าง",
+      "en": "Join a presenter and neighbour matching stray socks before the laundry rack eats another."
+    }
+  },
+  {
+    "id": "press-02-16",
+    "format": "advert",
+    "area": "MAYA intersection",
+    "title": {
+      "th": "ล้อกลม ขนมพร้อม",
+      "en": "Round Wheels, Ready Treats"
+    },
+    "body": {
+      "th": "ช่างตั้งล้อสกู๊ตเตอร์ใกล้รินคำ ส่วนเพื่อนบ้านจัดขนมใส่จานรอฝนซา",
+      "en": "Near Rin Kham, our mechanic aligns scooter wheels while the neighbour plates snacks and waits out the rain."
+    }
+  },
+  {
+    "id": "press-05-16",
+    "format": "advert",
+    "area": "Nimman side streets",
+    "title": {
+      "th": "จักรยานรอเพื่อน",
+      "en": "Bikes Wait for Friends"
+    },
+    "body": {
+      "th": "เพื่อนบ้านกับอดีตคนขับรถเมล์ชวนปั่นช้าในซอยนิมมาน เจอของกินเมื่อไรก็ถือเป็นป้ายพัก",
+      "en": "Neighbours and a retired bus driver take a slow Nimman ride; any snack makes an excellent rest stop."
+    }
+  },
+  {
+    "id": "press-08-16",
+    "format": "advert",
+    "area": "Ang Kaew Reservoir",
+    "title": {
+      "th": "เพลงริมอ่างหลังเลิกเรียน",
+      "en": "After-Class Reservoir Songs"
+    },
+    "body": {
+      "th": "หลังเลิกเรียนแวะฟังเพลงริมอ่างแก้ว เพื่อนบ้านจัดที่นั่งชมดอยไว้ให้คนลืมเสื่อ",
+      "en": "After class, catch songs by Ang Kaew; neighbors have arranged mountain-view seats for those who forgot mats."
+    }
+  },
+  {
+    "id": "press-11-16",
+    "format": "advert",
+    "area": "One Nimman",
+    "title": {
+      "th": "สนามเล็กใจใหญ่",
+      "en": "Little Pitch, Big Heart"
+    },
+    "body": {
+      "th": "โค้ชใกล้วันนิมมานชวนเพื่อนบ้านซ้อมครองบอลในพื้นที่เล็ก เพราะไอเดียดีไม่ต้องใช้สนามใหญ่",
+      "en": "A coach near One Nimman teaches neighbors close control, proving good ideas don't need a giant pitch."
+    }
+  }
+]

@@ -1,0 +1,2102 @@
+[
+  {
+    "th": "ร่มพับ",
+    "en": "Folded Umbrella",
+    "objective_th": "รับร่มที่ประตู มช. แล้วส่งให้ผู้รับที่อ่างแก้ว",
+    "objective_en": "Collect an umbrella at CMU gate and deliver it to the recipient at Ang Kaew.",
+    "twist": "The forecast says sunshine. The recipient disagrees.",
+    "area": "CMU gate",
+    "id": "quests-00-00",
+    "type": "delivery"
+  },
+  {
+    "th": "ปากกาสีน้ำเงิน",
+    "en": "Blue Pen",
+    "objective_th": "รับปากกาที่ประตู มช. แล้วส่งให้ผู้รับที่มาลินพลาซ่า",
+    "objective_en": "Collect a pen at CMU gate and deliver it to the recipient at Malin Plaza.",
+    "twist": "It must be blue, not emotionally but literally.",
+    "area": "CMU gate",
+    "id": "quests-00-01",
+    "type": "delivery"
+  },
+  {
+    "th": "ถุงผ้า",
+    "en": "Cloth Bag",
+    "objective_th": "รับถุงผ้าที่ประตู มช. แล้วส่งให้ผู้รับที่แยกเมญ่า",
+    "objective_en": "Collect a cloth bag at CMU gate and deliver it to the recipient at M​​AYA intersection.",
+    "twist": "It contains another cloth bag.",
+    "area": "CMU gate",
+    "id": "quests-00-02",
+    "type": "delivery"
+  },
+  {
+    "th": "แก้วเปล่า",
+    "en": "Empty Cup",
+    "objective_th": "รับแก้วเปล่าที่ประตู มช. แล้วส่งให้ผู้รับที่นิมมานโดยไม่ทำตก",
+    "objective_en": "Carry an empty cup from CMU gate to the recipient in Nimman without dropping it.",
+    "twist": "The lid has its own separate bag.",
+    "area": "CMU gate",
+    "id": "quests-00-03",
+    "type": "delivery"
+  },
+  {
+    "th": "สมุดคืน",
+    "en": "Notebook Return",
+    "objective_th": "รับสมุดที่ประตู มช. แล้วส่งคืนเจ้าของที่ห้วยแก้ว",
+    "objective_en": "Collect a notebook at CMU gate and return it to its owner in Huay Kaew.",
+    "twist": "The cover says urgent; the pages say groceries.",
+    "area": "CMU gate",
+    "id": "quests-00-04",
+    "type": "delivery"
+  },
+  {
+    "th": "กล่องรองเท้า",
+    "en": "Shoe Box",
+    "objective_th": "รับกล่องรองเท้าที่ประตู มช. แล้วส่งให้ผู้รับที่อ่างแก้วโดยไม่เปิดกล่อง",
+    "objective_en": "Carry a shoe box from CMU gate to the recipient at Ang Kaew without opening it.",
+    "twist": "The sender insists the box is more important.",
+    "area": "CMU gate",
+    "id": "quests-00-05",
+    "type": "delivery"
+  },
+  {
+    "th": "กุญแจสำรอง",
+    "en": "Spare Key",
+    "objective_th": "รับกุญแจที่ประตู มช. แล้วส่งให้ผู้รับที่นิมมาน",
+    "objective_en": "Collect a key at CMU gate and deliver it to the recipient in Nimman.",
+    "twist": "The key ring is much larger than the key.",
+    "area": "CMU gate",
+    "id": "quests-00-06",
+    "type": "delivery"
+  },
+  {
+    "th": "กระดาษแผ่นเดียว",
+    "en": "One Sheet",
+    "objective_th": "รับกระดาษที่ประตู มช. แล้วส่งให้ผู้รับที่มาลินพลาซ่าโดยไม่พับ",
+    "objective_en": "Carry a sheet of paper from CMU gate to the recipient at Malin Plaza unfolded.",
+    "twist": "Both sides are marked front.",
+    "area": "CMU gate",
+    "id": "quests-00-07",
+    "type": "delivery"
+  },
+  {
+    "th": "ช้อนคู่",
+    "en": "Pair of Spoons",
+    "objective_th": "รับช้อนสองคันที่ประตู มช. แล้วส่งทั้งคู่ให้ผู้รับที่ห้วยแก้ว",
+    "objective_en": "Collect two spoons at CMU gate and deliver both to the recipient in Huay Kaew.",
+    "twist": "They are almost, but not quite, identical.",
+    "area": "CMU gate",
+    "id": "quests-00-08",
+    "type": "delivery"
+  },
+  {
+    "th": "ซองจดหมาย",
+    "en": "Envelope",
+    "objective_th": "รับซองที่ประตู มช. แล้วส่งให้ผู้รับที่แยกเมญ่าโดยไม่เปิด",
+    "objective_en": "Collect an envelope at CMU gate and deliver it unopened to the recipient at M​​AYA intersection.",
+    "twist": "The envelope is addressed simply to you know who.",
+    "area": "CMU gate",
+    "id": "quests-00-09",
+    "type": "delivery"
+  },
+  {
+    "th": "หมวกใบเดิม",
+    "en": "The Same Hat",
+    "objective_th": "รับหมวกที่ประตู มช. แล้วส่งให้เจ้าของที่นิมมาน",
+    "objective_en": "Collect a hat at CMU gate and return it to its owner in Nimman.",
+    "twist": "The owner forgot the hat, not the appointment.",
+    "area": "CMU gate",
+    "id": "quests-00-10",
+    "type": "delivery"
+  },
+  {
+    "th": "เงาคู่",
+    "en": "Paired Shadows",
+    "objective_th": "เริ่มที่อ่างแก้ว แล้วถ่ายเงาสองเงาในภาพเดียวที่ประตู มช.",
+    "objective_en": "Start at Ang Kaew; photograph two shadows together at CMU gate.",
+    "twist": "No people in the frame.",
+    "area": "Ang Kaew",
+    "id": "quests-01-00",
+    "type": "photo walk"
+  },
+  {
+    "th": "สีเดินทาง",
+    "en": "Colour Travels",
+    "objective_th": "เริ่มที่อ่างแก้ว ถ่ายสีเดียวกันที่อ่างแก้วและมาลินพลาซ่าให้ได้สองภาพ",
+    "objective_en": "Start at Ang Kaew; photograph the same colour there and at Malin Plaza.",
+    "twist": "The colour must not be green.",
+    "area": "Ang Kaew",
+    "id": "quests-01-01",
+    "type": "photo walk"
+  },
+  {
+    "th": "เส้นตัดกัน",
+    "en": "Crossing Lines",
+    "objective_th": "เริ่มที่อ่างแก้ว แล้วถ่ายเส้นสองเส้นตัดกันในภาพที่แยกเมญ่า",
+    "objective_en": "Start at Ang Kaew; photograph two intersecting lines at MAYA intersection.",
+    "twist": "Stay on the pavement.",
+    "area": "Ang Kaew",
+    "id": "quests-01-02",
+    "type": "photo walk"
+  },
+  {
+    "th": "กรอบธรรมดา",
+    "en": "Ordinary Frame",
+    "objective_th": "เริ่มที่อ่างแก้ว แล้วถ่ายภาพที่นิมมานโดยใช้วัตถุเป็นกรอบ",
+    "objective_en": "Start at Ang Kaew; photograph a scene framed by an object in Nimman.",
+    "twist": "No digital frames; they lack ambition.",
+    "area": "Ang Kaew",
+    "id": "quests-01-03",
+    "type": "photo walk"
+  },
+  {
+    "th": "วงกลมสองวง",
+    "en": "Two Circles",
+    "objective_th": "เริ่มที่อ่างแก้ว แล้วถ่ายวงกลมสองวงในภาพเดียวที่ห้วยแก้ว",
+    "objective_en": "Start at Ang Kaew; photograph two circles together at Huay Kaew.",
+    "twist": "Neither circle can be a wheel.",
+    "area": "Ang Kaew",
+    "id": "quests-01-04",
+    "type": "photo walk"
+  },
+  {
+    "th": "ภาพสะท้อน",
+    "en": "Reflection",
+    "objective_th": "เริ่มที่อ่างแก้ว แล้วถ่ายภาพสะท้อนหนึ่งภาพที่อ่างแก้ว",
+    "objective_en": "Start at Ang Kaew; take one photograph of a reflection there.",
+    "twist": "Keep the camera out of sight.",
+    "area": "Ang Kaew",
+    "id": "quests-01-05",
+    "type": "photo walk"
+  },
+  {
+    "th": "ตัวอักษรเดี่ยว",
+    "en": "A Single Letter",
+    "objective_th": "เริ่มที่อ่างแก้ว แล้วถ่ายภาพตัวอักษรหนึ่งตัวที่ประตู มช.",
+    "objective_en": "Start at Ang Kaew; photograph one letter at CMU gate.",
+    "twist": "Crop out every other letter.",
+    "area": "Ang Kaew",
+    "id": "quests-01-06",
+    "type": "photo walk"
+  },
+  {
+    "th": "พื้นผิวต่างกัน",
+    "en": "Different Textures",
+    "objective_th": "เริ่มที่อ่างแก้ว แล้วถ่ายพื้นผิวต่างชนิดกันสองแบบในภาพเดียวที่นิมมาน",
+    "objective_en": "Start at Ang Kaew; photograph two contrasting textures together in Nimman.",
+    "twist": "Neither texture can be clothing.",
+    "area": "Ang Kaew",
+    "id": "quests-01-07",
+    "type": "photo walk"
+  },
+  {
+    "th": "มุมต่ำ",
+    "en": "Low Angle",
+    "objective_th": "เริ่มที่อ่างแก้ว แล้วถ่ายภาพมุมต่ำหนึ่งภาพที่มาลินพลาซ่า",
+    "objective_en": "Start at Ang Kaew; take one low-angle photograph at Malin Plaza.",
+    "twist": "Keep both feet on the ground.",
+    "area": "Ang Kaew",
+    "id": "quests-01-08",
+    "type": "photo walk"
+  },
+  {
+    "th": "แสงกับเงา",
+    "en": "Light and Shade",
+    "objective_th": "เริ่มที่อ่างแก้ว แล้วถ่ายบริเวณสว่างและมืดในภาพเดียวที่ห้วยแก้ว",
+    "objective_en": "Start at Ang Kaew; photograph light and shade together at Huay Kaew.",
+    "twist": "No filters; the light is trying.",
+    "area": "Ang Kaew",
+    "id": "quests-01-09",
+    "type": "photo walk"
+  },
+  {
+    "th": "สามเหลี่ยมเล็ก",
+    "en": "Small Triangle",
+    "objective_th": "เริ่มที่อ่างแก้ว แล้วถ่ายรูปทรงสามเหลี่ยมหนึ่งรูปที่แยกเมญ่า",
+    "objective_en": "Start at Ang Kaew; photograph one triangular shape at MAYA intersection.",
+    "twist": "Find it without stepping into traffic.",
+    "area": "Ang Kaew",
+    "id": "quests-01-10",
+    "type": "photo walk"
+  },
+  {
+    "th": "ร่มที่ประตู",
+    "en": "Umbrella at the Gate",
+    "objective_th": "รับผู้โดยสารที่มาลินพลาซ่า ไปประตู มช. และส่งร่มคืนเมื่อถึง",
+    "objective_en": "Pick up at Malin Plaza, reach CMU gate, and return the umbrella.",
+    "twist": "The umbrella belongs to the driver.",
+    "area": "Malin Plaza",
+    "id": "quests-02-00",
+    "type": "passenger trip"
+  },
+  {
+    "th": "เงียบไปอ่างแก้ว",
+    "en": "Quiet Ride to Ang Kaew",
+    "objective_th": "รับผู้โดยสารที่มาลินพลาซ่า ไปอ่างแก้วโดยไม่เริ่มบทสนทนา",
+    "objective_en": "Pick up at Malin Plaza and reach Ang Kaew without starting conversation.",
+    "twist": "The passenger thanks you for the excellent chat.",
+    "area": "Malin Plaza",
+    "id": "quests-02-01",
+    "type": "passenger trip"
+  },
+  {
+    "th": "ทางไปนิมมาน",
+    "en": "Directions to Nimman",
+    "objective_th": "รับผู้โดยสารที่มาลินพลาซ่า ตอบจุดหมายให้ถูก แล้วไปถึงนิมมาน",
+    "objective_en": "Pick up at Malin Plaza, identify the destination correctly, then reach Nimman.",
+    "twist": "The passenger asks twice, just to be sure.",
+    "area": "Malin Plaza",
+    "id": "quests-02-02",
+    "type": "passenger trip"
+  },
+  {
+    "th": "นับกระเป๋า",
+    "en": "Bag Count",
+    "objective_th": "รับผู้โดยสารที่มาลินพลาซ่า จำจำนวนกระเป๋า แล้วตอบให้ถูกที่ห้วยแก้ว",
+    "objective_en": "Pick up at Malin Plaza, remember the bag count, and answer correctly at Huay Kaew.",
+    "twist": "One bag contains another bag.",
+    "area": "Malin Plaza",
+    "id": "quests-02-03",
+    "type": "passenger trip"
+  },
+  {
+    "th": "ข้อความสั้น",
+    "en": "Short Message",
+    "objective_th": "รับผู้โดยสารที่มาลินพลาซ่า ไปแยกเมญ่า แล้วเลือกข้อความแจ้งว่าถึงแล้ว",
+    "objective_en": "Pick up at Malin Plaza, reach MAYA intersection, and select the arrival message.",
+    "twist": "The recipient replies with a single full stop.",
+    "area": "Malin Plaza",
+    "id": "quests-02-04",
+    "type": "passenger trip"
+  },
+  {
+    "th": "เหรียญพอดี",
+    "en": "Exact Change",
+    "objective_th": "รับผู้โดยสารที่มาลินพลาซ่า ไปประตู มช. และเลือกเงินทอนให้ถูก",
+    "objective_en": "Pick up at Malin Plaza, reach CMU gate, and select the correct change.",
+    "twist": "Both of you count the coins twice.",
+    "area": "Malin Plaza",
+    "id": "quests-02-05",
+    "type": "passenger trip"
+  },
+  {
+    "th": "ชื่อที่นั่ง",
+    "en": "Seat Name",
+    "objective_th": "รับผู้โดยสารที่มาลินพลาซ่า จำชื่อเล่น แล้วเรียกให้ถูกเมื่อถึงอ่างแก้ว",
+    "objective_en": "Pick up at Malin Plaza, remember the nickname, and use it at Ang Kaew.",
+    "twist": "It is also the name of a fruit.",
+    "area": "Malin Plaza",
+    "id": "quests-02-06",
+    "type": "passenger trip"
+  },
+  {
+    "th": "แวะให้ครบ",
+    "en": "Both Stops",
+    "objective_th": "รับผู้โดยสารที่มาลินพลาซ่า ไปห้วยแก้วก่อน แล้วจบทริปที่นิมมาน",
+    "objective_en": "Pick up at Malin Plaza, visit Huay Kaew, then finish at Nimman.",
+    "twist": "The passenger rehearses both stops like a poem.",
+    "area": "Malin Plaza",
+    "id": "quests-02-07",
+    "type": "passenger trip"
+  },
+  {
+    "th": "เรื่องอากาศ",
+    "en": "Weather Report",
+    "objective_th": "รับผู้โดยสารที่มาลินพลาซ่า เลือกคุยเรื่องอากาศ แล้วไปถึงแยกเมญ่า",
+    "objective_en": "Pick up at Malin Plaza, choose the weather conversation, and reach MAYA intersection.",
+    "twist": "Neither of you has checked the forecast.",
+    "area": "Malin Plaza",
+    "id": "quests-02-08",
+    "type": "passenger trip"
+  },
+  {
+    "th": "ของที่ลืม",
+    "en": "Forgotten Item",
+    "objective_th": "รับผู้โดยสารที่มาลินพลาซ่า ไปนิมมาน แล้วส่งของที่ลืมให้ก่อนจบทริป",
+    "objective_en": "Pick up at Malin Plaza, reach Nimman, and return the forgotten item.",
+    "twist": "It is a reminder to remember things.",
+    "area": "Malin Plaza",
+    "id": "quests-02-09",
+    "type": "passenger trip"
+  },
+  {
+    "th": "กลับมาลิน",
+    "en": "Back to Malin",
+    "objective_th": "รับผู้โดยสารที่มาลินพลาซ่า ไปประตู มช. แล้วกลับมาลินพลาซ่า",
+    "objective_en": "Pick up at Malin Plaza, visit CMU gate, and return to Malin Plaza.",
+    "twist": "The passenger remembers the errand halfway back.",
+    "area": "Malin Plaza",
+    "id": "quests-02-10",
+    "type": "passenger trip"
+  },
+  {
+    "th": "กุญแจผิดดอก",
+    "en": "The Wrong Key",
+    "objective_th": "เริ่มที่แยกเมญ่า ตามหากุญแจที่ประตู มช. แล้วคืนเจ้าของ",
+    "objective_en": "Start at MAYA intersection, find the key at CMU gate, and return it.",
+    "twist": "The owner brought three wrong keys to describe it.",
+    "area": "MAYA intersection",
+    "id": "quests-03-00",
+    "type": "lost item"
+  },
+  {
+    "th": "ร่มหลงทาง",
+    "en": "Stray Umbrella",
+    "objective_th": "เริ่มที่แยกเมญ่า หาร่มที่อ่างแก้ว แล้วคืนเจ้าของ",
+    "objective_en": "Start at MAYA intersection, find the umbrella at Ang Kaew, and return it.",
+    "twist": "It has remained optimistically folded.",
+    "area": "MAYA intersection",
+    "id": "quests-03-01",
+    "type": "lost item"
+  },
+  {
+    "th": "ถุงเท้าข้างเดียว",
+    "en": "One Sock",
+    "objective_th": "เริ่มที่แยกเมญ่า หาถุงเท้าที่มาลินพลาซ่า แล้วคืนเจ้าของ",
+    "objective_en": "Start at MAYA intersection, find the sock at Malin Plaza, and return it.",
+    "twist": "Its partner is waiting in a pocket.",
+    "area": "MAYA intersection",
+    "id": "quests-03-02",
+    "type": "lost item"
+  },
+  {
+    "th": "สมุดนัดหมาย",
+    "en": "Missing Planner",
+    "objective_th": "เริ่มที่แยกเมญ่า หาสมุดนัดที่นิมมาน แล้วคืนเจ้าของ",
+    "objective_en": "Start at MAYA intersection, find the planner in Nimman, and return it.",
+    "twist": "Today's reminder says not to lose the planner.",
+    "area": "MAYA intersection",
+    "id": "quests-03-03",
+    "type": "lost item"
+  },
+  {
+    "th": "แว่นพักสายตา",
+    "en": "Glasses on Break",
+    "objective_th": "เริ่มที่แยกเมญ่า หาแว่นที่ห้วยแก้ว แล้วคืนเจ้าของ",
+    "objective_en": "Start at MAYA intersection, find the glasses in Huay Kaew, and return them.",
+    "twist": "The owner can describe the case, not its color.",
+    "area": "MAYA intersection",
+    "id": "quests-03-04",
+    "type": "lost item"
+  },
+  {
+    "th": "ขวดน้ำเงียบ",
+    "en": "Quiet Bottle",
+    "objective_th": "เริ่มที่แยกเมญ่า หาขวดน้ำที่แยกเมญ่า แล้วคืนเจ้าของ",
+    "objective_en": "Start at MAYA intersection, find the bottle there, and return it.",
+    "twist": "It looks exactly like several other bottles.",
+    "area": "MAYA intersection",
+    "id": "quests-03-05",
+    "type": "lost item"
+  },
+  {
+    "th": "บัตรคั่นหนังสือ",
+    "en": "Lost Bookmark",
+    "objective_th": "เริ่มที่แยกเมญ่า หาที่คั่นหนังสือที่ประตู มช. แล้วคืนเจ้าของ",
+    "objective_en": "Start at MAYA intersection, find the bookmark at CMU gate, and return it.",
+    "twist": "The book's ending can wait.",
+    "area": "MAYA intersection",
+    "id": "quests-03-06",
+    "type": "lost item"
+  },
+  {
+    "th": "หมวกกลับบ้าน",
+    "en": "Hat Homeward",
+    "objective_th": "เริ่มที่แยกเมญ่า หาหมวกที่อ่างแก้ว แล้วคืนเจ้าของ",
+    "objective_en": "Start at MAYA intersection, find the hat at Ang Kaew, and return it.",
+    "twist": "The owner's hair has already adapted.",
+    "area": "MAYA intersection",
+    "id": "quests-03-07",
+    "type": "lost item"
+  },
+  {
+    "th": "ถุงผ้าพับเล็ก",
+    "en": "Folded Tote",
+    "objective_th": "เริ่มที่แยกเมญ่า หาถุงผ้าที่มาลินพลาซ่า แล้วคืนเจ้าของ",
+    "objective_en": "Start at MAYA intersection, find the tote at Malin Plaza, and return it.",
+    "twist": "It folds smaller than the owner's patience.",
+    "area": "MAYA intersection",
+    "id": "quests-03-08",
+    "type": "lost item"
+  },
+  {
+    "th": "กล่องดินสอ",
+    "en": "Pencil Case",
+    "objective_th": "เริ่มที่แยกเมญ่า หากล่องดินสอที่นิมมาน แล้วคืนเจ้าของ",
+    "objective_en": "Start at MAYA intersection, find the pencil case in Nimman, and return it.",
+    "twist": "One pencil has escaped but isn't missing.",
+    "area": "MAYA intersection",
+    "id": "quests-03-09",
+    "type": "lost item"
+  },
+  {
+    "th": "ผ้าเช็ดหน้า",
+    "en": "Handkerchief Hunt",
+    "objective_th": "เริ่มที่แยกเมญ่า หาผ้าเช็ดหน้าที่ห้วยแก้ว แล้วคืนเจ้าของ",
+    "objective_en": "Start at MAYA intersection, find the handkerchief in Huay Kaew, and return it.",
+    "twist": "The embroidered initials are remarkably hard to read.",
+    "area": "MAYA intersection",
+    "id": "quests-03-10",
+    "type": "lost item"
+  },
+  {
+    "th": "พยากรณ์หน้าฝน",
+    "en": "Rain Forecast",
+    "objective_th": "เริ่มที่นิมมาน หลบฝนแล้วจับคู่การ์ดพยากรณ์สามใบกับเมฆ",
+    "objective_en": "From Nimman, shelter and match three forecast cards to clouds.",
+    "twist": "The sun card remains stubbornly optimistic.",
+    "area": "Nimman",
+    "id": "quests-04-00",
+    "type": "rain shelter"
+  },
+  {
+    "th": "เสียงหยดน้ำ",
+    "en": "Drip Rhythm",
+    "objective_th": "เริ่มที่นิมมาน หลบฝนแล้วเคาะตามจังหวะหยดน้ำให้ถูกสามรอบ",
+    "objective_en": "From Nimman, shelter and repeat the drip rhythm correctly three times.",
+    "twist": "The last drip insists on a solo.",
+    "area": "Nimman",
+    "id": "quests-04-01",
+    "type": "rain shelter"
+  },
+  {
+    "th": "แผนที่ไม่เปียก",
+    "en": "Dry Map",
+    "objective_th": "เริ่มที่นิมมาน หลบฝนแล้วต่อแผนที่ไปอ่างแก้วให้ครบ",
+    "objective_en": "From Nimman, shelter and complete the map to Ang Kaew.",
+    "twist": "One piece prefers being upside down.",
+    "area": "Nimman",
+    "id": "quests-04-02",
+    "type": "rain shelter"
+  },
+  {
+    "th": "ร่มสลับมือ",
+    "en": "Umbrella Mix-Up",
+    "objective_th": "เริ่มที่นิมมาน หลบฝนแล้วจับคู่ร่มจำลองกับเจ้าของให้ครบสี่คัน",
+    "objective_en": "From Nimman, shelter and match four pretend umbrellas to their owners.",
+    "twist": "Two umbrellas claim the same owner.",
+    "area": "Nimman",
+    "id": "quests-04-03",
+    "type": "rain shelter"
+  },
+  {
+    "th": "ข้อความถึงประตู",
+    "en": "Message to the Gate",
+    "objective_th": "เริ่มที่นิมมาน หลบฝนแล้วเรียงข้อความถึงประตู มช. ให้เป็นประโยค",
+    "objective_en": "From Nimman, shelter and arrange the message to CMU gate into a sentence.",
+    "twist": "One word has wandered off for tea.",
+    "area": "Nimman",
+    "id": "quests-04-04",
+    "type": "rain shelter"
+  },
+  {
+    "th": "กระเป๋ากันฝน",
+    "en": "Rain Bag",
+    "objective_th": "เริ่มที่นิมมาน หลบฝนแล้วเลือกของสามชิ้นตามรายการในเกม",
+    "objective_en": "From Nimman, shelter and select the three items on the game list.",
+    "twist": "The list considers socks an emergency.",
+    "area": "Nimman",
+    "id": "quests-04-05",
+    "type": "rain shelter"
+  },
+  {
+    "th": "ป้ายทางแยก",
+    "en": "Intersection Signs",
+    "objective_th": "เริ่มที่นิมมาน หลบฝนแล้วจัดการ์ดป้ายแยกเมญ่าให้ตรงกับลูกศรสามใบ",
+    "objective_en": "From Nimman, shelter and match three M A Y A intersection sign cards to arrows.",
+    "twist": "One arrow is having a quiet disagreement.",
+    "area": "Nimman",
+    "id": "quests-04-06",
+    "type": "rain shelter"
+  },
+  {
+    "th": "บัญชีเม็ดฝน",
+    "en": "Raindrop Ledger",
+    "objective_th": "เริ่มที่นิมมาน หลบฝนแล้วนับหยดฝนบนการ์ดให้ถูกห้าใบ",
+    "objective_en": "From Nimman, shelter and count raindrops correctly on five cards.",
+    "twist": "The ledger demands surprising precision.",
+    "area": "Nimman",
+    "id": "quests-04-07",
+    "type": "rain shelter"
+  },
+  {
+    "th": "โปสการ์ดห้วยแก้ว",
+    "en": "Huay Kaew Postcard",
+    "objective_th": "เริ่มที่นิมมาน หลบฝนแล้วเติมคำบนโปสการ์ดถึงห้วยแก้วให้ครบ",
+    "objective_en": "From Nimman, shelter and fill every blank on a postcard to Huay Kaew.",
+    "twist": "The greeting is longer than the message.",
+    "area": "Nimman",
+    "id": "quests-04-08",
+    "type": "rain shelter"
+  },
+  {
+    "th": "ถุงกระดาษ",
+    "en": "Paper Bags",
+    "objective_th": "เริ่มที่นิมมาน หลบฝนแล้วจัดของจำลองลงถุงมาลินพลาซ่าให้ครบโดยไม่เกินขีด",
+    "objective_en": "From Nimman, shelter and pack all pretend items within the Malin Plaza bag limit.",
+    "twist": "The lightest item occupies the most space.",
+    "area": "Nimman",
+    "id": "quests-04-09",
+    "type": "rain shelter"
+  },
+  {
+    "th": "พักอีกนาที",
+    "en": "One More Minute",
+    "objective_th": "เริ่มที่นิมมาน หลบฝนแล้วเรียงการ์ดเวลารอจากสั้นไปยาวให้ถูก",
+    "objective_en": "From Nimman, shelter and order the waiting-time cards from shortest to longest.",
+    "twist": "One minute feels professionally extended.",
+    "area": "Nimman",
+    "id": "quests-04-10",
+    "type": "rain shelter"
+  },
+  {
+    "th": "รอบอ่างรับลม",
+    "en": "Reservoir Breather",
+    "objective_th": "จากห้วยแก้ว ปั่นถึงอ่างแก้วภายใน 8 นาทีโดยไม่ชน",
+    "objective_en": "Ride from Huay Kaew to Ang Kaew within 8 minutes without collisions.",
+    "twist": "Your bell sounds unusually apologetic.",
+    "area": "Huay Kaew",
+    "id": "quests-05-00",
+    "type": "timed ride"
+  },
+  {
+    "th": "ประตูตรงเวลา",
+    "en": "Gate on Time",
+    "objective_th": "จากห้วยแก้ว ถึงประตู มช. ภายใน 6 นาทีโดยหยุดครบทุกจุดพัก",
+    "objective_en": "From Huay Kaew, reach CMU gate in 6 minutes, stopping at every rest marker.",
+    "twist": "The timer has no sympathy for sightseeing.",
+    "area": "Huay Kaew",
+    "id": "quests-05-01",
+    "type": "timed ride"
+  },
+  {
+    "th": "ถุงไม่เอียง",
+    "en": "Steady Bag",
+    "objective_th": "จากห้วยแก้ว ส่งถุงเสมือนถึงมาลินพลาซ่าภายใน 7 นาทีโดยไม่ทำตก",
+    "objective_en": "Deliver a virtual bag from Huay Kaew to Malin Plaza within 7 minutes, without dropping it.",
+    "twist": "The bag contains one very confident orange.",
+    "area": "Huay Kaew",
+    "id": "quests-05-02",
+    "type": "timed ride"
+  },
+  {
+    "th": "ไฟเขียวใจเย็น",
+    "en": "Patient Green",
+    "objective_th": "จากห้วยแก้ว ถึงแยกเมญ่าใน 5 นาทีโดยเคารพสัญญาณจราจร",
+    "objective_en": "Reach MAYA intersection from Huay Kaew in 5 minutes while obeying traffic signals.",
+    "twist": "Red lights remain stubbornly red.",
+    "area": "Huay Kaew",
+    "id": "quests-05-03",
+    "type": "timed ride"
+  },
+  {
+    "th": "จังหวะนิมมาน",
+    "en": "Nimman Rhythm",
+    "objective_th": "จากห้วยแก้ว ถึงนิมมานใน 7 นาทีโดยรักษาจังหวะตามเกจเกม",
+    "objective_en": "Reach Nimman from Huay Kaew in 7 minutes while keeping rhythm on the game meter.",
+    "twist": "Your imaginary drummer is slightly demanding.",
+    "area": "Huay Kaew",
+    "id": "quests-05-04",
+    "type": "timed ride"
+  },
+  {
+    "th": "วนกลับห้วยแก้ว",
+    "en": "Huay Kaew Loop",
+    "objective_th": "จากห้วยแก้ว ผ่านประตู มช. แล้วกลับภายใน 12 นาที",
+    "objective_en": "From Huay Kaew, pass CMU gate and return within 12 minutes.",
+    "twist": "The return trip counts too, naturally.",
+    "area": "Huay Kaew",
+    "id": "quests-05-05",
+    "type": "timed ride"
+  },
+  {
+    "th": "หมุดริมอ่าง",
+    "en": "Reservoir Markers",
+    "objective_th": "จากห้วยแก้ว เก็บหมุดเกมสามจุดแล้วถึงอ่างแก้วภายใน 9 นาที",
+    "objective_en": "From Huay Kaew, collect three game markers and reach Ang Kaew within 9 minutes.",
+    "twist": "One marker is almost the colour of dust.",
+    "area": "Huay Kaew",
+    "id": "quests-05-06",
+    "type": "timed ride"
+  },
+  {
+    "th": "แวะสองที่",
+    "en": "Two Stops",
+    "objective_th": "จากห้วยแก้ว แวะนิมมานแล้วถึงแยกเมญ่าใน 10 นาที",
+    "objective_en": "From Huay Kaew, visit Nimman then reach MAYA intersection within 10 minutes.",
+    "twist": "Your route planner prefers concise meetings.",
+    "area": "Huay Kaew",
+    "id": "quests-05-07",
+    "type": "timed ride"
+  },
+  {
+    "th": "ส่งโน้ตเงียบ",
+    "en": "Quiet Note",
+    "objective_th": "จากห้วยแก้ว ส่งโน้ตเสมือนถึงประตู มช. ใน 6 นาทีโดยไม่กดกริ่ง",
+    "objective_en": "Deliver a virtual note from Huay Kaew to CMU gate in 6 minutes without ringing.",
+    "twist": "The note says, simply, noted.",
+    "area": "Huay Kaew",
+    "id": "quests-05-08",
+    "type": "timed ride"
+  },
+  {
+    "th": "มาลินไม่รีบ",
+    "en": "Measured Malin",
+    "objective_th": "จากห้วยแก้ว ถึงมาลินพลาซ่าใน 8 นาทีโดยไม่ให้เกจความเร็วเกมเกินกำหนด",
+    "objective_en": "Reach Malin Plaza from Huay Kaew in 8 minutes without exceeding the game speed gauge.",
+    "twist": "The gauge dislikes enthusiasm.",
+    "area": "Huay Kaew",
+    "id": "quests-05-09",
+    "type": "timed ride"
+  },
+  {
+    "th": "จำทางกลับ",
+    "en": "Remember the Return",
+    "objective_th": "จากห้วยแก้ว ไปนิมมานแล้วกลับตามหมุดเกมครบภายใน 14 นาที",
+    "objective_en": "Ride from Huay Kaew to Nimman and back via every game marker within 14 minutes.",
+    "twist": "Your navigation arrow takes a personal day.",
+    "area": "Huay Kaew",
+    "id": "quests-05-10",
+    "type": "timed ride"
+  },
+  {
+    "th": "สีสันหน้าประตู มช.",
+    "en": "Gate Colours",
+    "objective_th": "เริ่มที่ประตู มช. หาของสองชิ้นที่มีสีต่างกัน",
+    "objective_en": "Start at CMU gate; find two objects of different colours.",
+    "twist": "The gate is not auditioning.",
+    "area": "CMU gate",
+    "id": "quests-06-00",
+    "type": "quiet observation"
+  },
+  {
+    "th": "เงาที่อ่างแก้ว",
+    "en": "Ang Kaew Shadows",
+    "objective_th": "จากประตู มช. ไปอ่างแก้ว แล้วหาเงาสองเงาที่มีความยาวต่างกัน",
+    "objective_en": "From CMU gate, go to Ang Kaew; find two shadows of different lengths.",
+    "twist": "Neither shadow needs your approval.",
+    "area": "CMU gate",
+    "id": "quests-06-01",
+    "type": "quiet observation"
+  },
+  {
+    "th": "เสียงที่อ่างแก้ว",
+    "en": "Ang Kaew Sounds",
+    "objective_th": "จากประตู มช. ไปอ่างแก้ว แล้วฟังจนแยกเสียงได้สองชนิด",
+    "objective_en": "From CMU gate, go to Ang Kaew; identify two distinct sounds.",
+    "twist": "Silence may be off duty.",
+    "area": "CMU gate",
+    "id": "quests-06-02",
+    "type": "quiet observation"
+  },
+  {
+    "th": "ตัวอักษรมาลิน",
+    "en": "Malin Letters",
+    "objective_th": "จากประตู มช. ไปมาลินพลาซ่า แล้วหาป้ายสองป้ายที่ใช้ตัวอักษรขนาดต่างกัน",
+    "objective_en": "From CMU gate, go to Malin Plaza; find two signs with different letter sizes.",
+    "twist": "No reading speed test.",
+    "area": "CMU gate",
+    "id": "quests-06-03",
+    "type": "quiet observation"
+  },
+  {
+    "th": "รูปทรงมาลิน",
+    "en": "Malin Shapes",
+    "objective_th": "จากประตู มช. ไปมาลินพลาซ่า แล้วหาวัตถุทรงกลมหนึ่งชิ้นและทรงเหลี่ยมหนึ่งชิ้น",
+    "objective_en": "From CMU gate, go to Malin Plaza; find one round and one angular object.",
+    "twist": "Circles remain suspiciously well rounded.",
+    "area": "CMU gate",
+    "id": "quests-06-04",
+    "type": "quiet observation"
+  },
+  {
+    "th": "ไฟแยกเมญ่า",
+    "en": "MAYA Lights",
+    "objective_th": "จากประตู มช. ไปแยกเมญ่า แล้วดูสัญญาณไฟเปลี่ยนสีจากจุดปลอดภัย",
+    "objective_en": "From CMU gate, go to MAYA intersection; watch a traffic signal change colour safely.",
+    "twist": "The light has its own schedule.",
+    "area": "CMU gate",
+    "id": "quests-06-05",
+    "type": "quiet observation"
+  },
+  {
+    "th": "ทิศทางที่แยก",
+    "en": "Intersection Directions",
+    "objective_th": "จากประตู มช. ไปแยกเมญ่า แล้วดูรถสองคันเคลื่อนไปคนละทิศจากจุดปลอดภัย",
+    "objective_en": "From CMU gate, go to MAYA intersection; safely spot two vehicles travelling different directions.",
+    "twist": "No commentary on driving required.",
+    "area": "CMU gate",
+    "id": "quests-06-06",
+    "type": "quiet observation"
+  },
+  {
+    "th": "ผิวนิมมาน",
+    "en": "Nimman Textures",
+    "objective_th": "จากประตู มช. ไปนิมมาน แล้วหาพื้นผิวที่ดูเรียบหนึ่งอย่างและขรุขระหนึ่งอย่าง",
+    "objective_en": "From CMU gate, go to Nimman; find one smooth-looking and one rough-looking surface.",
+    "twist": "Look only; textures enjoy personal space.",
+    "area": "CMU gate",
+    "id": "quests-06-07",
+    "type": "quiet observation"
+  },
+  {
+    "th": "กรอบนิมมาน",
+    "en": "Nimman Frames",
+    "objective_th": "จากประตู มช. ไปนิมมาน แล้วหากรอบสี่เหลี่ยมสองกรอบที่ขนาดต่างกัน",
+    "objective_en": "From CMU gate, go to Nimman; find two rectangular frames of different sizes.",
+    "twist": "Windows may participate without signing up.",
+    "area": "CMU gate",
+    "id": "quests-06-08",
+    "type": "quiet observation"
+  },
+  {
+    "th": "ใบห้วยแก้ว",
+    "en": "Huay Kaew Leaves",
+    "objective_th": "จากประตู มช. ไปห้วยแก้ว แล้วหาใบไม้สองใบที่รูปร่างต่างกัน",
+    "objective_en": "From CMU gate, go to Huay Kaew; find two differently shaped leaves.",
+    "twist": "Leave both leaves where they are.",
+    "area": "CMU gate",
+    "id": "quests-06-09",
+    "type": "quiet observation"
+  },
+  {
+    "th": "แนวห้วยแก้ว",
+    "en": "Huay Kaew Lines",
+    "objective_th": "จากประตู มช. ไปห้วยแก้ว แล้วหาเส้นตรงหนึ่งเส้นและเส้นโค้งหนึ่งเส้น",
+    "objective_en": "From CMU gate, go to Huay Kaew; find one straight line and one curved line.",
+    "twist": "No ruler will be consulted.",
+    "area": "CMU gate",
+    "id": "quests-06-10",
+    "type": "quiet observation"
+  },
+  {
+    "th": "เงียบก่อนเก็บ",
+    "en": "Quiet Collection",
+    "objective_th": "ที่อ่างแก้ว รอให้วงจับเวลาครบ แล้วเก็บป้ายความเงียบ",
+    "objective_en": "At Ang Kaew, wait for the timer ring to complete and collect the Quiet Token.",
+    "twist": "The timer politely refuses to hurry.",
+    "area": "Ang Kaew",
+    "id": "quests-07-00",
+    "type": "collectible"
+  },
+  {
+    "th": "เรียงสีเช้า",
+    "en": "Morning Palette",
+    "objective_th": "ที่อ่างแก้ว เรียงแถบสีตามตัวอย่างให้ถูกเพื่อเก็บการ์ดสี",
+    "objective_en": "At Ang Kaew, match the color strips to the sample and collect the Palette Card.",
+    "twist": "Every shade claims to be beige.",
+    "area": "Ang Kaew",
+    "id": "quests-07-01",
+    "type": "collectible"
+  },
+  {
+    "th": "ตั๋วหน้าประตู",
+    "en": "Gate Ticket",
+    "objective_th": "เริ่มที่อ่างแก้ว ไปประตู มช. แล้วจับคู่ตั๋วสองใบเพื่อเก็บตราประตู",
+    "objective_en": "Start at Ang Kaew, go to CMU gate, and match two tickets to collect the Gate Stamp.",
+    "twist": "Neither ticket admits its age.",
+    "area": "Ang Kaew",
+    "id": "quests-07-02",
+    "type": "collectible"
+  },
+  {
+    "th": "พับถุง",
+    "en": "Bag Fold",
+    "objective_th": "เริ่มที่อ่างแก้ว ไปมาลินพลาซ่า แล้วพับถุงในเกมตามรอยเพื่อเก็บป้ายถุง",
+    "objective_en": "Start at Ang Kaew, go to Malin Plaza, and fold the game bag along its guides to collect the Bag Badge.",
+    "twist": "The bag is more organized than you.",
+    "area": "Ang Kaew",
+    "id": "quests-07-03",
+    "type": "collectible"
+  },
+  {
+    "th": "จังหวะข้าม",
+    "en": "Crossing Rhythm",
+    "objective_th": "เริ่มที่อ่างแก้ว ไปแยกเมญ่า แล้วแตะตามจังหวะสามครั้งเพื่อเก็บโน้ตจังหวะ",
+    "objective_en": "Start at Ang Kaew, go to M​​AYA intersection, and tap three beats to collect the Rhythm Note.",
+    "twist": "The last beat enjoys being late.",
+    "area": "Ang Kaew",
+    "id": "quests-07-04",
+    "type": "collectible"
+  },
+  {
+    "th": "โปสการ์ดว่าง",
+    "en": "Blank Postcard",
+    "objective_th": "เริ่มที่อ่างแก้ว ไปนิมมาน แล้วจัดคำสามคำเป็นประโยคเพื่อเก็บโปสการ์ด",
+    "objective_en": "Start at Ang Kaew, go to Nimman, and arrange three words into a sentence to collect a postcard.",
+    "twist": "The postcard has nothing urgent to say.",
+    "area": "Ang Kaew",
+    "id": "quests-07-05",
+    "type": "collectible"
+  },
+  {
+    "th": "เส้นทางกระดาษ",
+    "en": "Paper Route",
+    "objective_th": "เริ่มที่อ่างแก้ว ไปห้วยแก้ว แล้วลากเส้นต่อจุดให้ครบเพื่อเก็บแผนที่จิ๋ว",
+    "objective_en": "Start at Ang Kaew, go to Huay Kaew, and connect all dots to collect a tiny map.",
+    "twist": "It folds itself badly.",
+    "area": "Ang Kaew",
+    "id": "quests-07-06",
+    "type": "collectible"
+  },
+  {
+    "th": "ฝาแก้วคู่",
+    "en": "Lid Match",
+    "objective_th": "เริ่มที่อ่างแก้ว ไปมาลินพลาซ่า แล้วเลือกฝาที่พอดีกับแก้วเพื่อเก็บเหรียญฝา",
+    "objective_en": "Start at Ang Kaew, go to Malin Plaza, and choose the matching lid to collect a Lid Coin.",
+    "twist": "One lid is confidently wrong.",
+    "area": "Ang Kaew",
+    "id": "quests-07-07",
+    "type": "collectible"
+  },
+  {
+    "th": "ช่องว่างพอดี",
+    "en": "Just Enough Space",
+    "objective_th": "เริ่มที่อ่างแก้ว ไปประตู มช. แล้วเลื่อนชิ้นส่วนลงช่องให้พอดีเพื่อเก็บชิ้นต่อ",
+    "objective_en": "Start at Ang Kaew, go to CMU gate, and slide the piece into its slot to collect a puzzle piece.",
+    "twist": "The piece dislikes dramatic entrances.",
+    "area": "Ang Kaew",
+    "id": "quests-07-08",
+    "type": "collectible"
+  },
+  {
+    "th": "เสียงสุดท้าย",
+    "en": "Last Sound",
+    "objective_th": "เริ่มที่อ่างแก้ว ไปนิมมาน แล้วเลือกเสียงสุดท้ายจากลำดับที่เล่นเพื่อเก็บแผ่นเสียง",
+    "objective_en": "Start at Ang Kaew, go to Nimman, and select the last sound played to collect a record.",
+    "twist": "The record contains mostly patience.",
+    "area": "Ang Kaew",
+    "id": "quests-07-09",
+    "type": "collectible"
+  },
+  {
+    "th": "นับรอยพับ",
+    "en": "Fold Count",
+    "objective_th": "เริ่มที่อ่างแก้ว ไปห้วยแก้ว แล้วนับรอยพับบนกระดาษในเกมให้ถูกเพื่อเก็บดาวกระดาษ",
+    "objective_en": "Start at Ang Kaew, go to Huay Kaew, and count the game paper’s folds to collect a paper star.",
+    "twist": "The paper refuses to lie flat.",
+    "area": "Ang Kaew",
+    "id": "quests-07-10",
+    "type": "collectible"
+  },
+  {
+    "th": "โปสการ์ดเงียบ",
+    "en": "Quiet Postcard",
+    "objective_th": "เริ่มที่มาลินพลาซ่า ไปประตู มช. แล้วเขียนโปสการ์ดสามคำ",
+    "objective_en": "Start at Malin Plaza, reach CMU gate, and write a three-word postcard.",
+    "twist": "The postcard must avoid the word “gate.”",
+    "area": "Malin Plaza",
+    "id": "quests-08-00",
+    "type": "street encounter"
+  },
+  {
+    "th": "นับสี",
+    "en": "Colour Count",
+    "objective_th": "เริ่มที่มาลินพลาซ่า ไปอ่างแก้ว แล้วบันทึกสีต่างกันสามสีที่มองเห็น",
+    "objective_en": "Start at Malin Plaza, reach Ang Kaew, and record three visible colours.",
+    "twist": "Grey is feeling unusually competitive.",
+    "area": "Malin Plaza",
+    "id": "quests-08-01",
+    "type": "street encounter"
+  },
+  {
+    "th": "บทสนทนาสั้น",
+    "en": "Brief Exchange",
+    "objective_th": "เริ่มที่มาลินพลาซ่า ไปนิมมาน แล้วเลือกคำตอบสุภาพให้คนถามทางในเกม",
+    "objective_en": "Go from Malin Plaza to Nimman and politely answer a request for directions.",
+    "twist": "You are both holding maps upside down.",
+    "area": "Malin Plaza",
+    "id": "quests-08-02",
+    "type": "street encounter"
+  },
+  {
+    "th": "ทางข้ามใจเย็น",
+    "en": "Patient Crossing",
+    "objective_th": "เริ่มที่มาลินพลาซ่า ไปแยกเมญ่า แล้วรอสัญญาณข้ามที่ปลอดภัยในเกม",
+    "objective_en": "Start at Malin Plaza, reach MAYA intersection, and wait for a safe crossing signal.",
+    "twist": "The signal has nowhere else to be.",
+    "area": "Malin Plaza",
+    "id": "quests-08-03",
+    "type": "street encounter"
+  },
+  {
+    "th": "เสียงระหว่างทาง",
+    "en": "Sounds En Route",
+    "objective_th": "เริ่มที่มาลินพลาซ่า ไปห้วยแก้ว แล้วเลือกเสียงรอบตัวสองเสียงใส่บันทึก",
+    "objective_en": "Start at Malin Plaza, reach Huay Kaew, and log two ambient sounds.",
+    "twist": "Silence counts, if you can find it.",
+    "area": "Malin Plaza",
+    "id": "quests-08-04",
+    "type": "street encounter"
+  },
+  {
+    "th": "แผนที่ย่อ",
+    "en": "Tiny Map",
+    "objective_th": "เริ่มที่มาลินพลาซ่า ไปประตู มช. แล้วเรียงทิศทางในเกมให้กลับจุดเริ่มต้น",
+    "objective_en": "Start at Malin Plaza, reach CMU gate, and arrange the return directions in-game.",
+    "twist": "Your virtual pencil has no eraser.",
+    "area": "Malin Plaza",
+    "id": "quests-08-05",
+    "type": "street encounter"
+  },
+  {
+    "th": "พักสายตา",
+    "en": "Eye Break",
+    "objective_th": "เริ่มที่มาลินพลาซ่า ไปอ่างแก้ว แล้วเลือกจุดมองไกลและพักหนึ่งนาทีในเกม",
+    "objective_en": "From Malin Plaza, reach Ang Kaew, choose a distant view and rest one game minute.",
+    "twist": "Your to-do list can wait.",
+    "area": "Malin Plaza",
+    "id": "quests-08-06",
+    "type": "street encounter"
+  },
+  {
+    "th": "ชื่อเมฆ",
+    "en": "Cloud Name",
+    "objective_th": "เริ่มที่มาลินพลาซ่า ไปนิมมาน แล้วตั้งชื่อเมฆหนึ่งก้อนในเกม",
+    "objective_en": "Start at Malin Plaza, reach Nimman, and name one cloud in-game.",
+    "twist": "The cloud declines an interview.",
+    "area": "Malin Plaza",
+    "id": "quests-08-07",
+    "type": "street encounter"
+  },
+  {
+    "th": "นัดหมายตรงเวลา",
+    "en": "On Time",
+    "objective_th": "เริ่มที่มาลินพลาซ่า ไปแยกเมญ่า แล้วส่งข้อความถึงเพื่อนในเกมว่ามาถึงแล้ว",
+    "objective_en": "Start at Malin Plaza, reach MAYA intersection, and message your fictional friend that you arrived.",
+    "twist": "They reply with a single full stop.",
+    "area": "Malin Plaza",
+    "id": "quests-08-08",
+    "type": "street encounter"
+  },
+  {
+    "th": "พับรายการ",
+    "en": "Folded List",
+    "objective_th": "เริ่มที่มาลินพลาซ่า ไปห้วยแก้ว แล้วจัดรายการของสามอย่างตามลำดับตัวอักษร",
+    "objective_en": "Start at Malin Plaza, reach Huay Kaew, and alphabetize a three-item list.",
+    "twist": "The list contains no urgent items.",
+    "area": "Malin Plaza",
+    "id": "quests-08-09",
+    "type": "street encounter"
+  },
+  {
+    "th": "เปลี่ยนมุมมอง",
+    "en": "Different Angle",
+    "objective_th": "เริ่มที่มาลินพลาซ่า เดินวนในพื้นที่แล้วบันทึกสิ่งเดิมจากสองมุมในเกม",
+    "objective_en": "Start at Malin Plaza, walk around, and record one thing from two angles in-game.",
+    "twist": "Your subject remains stubbornly ordinary.",
+    "area": "Malin Plaza",
+    "id": "quests-08-10",
+    "type": "street encounter"
+  },
+  {
+    "th": "เรียงป้าย",
+    "en": "Sign Order",
+    "objective_th": "เริ่มแยกเมญ่า แตะนิมมาน ห้วยแก้ว และอ่างแก้วตามตัวอักษรภาษาอังกฤษ",
+    "objective_en": "From M​AYA intersection, tap Nimman, Huay Kaew and Ang Kaew alphabetically in English.",
+    "twist": "The sign insists it is helping.",
+    "area": "MAYA intersection",
+    "id": "quests-09-00",
+    "type": "route puzzle"
+  },
+  {
+    "th": "ย้อนรอย",
+    "en": "Backtrack",
+    "objective_th": "เริ่มแยกเมญ่า แล้วย้อนลำดับนี้: นิมมาน ห้วยแก้ว อ่างแก้ว",
+    "objective_en": "From M​AYA intersection, reverse this sequence: Nimman, Huay Kaew, Ang Kaew.",
+    "twist": "Your virtual footsteps sound unconvinced.",
+    "area": "MAYA intersection",
+    "id": "quests-09-01",
+    "type": "route puzzle"
+  },
+  {
+    "th": "สลับจุด",
+    "en": "Swap Stops",
+    "objective_th": "เริ่มแยกเมญ่า สลับจุดแรกกับจุดสุดท้าย: มาลินพลาซ่า นิมมาน ประตู มช.",
+    "objective_en": "From M​AYA intersection, swap the first and last stops: Malin Plaza, Nimman, CMU gate.",
+    "twist": "Nobody admits who shuffled the cards.",
+    "area": "MAYA intersection",
+    "id": "quests-09-02",
+    "type": "route puzzle"
+  },
+  {
+    "th": "หยิบเว้นหยิบ",
+    "en": "Every Other Stop",
+    "objective_th": "เริ่มแยกเมญ่า แตะจุดที่หนึ่งและสาม: ห้วยแก้ว นิมมาน อ่างแก้ว",
+    "objective_en": "From M​AYA intersection, tap the first and third stops: Huay Kaew, Nimman, Ang Kaew.",
+    "twist": "The middle card looks mildly offended.",
+    "area": "MAYA intersection",
+    "id": "quests-09-03",
+    "type": "route puzzle"
+  },
+  {
+    "th": "ปิดวง",
+    "en": "Close the Loop",
+    "objective_th": "เริ่มแยกเมญ่า แตะประตู มช. อ่างแก้ว แล้วกลับแยกเมญ่า",
+    "objective_en": "From M​AYA intersection, tap CMU gate, Ang Kaew, then return to M​AYA intersection.",
+    "twist": "The loop has no opinion about shortcuts.",
+    "area": "MAYA intersection",
+    "id": "quests-09-04",
+    "type": "route puzzle"
+  },
+  {
+    "th": "จุดซ้ำ",
+    "en": "Repeated Stop",
+    "objective_th": "เริ่มแยกเมญ่า แตะจุดที่ปรากฏสองครั้ง: นิมมาน ห้วยแก้ว นิมมาน",
+    "objective_en": "From M​AYA intersection, tap the stop appearing twice: Nimman, Huay Kaew, Nimman.",
+    "twist": "Repetition is the whole filing system.",
+    "area": "MAYA intersection",
+    "id": "quests-09-05",
+    "type": "route puzzle"
+  },
+  {
+    "th": "เติมช่องว่าง",
+    "en": "Fill the Gap",
+    "objective_th": "เริ่มแยกเมญ่า เติมช่องว่าง: อ่างแก้ว ห้วยแก้ว อ่างแก้ว ห้วยแก้ว เว้นว่าง",
+    "objective_en": "From M​AYA intersection, fill the gap: Ang Kaew, Huay Kaew, Ang Kaew, Huay Kaew, blank.",
+    "twist": "The pattern is more awake than you.",
+    "area": "MAYA intersection",
+    "id": "quests-09-06",
+    "type": "route puzzle"
+  },
+  {
+    "th": "ชื่อยาว",
+    "en": "Longest Name",
+    "objective_th": "เริ่มแยกเมญ่า แตะชื่ออังกฤษที่ยาวที่สุดโดยไม่นับช่องว่าง: นิมมาน อ่างแก้ว มาลินพลาซ่า",
+    "objective_en": "From M​AYA intersection, tap the longest English name, excluding spaces: Nimman, Ang Kaew, Malin Plaza.",
+    "twist": "Spaces decline to be counted.",
+    "area": "MAYA intersection",
+    "id": "quests-09-07",
+    "type": "route puzzle"
+  },
+  {
+    "th": "เรียงสั้นยาว",
+    "en": "Short to Long",
+    "objective_th": "เริ่มแยกเมญ่า แตะนิมมาน อ่างแก้ว มาลินพลาซ่า ตามความยาวชื่ออังกฤษ ไม่นับช่องว่าง",
+    "objective_en": "From M​AYA intersection, order Nimman, Ang Kaew, Malin Plaza by English name length, excluding spaces.",
+    "twist": "The shortest name goes first, for once.",
+    "area": "MAYA intersection",
+    "id": "quests-09-08",
+    "type": "route puzzle"
+  },
+  {
+    "th": "คู่สุดท้าย",
+    "en": "Last Pair",
+    "objective_th": "เริ่มแยกเมญ่า แตะสองจุดสุดท้ายตามลำดับ: ประตู มช. ห้วยแก้ว มาลินพลาซ่า",
+    "objective_en": "From M​AYA intersection, tap the last two stops in order: CMU gate, Huay Kaew, Malin Plaza.",
+    "twist": "The first card enjoys a quiet break.",
+    "area": "MAYA intersection",
+    "id": "quests-09-09",
+    "type": "route puzzle"
+  },
+  {
+    "th": "ตัดตัวซ้ำ",
+    "en": "Remove the Repeat",
+    "objective_th": "เริ่มแยกเมญ่า แตะตามลำดับโดยข้ามจุดที่เคยแตะ: อ่างแก้ว นิมมาน อ่างแก้ว ห้วยแก้ว",
+    "objective_en": "From M​AYA intersection, tap in order, skipping repeats: Ang Kaew, Nimman, Ang Kaew, Huay Kaew.",
+    "twist": "One Ang Kaew is apparently enough.",
+    "area": "MAYA intersection",
+    "id": "quests-09-10",
+    "type": "route puzzle"
+  },
+  {
+    "th": "ส่งสมุด",
+    "en": "Notebook Delivery",
+    "objective_th": "เริ่มที่นิมมาน นำสมุดไปส่งที่ประตู มช. ให้สำเร็จ",
+    "objective_en": "Start at Nimman and deliver the notebook to CMU gate.",
+    "twist": "The recipient checks every page is blank.",
+    "area": "Nimman",
+    "id": "quests-10-00",
+    "type": "campus errand"
+  },
+  {
+    "th": "ตามหาป้าย",
+    "en": "Sign Search",
+    "objective_th": "เริ่มที่นิมมาน ไปแยกเมญ่าและจดคำบนป้ายหนึ่งคำ",
+    "objective_en": "Start at Nimman and record one word from a sign at MAYA intersection.",
+    "twist": "Choose a word without the letter A.",
+    "area": "Nimman",
+    "id": "quests-10-02",
+    "type": "campus errand"
+  },
+  {
+    "th": "คืนกล่อง",
+    "en": "Box Return",
+    "objective_th": "เริ่มที่นิมมาน นำกล่องไปคืนที่มาลินพลาซ่าโดยไม่เปิด",
+    "objective_en": "Start at Nimman and return the unopened box to Malin Plaza.",
+    "twist": "It rattles only when nobody is listening.",
+    "area": "Nimman",
+    "id": "quests-10-03",
+    "type": "campus errand"
+  },
+  {
+    "th": "จับคู่สี",
+    "en": "Colour Match",
+    "objective_th": "เริ่มที่นิมมาน ไปห้วยแก้วและหาสิ่งของสองชิ้นที่สีตรงกัน",
+    "objective_en": "Start at Nimman and find two matching colours at Huay Kaew.",
+    "twist": "Grey counts, despite your friend's objections.",
+    "area": "Nimman",
+    "id": "quests-10-04",
+    "type": "campus errand"
+  },
+  {
+    "th": "แผนที่พับ",
+    "en": "Folded Map",
+    "objective_th": "เริ่มที่นิมมาน ไปประตู มช. และพับแผนที่กลับตามรอยเดิม",
+    "objective_en": "Start at Nimman, reach CMU gate and refold the map along its creases.",
+    "twist": "The map has more creases than dignity.",
+    "area": "Nimman",
+    "id": "quests-10-05",
+    "type": "campus errand"
+  },
+  {
+    "th": "ฝากข้อความ",
+    "en": "Message Drop",
+    "objective_th": "เริ่มที่นิมมาน นำข้อความไปส่งที่อ่างแก้วโดยรักษาข้อความให้ครบ",
+    "objective_en": "Start at Nimman and deliver the complete message to Ang Kaew.",
+    "twist": "It contains an unusually formal apology.",
+    "area": "Nimman",
+    "id": "quests-10-06",
+    "type": "campus errand"
+  },
+  {
+    "th": "นับก้าว",
+    "en": "Step Count",
+    "objective_th": "เริ่มที่นิมมาน นับก้าวไปมาลินพลาซ่าและบันทึกยอดเมื่อถึง",
+    "objective_en": "Start at Nimman, count your steps to Malin Plaza and record the total.",
+    "twist": "Nobody agrees whether the first step counts.",
+    "area": "Nimman",
+    "id": "quests-10-07",
+    "type": "campus errand"
+  },
+  {
+    "th": "วาดทาง",
+    "en": "Route Sketch",
+    "objective_th": "เริ่มที่นิมมาน ไปห้วยแก้วและวาดเส้นทางที่เพิ่งเดิน",
+    "objective_en": "Start at Nimman, reach Huay Kaew and sketch the route you took.",
+    "twist": "Straight lines are an optimistic choice.",
+    "area": "Nimman",
+    "id": "quests-10-08",
+    "type": "campus errand"
+  },
+  {
+    "th": "ตรวจเวลา",
+    "en": "Time Check",
+    "objective_th": "เริ่มที่นิมมาน ไปแยกเมญ่าและบันทึกเวลาที่ไปถึง",
+    "objective_en": "Start at Nimman, reach MAYA intersection and record your arrival time.",
+    "twist": "Your watch is two minutes fast.",
+    "area": "Nimman",
+    "id": "quests-10-09",
+    "type": "campus errand"
+  },
+  {
+    "th": "ส่งดินสอ",
+    "en": "Pencil Relay",
+    "objective_th": "เริ่มที่นิมมาน นำดินสอผ่านห้วยแก้วไปส่งที่ประตู มช.",
+    "objective_en": "Start at Nimman and deliver a pencil to CMU gate via Huay Kaew.",
+    "twist": "The pencil is already slightly shorter.",
+    "area": "Nimman",
+    "id": "quests-10-10",
+    "type": "campus errand"
+  },
+  {
+    "th": "ข้าวไข่เจียวก่อนฝน",
+    "en": "Omelette Before Rain",
+    "objective_th": "เริ่มที่ห้วยแก้ว ไปประตู มช. สั่งข้าวไข่เจียวและรับอาหารก่อนฝนตก",
+    "objective_en": "Start at Huay Kaew, reach CMU gate, and order and collect an omelette over rice before rain.",
+    "twist": "The clouds seem unusually decisive.",
+    "area": "Huay Kaew",
+    "id": "quests-11-00",
+    "type": "food order"
+  },
+  {
+    "th": "โจ๊กไม่ใส่ขิง",
+    "en": "Ginger-Free Congee",
+    "objective_th": "เริ่มที่ห้วยแก้ว ไปอ่างแก้ว สั่งโจ๊กไม่ใส่ขิงและรับชามให้ถูกต้อง",
+    "objective_en": "Start at Huay Kaew, reach Ang Kaew, and order and collect congee without ginger.",
+    "twist": "The ginger is looking very available.",
+    "area": "Huay Kaew",
+    "id": "quests-11-01",
+    "type": "food order"
+  },
+  {
+    "th": "ก๋วยเตี๋ยวน้ำแยก",
+    "en": "Soup on the Side",
+    "objective_th": "เริ่มที่ห้วยแก้ว ไปมาลินพลาซ่า สั่งก๋วยเตี๋ยวแยกน้ำและรับครบทั้งสองส่วน",
+    "objective_en": "Start at Huay Kaew, reach Malin Plaza, and order and collect noodles with broth packed separately.",
+    "twist": "Two containers count as one lunch.",
+    "area": "Huay Kaew",
+    "id": "quests-11-02",
+    "type": "food order"
+  },
+  {
+    "th": "ข้าวมันไก่พอดี",
+    "en": "Just Enough Chicken Rice",
+    "objective_th": "เริ่มที่ห้วยแก้ว ไปแยกเมญ่า สั่งข้าวมันไก่จานเล็กและรับให้ถูกขนาด",
+    "objective_en": "Start at Huay Kaew, reach MAYA intersection, and order and collect a small chicken rice.",
+    "twist": "Your appetite has agreed to compromise.",
+    "area": "Huay Kaew",
+    "id": "quests-11-03",
+    "type": "food order"
+  },
+  {
+    "th": "ส้มตำไม่เผ็ด",
+    "en": "Mild Papaya Salad",
+    "objective_th": "เริ่มที่ห้วยแก้ว ไปนิมมาน สั่งส้มตำไม่เผ็ดและรับจานที่สั่ง",
+    "objective_en": "Start at Huay Kaew, reach Nimman, and order and collect a non-spicy papaya salad.",
+    "twist": "Mild means mild. Remain diplomatic.",
+    "area": "Huay Kaew",
+    "id": "quests-11-04",
+    "type": "food order"
+  },
+  {
+    "th": "ข้าวเหนียวหมูปิ้ง",
+    "en": "Pork and Sticky Rice",
+    "objective_th": "เริ่มที่ห้วยแก้ว สั่งหมูปิ้งสองไม้กับข้าวเหนียวหนึ่งห่อและรับครบ",
+    "objective_en": "Start at Huay Kaew and order and collect two pork skewers and one packet of sticky rice.",
+    "twist": "The packet is the easy part.",
+    "area": "Huay Kaew",
+    "id": "quests-11-05",
+    "type": "food order"
+  },
+  {
+    "th": "ข้าวซอยสองชาม",
+    "en": "Two Bowls of Khao Soi",
+    "objective_th": "เริ่มที่ห้วยแก้ว ไปประตู มช. สั่งข้าวซอยสองชามและรับให้ครบ",
+    "objective_en": "Start at Huay Kaew, reach CMU gate, and order and collect two bowls of khao soi.",
+    "twist": "Both bowls are for you. No comment.",
+    "area": "Huay Kaew",
+    "id": "quests-11-06",
+    "type": "food order"
+  },
+  {
+    "th": "ผัดไทยไม่ถั่ว",
+    "en": "Pad Thai Without Peanuts",
+    "objective_th": "เริ่มที่ห้วยแก้ว ไปมาลินพลาซ่า สั่งผัดไทยไม่ใส่ถั่วและรับจานที่สั่ง",
+    "objective_en": "Start at Huay Kaew, reach Malin Plaza, and order and collect pad thai without peanuts.",
+    "twist": "A small request with a large audience.",
+    "area": "Huay Kaew",
+    "id": "quests-11-07",
+    "type": "food order"
+  },
+  {
+    "th": "ข้าวผัดกลับบ้าน",
+    "en": "Fried Rice to Go",
+    "objective_th": "เริ่มที่ห้วยแก้ว ไปนิมมาน สั่งข้าวผัดใส่กล่องและรับพร้อมช้อน",
+    "objective_en": "Start at Huay Kaew, reach Nimman, and order and collect boxed fried rice with a spoon.",
+    "twist": "Hands are not the preferred utensil.",
+    "area": "Huay Kaew",
+    "id": "quests-11-08",
+    "type": "food order"
+  },
+  {
+    "th": "เต้าหู้แทนหมู",
+    "en": "Tofu Instead",
+    "objective_th": "เริ่มที่ห้วยแก้ว ไปแยกเมญ่า สั่งกะเพราเต้าหู้แทนหมูและรับจานที่สั่ง",
+    "objective_en": "Start at Huay Kaew, reach MAYA intersection, and order and collect basil stir-fry with tofu instead of pork.",
+    "twist": "The tofu gets its moment.",
+    "area": "Huay Kaew",
+    "id": "quests-11-09",
+    "type": "food order"
+  },
+  {
+    "th": "ข้าวเหนียวมะม่วงแบ่งกัน",
+    "en": "Mango Sticky Rice to Share",
+    "objective_th": "เริ่มที่ห้วยแก้ว ไปอ่างแก้ว สั่งข้าวเหนียวมะม่วงและรับพร้อมช้อนสองคัน",
+    "objective_en": "Start at Huay Kaew, reach Ang Kaew, and order and collect mango sticky rice with two spoons.",
+    "twist": "Sharing begins when both spoons arrive.",
+    "area": "Huay Kaew",
+    "id": "quests-11-10",
+    "type": "food order"
+  },
+  {
+    "th": "เงียบที่อ่างแก้ว",
+    "en": "Quiet at Ang Kaew",
+    "objective_th": "เริ่มที่ประตู มช. ไปอ่างแก้ว แล้วเงียบพร้อมเพื่อนให้ครบหนึ่งนาที",
+    "objective_en": "Start at CMU gate, reach Ang Kaew, and stay silent together for one minute.",
+    "twist": "First laugh buys the imaginary trophy.",
+    "area": "CMU gate",
+    "id": "quests-12-00",
+    "type": "friend challenge"
+  },
+  {
+    "th": "นับสีที่มาลิน",
+    "en": "Malin Colour Count",
+    "objective_th": "เริ่มที่ประตู มช. ไปมาลินพลาซ่า แข่งกับเพื่อนหาเสื้อผ้าสามสีโดยไม่นับคน",
+    "objective_en": "From CMU gate, reach Malin Plaza. Find three clothing colours before your friend without counting people.",
+    "twist": "Socks count if displayed, not worn.",
+    "area": "CMU gate",
+    "id": "quests-12-01",
+    "type": "friend challenge"
+  },
+  {
+    "th": "คำคล้องจองนิมมาน",
+    "en": "Nimman Rhymes",
+    "objective_th": "เริ่มที่ประตู มช. ไปนิมมาน ผลัดกันพูดคำคล้องจองให้ได้คนละสามคำ",
+    "objective_en": "Start at CMU gate, reach Nimman, and each say three rhyming words.",
+    "twist": "Names of snacks are strongly encouraged.",
+    "area": "CMU gate",
+    "id": "quests-12-02",
+    "type": "friend challenge"
+  },
+  {
+    "th": "พักก่อนห้วยแก้ว",
+    "en": "Huay Kaew Pause",
+    "objective_th": "เริ่มที่ประตู มช. ไปห้วยแก้ว แล้วผลัดกันบรรยายอากาศคนละประโยค",
+    "objective_en": "Start at CMU gate, reach Huay Kaew, and each describe the weather in one sentence.",
+    "twist": "No one gets to say nice.",
+    "area": "CMU gate",
+    "id": "quests-12-03",
+    "type": "friend challenge"
+  },
+  {
+    "th": "แยกมายาไม่รีบ",
+    "en": "MAYA Intersection, Unhurried",
+    "objective_th": "เริ่มที่ประตู มช. ไปแยกมายา ยืนในจุดปลอดภัยแล้วนับรถสิบคันพร้อมเพื่อน",
+    "objective_en": "Start at CMU gate; at MAYA intersection, safely count ten vehicles together.",
+    "twist": "The slowest vehicle wins your admiration.",
+    "area": "CMU gate",
+    "id": "quests-12-04",
+    "type": "friend challenge"
+  },
+  {
+    "th": "แผนที่ในหัว",
+    "en": "Mental Map",
+    "objective_th": "เริ่มที่ประตู มช. ไปอ่างแก้ว แล้ววาดเส้นทางจากความจำให้เพื่อนทายจุดเริ่ม",
+    "objective_en": "From CMU gate, reach Ang Kaew. Sketch your route from memory so your friend can guess the start.",
+    "twist": "Artistic talent remains entirely optional.",
+    "area": "CMU gate",
+    "id": "quests-12-05",
+    "type": "friend challenge"
+  },
+  {
+    "th": "เมนูสมมติ",
+    "en": "Imaginary Menu",
+    "objective_th": "เริ่มที่ประตู มช. ไปมาลินพลาซ่า แล้วช่วยกันตั้งชื่อเมนูสมมติสามชื่อ",
+    "objective_en": "Start at CMU gate; at Malin Plaza, invent three menu item names together.",
+    "twist": "At least one must sound disappointingly sensible.",
+    "area": "CMU gate",
+    "id": "quests-12-06",
+    "type": "friend challenge"
+  },
+  {
+    "th": "ก้าวเท่านิมมาน",
+    "en": "Nimman Steps",
+    "objective_th": "เริ่มที่ประตู มช. ไปนิมมาน เดินพร้อมเพื่อนสิบก้าวโดยให้เท้าลงพร้อมกัน",
+    "objective_en": "Start at CMU gate; at Nimman, take ten synchronized steps with your friend.",
+    "twist": "No marching music, however tempting.",
+    "area": "CMU gate",
+    "id": "quests-12-07",
+    "type": "friend challenge"
+  },
+  {
+    "th": "จำสามอย่าง",
+    "en": "Remember Three",
+    "objective_th": "เริ่มที่ประตู มช. ไปแยกมายา จำสิ่งของสามอย่างแล้วให้เพื่อนทวน",
+    "objective_en": "Start at CMU gate; at MAYA intersection, name three objects for your friend to recall.",
+    "twist": "No pointing during the recall.",
+    "area": "CMU gate",
+    "id": "quests-12-09",
+    "type": "friend challenge"
+  },
+  {
+    "th": "จบที่ประตู",
+    "en": "Gate Finale",
+    "objective_th": "เริ่มที่ประตู มช. ไปอ่างแก้วแล้วกลับมา เล่าเหตุการณ์ระหว่างทางให้เพื่อนคนละเรื่อง",
+    "objective_en": "Start at CMU gate, visit Ang Kaew, return, and each recount one thing noticed.",
+    "twist": "Ordinary observations deserve a formal announcement.",
+    "area": "CMU gate",
+    "id": "quests-12-10",
+    "type": "friend challenge"
+  },
+  {
+    "th": "สีสุดท้าย",
+    "en": "Last Light",
+    "objective_th": "เริ่มที่อ่างแก้ว หาสีบนท้องฟ้าสองสี แล้วบันทึกให้ครบ",
+    "objective_en": "At Ang Kaew, record two different sky colours.",
+    "twist": "The sky declines to name its colors.",
+    "area": "Ang Kaew",
+    "id": "quests-13-00",
+    "type": "sunset exploration"
+  },
+  {
+    "th": "เงาเดินทาง",
+    "en": "Traveling Shadow",
+    "objective_th": "เริ่มที่อ่างแก้ว เดินไปประตู มช. แล้วบันทึกทิศทางเงาของตัวเอง",
+    "objective_en": "Start at Ang Kaew; walk to CMU gate and record your shadow’s direction.",
+    "twist": "Your shadow insists on coming too.",
+    "area": "Ang Kaew",
+    "id": "quests-13-01",
+    "type": "sunset exploration"
+  },
+  {
+    "th": "นับเสียง",
+    "en": "Sound Count",
+    "objective_th": "เริ่มที่อ่างแก้ว เดินไปห้วยแก้ว แล้วจดเสียงที่ต่างกันสามเสียง",
+    "objective_en": "Start at Ang Kaew; walk to Huay Kaew and note three distinct sounds.",
+    "twist": "Silence is not a valid entry.",
+    "area": "Ang Kaew",
+    "id": "quests-13-02",
+    "type": "sunset exploration"
+  },
+  {
+    "th": "สีระหว่างทาง",
+    "en": "Colors En Route",
+    "objective_th": "เริ่มที่อ่างแก้ว ไปนิมมาน แล้วหาสิ่งของสองชิ้นที่มีสีต่างกัน",
+    "objective_en": "Start at Ang Kaew; reach Nimman and find two objects of different colors.",
+    "twist": "Beige can finally prove itself.",
+    "area": "Ang Kaew",
+    "id": "quests-13-03",
+    "type": "sunset exploration"
+  },
+  {
+    "th": "ฟ้าสองจุด",
+    "en": "Two Views of Sky",
+    "objective_th": "เริ่มที่อ่างแก้ว บันทึกสีฟ้า แล้วไปมาลินพลาซ่าและบันทึกอีกครั้ง",
+    "objective_en": "Start at Ang Kaew; note the sky’s color, then note it at Malin Plaza.",
+    "twist": "No need to negotiate with clouds.",
+    "area": "Ang Kaew",
+    "id": "quests-13-04",
+    "type": "sunset exploration"
+  },
+  {
+    "th": "หยุดแล้วฟัง",
+    "en": "Pause and Listen",
+    "objective_th": "เริ่มที่อ่างแก้ว ไปแยกเมญ่า หยุดในที่ปลอดภัยแล้วนับเสียงสามเสียง",
+    "objective_en": "Start at Ang Kaew; reach MAYA intersection and count three sounds from a safe spot.",
+    "twist": "Traffic has prepared an extensive speech.",
+    "area": "Ang Kaew",
+    "id": "quests-13-05",
+    "type": "sunset exploration"
+  },
+  {
+    "th": "สามพื้นผิว",
+    "en": "Three Textures",
+    "objective_th": "เริ่มที่อ่างแก้ว เดินไปประตู มช. แล้วสังเกตพื้นผิวต่างกันสามแบบ",
+    "objective_en": "Start at Ang Kaew; walk to CMU gate and observe three different textures.",
+    "twist": "Looking is enough; no touching required.",
+    "area": "Ang Kaew",
+    "id": "quests-13-07",
+    "type": "sunset exploration"
+  },
+  {
+    "th": "ชื่อให้สี",
+    "en": "Name That Color",
+    "objective_th": "เริ่มที่อ่างแก้ว ไปนิมมาน แล้วตั้งชื่อใหม่ให้สีหนึ่งสีที่เห็น",
+    "objective_en": "Start at Ang Kaew; reach Nimman and invent a name for one visible color.",
+    "twist": "Official paint charts need not approve.",
+    "area": "Ang Kaew",
+    "id": "quests-13-08",
+    "type": "sunset exploration"
+  },
+  {
+    "th": "ภาพจำ",
+    "en": "Mental Snapshot",
+    "objective_th": "เริ่มที่อ่างแก้ว ไปห้วยแก้ว แล้วจำรายละเอียดสามอย่างก่อนจดออกมา",
+    "objective_en": "Start at Ang Kaew; reach Huay Kaew, memorize three details, then write them down.",
+    "twist": "Your memory gets one quiet audition.",
+    "area": "Ang Kaew",
+    "id": "quests-13-09",
+    "type": "sunset exploration"
+  },
+  {
+    "th": "สรุปวัน",
+    "en": "Day in Three Words",
+    "objective_th": "เริ่มที่อ่างแก้ว ไปมาลินพลาซ่า แล้วเขียนสามคำบรรยายบรรยากาศยามเย็น",
+    "objective_en": "Start at Ang Kaew; reach Malin Plaza and write three words describing the evening.",
+    "twist": "Adjectives may submit their applications.",
+    "area": "Ang Kaew",
+    "id": "quests-13-10",
+    "type": "sunset exploration"
+  },
+  {
+    "th": "นับรถแดง",
+    "en": "Red Vehicle Count",
+    "objective_th": "จากมาลินพลาซ่าไปประตู มช. แล้วนับรถสีแดงสามคันให้ครบ",
+    "objective_en": "From Malin Plaza, reach CMU gate and count three red vehicles.",
+    "twist": "Your own shoes do not count.",
+    "area": "Malin Plaza",
+    "id": "quests-14-00",
+    "type": "market detour"
+  },
+  {
+    "th": "ทางลัดเงียบ",
+    "en": "Quiet Route",
+    "objective_th": "จากมาลินพลาซ่าไปอ่างแก้วโดยเลือกทางเงียบให้ครบสองช่วง",
+    "objective_en": "From Malin Plaza, reach Ang Kaew by choosing two quiet route segments.",
+    "twist": "The map calls this a bold decision.",
+    "area": "Malin Plaza",
+    "id": "quests-14-01",
+    "type": "market detour"
+  },
+  {
+    "th": "รายการตกหล่น",
+    "en": "Forgotten List",
+    "objective_th": "เริ่มที่มาลินพลาซ่า จัดรายการซื้อสามอย่างตามลำดับตัวอักษรให้ถูกต้อง",
+    "objective_en": "At Malin Plaza, alphabetize the three items on your shopping list.",
+    "twist": "Nobody remembers writing the list.",
+    "area": "Malin Plaza",
+    "id": "quests-14-02",
+    "type": "market detour"
+  },
+  {
+    "th": "รอไฟ",
+    "en": "Wait for Green",
+    "objective_th": "จากมาลินพลาซ่าไปแยกเมญ่า แล้วข้ามเมื่อสัญญาณคนเดินเป็นสีเขียว",
+    "objective_en": "From Malin Plaza, reach MAYA intersection and cross on the pedestrian green.",
+    "twist": "Patience earns no discount.",
+    "area": "Malin Plaza",
+    "id": "quests-14-03",
+    "type": "market detour"
+  },
+  {
+    "th": "ภาพสามสี",
+    "en": "Three Colours",
+    "objective_th": "จากมาลินพลาซ่าไปนิมมาน แล้วเก็บภาพสิ่งของสามสีที่ต่างกัน",
+    "objective_en": "From Malin Plaza, reach Nimman and photograph objects in three different colours.",
+    "twist": "Beige insists it is interesting.",
+    "area": "Malin Plaza",
+    "id": "quests-14-04",
+    "type": "market detour"
+  },
+  {
+    "th": "ตามเงา",
+    "en": "Shadow Check",
+    "objective_th": "จากมาลินพลาซ่าไปห้วยแก้ว แล้วจับคู่เงากับสิ่งของให้ถูกสามคู่",
+    "objective_en": "From Malin Plaza, reach Huay Kaew and match three shadows to objects.",
+    "twist": "One shadow looks suspiciously ordinary.",
+    "area": "Malin Plaza",
+    "id": "quests-14-05",
+    "type": "market detour"
+  },
+  {
+    "th": "ตรวจสัมภาระ",
+    "en": "Bag Check",
+    "objective_th": "จากมาลินพลาซ่าไปห้วยแก้ว แล้วเลือกของจำเป็นสามชิ้นจากกระเป๋า",
+    "objective_en": "From Malin Plaza, reach Huay Kaew and select three required items from your bag.",
+    "twist": "The spare receipt is not essential.",
+    "area": "Malin Plaza",
+    "id": "quests-14-10",
+    "type": "market detour"
+  },
+  {
+    "th": "ซิปติด",
+    "en": "Stuck Zip",
+    "objective_th": "จากแยกเมญ่า ไปนิมมาน ช่วยรูดซิปกระเป๋าให้เปิดปิดได้",
+    "objective_en": "From MAYA intersection, reach Nimman and make a bag zip open and close.",
+    "twist": "The bag contains another bag.",
+    "area": "MAYA intersection",
+    "id": "quests-15-00",
+    "type": "repair errand"
+  },
+  {
+    "th": "กระดุมหลุด",
+    "en": "Loose Button",
+    "objective_th": "จากแยกเมญ่า ไปห้วยแก้ว เย็บกระดุมเสื้อให้ติดแน่น",
+    "objective_en": "From MAYA intersection, reach Huay Kaew and sew a button securely onto a shirt.",
+    "twist": "The owner insists it was always crooked.",
+    "area": "MAYA intersection",
+    "id": "quests-15-01",
+    "type": "repair errand"
+  },
+  {
+    "th": "สายกระเป๋าขาด",
+    "en": "Broken Strap",
+    "objective_th": "จากแยกเมญ่า ไปประตู มช. ผูกสายกระเป๋าที่ขาดให้ใช้งานได้",
+    "objective_en": "From MAYA intersection, reach CMU gate and knot a broken bag strap securely.",
+    "twist": "The bag carries only a notebook.",
+    "area": "MAYA intersection",
+    "id": "quests-15-02",
+    "type": "repair errand"
+  },
+  {
+    "th": "ขาแว่นหลวม",
+    "en": "Wobbly Glasses",
+    "objective_th": "จากแยกเมญ่า ไปอ่างแก้ว ขันสกรูขาแว่นให้แน่น",
+    "objective_en": "From MAYA intersection, reach Ang Kaew and tighten a glasses hinge screw.",
+    "twist": "The owner was wearing a spare pair.",
+    "area": "MAYA intersection",
+    "id": "quests-15-03",
+    "type": "repair errand"
+  },
+  {
+    "th": "ปกสมุดหลุด",
+    "en": "Detached Cover",
+    "objective_th": "จากแยกเมญ่า ไปมาลินพลาซ่า ติดปกสมุดกลับให้แน่น",
+    "objective_en": "From MAYA intersection, reach Malin Plaza and secure a detached notebook cover.",
+    "twist": "Every page is blank.",
+    "area": "MAYA intersection",
+    "id": "quests-15-04",
+    "type": "repair errand"
+  },
+  {
+    "th": "เชือกรองเท้าขาด",
+    "en": "Snapped Lace",
+    "objective_th": "จากแยกเมญ่า ไปนิมมาน เปลี่ยนเชือกรองเท้าที่ขาดและผูกให้เรียบร้อย",
+    "objective_en": "From MAYA intersection, reach Nimman, replace a snapped shoelace, and tie it.",
+    "twist": "The other lace is a different colour.",
+    "area": "MAYA intersection",
+    "id": "quests-15-05",
+    "type": "repair errand"
+  },
+  {
+    "th": "ซองแว่นปริ",
+    "en": "Split Glasses Case",
+    "objective_th": "จากแยกเมญ่า ไปห้วยแก้ว เย็บตะเข็บซองแว่นที่ปริให้ปิดสนิท",
+    "objective_en": "From MAYA intersection, reach Huay Kaew and stitch a glasses case seam closed.",
+    "twist": "The glasses are currently on someone's head.",
+    "area": "MAYA intersection",
+    "id": "quests-15-06",
+    "type": "repair errand"
+  },
+  {
+    "th": "ด้ามร่มหลวม",
+    "en": "Loose Umbrella Handle",
+    "objective_th": "จากแยกเมญ่า ไปประตู มช. หมุนด้ามร่มที่หลวมให้แน่น",
+    "objective_en": "From MAYA intersection, reach CMU gate and tighten a loose umbrella handle.",
+    "twist": "The rain stopped on the way.",
+    "area": "MAYA intersection",
+    "id": "quests-15-07",
+    "type": "repair errand"
+  },
+  {
+    "th": "หูถุงผ้าขาด",
+    "en": "Torn Tote Handle",
+    "objective_th": "จากแยกเมญ่า ไปมาลินพลาซ่า เย็บหูถุงผ้าที่ขาดให้ติดแน่น",
+    "objective_en": "From MAYA intersection, reach Malin Plaza and securely stitch a torn tote handle.",
+    "twist": "The owner brought a backup tote.",
+    "area": "MAYA intersection",
+    "id": "quests-15-08",
+    "type": "repair errand"
+  },
+  {
+    "th": "สมุดหน้าหลุด",
+    "en": "Loose Page",
+    "objective_th": "จากแยกเมญ่า ไปอ่างแก้ว ติดหน้าสมุดที่หลุดกลับเข้าที่",
+    "objective_en": "From MAYA intersection, reach Ang Kaew and reattach a loose notebook page.",
+    "twist": "It was yesterday's shopping list.",
+    "area": "MAYA intersection",
+    "id": "quests-15-09",
+    "type": "repair errand"
+  },
+  {
+    "th": "สายคล้องหลุด",
+    "en": "Detached Wrist Strap",
+    "objective_th": "จากแยกเมญ่า ไปนิมมาน ใส่สายคล้องข้อมือกลับเข้ากับซองโทรศัพท์ให้แน่น",
+    "objective_en": "From MAYA intersection, reach Nimman and secure a wrist strap to a phone pouch.",
+    "twist": "The phone is in the owner's pocket.",
+    "area": "MAYA intersection",
+    "id": "quests-15-10",
+    "type": "repair errand"
+  },
+  {
+    "th": "ไปประตูมหาวิทยาลัย",
+    "en": "Gate Run",
+    "objective_th": "เริ่มที่นิมมาน แล้วเช็กอินที่ประตูมหาวิทยาลัยเชียงใหม่",
+    "objective_en": "Start at Nimman and check in at CMU gate.",
+    "twist": "Your compass insists this counts as exercise.",
+    "area": "Nimman",
+    "id": "quests-16-00",
+    "type": "wayfinding"
+  },
+  {
+    "th": "ทางไปอ่างแก้ว",
+    "en": "Ang Kaew Bound",
+    "objective_th": "เริ่มที่นิมมาน ผ่านประตูมหาวิทยาลัยเชียงใหม่ แล้วเช็กอินที่อ่างแก้ว",
+    "objective_en": "Start at Nimman, visit CMU gate, then check in at Ang Kaew.",
+    "twist": "The map congratulates itself.",
+    "area": "Nimman",
+    "id": "quests-16-01",
+    "type": "wayfinding"
+  },
+  {
+    "th": "แวะมาลิน",
+    "en": "Malin Stop",
+    "objective_th": "เริ่มที่นิมมาน แล้วเช็กอินที่มาลินพลาซ่า",
+    "objective_en": "Start at Nimman and check in at Malin Plaza.",
+    "twist": "No shopping list required.",
+    "area": "Nimman",
+    "id": "quests-16-02",
+    "type": "wayfinding"
+  },
+  {
+    "th": "มุ่งหน้าแยกเมญ่า",
+    "en": "Intersection Appointment",
+    "objective_th": "เริ่มที่นิมมาน แล้วเช็กอินที่แยกเมญ่า",
+    "objective_en": "Start at Nimman and check in at MAYA intersection.",
+    "twist": "The appointment has no agenda.",
+    "area": "Nimman",
+    "id": "quests-16-03",
+    "type": "wayfinding"
+  },
+  {
+    "th": "ไปห้วยแก้ว",
+    "en": "Huay Kaew Trip",
+    "objective_th": "เริ่มที่นิมมาน แล้วเช็กอินที่ห้วยแก้ว",
+    "objective_en": "Start at Nimman and check in at Huay Kaew.",
+    "twist": "Your itinerary fits on one line.",
+    "area": "Nimman",
+    "id": "quests-16-04",
+    "type": "wayfinding"
+  },
+  {
+    "th": "สองจุดก่อนจบ",
+    "en": "Two-Stop Plan",
+    "objective_th": "เริ่มที่นิมมาน เช็กอินที่แยกเมญ่า แล้วไปห้วยแก้ว",
+    "objective_en": "Start at Nimman, check in at MAYA intersection, then Huay Kaew.",
+    "twist": "A very small grand tour.",
+    "area": "Nimman",
+    "id": "quests-16-05",
+    "type": "wayfinding"
+  },
+  {
+    "th": "มาลินแล้วประตู",
+    "en": "Plaza to Gate",
+    "objective_th": "เริ่มที่นิมมาน เช็กอินที่มาลินพลาซ่า แล้วไปประตูมหาวิทยาลัยเชียงใหม่",
+    "objective_en": "Start at Nimman, check in at Malin Plaza, then CMU gate.",
+    "twist": "The gate receives no advance notice.",
+    "area": "Nimman",
+    "id": "quests-16-06",
+    "type": "wayfinding"
+  },
+  {
+    "th": "อ้อมทางห้วยแก้ว",
+    "en": "Huay Kaew Detour",
+    "objective_th": "เริ่มที่นิมมาน เช็กอินที่ห้วยแก้ว แล้วไปอ่างแก้ว",
+    "objective_en": "Start at Nimman, check in at Huay Kaew, then Ang Kaew.",
+    "twist": "The detour is the entire plan.",
+    "area": "Nimman",
+    "id": "quests-16-07",
+    "type": "wayfinding"
+  },
+  {
+    "th": "ไปกลับมาลิน",
+    "en": "Malin Return",
+    "objective_th": "เริ่มที่นิมมาน เช็กอินที่มาลินพลาซ่า แล้วกลับมาเช็กอินที่นิมมาน",
+    "objective_en": "From Nimman, check in at Malin Plaza and again back at Nimman.",
+    "twist": "Round trips have excellent closure.",
+    "area": "Nimman",
+    "id": "quests-16-08",
+    "type": "wayfinding"
+  },
+  {
+    "th": "แยกแล้วมาลิน",
+    "en": "Intersection to Plaza",
+    "objective_th": "เริ่มที่นิมมาน เช็กอินที่แยกเมญ่า แล้วไปมาลินพลาซ่า",
+    "objective_en": "Start at Nimman, check in at MAYA intersection, then Malin Plaza.",
+    "twist": "Two stops, zero committee meetings.",
+    "area": "Nimman",
+    "id": "quests-16-09",
+    "type": "wayfinding"
+  },
+  {
+    "th": "สามจุดเรียงกัน",
+    "en": "Three in Order",
+    "objective_th": "เริ่มที่นิมมาน เช็กอินที่ห้วยแก้ว ประตูมหาวิทยาลัยเชียงใหม่ และอ่างแก้วตามลำดับ",
+    "objective_en": "Start at Nimman; check in at Huay Kaew, CMU gate, then Ang Kaew.",
+    "twist": "The itinerary finally needed punctuation.",
+    "area": "Nimman",
+    "id": "quests-16-10",
+    "type": "wayfinding"
+  },
+  {
+    "th": "รับผู้โดยสาร",
+    "en": "Passenger Pickup",
+    "objective_th": "เริ่มที่ห้วยแก้ว รับผู้โดยสารที่ประตู มช. แล้วกลับห้วยแก้วให้ครบสองคน",
+    "objective_en": "Start at Huay Kaew; collect two passengers at CMU gate and return.",
+    "twist": "Both insist they packed light.",
+    "area": "Huay Kaew",
+    "id": "quests-17-00",
+    "type": "night drive"
+  },
+  {
+    "th": "ส่งร่ม",
+    "en": "Umbrella Delivery",
+    "objective_th": "เริ่มที่ห้วยแก้ว ส่งร่มสามคันที่นิมมานให้ครบ",
+    "objective_en": "Start at Huay Kaew; deliver three umbrellas in Nimman.",
+    "twist": "Nobody remembers whose umbrella is whose.",
+    "area": "Huay Kaew",
+    "id": "quests-17-01",
+    "type": "night drive"
+  },
+  {
+    "th": "จอดให้ตรง",
+    "en": "Straight Parking",
+    "objective_th": "เริ่มที่ห้วยแก้ว ขับไปมาลินพลาซ่าแล้วจอดในช่องให้ตรง",
+    "objective_en": "Start at Huay Kaew; drive to Malin Plaza and park straight.",
+    "twist": "The passenger offers conflicting advice.",
+    "area": "Huay Kaew",
+    "id": "quests-17-02",
+    "type": "night drive"
+  },
+  {
+    "th": "รอไฟเขียว",
+    "en": "Green Light",
+    "objective_th": "เริ่มที่ห้วยแก้ว ผ่านแยกเมญ่าโดยหยุดตามสัญญาณไฟทุกครั้ง",
+    "objective_en": "Start at Huay Kaew; cross MAYA intersection obeying every traffic signal.",
+    "twist": "The passenger counts every red light.",
+    "area": "Huay Kaew",
+    "id": "quests-17-03",
+    "type": "night drive"
+  },
+  {
+    "th": "ถุงที่ลืม",
+    "en": "Forgotten Bag",
+    "objective_th": "เริ่มที่ห้วยแก้ว ไปรับถุงที่นิมมานแล้วส่งคืนที่ประตู มช.",
+    "objective_en": "Start at Huay Kaew; collect a bag in Nimman and deliver it to CMU gate.",
+    "twist": "It contains another, smaller bag.",
+    "area": "Huay Kaew",
+    "id": "quests-17-04",
+    "type": "night drive"
+  },
+  {
+    "th": "แวะพัก",
+    "en": "Quiet Break",
+    "objective_th": "เริ่มที่ห้วยแก้ว ขับไปอ่างแก้วแล้วจอดพักให้ครบหนึ่งนาที",
+    "objective_en": "Start at Huay Kaew; drive to Ang Kaew and park for one minute.",
+    "twist": "The dashboard clock ticks rather loudly.",
+    "area": "Huay Kaew",
+    "id": "quests-17-05",
+    "type": "night drive"
+  },
+  {
+    "th": "ขนกล่อง",
+    "en": "Box Run",
+    "objective_th": "เริ่มที่ห้วยแก้ว ส่งกล่องที่มาลินพลาซ่าและนิมมานให้ครบสองใบ",
+    "objective_en": "Start at Huay Kaew; deliver one box each to Malin Plaza and Nimman.",
+    "twist": "Both boxes are labelled this side up.",
+    "area": "Huay Kaew",
+    "id": "quests-17-06",
+    "type": "night drive"
+  },
+  {
+    "th": "รับเสื้อกันฝน",
+    "en": "Raincoat Collection",
+    "objective_th": "เริ่มที่ห้วยแก้ว รับเสื้อกันฝนที่อ่างแก้วแล้วกลับห้วยแก้ว",
+    "objective_en": "Start at Huay Kaew; collect a raincoat at Ang Kaew and return.",
+    "twist": "The rain stops before departure.",
+    "area": "Huay Kaew",
+    "id": "quests-17-07",
+    "type": "night drive"
+  },
+  {
+    "th": "ทางกลับ",
+    "en": "Return Trip",
+    "objective_th": "เริ่มที่ห้วยแก้ว รับผู้โดยสารที่นิมมานแล้วส่งที่มาลินพลาซ่า",
+    "objective_en": "From Huay Kaew, pick up a passenger in Nimman and drop them at Malin Plaza.",
+    "twist": "The passenger has exact change.",
+    "area": "Huay Kaew",
+    "id": "quests-17-08",
+    "type": "night drive"
+  },
+  {
+    "th": "เช็กรถ",
+    "en": "Car Check",
+    "objective_th": "เริ่มที่ห้วยแก้ว จอดที่ประตู มช. ตรวจไฟรถ แล้วกลับห้วยแก้ว",
+    "objective_en": "Start at Huay Kaew; park at CMU gate, check the lights, and return.",
+    "twist": "One indicator clicks slightly louder.",
+    "area": "Huay Kaew",
+    "id": "quests-17-09",
+    "type": "night drive"
+  },
+  {
+    "th": "ส่งกุญแจ",
+    "en": "Key Delivery",
+    "objective_th": "เริ่มที่ห้วยแก้ว ส่งกุญแจที่อ่างแก้วก่อนนาฬิกาเกมครบห้านาที",
+    "objective_en": "From Huay Kaew, deliver a key to Ang Kaew before five game minutes elapse.",
+    "twist": "The recipient is early for once.",
+    "area": "Huay Kaew",
+    "id": "quests-17-10",
+    "type": "night drive"
+  },
+  {
+    "th": "แสงที่อ่างแก้ว",
+    "en": "Ang Kaew Light",
+    "objective_th": "ปั่นจากประตู มช. ไปอ่างแก้ว จอดรถแล้วถ่ายภาพแสงหนึ่งภาพ",
+    "objective_en": "Ride from CMU gate to Ang Kaew, park, and photograph the light.",
+    "twist": "The light refuses to hold still.",
+    "area": "CMU gate",
+    "id": "quests-18-00",
+    "type": "bicycle errand"
+  },
+  {
+    "th": "รายการที่มาลิน",
+    "en": "Malin List",
+    "objective_th": "ปั่นจากประตู มช. ไปมาลินพลาซ่า แล้วซื้อของหนึ่งชิ้นจากรายการ",
+    "objective_en": "Ride from CMU gate to Malin Plaza and buy one listed item.",
+    "twist": "Your list contains exactly one sensible thing.",
+    "area": "CMU gate",
+    "id": "quests-18-01",
+    "type": "bicycle errand"
+  },
+  {
+    "th": "จังหวะสี่แยก",
+    "en": "Intersection Pause",
+    "objective_th": "ปั่นจากประตู มช. ไปแยกเมญ่า จอดรถแล้วบันทึกเสียงรอสิบวินาที",
+    "objective_en": "Ride from CMU gate to MAYA intersection, park, and record ten seconds of sound.",
+    "twist": "Silence apparently had other plans.",
+    "area": "CMU gate",
+    "id": "quests-18-02",
+    "type": "bicycle errand"
+  },
+  {
+    "th": "สีที่นิมมาน",
+    "en": "Nimman Colour",
+    "objective_th": "ปั่นจากประตู มช. ไปนิมมาน จอดรถแล้วถ่ายภาพสิ่งของสีเหลือง",
+    "objective_en": "Ride from CMU gate to Nimman, park, and photograph something yellow.",
+    "twist": "Your bicycle does not count.",
+    "area": "CMU gate",
+    "id": "quests-18-03",
+    "type": "bicycle errand"
+  },
+  {
+    "th": "โน้ตห้วยแก้ว",
+    "en": "Huay Kaew Note",
+    "objective_th": "ปั่นจากประตู มช. ไปห้วยแก้ว จอดรถแล้วเขียนประโยคสั้นเกี่ยวกับอากาศ",
+    "objective_en": "Ride from CMU gate to Huay Kaew, park, and write one sentence about the weather.",
+    "twist": "No points for calling it weather.",
+    "area": "CMU gate",
+    "id": "quests-18-04",
+    "type": "bicycle errand"
+  },
+  {
+    "th": "บัตรจากอ่างแก้ว",
+    "en": "Ang Kaew Card",
+    "objective_th": "ปั่นจากประตู มช. ไปอ่างแก้ว จอดรถแล้วเขียนข้อความบนการ์ดให้ตัวเอง",
+    "objective_en": "Ride from CMU gate to Ang Kaew, park, and write yourself a card.",
+    "twist": "Keep the advice brief and mildly useful.",
+    "area": "CMU gate",
+    "id": "quests-18-05",
+    "type": "bicycle errand"
+  },
+  {
+    "th": "รสที่มาลิน",
+    "en": "Malin Taste",
+    "objective_th": "ปั่นจากประตู มช. ไปมาลินพลาซ่า ซื้อผลไม้หนึ่งอย่างแล้วถ่ายภาพ",
+    "objective_en": "Ride from CMU gate to Malin Plaza, buy one fruit, and photograph it.",
+    "twist": "The fruit gets the better portrait.",
+    "area": "CMU gate",
+    "id": "quests-18-06",
+    "type": "bicycle errand"
+  },
+  {
+    "th": "ภาพเงาที่นิมมาน",
+    "en": "Nimman Shadow",
+    "objective_th": "ปั่นจากประตู มช. ไปนิมมาน จอดรถแล้ววาดเงาหนึ่งเงาลงสมุด",
+    "objective_en": "Ride from CMU gate to Nimman, park, and sketch one shadow.",
+    "twist": "Art school can wait.",
+    "area": "CMU gate",
+    "id": "quests-18-07",
+    "type": "bicycle errand"
+  },
+  {
+    "th": "พักที่ห้วยแก้ว",
+    "en": "Huay Kaew Break",
+    "objective_th": "ปั่นจากประตู มช. ไปห้วยแก้ว จอดรถแล้วพักสองนาที",
+    "objective_en": "Ride from CMU gate to Huay Kaew, park, and rest for two minutes.",
+    "twist": "Resting is the entire assignment.",
+    "area": "CMU gate",
+    "id": "quests-18-08",
+    "type": "bicycle errand"
+  },
+  {
+    "th": "คำที่แยกเมญ่า",
+    "en": "MAYA Word",
+    "objective_th": "ปั่นจากประตู มช. ไปแยกเมญ่า จอดรถแล้วจดคำหนึ่งคำที่มองเห็น",
+    "objective_en": "Ride from CMU gate to MAYA intersection, park, and note one visible word.",
+    "twist": "Choose a word, not a slogan.",
+    "area": "CMU gate",
+    "id": "quests-18-09",
+    "type": "bicycle errand"
+  },
+  {
+    "th": "โปสการ์ดถึงประตู",
+    "en": "Postcard to the Gate",
+    "objective_th": "ปั่นจากประตู มช. ไปนิมมาน ซื้อโปสการ์ดหนึ่งใบแล้วนำกลับประตู มช.",
+    "objective_en": "Ride from CMU gate to Nimman, buy a postcard, and return it to CMU gate.",
+    "twist": "The postcard travels farther than its message.",
+    "area": "CMU gate",
+    "id": "quests-18-10",
+    "type": "bicycle errand"
+  },
+  {
+    "th": "นับเงา",
+    "en": "Count the Shadows",
+    "objective_th": "เริ่มที่อ่างแก้ว เดินจนพบเงาต้นไม้สามเงา แล้วแตะแต่ละเงาเพื่อสำเร็จ",
+    "objective_en": "Start at Ang Kaew. Find and tap three tree shadows to finish.",
+    "twist": "The shadows refuse to hold still.",
+    "area": "Ang Kaew",
+    "id": "quests-19-00",
+    "type": "park walk"
+  },
+  {
+    "th": "ก้าวเงียบ",
+    "en": "Quiet Steps",
+    "objective_th": "เริ่มที่อ่างแก้ว เดินสิบก้าวโดยไม่กดวิ่งเพื่อสำเร็จ",
+    "objective_en": "Start at Ang Kaew. Walk ten steps without pressing run to finish.",
+    "twist": "Your sprint button looks personally offended.",
+    "area": "Ang Kaew",
+    "id": "quests-19-01",
+    "type": "park walk"
+  },
+  {
+    "th": "ทางเลือก",
+    "en": "A Small Detour",
+    "objective_th": "เริ่มที่อ่างแก้ว เลี้ยวสองครั้งแล้วไปถึงประตู มช. เพื่อสำเร็จ",
+    "objective_en": "Start at Ang Kaew. Turn twice, then reach CMU gate to finish.",
+    "twist": "Efficiency can take the morning off.",
+    "area": "Ang Kaew",
+    "id": "quests-19-02",
+    "type": "park walk"
+  },
+  {
+    "th": "ถึงพลาซ่า",
+    "en": "Plaza Bound",
+    "objective_th": "เริ่มที่อ่างแก้ว เดินไปถึงมาลินพลาซ่าโดยไม่กดวิ่งเพื่อสำเร็จ",
+    "objective_en": "Start at Ang Kaew. Reach Malin Plaza without pressing run to finish.",
+    "twist": "No prize for arriving breathless.",
+    "area": "Ang Kaew",
+    "id": "quests-19-04",
+    "type": "park walk"
+  },
+  {
+    "th": "ก้าวสลับ",
+    "en": "Changing Pace",
+    "objective_th": "เริ่มที่อ่างแก้ว เดินห้าก้าว หยุด แล้วเดินอีกห้าก้าวเพื่อสำเร็จ",
+    "objective_en": "Start at Ang Kaew. Walk five steps, pause, then walk five more.",
+    "twist": "A highly unofficial interval session.",
+    "area": "Ang Kaew",
+    "id": "quests-19-05",
+    "type": "park walk"
+  },
+  {
+    "th": "ไปนิมมาน",
+    "en": "Nimman Stroll",
+    "objective_th": "เริ่มที่อ่างแก้ว เดินไปถึงนิมมานโดยหยุดพักอย่างน้อยหนึ่งครั้งเพื่อสำเร็จ",
+    "objective_en": "Start at Ang Kaew. Reach Nimman, stopping at least once to finish.",
+    "twist": "The pause counts as progress.",
+    "area": "Ang Kaew",
+    "id": "quests-19-07",
+    "type": "park walk"
+  },
+  {
+    "th": "กลับตัว",
+    "en": "Turn Around",
+    "objective_th": "เริ่มที่อ่างแก้ว เดินสิบก้าวแล้วหันกลับเพื่อสำเร็จ",
+    "objective_en": "Start at Ang Kaew. Walk ten steps, then turn around to finish.",
+    "twist": "A decisive change of very little.",
+    "area": "Ang Kaew",
+    "id": "quests-19-08",
+    "type": "park walk"
+  },
+  {
+    "th": "วงสั้น",
+    "en": "Short Loop",
+    "objective_th": "เริ่มที่อ่างแก้ว เดินออกไปยี่สิบก้าวแล้วกลับจุดเริ่มต้นเพื่อสำเร็จ",
+    "objective_en": "Start at Ang Kaew. Walk twenty steps out, then return to your starting point.",
+    "twist": "An expedition with excellent turnaround time.",
+    "area": "Ang Kaew",
+    "id": "quests-19-10",
+    "type": "park walk"
+  }
+]

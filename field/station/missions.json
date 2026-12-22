@@ -1,0 +1,1172 @@
+[
+  {
+    "title": {
+      "th": "กระดิ่งกับคลื่นซ่า",
+      "en": "Bell and Hiss"
+    },
+    "opening": {
+      "th": "มาถึงประตู มอ ชอ แล้ว ช่วยฉันดูชุดวิทยุที่มีคนเอามาคืนหน่อยสิ",
+      "en": "At CMU’s main gate, help me inspect this returned radio kit."
+    },
+    "steps": [
+      {
+        "th": "ที่จุดรับคืนชุดวิทยุข้างประตูหลัก มช. เปิดชุดที่ส่งคืนแล้วหยิบเทปคาสเซ็ตสีแดง 1 ม้วน",
+        "en": "At the radio-kit return point beside CMU’s main gate, open the returned kit and take one red cassette."
+      },
+      {
+        "th": "ที่จุดรับคืน เปิดเทป 1 ครั้ง ฟังเสียงกระดิ่งต้นเพลงกับเสียงซ่า แล้วอ่านป้ายที่เขียนว่า “อ่างแก้ว ตอนเช้า”",
+        "en": "At the return point, play the tape once. Hear the opening bell and static, then read the label: “Ang Kaew, morning.”"
+      },
+      {
+        "th": "เดินไปอ่างแก้ว แล้ววางเครื่องบันทึก 1 เครื่องที่ม้านั่งริมอ่าง",
+        "en": "Walk to Ang Kaew Reservoir and place one recorder on the bench by the water."
+      }
+    ],
+    "success": {
+      "th": "ป้ายพาเรามาถูกที่แล้ว พรุ่งนี้เช้ามาฟังกันว่าอ่างแก้วมีเสียงอะไรบ้าง",
+      "en": "The label led us here. Tomorrow morning, let’s listen."
+    },
+    "retry": {
+      "th": "ถ้าพลาด ให้เริ่มใหม่ที่จุดรับคืนข้างประตูหลัก แล้วหยิบเทป เปิดฟัง และเดินไปอ่างแก้วอีกครั้ง",
+      "en": "If you miss an objective, retry from the return point beside the main gate: take the tape, play it, and walk to Ang Kaew again."
+    },
+    "id": "mission-00",
+    "chapter": 1,
+    "start": "CMU main gate",
+    "end": "Ang Kaew Reservoir",
+    "previous": null,
+    "next": "mission-01",
+    "speaker": "Nok"
+  },
+  {
+    "title": {
+      "th": "ทางอ้อมเสียงซ่า",
+      "en": "The Hissing Detour"
+    },
+    "opening": {
+      "th": "ไปเอาเสียงเช้าที่อ่างแก้วกัน หวังว่าเครื่องอัดจะตื่นเช้ากว่าฉันนะ",
+      "en": "Let’s collect the lake recording. Hope it woke before me."
+    },
+    "steps": [
+      {
+        "th": "ที่อ่างแก้ว หยิบเครื่องอัดที่ฝากไว้เมื่อคืนและเก็บเสียงยามเช้า 1 ไฟล์",
+        "en": "At Ang Kaew Reservoir, retrieve the recorder left overnight and collect its one morning recording."
+      },
+      {
+        "th": "เดินตามเสียงซ่าจากอ่างแก้วไปจนถึงแยกเมญ่า",
+        "en": "Walk from Ang Kaew Reservoir, following the hiss to MAYA intersection."
+      },
+      {
+        "th": "ที่แยกเมญ่า สำรวจต้นเสียงซ่าและพบสายเคเบิลชำรุด 1 เส้น",
+        "en": "At MAYA intersection, inspect the source of the hiss and find one damaged cable."
+      }
+    ],
+    "success": {
+      "th": "เจอสายแล้ว แถวตลาดข้างหน้าอาจมีคนช่วยเราได้",
+      "en": "There’s our cable. Someone near the market might help us."
+    },
+    "retry": {
+      "th": "หากหาแยกไม่เจอ ให้กลับไปจุดตรวจที่อ่างแก้ว แล้วเดินตามเสียงซ่าอีกครั้ง",
+      "en": "If you lose the crossing, return to the Ang Kaew checkpoint and follow the hiss again."
+    },
+    "id": "mission-01",
+    "chapter": 1,
+    "start": "Ang Kaew Reservoir",
+    "end": "MAYA intersection",
+    "previous": "mission-00",
+    "next": "mission-02",
+    "speaker": "Ton"
+  },
+  {
+    "title": {
+      "th": "สายสีส้ม",
+      "en": "Orange Line"
+    },
+    "opening": {
+      "th": "สายตรงนี้ดูไม่ไหวแล้วนะ ช่วยกันหาคนใจดีแถวนี้เถอะ",
+      "en": "That cable has seen better mornings. Let’s find a helpful neighbour."
+    },
+    "steps": [
+      {
+        "th": "เดินจากแยกเมญ่าไปยังทางเข้ามาลินพลาซ่า แล้วคุยกับเพื่อนบ้านที่กำลังยกกล่อง",
+        "en": "Walk from MAYA intersection to the Malin Plaza entrance and speak to the neighbour carrying a box."
+      },
+      {
+        "th": "ช่วยเพื่อนบ้านยกกล่องหนึ่งใบไปวางที่แผงอะไหล่ แล้วรับกระดาษกับดินสอเป็นการตอบแทน",
+        "en": "Help the neighbour carry one box to the spare-parts stall, then accept paper and a pencil in return."
+      },
+      {
+        "th": "วาดสายที่ชำรุดหนึ่งภาพ แล้วแลกภาพนั้นกับสายสีส้มแบบเดียวกันที่แผงอะไหล่",
+        "en": "Sketch the damaged cable, then trade the sketch for an identical orange cable at the spare-parts stall."
+      }
+    ],
+    "success": {
+      "th": "เยี่ยมเลย สายได้แล้ว ทีนี้กลับไปดูชุดวิทยุกันต่อ",
+      "en": "Nice work. We have the cable; let’s check the radio kit next."
+    },
+    "retry": {
+      "th": "ถ้าพลาด ให้กลับไปเริ่มที่จุดตรวจทางเข้ามาลินพลาซ่า แล้วช่วยยกกล่องก่อนวาดภาพและแลกสายอีกครั้ง",
+      "en": "If you miss a step, retry from the Malin Plaza entrance checkpoint. Carry the box, then sketch and trade again."
+    },
+    "id": "mission-02",
+    "chapter": 1,
+    "start": "MAYA intersection",
+    "end": "Malin Plaza",
+    "previous": "mission-01",
+    "next": "mission-03",
+    "speaker": "Pim"
+  },
+  {
+    "title": {
+      "th": "รอยหมึก รอยเสียง",
+      "en": "Ink and Echo"
+    },
+    "opening": {
+      "th": "ได้สายสีส้มมาแล้ว ทีนี้ลองฟังกันว่าตลาดมีเสียงอะไรซ่อนอยู่",
+      "en": "We have the orange cable; now let's hear what the market hides."
+    },
+    "steps": [
+      {
+        "th": "ที่มาลินพลาซ่า ตรวจใบเสร็จในชุดวิทยุเพื่อหาชื่อร้านพิมพ์บนซองเทป",
+        "en": "At Malin Plaza, inspect the receipt in the radio kit to find the tape sleeve printer's name."
+      },
+      {
+        "th": "เดินไปถนนนิมมานเหมินท์ แล้วบันทึกเสียงริมทางหนึ่งคลิปด้วยเครื่องบันทึก",
+        "en": "Walk to Nimman Road and capture one field recording of the street."
+      },
+      {
+        "th": "เดินไปวัน นิมมาน ตามชื่อบนใบเสร็จหาร้านพิมพ์ในทางเดินซุ้มอิฐ แล้วคุยกับคนเฝ้าร้าน",
+        "en": "Walk to One Nimman, follow the receipt's name to the print booth in the brick arcade, and speak to its attendant."
+      }
+    ],
+    "success": {
+      "th": "เจอร้านแล้ว เสียงถนนก็ติดมาเพียบ หวังว่าหมึกจะพูดเก่งน้อยกว่านะ",
+      "en": "We found the booth; hopefully its ink talks less than traffic."
+    },
+    "retry": {
+      "th": "ถ้าคลิปไม่ถูกบันทึก ให้กลับไปจุดบันทึกเสียงบนถนนนิมมานเหมินท์แล้วอัดอีกครั้ง",
+      "en": "If the clip does not save, return to the recording point on Nimman Road and try again."
+    },
+    "id": "mission-03",
+    "chapter": 1,
+    "start": "Malin Plaza",
+    "end": "One Nimman",
+    "previous": "mission-02",
+    "next": "mission-04",
+    "speaker": "Som"
+  },
+  {
+    "title": {
+      "th": "ปลอกเทปเว้นว่าง",
+      "en": "Sleeve of Silence"
+    },
+    "opening": {
+      "th": "ปลอกใหม่รออยู่ที่ซุ้มอิฐ วันนิมมานไปกันเถอะ เดี๋ยวกระดาษคิดถึงเรา",
+      "en": "The new sleeve awaits at One Nimman. Paper gets lonely."
+    },
+    "steps": [
+      {
+        "th": "ที่ซุ้มพิมพ์ใต้ซุ้มอิฐ วันนิมมาน รับปลอกเทปที่พิมพ์ใหม่ 1 ใบ",
+        "en": "At the brick-arcade print booth in One Nimman, collect one reprinted sleeve."
+      },
+      {
+        "th": "เดินนำปลอกเทปไปยังประตูหลักมหาวิทยาลัยเชียงใหม่",
+        "en": "Walk with the sleeve to the Chiang Mai University main gate."
+      },
+      {
+        "th": "ที่ประตูหลัก เปิดดูปลอกเทปเพื่อเผยช่องว่างสำหรับเสียง 4 ช่องและสัญลักษณ์กระดิ่งที่ยังว่างอยู่ 1 จุด",
+        "en": "At the main gate, inspect the sleeve to reveal four blank sound spaces and one empty bell symbol."
+      }
+    ],
+    "success": {
+      "th": "มีช่องเสียงสี่ช่องกับกระดิ่งว่างหนึ่งดวง มหาวิทยาลัยคงมีการบ้านให้เราแล้ว",
+      "en": "Four sound spaces and an empty bell. Campus has homework for us."
+    },
+    "retry": {
+      "th": "หากยังเปิดดูปลอกไม่ได้ ให้กลับจุดตรวจที่ซุ้มพิมพ์ รับปลอกอีกครั้ง แล้วเดินไปประตูหลัก",
+      "en": "If the sleeve cannot be inspected, return to the print-booth checkpoint, collect it again, and walk to the main gate."
+    },
+    "id": "mission-04",
+    "chapter": 1,
+    "start": "One Nimman",
+    "end": "CMU main gate",
+    "previous": "mission-03",
+    "next": "mission-05",
+    "speaker": "Lek"
+  },
+  {
+    "title": {
+      "th": "ตามล้อไปฟัง",
+      "en": "Follow the Wheels"
+    },
+    "opening": {
+      "th": "ปลอกที่พิมพ์มาใหม่มีช่องว่างสี่ช่อง ลองตามจักรยานไปหาเสียงแรกกัน",
+      "en": "Four blanks on the sleeve. Let’s follow those bikes."
+    },
+    "steps": [
+      {
+        "th": "ที่ประตูหลัก มช. กดดูปลอกเทปพิมพ์ใหม่ แล้วสังเกตช่องเสียงว่างสี่ช่องกับสัญลักษณ์กระดิ่งที่ยังว่างอยู่",
+        "en": "At CMU Main Gate, inspect the reprinted sleeve. Note the four blank sound spaces and empty bell symbol."
+      },
+      {
+        "th": "เดินตามนักปั่นยามเช้าจากประตูหลักไปตามถนนในมหาวิทยาลัยจนถึงอ่างแก้ว",
+        "en": "Follow the early cyclists on foot from the main gate along Campus Road to Ang Kaew Reservoir."
+      },
+      {
+        "th": "ที่อ่างแก้ว เดินหาจุดเงียบห่างจากทางจักรยาน แล้วกดทำเครื่องหมายจุดฟังหนึ่งจุด",
+        "en": "At Ang Kaew Reservoir, find a quiet place away from the cycle path and mark one listening spot."
+      }
+    ],
+    "success": {
+      "th": "ตรงนี้เงียบดีนะ ไว้ฟังเสียงแรกกัน จักรยานคงไม่บ่นหรอก",
+      "en": "Good spot. Let’s listen here; the bicycles won’t complain."
+    },
+    "retry": {
+      "th": "ถ้าพลาดกลุ่มนักปั่น ให้กลับไปที่จุดตรวจประตูหลัก มช. แล้วเริ่มตามกลุ่มถัดไป",
+      "en": "If you lose the cyclists, return to the CMU Main Gate checkpoint and follow the next group."
+    },
+    "id": "mission-05",
+    "chapter": 2,
+    "start": "CMU main gate",
+    "end": "Ang Kaew Reservoir",
+    "previous": "mission-04",
+    "next": "mission-06",
+    "speaker": "Ton"
+  },
+  {
+    "title": {
+      "th": "ทางอ้อมของเสียง",
+      "en": "The Sound Detour"
+    },
+    "opening": {
+      "th": "ทางอ้อมเช้านี้อาจมีเสียงที่เราตามหาอยู่นะ",
+      "en": "This detour might have the sound we need."
+    },
+    "steps": [
+      {
+        "th": "เดินจากจุดฟังเงียบ ๆ ไปตามทางอ้อมเลียบอ่างแก้วจนถึงริมฝั่ง",
+        "en": "Walk from the quiet listening spot along the Ang Kaew Reservoir detour to the shore."
+      },
+      {
+        "th": "บันทึกเสียงระลอกน้ำที่ริมอ่างแก้วนาน 5 วินาที",
+        "en": "Record 5 seconds of water ripples at Ang Kaew Reservoir."
+      },
+      {
+        "th": "เดินผ่านประตูมหาวิทยาลัยฝั่งถนนห้วยแก้วไปยังแยกเมญ่า บันทึกเสียงสัญญาณข้ามถนน 5 วินาที แล้วต่อจากเสียงน้ำโดยเว้นช่วงไม่เกิน 2 วินาที",
+        "en": "Walk through the campus gate on Huay Kaew Road to MAYA intersection. Record the crossing signal for 5 seconds, then place it no more than 2 seconds after the water sample."
+      }
+    ],
+    "success": {
+      "th": "ได้สองเสียงแล้ว คราวนี้ไปฟังเสียงบานประตูตลาดกัน",
+      "en": "Two sounds down. Let's listen for market shutters next."
+    },
+    "retry": {
+      "th": "ถ้าเสียงไม่ชัดหรือช่วงต่อยาวเกินไป ให้กลับไปยังจุดบันทึกที่ริมอ่างแก้ว อัดเสียงน้ำใหม่ แล้วทำต่อจากขั้นตอนที่สอง",
+      "en": "If a recording is unclear or the transition is too long, return to the checkpoint at Ang Kaew Reservoir, record the water again, and resume from step two."
+    },
+    "id": "mission-06",
+    "chapter": 2,
+    "start": "Ang Kaew Reservoir",
+    "end": "MAYA intersection",
+    "previous": "mission-05",
+    "next": "mission-07",
+    "speaker": "Pim"
+  },
+  {
+    "title": {
+      "th": "ศึกเปิดบาน",
+      "en": "Shutter Showdown"
+    },
+    "opening": {
+      "th": "มาถึงแยกเมญ่าแล้ว เอาสองเสียงนั้นไปชวนเพื่อนบ้านช่วยกัน",
+      "en": "At MAYA intersection, let’s use those two samples to earn a neighbour’s help."
+    },
+    "steps": [
+      {
+        "th": "เดินจากแยกเมญ่าไปยังมาลินพลาซ่า",
+        "en": "Walk from MAYA intersection to Malin Plaza."
+      },
+      {
+        "th": "ที่มาลินพลาซ่า เปิดตัวอย่างเสียงน้ำกระเพื่อมและเสียงสัญญาณข้ามถนนให้ป้านวล เพื่อนบ้านวัยผู้ใหญ่ ฟังอย่างละหนึ่งครั้ง",
+        "en": "At Malin Plaza, play the water-ripple and crossing-signal samples once each to Auntie Nuan, an adult neighbour."
+      },
+      {
+        "th": "ร่วมแข่งเปิดบานร้านกับป้านวลที่มาลินพลาซ่า กดเปิดให้ตรงจังหวะสัญญาณสามครั้งเพื่อรับความช่วยเหลือจากเธอ",
+        "en": "Join Auntie Nuan’s shutter-opening contest at Malin Plaza. Open the shutter on three signal beats to earn her help."
+      }
+    ],
+    "success": {
+      "th": "ป้านวลยอมช่วยแล้ว ไปทางซุ้มโค้งกัน หูฉันยังว่างอยู่",
+      "en": "Nuan’s on board. Let’s head for the arches; my ears are available."
+    },
+    "retry": {
+      "th": "ถ้าพลาดจังหวะ ให้เริ่มใหม่จากจุดตรวจที่มาลินพลาซ่า แล้วเปิดสองตัวอย่างให้ป้านวลฟังอีกครั้งก่อนแข่ง",
+      "en": "If you miss a beat, retry from the Malin Plaza checkpoint. Replay both samples to Auntie Nuan before entering the contest again."
+    },
+    "id": "mission-07",
+    "chapter": 2,
+    "start": "MAYA intersection",
+    "end": "Malin Plaza",
+    "previous": "mission-06",
+    "next": "mission-08",
+    "speaker": "Som"
+  },
+  {
+    "title": {
+      "th": "จังหวะใต้ซุ้ม",
+      "en": "Under the Arches"
+    },
+    "opening": {
+      "th": "จากมาลินพลาซ่าไปฟังเสียงเช้ากัน เทปยังขาดท่อนแรกอยู่",
+      "en": "From Malin Plaza, let’s find the tape’s missing morning."
+    },
+    "steps": [
+      {
+        "th": "ที่มาลินพลาซ่า บันทึกเสียงเครื่องบดกาแฟต่อเนื่อง 10 วินาที",
+        "en": "At Malin Plaza, record 10 continuous seconds of coffee grinder rhythm."
+      },
+      {
+        "th": "เดินไปทางเข้ามหาวิทยาลัยเชียงใหม่ แล้วบันทึกเสียงก้าวเท้าตอนเช้า 10 วินาที",
+        "en": "Walk to the Chiang Mai University entrance and record 10 seconds of morning footsteps."
+      },
+      {
+        "th": "เดินไปใต้ซุ้มโค้งที่วันนิมมาน แล้วเคาะตามจังหวะเครื่องบดให้ตรงกัน 8 จังหวะ",
+        "en": "Walk under the arches at One Nimman and match eight beats to the grinder’s tempo."
+      }
+    ],
+    "success": {
+      "th": "เข้าจังหวะแล้ว เก็บเสียงไว้ก่อน เดี๋ยวค่อยไปต่อที่ประตู",
+      "en": "That’s the rhythm! Keep those recordings handy for the gate."
+    },
+    "retry": {
+      "th": "ถ้าเคาะไม่ตรง ให้เริ่มใหม่จากจุดบันทึกใต้ซุ้มโค้ง โดยยังเก็บเสียงที่อัดไว้",
+      "en": "If the beats don’t match, retry from the checkpoint under the arches; your recordings are saved."
+    },
+    "id": "mission-08",
+    "chapter": 2,
+    "start": "Malin Plaza",
+    "end": "One Nimman",
+    "previous": "mission-07",
+    "next": "mission-09",
+    "speaker": "Lek"
+  },
+  {
+    "title": {
+      "th": "เสียงเช้าที่ประตู",
+      "en": "Morning at the Gate"
+    },
+    "opening": {
+      "th": "เอามิกซ์ไปส่งกันเถอะ เช้านี้ติดอยู่ในเทปเรียบร้อยแล้ว",
+      "en": "Let’s deliver the mix; morning is safely on tape."
+    },
+    "steps": [
+      {
+        "th": "ที่วันนิมมาน หยิบมิกซ์เสียงยามเช้าที่ทำเสร็จแล้ว 1 ชุด",
+        "en": "At One Nimman, pick up the finished morning mix."
+      },
+      {
+        "th": "เดินจากวันนิมมานไปยังประตูหลักมหาวิทยาลัยเชียงใหม่",
+        "en": "Walk from One Nimman to the CMU main gate."
+      },
+      {
+        "th": "ที่ประตูหลักมหาวิทยาลัยเชียงใหม่ ส่งมิกซ์ 1 ชุด แล้วฟังเสียงรถบรรทุกสั่นที่ปลดล็อกบนเทป",
+        "en": "At the CMU main gate, deliver the mix and listen to the unlocked truck rattle on the tape."
+      }
+    ],
+    "success": {
+      "th": "ส่งเรียบร้อย ฟังสิ เทปมีเสียงรถสั่นแถมมาด้วย",
+      "en": "Delivered! Listen, the tape threw in a rattling truck."
+    },
+    "retry": {
+      "th": "หากส่งไม่สำเร็จ ให้เริ่มใหม่จากจุดบันทึกที่วันนิมมาน หยิบมิกซ์แล้วนำไปส่งที่ประตูหลักอีกครั้ง",
+      "en": "If delivery fails, restart at the One Nimman checkpoint, pick up the mix, and deliver it to the main gate again."
+    },
+    "id": "mission-09",
+    "chapter": 2,
+    "start": "One Nimman",
+    "end": "CMU main gate",
+    "previous": "mission-08",
+    "next": "mission-10",
+    "speaker": "Win"
+  },
+  {
+    "title": {
+      "th": "เสียงกุกกักยามบ่าย",
+      "en": "The Afternoon Rattle"
+    },
+    "opening": {
+      "th": "ส่งมิกซ์เช้าแล้ว เทปก็ปล่อยเสียงกุกกักออกมาอีกจนได้",
+      "en": "Morning mix delivered, and the tape has rattled awake again."
+    },
+    "steps": [
+      {
+        "th": "จากประตูหลัก มช. เดินไปยังจุดจอดรถแดงหน้ามหาวิทยาลัย",
+        "en": "Walk from the CMU main gate to the red truck stop outside campus."
+      },
+      {
+        "th": "ขอให้คนขับสาธิตเสียงกุกกักของม้านั่ง แล้วบันทึกเสียงไว้ 1 คลิป",
+        "en": "Ask a driver to demonstrate the bench rattle, then record one clip."
+      },
+      {
+        "th": "เดินไปอ่างแก้วและถามผู้โดยสาร 1 คนว่าจำรถที่ส่งเสียงบนเทปได้อย่างไร",
+        "en": "Walk to Ang Kaew Reservoir and ask one passenger to describe the truck heard on the tape."
+      }
+    ],
+    "success": {
+      "th": "คำบอกเล่านี้พาเราไปต่อได้ หวังว่ารถจะจำเราไม่ได้นะ",
+      "en": "That description gives us a lead; hope the truck forgets us."
+    },
+    "retry": {
+      "th": "หากพลาด ให้เริ่มใหม่จากจุดบันทึกที่ประตูหลัก มช. แล้วสาธิตเสียงและเก็บคำบอกเล่าอีกครั้ง",
+      "en": "If you miss an objective, restart at the CMU main gate checkpoint, then record the demonstration and collect the description again."
+    },
+    "id": "mission-10",
+    "chapter": 3,
+    "start": "CMU main gate",
+    "end": "Ang Kaew Reservoir",
+    "previous": "mission-09",
+    "next": "mission-11",
+    "speaker": "Pim"
+  },
+  {
+    "title": {
+      "th": "ลายทางพาไป",
+      "en": "Follow the Stripes"
+    },
+    "opening": {
+      "th": "รถติดก็มีจังหวะนะ ตามทางอ้อมไปด้วยกันเถอะ",
+      "en": "Even traffic has a rhythm. Follow the detour with me."
+    },
+    "steps": [
+      {
+        "th": "เดินจากอ่างแก้วตามป้ายทางอ้อมไปถึงประตูเหนือมหาวิทยาลัย",
+        "en": "Walk from Ang Kaew Reservoir along the detour signs to the campus north gate."
+      },
+      {
+        "th": "เดินต่อจากประตูเหนือไปยังทางข้ามถนนห้วยแก้ว",
+        "en": "Walk from the north gate to the Huay Kaew Road crossing."
+      },
+      {
+        "th": "ที่แยกเมญ่า เปรียบเทียบผ้าเบาะรถแดงกับคำบอกเล่าของผู้โดยสาร แล้วเลือกรถที่มีเบาะลายทางสีน้ำเงิน",
+        "en": "At MAYA intersection, compare the red trucks’ seat fabrics with the passenger’s description. Select the truck with blue-striped seats."
+      }
+    ],
+    "success": {
+      "th": "คันนี้แหละ ลายตรงกัน ไว้รถจอดแล้วค่อยดูม้านั่งกัน",
+      "en": "That’s our truck. Let’s look at the bench once it parks."
+    },
+    "retry": {
+      "th": "ถ้าเลือกรถผิด ให้เริ่มใหม่ที่จุดตรวจทางข้ามถนนห้วยแก้ว แล้วไปเปรียบเทียบผ้าเบาะอีกครั้ง",
+      "en": "If you select the wrong truck, retry from the Huay Kaew Road crossing checkpoint and compare the seat fabrics again."
+    },
+    "id": "mission-11",
+    "chapter": 3,
+    "start": "Ang Kaew Reservoir",
+    "end": "MAYA intersection",
+    "previous": "mission-10",
+    "next": "mission-12",
+    "speaker": "Som"
+  },
+  {
+    "title": {
+      "th": "จังหวะม้านั่ง",
+      "en": "Bench Beat"
+    },
+    "opening": {
+      "th": "เจอรถคันที่ใช่แล้ว มาลองฟังม้านั่งมันบ่นกัน",
+      "en": "You found the right truck. Let’s hear its bench complain."
+    },
+    "steps": [
+      {
+        "th": "เดินจากแยกเมญ่าไปหารถแดงที่จอดอยู่ แล้วขอเพื่อนบ้านช่วยฟังเสียง",
+        "en": "Walk from MAYA intersection to the parked red truck and ask the neighbour to help listen."
+      },
+      {
+        "th": "ขณะรถจอดอยู่ ทดลองขยับม้านั่งไม้ที่หลวม แล้วบันทึกเสียงสั่นหนึ่งตัวอย่าง",
+        "en": "While the truck is parked, test its loose wooden bench and record one sample of the rattle."
+      },
+      {
+        "th": "เดินไปมาลินพลาซ่ากับเพื่อนบ้าน แล้วเปิดตัวอย่างเสียงให้ช่างประจำตลาดฟัง",
+        "en": "Walk with the neighbour to Malin Plaza and play the sample to the market mechanic."
+      }
+    ],
+    "success": {
+      "th": "ช่างฟังออกแล้ว ทีนี้เรามาหาทางหยุดเสียงบ่นกัน",
+      "en": "The mechanic recognises it. Now let’s quiet that complaint."
+    },
+    "retry": {
+      "th": "ถ้าตัวอย่างเสียงไม่ชัด ให้กลับไปที่จุดตรวจรถแดงซึ่งจอดอยู่ แล้วบันทึกเสียงม้านั่งใหม่ก่อนนำไปให้ช่าง",
+      "en": "If the sample is unclear, return to the parked-truck checkpoint, record the bench again, and bring it to the mechanic."
+    },
+    "id": "mission-12",
+    "chapter": 3,
+    "start": "MAYA intersection",
+    "end": "Malin Plaza",
+    "previous": "mission-11",
+    "next": "mission-13",
+    "speaker": "Lek"
+  },
+  {
+    "title": {
+      "th": "จังหวะเบาะหลวม",
+      "en": "The Loose Bench Beat"
+    },
+    "opening": {
+      "th": "มาลินพลาซ่ามีคำตอบแล้ว แต่หูเธอยังต้องทำงานอีกหน่อย",
+      "en": "Malin Plaza has answers, but your ears aren't off duty."
+    },
+    "steps": [
+      {
+        "th": "เดินไปหาเมฆ ช่างประจำตลาดในมาลินพลาซ่า แล้วรับแหวนยาง 2 วงสำหรับยึดเบาะรถแดง",
+        "en": "Walk to Mek, the market mechanic at Malin Plaza, and collect 2 rubber washers for the red truck's bench."
+      },
+      {
+        "th": "ขับรถแดงไปจอดข้างลานวันนิมมาน แล้วบันทึกเสียงเบาะสั่นก่อนซ่อม 1 คลิป",
+        "en": "Drive the red truck to the courtyard at One Nimman. While parked, record 1 clip of the bench rattling before repair."
+      },
+      {
+        "th": "ใส่แหวนยางทั้ง 2 วง แล้วบันทึกเสียงเบาะหลังซ่อม 1 คลิป เปรียบเทียบทั้งสองคลิปเพื่อเก็บจังหวะช่วงบ่าย",
+        "en": "Fit both washers, then record 1 clip of the repaired bench. Compare the two clips to capture the afternoon rhythm."
+      }
+    ],
+    "success": {
+      "th": "จังหวะบ่ายได้แล้ว รถก็เงียบลง เหลือพาเขากลับบ้าน",
+      "en": "There's our afternoon rhythm. Now the truck needs its ride home."
+    },
+    "retry": {
+      "th": "ถ้าเปรียบเทียบคลิปไม่สำเร็จ ให้เริ่มใหม่จากจุดจอดข้างลานวันนิมมาน แล้วบันทึกเสียงก่อนและหลังใส่แหวนยางอีกครั้ง",
+      "en": "If the comparison fails, retry from the parking checkpoint by the One Nimman courtyard. Record the before and after clips again."
+    },
+    "id": "mission-13",
+    "chapter": 3,
+    "start": "Malin Plaza",
+    "end": "One Nimman",
+    "previous": "mission-12",
+    "next": "mission-14",
+    "speaker": "Win"
+  },
+  {
+    "title": {
+      "th": "จังหวะส่งท้าย",
+      "en": "The Last Rattle"
+    },
+    "opening": {
+      "th": "แหวนรองช่วยไว้ได้เยอะเลยนะ ไปส่งรถกับจังหวะบ่ายกัน",
+      "en": "Those washers earned their keep. Let’s deliver the afternoon rhythm."
+    },
+    "steps": [
+      {
+        "th": "ที่วันนิมมาน เดินไปขึ้นรถแดงที่ซ่อมม้านั่งเรียบร้อยแล้ว",
+        "en": "At One Nimman, walk to the red truck with its repaired bench."
+      },
+      {
+        "th": "ขับรถไปอู่สมมติข้างประตูหลัก มช. แล้วส่งคืนรถหนึ่งคัน",
+        "en": "Drive to the fictional depot beside CMU main gate and return the truck."
+      },
+      {
+        "th": "เดินไปที่ประตูหลัก มช. แล้วส่งไฟล์บันทึกจังหวะบ่ายหนึ่งไฟล์ให้ผู้รับ",
+        "en": "Walk to CMU main gate and hand the afternoon percussion recording to the recipient."
+      }
+    ],
+    "success": {
+      "th": "ส่งครบแล้ว เมฆทางตลาดนั่นดูเหมือนกำลังซ้อมเข้าจังหวะนะ",
+      "en": "Delivery complete. Those clouds over the market look ready to join in."
+    },
+    "retry": {
+      "th": "ถ้าส่งไม่สำเร็จ ให้เริ่มใหม่จากจุดตรวจที่อู่ คืนรถก่อน แล้วค่อยนำไฟล์ไปส่งที่ประตูหลัก มช.",
+      "en": "If delivery fails, restart at the depot checkpoint. Return the truck, then deliver the recording at CMU main gate."
+    },
+    "id": "mission-14",
+    "chapter": 3,
+    "start": "One Nimman",
+    "end": "CMU main gate",
+    "previous": "mission-13",
+    "next": "mission-15",
+    "speaker": "Nok"
+  },
+  {
+    "title": {
+      "th": "จังหวะหลบฝน",
+      "en": "Beat the Rain"
+    },
+    "opening": {
+      "th": "ส่งเสียงรถไว้ที่ประตูแล้ว ไปหาจังหวะตลาดกันก่อนฝนจะมา",
+      "en": "The truck rhythm is delivered. Let’s find the market beat before rain."
+    },
+    "steps": [
+      {
+        "th": "เดินจากประตูหลัก มช. ไปตลาดสมมติลานใบสัก แล้วคุยกับแม่ครัวหนึ่งคนเพื่อหาเบาะแสเรื่องเครื่องครัวที่ยืมมาทำจังหวะได้",
+        "en": "Walk from CMU Main Gate to fictional Teak Leaf Market. Speak to one cook for a lead on kitchen gear you can borrow for percussion."
+      },
+      {
+        "th": "รับผ้าคลุมกันฝนหนึ่งผืนจากแม่ครัว แล้วเดินไปอ่างแก้วพร้อมเครื่องบันทึก",
+        "en": "Take one rain cover from the cook and walk to Ang Kaew Reservoir with the recorder."
+      },
+      {
+        "th": "ที่อ่างแก้ว ใช้ผ้าคลุมป้องกันเครื่องบันทึกทันทีที่ฝนหยดแรกตก",
+        "en": "At Ang Kaew Reservoir, use the cover to protect the recorder as the first drops fall."
+      }
+    ],
+    "success": {
+      "th": "เครื่องรอดแล้ว โสมว่าเบาะแสเครื่องครัวนั่นคุ้มเดินลุยฝนหน่อยนะ",
+      "en": "Recorder saved. That kitchen-gear lead was worth a little rain."
+    },
+    "retry": {
+      "th": "ถ้าเครื่องบันทึกเปียก ให้เริ่มใหม่ที่จุดตรวจตลาดลานใบสัก รับผ้าคลุมอีกครั้ง แล้วกลับไปอ่างแก้ว",
+      "en": "If the recorder gets wet, restart at the Teak Leaf Market checkpoint, take the cover again, and return to Ang Kaew."
+    },
+    "id": "mission-15",
+    "chapter": 4,
+    "start": "CMU main gate",
+    "end": "Ang Kaew Reservoir",
+    "previous": "mission-14",
+    "next": "mission-16",
+    "speaker": "Som"
+  },
+  {
+    "title": {
+      "th": "จังหวะอ้อมฝน",
+      "en": "The Rain Detour"
+    },
+    "opening": {
+      "th": "เครื่องอัดรอดแล้ว ทีนี้ไปหาจังหวะฝนกัน",
+      "en": "The recorder’s safe. Now let’s catch the rain’s rhythm."
+    },
+    "steps": [
+      {
+        "th": "ที่อ่างแก้ว รับร่มยืมหนึ่งคันจากเล็ก แล้วเดินตามทางเบี่ยงในร่มไปยังประตูมหาวิทยาลัยถนนห้วยแก้ว",
+        "en": "At Ang Kaew Reservoir, take one borrowed umbrella from Lek and follow the sheltered detour to the Huay Kaew campus gate."
+      },
+      {
+        "th": "ที่ประตูถนนห้วยแก้ว กางร่มแล้วยื่นออกไปรับฝน อัดเสียงเม็ดฝนกระทบร่มเป็นเวลา 10 วินาที โดยเก็บเครื่องอัดไว้ใต้ชายคา",
+        "en": "At the Huay Kaew gate, open the umbrella into the rain and record 10 seconds of raindrops on it, keeping the recorder under the awning."
+      },
+      {
+        "th": "เช็ดร่มให้แห้งใต้ชายคา แล้วเดินไปแยกเมญ่า ส่งร่มและไฟล์เสียงให้เล็กที่จุดข้ามถนน",
+        "en": "Dry the umbrella under the awning, then walk to MAYA intersection and hand Lek the dry umbrella and the recording at the crossing."
+      }
+    ],
+    "success": {
+      "th": "เก่งมาก ร่มแห้ง แถมฝนยังอัดจังหวะฝากเราไว้ด้วย",
+      "en": "Nice work. The umbrella’s dry, and the rain kept time."
+    },
+    "retry": {
+      "th": "ถ้าร่มหรือเครื่องอัดเปียกก่อนถึงจุดข้าม ให้กลับไปเริ่มใหม่ที่ประตูถนนห้วยแก้ว อัดเสียงอีกครั้งและเช็ดร่มให้แห้งก่อนออกเดิน",
+      "en": "If the umbrella or recorder gets wet before the crossing, retry from the Huay Kaew gate: record again and dry the umbrella before walking."
+    },
+    "id": "mission-16",
+    "chapter": 4,
+    "start": "Ang Kaew Reservoir",
+    "end": "MAYA intersection",
+    "previous": "mission-15",
+    "next": "mission-17",
+    "speaker": "Lek"
+  },
+  {
+    "title": {
+      "th": "ครัวรอจังหวะ",
+      "en": "The Waiting Kitchen"
+    },
+    "opening": {
+      "th": "ร่มถึงแยกแบบแห้ง ๆ แล้ว เก่งมาก ไปช่วยตลาดกันต่อ",
+      "en": "The umbrella made it dry. Now let's help the market."
+    },
+    "steps": [
+      {
+        "th": "เดินจากแยกเมญ่าไปทางมาลินพลาซ่า แล้วคุยกับป้านวล แม่ครัวร้านสมมติริมทาง เพื่อถามว่าตลาดต้องการความช่วยเหลืออะไร",
+        "en": "Walk from MAYA intersection toward Malin Plaza and speak to Aunt Nuan, a cook at a fictional roadside stall, to ask what help the market needs."
+      },
+      {
+        "th": "เดินไปแผงเครื่องเสียงที่มาลินพลาซ่า แล้วตรวจไมโครโฟน 1 ตัวที่จมน้ำฝนจนบันทึกเสียงตลาดไม่ได้",
+        "en": "Walk to the sound stall at Malin Plaza and inspect the one rain-flooded microphone that can no longer record the market."
+      },
+      {
+        "th": "กลับไปคุยกับป้านวลที่มาลินพลาซ่า แล้วชวนเธอช่วยคิดเสียงเครื่องเคาะจากของในครัวแทนไมโครโฟนที่เสีย",
+        "en": "Return to Aunt Nuan at Malin Plaza and recruit her to improvise percussion with kitchen gear in place of the flooded microphone."
+      }
+    ],
+    "success": {
+      "th": "ป้านวลยอมช่วยแล้ว ครัวนี้มีหวังดังกว่าฝนอีกนะ",
+      "en": "Aunt Nuan's in. Her kitchen might just outplay the rain."
+    },
+    "retry": {
+      "th": "ถ้าคลาดขั้นตอนไหน ให้เริ่มใหม่ที่จุดตรวจแยกเมญ่า แล้วทำทั้งสามขั้นตามลำดับ",
+      "en": "If you miss a step, restart at the MAYA intersection checkpoint and complete all three steps in order."
+    },
+    "id": "mission-17",
+    "chapter": 4,
+    "start": "MAYA intersection",
+    "end": "Malin Plaza",
+    "previous": "mission-16",
+    "next": "mission-18",
+    "speaker": "Win"
+  },
+  {
+    "title": {
+      "th": "ครัวเคาะฝน",
+      "en": "Kitchen Rain"
+    },
+    "opening": {
+      "th": "ฝนกลบเสียงตลาดหมดเลย เอาเสียงครัวมาแทนกันไหม",
+      "en": "The rain drowned our market; shall we borrow the kitchen instead?"
+    },
+    "steps": [
+      {
+        "th": "ที่มาลินพลาซ่า คุยกับพ่อครัวที่ช่วยเรา แล้วยืมทัพพี กระชอน และชามโลหะ",
+        "en": "At Malin Plaza, speak to the cook helping us and borrow a ladle, a strainer, and a metal bowl."
+      },
+      {
+        "th": "ที่มาลินพลาซ่า จับคู่จังหวะเคาะของอุปกรณ์ทั้งสามกับจังหวะฝน แล้วอัดเสียงแต่ละชิ้นอย่างละหนึ่งครั้ง",
+        "en": "At Malin Plaza, match each utensil’s rhythm to the rain, then record each one once."
+      },
+      {
+        "th": "เดินจากมาลินพลาซ่าไปยังลานวันนิมมาน พร้อมนำอุปกรณ์ทั้งสามชิ้นและเสียงที่อัดไว้ไปด้วย",
+        "en": "Walk from Malin Plaza to the One Nimman courtyard, carrying all three utensils and the recordings."
+      }
+    ],
+    "success": {
+      "th": "เรามาถึงแล้ว ครัววงนี้ยังไม่ได้เก็บเครื่องนะ",
+      "en": "We made it; our kitchen orchestra isn't packing up yet."
+    },
+    "retry": {
+      "th": "ถ้าอัดเสียงไม่ครบ ให้กลับไปที่จุดตรวจมาลินพลาซ่า จับคู่จังหวะและอัดอุปกรณ์ทั้งสามใหม่ก่อนเดินไปลาน",
+      "en": "If a recording is missing, return to the Malin Plaza checkpoint, rematch and rerecord all three utensils, then walk to the courtyard."
+    },
+    "id": "mission-18",
+    "chapter": 4,
+    "start": "Malin Plaza",
+    "end": "One Nimman",
+    "previous": "mission-17",
+    "next": "mission-19",
+    "speaker": "Nok"
+  },
+  {
+    "title": {
+      "th": "ฝนเคาะจังหวะ",
+      "en": "Rain on the Beat"
+    },
+    "opening": {
+      "th": "เครื่องครัวครบสามชิ้นแล้ว เหลือแค่เอาเพลงฝนไปส่งกัน",
+      "en": "Three utensils, one rain movement. Let’s deliver them together."
+    },
+    "steps": [
+      {
+        "th": "ที่วันนิมมาน ตรวจจังหวะจากเครื่องครัวทั้ง 3 ชิ้นและเก็บบันทึกเสียงท่อนฝนที่เสร็จแล้ว",
+        "en": "At One Nimman, check all 3 utensil rhythms and collect the finished rain movement."
+      },
+      {
+        "th": "ขับรถจากวันนิมมานไปยังประตูหลักมหาวิทยาลัยเชียงใหม่",
+        "en": "Drive from One Nimman to the CMU main gate."
+      },
+      {
+        "th": "ที่จุดส่งมอบตรงประตูหลัก คืนเครื่องครัวทั้ง 3 ชิ้นและส่งบันทึกเสียงท่อนฝน 1 ชุด",
+        "en": "At the main-gate handover, return all 3 utensils and deliver 1 recording of the finished rain movement."
+      }
+    ],
+    "success": {
+      "th": "ฝนมาถึงแล้ว คราวนี้ไปฟังกันต่อว่าเพลงยังขาดเสียงอะไร",
+      "en": "The rain has arrived. Now let’s hear what’s still missing."
+    },
+    "retry": {
+      "th": "หากส่งไม่ครบ ให้กลับไปเริ่มที่จุดตรวจวันนิมมาน ตรวจเครื่องครัวทั้ง 3 ชิ้นและบันทึกเสียง แล้วนำไปส่งที่ประตูหลักอีกครั้ง",
+      "en": "If the handover is incomplete, retry from the One Nimman checkpoint. Check all 3 utensils and the recording, then deliver them at the main gate again."
+    },
+    "id": "mission-19",
+    "chapter": 4,
+    "start": "One Nimman",
+    "end": "CMU main gate",
+    "previous": "mission-18",
+    "next": "mission-20",
+    "speaker": "Ton"
+  },
+  {
+    "title": {
+      "th": "เสียงนำทาง",
+      "en": "A Sound to Follow"
+    },
+    "opening": {
+      "th": "เทปทั้งสี่อยู่ครบแล้ว เหลือแค่พาเสียงปรบมือไปซ้อมกัน",
+      "en": "All four tapes are here. Let’s bring some applause to rehearsal."
+    },
+    "steps": [
+      {
+        "th": "เดินจากประตูหน้ามหาวิทยาลัยเชียงใหม่ไปยังลานต้นหูกวาง",
+        "en": "Walk from the CMU main gate to Indian Almond Courtyard."
+      },
+      {
+        "th": "คุยกับมินที่ลานต้นหูกวางเพื่อรับเบาะแสเพื่อนที่รออยู่ริมอ่างแก้ว",
+        "en": "Speak to Min at Indian Almond Courtyard for a lead on the friends waiting by Ang Kaew."
+      },
+      {
+        "th": "เดินไปอ่างแก้ว แล้วบันทึกเสียงเพื่อนปรบมือหนึ่งครั้งสำหรับท่อนที่สี่",
+        "en": "Walk to Ang Kaew Reservoir and make one recording of the friends clapping for the fourth movement."
+      }
+    ],
+    "success": {
+      "th": "เสียงดีเลย ลองเอาไปต่อกันที่ทางข้ามนะ",
+      "en": "That sounds good. Let’s carry it on at the crossing."
+    },
+    "retry": {
+      "th": "หากบันทึกไม่สำเร็จ ให้กลับไปจุดตรวจที่ลานต้นหูกวาง คุยกับมินอีกครั้ง แล้วกลับมาบันทึกเสียงที่อ่างแก้ว",
+      "en": "If the recording fails, return to the Indian Almond Courtyard checkpoint, speak to Min again, then record at Ang Kaew."
+    },
+    "id": "mission-20",
+    "chapter": 5,
+    "start": "CMU main gate",
+    "end": "Ang Kaew Reservoir",
+    "previous": "mission-19",
+    "next": "mission-21",
+    "speaker": "Lek"
+  },
+  {
+    "title": {
+      "th": "โน้ตหลงทาง",
+      "en": "The Wandering Note"
+    },
+    "opening": {
+      "th": "ถือเทปทั้งสี่ม้วนนั้นไว้ดี ๆ ทางอ้อมของเรารออยู่",
+      "en": "Keep those four tapes close; our detour awaits."
+    },
+    "steps": [
+      {
+        "th": "เดินจากอ่างแก้วไปยังประตูหน้ามหาวิทยาลัยเชียงใหม่",
+        "en": "Walk from Ang Kaew Reservoir to the Chiang Mai University front gate."
+      },
+      {
+        "th": "เดินตามทางเท้าถนนห้วยแก้วไปยังทางข้ามที่แยกเมญ่า",
+        "en": "Follow the Huay Kaew Road sidewalk to the crossing at MAYA intersection."
+      },
+      {
+        "th": "ที่ทางข้าม รอสัญญาณคนข้ามแล้วอัดเสียงปรบมือสามครั้งให้ตรงกับนับถอยหลัง 3–2–1 จากนั้นใช้เครื่องเล่นแยกโน้ตเสียงสูงที่ขาดจากเทป",
+        "en": "At the crossing, wait for the pedestrian signal and record three claps in time with a 3–2–1 countdown. Then use the player to isolate the high note missing from the tape."
+      }
+    ],
+    "success": {
+      "th": "โน้ตสูงหลุดจากเทปไปได้ แต่หนีหูเธอไม่พ้นนะ",
+      "en": "That high note escaped the tape, but not your ears."
+    },
+    "retry": {
+      "th": "ถ้าปรบมือไม่ตรงจังหวะหรือแยกโน้ตไม่สำเร็จ ให้กลับไปยังจุดตรวจที่ทางข้ามแยกเมญ่า แล้วอัดใหม่",
+      "en": "If the claps are out of time or the note is not isolated, return to the MAYA intersection crossing checkpoint and record again."
+    },
+    "id": "mission-21",
+    "chapter": 5,
+    "start": "Ang Kaew Reservoir",
+    "end": "MAYA intersection",
+    "previous": "mission-20",
+    "next": "mission-22",
+    "speaker": "Win"
+  },
+  {
+    "title": {
+      "th": "เสียงใสสามใบ",
+      "en": "Three Bright Bells"
+    },
+    "opening": {
+      "th": "เสียงสูงนั่นยังติดหูนกอยู่เลย ลองตามหาแถวแยกเมญากัน",
+      "en": "That high note is still in my ear. Let's follow it."
+    },
+    "steps": [
+      {
+        "th": "จากแยกเมญา เดินไปตามเสียงสูงจนถึงร้านซ่อมจักรยานสมมติชื่อร้านล้อใจดี",
+        "en": "Walk from MAYA intersection, following the high note to the fictional Kind Wheel bicycle repair stall."
+      },
+      {
+        "th": "คุยกับเพื่อนบ้านที่ร้าน แล้วช่วยเก็บที่งัดยาง 3 อันให้เขา",
+        "en": "Speak with the neighbour at the stall and help collect three tyre levers."
+      },
+      {
+        "th": "ขอยืมกระดิ่งจักรยาน 3 ใบจากเพื่อนบ้าน แล้วเดินไปยังมาลินพลาซ่าพร้อมเทปบันทึกทั้ง 4 ม้วน",
+        "en": "Borrow three bicycle bells from the neighbour, then walk to Malin Plaza with all four recordings."
+      }
+    ],
+    "success": {
+      "th": "ได้กระดิ่งครบแล้ว ไปที่ลานกัน นกยังไม่ขอเดาว่าใบไหนใช่",
+      "en": "Three bells borrowed. At the courtyard, we'll let our ears decide."
+    },
+    "retry": {
+      "th": "หากยังไปต่อไม่ได้ ให้กลับไปที่ร้านล้อใจดี ตรวจว่าเก็บที่งัดยางครบ 3 อันและยืมกระดิ่งครบ 3 ใบ แล้วเดินไปมาลินพลาซ่าอีกครั้ง",
+      "en": "If you cannot continue, return to Kind Wheel. Check that you collected three tyre levers and borrowed three bells, then walk to Malin Plaza again."
+    },
+    "id": "mission-22",
+    "chapter": 5,
+    "start": "MAYA intersection",
+    "end": "Malin Plaza",
+    "previous": "mission-21",
+    "next": "mission-23",
+    "speaker": "Nok"
+  },
+  {
+    "title": {
+      "th": "โน้ตที่หายไป",
+      "en": "The Missing Note"
+    },
+    "opening": {
+      "th": "ระฆังสามใบพร้อมนะ ไปหาว่าใบไหนร้องตรงกัน",
+      "en": "Three bells ready? Let's find which one sings true."
+    },
+    "steps": [
+      {
+        "th": "เดินจากมาลินพลาซ่าไปลานซ้อมวันนิมมาน พร้อมระฆังทั้งสามใบ",
+        "en": "Walk from Malin Plaza to the One Nimman rehearsal courtyard with all three bells."
+      },
+      {
+        "th": "ที่ลานซ้อมวันนิมมาน เปิดซ้อมเสียงทั้งสี่แทร็ก แล้วบันทึกเสียงซ้อมหนึ่งครั้ง",
+        "en": "At the One Nimman courtyard, rehearse all four tracks and make one field recording of the mix."
+      },
+      {
+        "th": "ที่ลานซ้อมวันนิมมาน เคาะระฆังทีละใบแล้วเทียบกับเสียงในเทป เลือกใบที่เสียงตรงกัน",
+        "en": "At the One Nimman courtyard, ring each bell against the tape and select the matching one."
+      }
+    ],
+    "success": {
+      "th": "นั่นแหละเสียงที่หายไป หูเธอไม่ต้องตั้งศูนย์เลยนะ",
+      "en": "That's our missing note. Your ears need no tuning."
+    },
+    "retry": {
+      "th": "หากเลือกผิด ให้เริ่มใหม่จากจุดบันทึกที่ลานซ้อมวันนิมมาน เปิดเทปแล้วเทียบระฆังทั้งสามใบอีกครั้ง",
+      "en": "If you choose incorrectly, restart at the One Nimman courtyard checkpoint. Replay the tape and compare all three bells again."
+    },
+    "id": "mission-23",
+    "chapter": 5,
+    "start": "Malin Plaza",
+    "end": "One Nimman",
+    "previous": "mission-22",
+    "next": "mission-24",
+    "speaker": "Ton"
+  },
+  {
+    "title": {
+      "th": "เสียงกระดิ่งที่ใช่",
+      "en": "The Right Ring"
+    },
+    "opening": {
+      "th": "เอาล่ะ เอากระดิ่งสองอันไปคืน แล้วพาเสียงที่ใช่ไปส่งกัน",
+      "en": "All right, return two bells, then deliver the right ring."
+    },
+    "steps": [
+      {
+        "th": "ที่ลาน One Nimman คืนกระดิ่งที่ไม่ตรงเสียงทั้ง 2 อันให้เจ้าของ",
+        "en": "At the One Nimman courtyard, return both non-matching bells to their owners."
+      },
+      {
+        "th": "เดินตามถนนห้วยแก้วพร้อมกระดิ่งที่เสียงตรงและมิกซ์ซ้อมทั้ง 4 แทร็ก",
+        "en": "Walk along Huay Kaew Road with the matching bell and four-track rehearsal mix."
+      },
+      {
+        "th": "ที่ประตูหน้ามหาวิทยาลัยเชียงใหม่ ส่งกระดิ่งและมิกซ์ซ้อมให้พิม",
+        "en": "At the CMU main gate, give Pim the bell and rehearsal mix."
+      }
+    ],
+    "success": {
+      "th": "ของถึงแล้ว เสียงนี้พาเราไปนัดริมอ่างต่อได้เลย",
+      "en": "We have the mix. Next stop: our lakeside meeting."
+    },
+    "retry": {
+      "th": "ถ้าส่งของไม่ครบ ให้กลับไปยังจุดบันทึกที่ลาน One Nimman คืนกระดิ่งทั้ง 2 อัน แล้วนำกระดิ่งที่ตรงเสียงกับมิกซ์ไปส่งอีกครั้ง",
+      "en": "If delivery is incomplete, return to the One Nimman courtyard checkpoint. Return both bells, then deliver the matching bell and mix again."
+    },
+    "id": "mission-24",
+    "chapter": 5,
+    "start": "One Nimman",
+    "end": "CMU main gate",
+    "previous": "mission-23",
+    "next": "mission-25",
+    "speaker": "Pim"
+  },
+  {
+    "title": {
+      "th": "เสียงนำทาง",
+      "en": "The Leading Sound"
+    },
+    "opening": {
+      "th": "กริ่งใบที่เข้าคู่กับเสียงซ้อมอยู่กับเธอแล้ว ไปหาเจ้าของเสียงกัน",
+      "en": "You have the matching bell and rehearsal mix. Let’s find our voices."
+    },
+    "steps": [
+      {
+        "th": "เดินจากประตูหลัก มช. ไปยังจุดนัดหมายริมอ่างแก้ว พร้อมกริ่งที่เข้าคู่และไฟล์เสียงซ้อม",
+        "en": "Walk from the CMU main gate to the meeting point at Ang Kaew Reservoir, carrying the matching bell and rehearsal mix."
+      },
+      {
+        "th": "คุยกับมะลิ ผู้ประสานงานการแสดงซึ่งเป็นผู้ใหญ่ ที่จุดนัดหมายริมอ่างแก้ว เพื่อรับรายชื่อเจ้าของเสียงทั้ง 3 คน",
+        "en": "At the Ang Kaew meeting point, speak with Mali, the adult performance coordinator, to get the list of all three recorded voices."
+      },
+      {
+        "th": "รับบัตรอนุญาตจากเจ้าของเสียงทั้ง 3 คนที่จุดนัดหมายริมอ่างแก้ว แล้วส่งให้มะลิตรวจครบ",
+        "en": "Collect permission cards from all three recorded speakers at the Ang Kaew meeting point, then give them to Mali to check."
+      }
+    ],
+    "success": {
+      "th": "ครบแล้ว มะลิรู้ด้วยว่าใครช่วยส่งเสียงของเราไปต่อได้",
+      "en": "All accounted for. Mali knows who can carry our broadcast onward."
+    },
+    "retry": {
+      "th": "หากบัตรไม่ครบ ให้กลับไปที่จุดนัดหมายริมอ่างแก้ว ตรวจรายชื่อกับมะลิ แล้วขอบัตรจากคนที่ยังขาด",
+      "en": "If a card is missing, return to the Ang Kaew meeting point, check Mali’s list, and ask the missing speaker for their card."
+    },
+    "id": "mission-25",
+    "chapter": 6,
+    "start": "CMU main gate",
+    "end": "Ang Kaew Reservoir",
+    "previous": "mission-24",
+    "next": "mission-26",
+    "speaker": "Win"
+  },
+  {
+    "title": {
+      "th": "ทางอ้อมคลื่นใส",
+      "en": "The Clear-Signal Detour"
+    },
+    "opening": {
+      "th": "เก็บบัตรอนุญาตให้ดีนะ ทางตรงปิดแล้ว แต่ทางอ้อมยังไม่ไปไหน",
+      "en": "Keep those permission cards safe; our detour isn't going anywhere."
+    },
+    "steps": [
+      {
+        "th": "จากอ่างแก้ว เดินตามป้ายทางอ้อมไปยังลานต้นจามจุรี แล้วรับเครื่องมิกเซอร์ใช้แบตเตอรี่หนึ่งเครื่อง",
+        "en": "From Ang Kaew Reservoir, follow the detour signs to Rain Tree Courtyard and collect one battery-powered mixer."
+      },
+      {
+        "th": "ขับรถจากลานต้นจามจุรีไปยังตรอกโคมแดง แล้วโต้ตอบกับป้ายทางอ้อมหนึ่งป้ายเพื่อยืนยันเส้นทางไปแยกเมญ่า",
+        "en": "Drive from Rain Tree Courtyard to Red Lantern Lane and interact with one detour sign to confirm the route to MAYA intersection."
+      },
+      {
+        "th": "นำเครื่องมิกเซอร์ไปยังแยกเมญ่า แล้วทดสอบรีเลย์เคลื่อนที่หนึ่งครั้งจนไฟสัญญาณติด",
+        "en": "Bring the mixer to MAYA intersection and test the mobile relay once, until its signal light comes on."
+      }
+    ],
+    "success": {
+      "th": "รีเลย์ติดแล้ว เหลือข้ามแยกไปหาเพื่อน ๆ ที่ตลาดกัน",
+      "en": "Relay's live. Our market friends are just across the intersection."
+    },
+    "retry": {
+      "th": "ถ้าทดสอบรีเลย์ไม่ผ่าน ให้กลับไปยังจุดบันทึกที่ตรอกโคมแดง ตรวจว่ามีเครื่องมิกเซอร์ แล้วไปทดสอบที่แยกเมญ่าอีกครั้ง",
+      "en": "If the relay test fails, return to the Red Lantern Lane checkpoint, check that you have the mixer, and test again at MAYA intersection."
+    },
+    "id": "mission-26",
+    "chapter": 6,
+    "start": "Ang Kaew Reservoir",
+    "end": "MAYA intersection",
+    "previous": "mission-25",
+    "next": "mission-27",
+    "speaker": "Nok"
+  },
+  {
+    "title": {
+      "th": "กริ่งเรียกเพื่อน",
+      "en": "Bell Call"
+    },
+    "opening": {
+      "th": "เครื่องมิกเซอร์ผ่านฉลุยแล้ว ไปหาคนฟังกันเถอะ",
+      "en": "The mixer passed its test. Let’s find our listeners."
+    },
+    "steps": [
+      {
+        "th": "เดินจากแยกเมญ่าไปที่ลานหน้ามาลินพลาซ่า แล้วคุยกับป้าดาวเพื่อนบ้าน",
+        "en": "Walk from MAYA intersection to the Malin Plaza forecourt and speak to Aunt Dao, a neighbour."
+      },
+      {
+        "th": "ช่วยป้าดาวย้ายเก้าอี้ 3 ตัวในลานหน้ามาลินพลาซ่า แล้วขอให้เธอช่วยชวนคนมาฟัง",
+        "en": "Help Aunt Dao move three chairs in the Malin Plaza forecourt, then ask her to invite an audience."
+      },
+      {
+        "th": "ที่ลานหน้ามาลินพลาซ่า รอให้ผู้ฟังมารวมกัน 5 คน แล้วบันทึกเสียงกริ่งจักรยาน 1 ครั้งเป็นเสียงเปิด",
+        "en": "At the Malin Plaza forecourt, gather five listeners and record one bicycle bell ring as the final intro."
+      }
+    ],
+    "success": {
+      "th": "เสียงกริ่งพร้อมแล้ว คนก็พร้อม เหลือแค่ยกไปลานซ้อม",
+      "en": "The bell and listeners are ready. Next stop, the courtyard."
+    },
+    "retry": {
+      "th": "ถ้าบันทึกไม่สำเร็จ ให้กลับไปที่จุดบันทึกหลังจัดเก้าอี้ในลานหน้ามาลินพลาซ่า แล้วรวบรวมผู้ฟังและบันทึกเสียงกริ่งอีกครั้ง",
+      "en": "If the recording fails, return to the checkpoint after arranging the chairs at the Malin Plaza forecourt. Gather the listeners and record the bell again."
+    },
+    "id": "mission-27",
+    "chapter": 6,
+    "start": "MAYA intersection",
+    "end": "Malin Plaza",
+    "previous": "mission-26",
+    "next": "mission-28",
+    "speaker": "Ton"
+  },
+  {
+    "title": {
+      "th": "สี่เสียงกลางลาน",
+      "en": "Four Sounds in the Courtyard"
+    },
+    "opening": {
+      "th": "ที่มาลินพลาซ่า เก็บเสียงคนดูไว้นะ เดี๋ยวเราเอาความคึกคักไปด้วย",
+      "en": "At Malin Plaza, capture the crowd before we go."
+    },
+    "steps": [
+      {
+        "th": "อัดเสียงผู้ชมที่มาลินพลาซ่า 1 คลิป ก่อนเดินทางไปลานแสดง",
+        "en": "Record one clip of the audience at Malin Plaza before leaving for the courtyard."
+      },
+      {
+        "th": "เดินไปลานกลางแจ้งที่วันนิมมาน แล้วจัดเครื่องเล่นกับไมโครโฟนให้พร้อม",
+        "en": "Walk to the outdoor courtyard at One Nimman and set up the player and microphone."
+      },
+      {
+        "th": "ออกอากาศทั้ง 4 แทร็กในลาน: เสียงเช้าในมหาวิทยาลัย จังหวะรถแดง เสียงเครื่องครัว และเสียงกระดิ่งเกริ่นนำ จากนั้นประกาศชื่อผู้ร่วมงาน: นกผู้เก็บเสียงมหาวิทยาลัย ต้นผู้ช่วยหาเสียงรถแดง ดาวผู้ให้ยืมเครื่องครัว และพิมผู้บันทึกเสียงกระดิ่ง",
+        "en": "Broadcast all four tracks in the courtyard: campus morning, red-truck rhythm, kitchen percussion, and the bell intro. Then name the contributors on air: Nok for the campus sounds, Ton for finding the truck rattle, Dao for lending kitchen gear, and Pim for recording the bell."
+      }
+    ],
+    "success": {
+      "th": "ทำได้แล้ว คนฟังยิ้มกันใหญ่ ส่วนเทปยังมีธุระต่ออีกนิด",
+      "en": "You did it. The tape still has one errand left."
+    },
+    "retry": {
+      "th": "หากออกอากาศไม่ครบหรือประกาศชื่อไม่หมด ให้กลับไปจุดตรวจที่เครื่องเล่นในลานวันนิมมาน แล้วเปิดทั้ง 4 แทร็กและประกาศชื่อผู้ร่วมงานทุกคนอีกครั้ง",
+      "en": "If a track or credit is missed, return to the checkpoint at the One Nimman courtyard player. Broadcast all four tracks and name every contributor again."
+    },
+    "id": "mission-28",
+    "chapter": 6,
+    "start": "Malin Plaza",
+    "end": "One Nimman",
+    "previous": "mission-27",
+    "next": "mission-29",
+    "speaker": "Pim"
+  },
+  {
+    "title": {
+      "th": "ส่งเทป ต่อเพลง",
+      "en": "Tape Returned, Song Continued"
+    },
+    "opening": {
+      "th": "เสียงปรบมือยังอุ่นอยู่เลย ไปส่งเทปคืนกันเถอะ",
+      "en": "The applause is still warm; let’s return the tape."
+    },
+    "steps": [
+      {
+        "th": "ที่วันนิมมาน รับตลับเทปสีแดงที่ซ่อมแล้วจากสม",
+        "en": "At One Nimman, collect the repaired red cassette from Som."
+      },
+      {
+        "th": "เดินจากวันนิมมานไปยังประตูหลักมหาวิทยาลัยเชียงใหม่",
+        "en": "Walk from One Nimman to the CMU main gate."
+      },
+      {
+        "th": "ที่เคาน์เตอร์ชุดอุปกรณ์ข้างประตูหลัก ส่งเทปคืนและรับเทปเปล่าหนึ่งม้วนสำหรับผู้เล่นคนต่อไป",
+        "en": "At the campus kit counter beside the main gate, return the cassette and collect one blank tape for the next player."
+      }
+    ],
+    "success": {
+      "th": "เทปคืนบ้านแล้ว ม้วนเปล่านี่คงรอฟังเจ้าของเพลงคนต่อไป",
+      "en": "The tape is home; this blank one awaits its next musician."
+    },
+    "retry": {
+      "th": "ถ้ายังส่งเทปคืนไม่ได้ ให้กลับไปจุดบันทึกที่วันนิมมาน รับเทปจากสม แล้วเดินไปเคาน์เตอร์อีกครั้ง",
+      "en": "If the return does not register, retry from the One Nimman checkpoint: collect the tape from Som and walk back to the counter."
+    },
+    "id": "mission-29",
+    "chapter": 6,
+    "start": "One Nimman",
+    "end": "CMU main gate",
+    "previous": "mission-28",
+    "next": null,
+    "speaker": "Som"
+  }
+]

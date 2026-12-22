@@ -1,0 +1,4102 @@
+[
+  {
+    "id": "crew-00-00",
+    "arc": "A missing scooter and a forged festival pass",
+    "episode": 1,
+    "number": 1,
+    "crews": [
+      "Copper Kite couriers",
+      "Midnight Mango racers"
+    ],
+    "next": "crew-00-01",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "ข่าวร้าย",
+      "en": "Troubling Tip"
+    },
+    "objective": {
+      "th": "คุยกับผู้ส่งข่าวหนึ่งคนเรื่องสกูตเตอร์หายและบัตรเทศกาลปลอม",
+      "en": "Talk to one tipster about the missing scooter and forged festival pass."
+    },
+    "choice": {
+      "th": "ส่งข่าวให้ว่าวทองแดง",
+      "en": "Alert the Copper Kite couriers."
+    },
+    "alternate": {
+      "th": "ส่งข่าวให้มะม่วงเที่ยงคืน",
+      "en": "Alert the Midnight Mango racers."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกได้เบาะแสก่อน อีกฝ่ายไม่พอใจ",
+      "en": "The chosen crew gets the lead first; the other resents it."
+    }
+  },
+  {
+    "id": "crew-00-01",
+    "arc": "A missing scooter and a forged festival pass",
+    "episode": 2,
+    "number": 2,
+    "crews": [
+      "Copper Kite couriers",
+      "Midnight Mango racers"
+    ],
+    "next": "crew-00-02",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "รอยข้างคู",
+      "en": "Tracks by the Moat"
+    },
+    "objective": {
+      "th": "ตรวจรอยล้อและเศษบัตรที่ลานคูเมือง",
+      "en": "Inspect the tire track and pass fragment at Moat Plaza."
+    },
+    "choice": {
+      "th": "มอบเศษบัตรให้ว่าวทองแดง",
+      "en": "Give the fragment to Copper Kite."
+    },
+    "alternate": {
+      "th": "มอบเศษบัตรให้มะม่วงเที่ยงคืน",
+      "en": "Give the fragment to Midnight Mango."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกได้ตรวจเศษบัตร อีกฝ่ายสงสัย",
+      "en": "The chosen crew examines the fragment; the other grows suspicious."
+    }
+  },
+  {
+    "id": "crew-00-02",
+    "arc": "A missing scooter and a forged festival pass",
+    "episode": 3,
+    "number": 3,
+    "crews": [
+      "Copper Kite couriers",
+      "Midnight Mango racers"
+    ],
+    "next": "crew-00-03",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "เงาในตรอก",
+      "en": "Shadow in the Lane"
+    },
+    "objective": {
+      "th": "เดินตามคู่แข่งผ่านจุดหมายสามแห่งโดยไม่คลาดสายตา",
+      "en": "Follow a rival on foot through three markers without losing sight."
+    },
+    "choice": {
+      "th": "บอกเส้นทางแก่ว่าวทองแดง",
+      "en": "Report the route to Copper Kite."
+    },
+    "alternate": {
+      "th": "บอกเส้นทางแก่มะม่วงเที่ยงคืน",
+      "en": "Report the route to Midnight Mango."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกไปถึงก่อน อีกฝ่ายต้องรอ",
+      "en": "The chosen crew arrives first; the other must wait."
+    }
+  },
+  {
+    "id": "crew-00-03",
+    "arc": "A missing scooter and a forged festival pass",
+    "episode": 4,
+    "number": 4,
+    "crews": [
+      "Copper Kite couriers",
+      "Midnight Mango racers"
+    ],
+    "next": "crew-00-04",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "พยานลังเล",
+      "en": "Reluctant Witness"
+    },
+    "objective": {
+      "th": "คุยกับพยานที่ซุ้มโคมจนจบบทสนทนา",
+      "en": "Complete the dialogue with the witness at Lantern Arcade."
+    },
+    "choice": {
+      "th": "ให้ว่าวทองแดงรับฟังพยาน",
+      "en": "Let Copper Kite hear the witness."
+    },
+    "alternate": {
+      "th": "ให้มะม่วงเที่ยงคืนรับฟังพยาน",
+      "en": "Let Midnight Mango hear the witness."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกได้ยินเรื่องสกูตเตอร์ อีกฝ่ายไม่ได้ฟัง",
+      "en": "The chosen crew hears about the scooter; the other misses out."
+    }
+  },
+  {
+    "id": "crew-00-04",
+    "arc": "A missing scooter and a forged festival pass",
+    "episode": 5,
+    "number": 5,
+    "crews": [
+      "Copper Kite couriers",
+      "Midnight Mango racers"
+    ],
+    "next": "crew-00-05",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "สนามโคม",
+      "en": "Lantern Course"
+    },
+    "objective": {
+      "th": "ชนะการทดสอบโดยผ่านประตูห้าจุดและเก็บโทเคนสามชิ้น",
+      "en": "Win the skills challenge by clearing five gates and collecting three tokens."
+    },
+    "choice": {
+      "th": "แข่งในนามว่าวทองแดง",
+      "en": "Compete for Copper Kite."
+    },
+    "alternate": {
+      "th": "แข่งในนามมะม่วงเที่ยงคืน",
+      "en": "Compete for Midnight Mango."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกได้ชื่อเสียงและกุญแจห้องเก็บของ อีกฝ่ายเสียหน้า",
+      "en": "The chosen crew gains prestige and a storeroom key; the other loses face."
+    }
+  },
+  {
+    "id": "crew-00-05",
+    "arc": "A missing scooter and a forged festival pass",
+    "episode": 6,
+    "number": 6,
+    "crews": [
+      "Copper Kite couriers",
+      "Midnight Mango racers"
+    ],
+    "next": "crew-00-06",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "หักหลัง",
+      "en": "Double Cross"
+    },
+    "objective": {
+      "th": "เปิดห้องเก็บของและตรวจข้อความสองฉบับที่ขัดแย้งกัน",
+      "en": "Open the storeroom and inspect two conflicting messages."
+    },
+    "choice": {
+      "th": "แจ้งว่าวทองแดงว่าผู้ส่งข่าวหลอกทั้งสองฝ่าย",
+      "en": "Tell Copper Kite the tipster deceived both crews."
+    },
+    "alternate": {
+      "th": "แจ้งมะม่วงเที่ยงคืนว่าผู้ส่งข่าวหลอกทั้งสองฝ่าย",
+      "en": "Tell Midnight Mango the tipster deceived both crews."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกเตรียมรับมือ อีกฝ่ายยังไม่รู้",
+      "en": "The chosen crew prepares; the other remains unaware."
+    }
+  },
+  {
+    "id": "crew-00-06",
+    "arc": "A missing scooter and a forged festival pass",
+    "episode": 7,
+    "number": 7,
+    "crews": [
+      "Copper Kite couriers",
+      "Midnight Mango racers"
+    ],
+    "next": "crew-00-07",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "สองคำขอ",
+      "en": "Two Requests"
+    },
+    "objective": {
+      "th": "ส่งโทเคนช่วยเหลือหนึ่งชิ้นให้ทีมที่ติดอยู่ริมแม่น้ำ",
+      "en": "Deliver one aid token to a crew stranded by the river."
+    },
+    "choice": {
+      "th": "ช่วยผู้ส่งสารว่าวทองแดง",
+      "en": "Help the Copper Kite courier."
+    },
+    "alternate": {
+      "th": "ช่วยนักแข่งมะม่วงเที่ยงคืน",
+      "en": "Help the Midnight Mango racer."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกได้เพื่อนร่วมทาง อีกฝ่ายกลับช้าลง",
+      "en": "The chosen crew provides a companion; the other returns later."
+    }
+  },
+  {
+    "id": "crew-00-07",
+    "arc": "A missing scooter and a forged festival pass",
+    "episode": 8,
+    "number": 8,
+    "crews": [
+      "Copper Kite couriers",
+      "Midnight Mango racers"
+    ],
+    "next": "crew-00-08",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "หลักฐานใต้สะพาน",
+      "en": "Evidence Under the Bridge"
+    },
+    "objective": {
+      "th": "เก็บบัตรปลอมและสมุดบันทึกจากช่องเก็บของสกูตเตอร์",
+      "en": "Collect the forged pass and ledger from the scooter's compartment."
+    },
+    "choice": {
+      "th": "ให้ว่าวทองแดงดูแลหลักฐาน",
+      "en": "Entrust the evidence to Copper Kite."
+    },
+    "alternate": {
+      "th": "ให้มะม่วงเที่ยงคืนดูแลหลักฐาน",
+      "en": "Entrust the evidence to Midnight Mango."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกถือหลักฐาน อีกฝ่ายขอตรวจสอบ",
+      "en": "The chosen crew holds the evidence; the other demands inspection."
+    }
+  },
+  {
+    "id": "crew-00-08",
+    "arc": "A missing scooter and a forged festival pass",
+    "episode": 9,
+    "number": 9,
+    "crews": [
+      "Copper Kite couriers",
+      "Midnight Mango racers"
+    ],
+    "next": "crew-00-09",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "เผชิญหน้าหัวหน้า",
+      "en": "Facing the Leader"
+    },
+    "objective": {
+      "th": "นำหลักฐานให้หัวหน้าคู่แข่งดูและจบบทสนทนา",
+      "en": "Show the evidence to the rival leader and complete the dialogue."
+    },
+    "choice": {
+      "th": "สนับสนุนคำอธิบายของว่าวทองแดง",
+      "en": "Support Copper Kite's account."
+    },
+    "alternate": {
+      "th": "สนับสนุนคำอธิบายของมะม่วงเที่ยงคืน",
+      "en": "Support Midnight Mango's account."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกได้แรงสนับสนุน หัวหน้าอีกฝ่ายยอมฟังอย่างระแวง",
+      "en": "The chosen crew gains support; the opposing leader listens warily."
+    }
+  },
+  {
+    "id": "crew-00-09",
+    "arc": "A missing scooter and a forged festival pass",
+    "episode": 10,
+    "number": 10,
+    "crews": [
+      "Copper Kite couriers",
+      "Midnight Mango racers"
+    ],
+    "next": "crew-01-00",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "ชื่อเสียงคืนมา",
+      "en": "Reputations Restored"
+    },
+    "objective": {
+      "th": "คืนสกูตเตอร์และนำหลักฐานแสดงต่อเวทีเทศกาล",
+      "en": "Return the scooter and present the evidence at the festival stage."
+    },
+    "choice": {
+      "th": "ให้ว่าวทองแดงประกาศความจริง",
+      "en": "Let Copper Kite announce the truth."
+    },
+    "alternate": {
+      "th": "ให้มะม่วงเที่ยงคืนประกาศความจริง",
+      "en": "Let Midnight Mango announce the truth."
+    },
+    "consequence": {
+      "th": "ทั้งคู่คืนดีกัน ฝ่ายประกาศได้ชื่อเสียง อีกฝ่ายได้คำขอโทษ",
+      "en": "Both reconcile; the announcing crew gains prestige, the other an apology."
+    }
+  },
+  {
+    "id": "crew-01-00",
+    "arc": "A stolen race trophy and an unlikely truce",
+    "episode": 1,
+    "number": 11,
+    "crews": [
+      "Midnight Mango racers",
+      "Paper Tiger print crew"
+    ],
+    "next": "crew-01-01",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "ข่าวยามดึก",
+      "en": "Midnight Tip"
+    },
+    "objective": {
+      "th": "คุยกับผู้แจ้งข่าวและเก็บโทเคนเบาะแส 1 ชิ้น",
+      "en": "Talk to the tipster and collect one clue token."
+    },
+    "choice": {
+      "th": "แจ้งข่าวถ้วยหายให้ทีมมะม่วงเที่ยงคืน",
+      "en": "Tell Midnight Mango about the missing trophy."
+    },
+    "alternate": {
+      "th": "แจ้งข่าวให้ทีมพิมพ์เสือกระดาษ",
+      "en": "Tell the Paper Tiger print crew instead."
+    },
+    "consequence": {
+      "th": "มะม่วงได้ข่าวก่อน; หรือเสือกระดาษได้ข่าวก่อน",
+      "en": "Midnight Mango gets the tip first; alternatively, Paper Tiger does."
+    }
+  },
+  {
+    "id": "crew-01-01",
+    "arc": "A stolen race trophy and an unlikely truce",
+    "episode": 2,
+    "number": 12,
+    "crews": [
+      "Midnight Mango racers",
+      "Paper Tiger print crew"
+    ],
+    "next": "crew-01-02",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "รอยหมึก",
+      "en": "Ink Trace"
+    },
+    "objective": {
+      "th": "ตรวจรอยหมึก 3 จุดใกล้ประตูคูเมืองจำลอง",
+      "en": "Inspect three ink marks near the fictional moat gate."
+    },
+    "choice": {
+      "th": "มอบภาพรอยหมึกให้มะม่วงเที่ยงคืน",
+      "en": "Give the ink images to Midnight Mango."
+    },
+    "alternate": {
+      "th": "มอบภาพให้เสือกระดาษ",
+      "en": "Give the images to Paper Tiger."
+    },
+    "consequence": {
+      "th": "ทีมที่ได้รับภาพระบุเส้นทางของคนถือถ้วยได้ก่อน",
+      "en": "The receiving crew identifies the trophy carrier's route first."
+    }
+  },
+  {
+    "id": "crew-01-02",
+    "arc": "A stolen race trophy and an unlikely truce",
+    "episode": 3,
+    "number": 13,
+    "crews": [
+      "Midnight Mango racers",
+      "Paper Tiger print crew"
+    ],
+    "next": "crew-01-03",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "เงาริมคลอง",
+      "en": "Canal Shadow"
+    },
+    "objective": {
+      "th": "เดินตามคู่แข่งผ่านจุดทางเดิน 4 จุด",
+      "en": "Follow a rival on foot through four waypoints."
+    },
+    "choice": {
+      "th": "ส่งตำแหน่งคู่แข่งให้มะม่วงเที่ยงคืน",
+      "en": "Send the rival's location to Midnight Mango."
+    },
+    "alternate": {
+      "th": "ส่งตำแหน่งให้เสือกระดาษ",
+      "en": "Send the location to Paper Tiger."
+    },
+    "consequence": {
+      "th": "ทีมที่ได้รับตำแหน่งพบจุดนัดหมายก่อน",
+      "en": "The receiving crew reaches the meeting spot first."
+    }
+  },
+  {
+    "id": "crew-01-03",
+    "arc": "A stolen race trophy and an unlikely truce",
+    "episode": 4,
+    "number": 14,
+    "crews": [
+      "Midnight Mango racers",
+      "Paper Tiger print crew"
+    ],
+    "next": "crew-01-04",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "สองคำถามถึงพยาน",
+      "en": "Two Questions for a Witness"
+    },
+    "objective": {
+      "th": "คุยกับพยานผู้ใหญ่และเลือกบทสนทนา 2 ครั้ง",
+      "en": "Meet the adult witness and make two dialogue choices."
+    },
+    "choice": {
+      "th": "ขอให้พยานเล่าเรื่องแก่มะม่วงเที่ยงคืน",
+      "en": "Ask the witness to speak to Midnight Mango."
+    },
+    "alternate": {
+      "th": "ขอให้พยานเล่าเรื่องแก่เสือกระดาษ",
+      "en": "Ask the witness to speak to Paper Tiger."
+    },
+    "consequence": {
+      "th": "ทีมที่เลือกได้ยินเรื่องความท้าทายซึ่งซ่อนเบาะแสก่อน",
+      "en": "The chosen crew first hears about a clue-bearing challenge."
+    }
+  },
+  {
+    "id": "crew-01-04",
+    "arc": "A stolen race trophy and an unlikely truce",
+    "episode": 5,
+    "number": 15,
+    "crews": [
+      "Midnight Mango racers",
+      "Paper Tiger print crew"
+    ],
+    "next": "crew-01-05",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "สนามฝีมือ",
+      "en": "Skill Circuit"
+    },
+    "objective": {
+      "th": "ผ่านประตูทักษะ 6 ประตูและชนะการแข่งขัน",
+      "en": "Clear six skill gates and win the challenge."
+    },
+    "choice": {
+      "th": "แข่งในนามมะม่วงเที่ยงคืน",
+      "en": "Compete for Midnight Mango."
+    },
+    "alternate": {
+      "th": "แข่งในนามเสือกระดาษ",
+      "en": "Compete for Paper Tiger."
+    },
+    "consequence": {
+      "th": "ทีมที่เลือกได้ชื่อเสียงและเบาะแสรางวัล",
+      "en": "The chosen crew gains reputation and the prize clue."
+    }
+  },
+  {
+    "id": "crew-01-05",
+    "arc": "A stolen race trophy and an unlikely truce",
+    "episode": 6,
+    "number": 16,
+    "crews": [
+      "Midnight Mango racers",
+      "Paper Tiger print crew"
+    ],
+    "next": "crew-01-06",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "ข้อความขัดแย้ง",
+      "en": "Conflicting Messages"
+    },
+    "objective": {
+      "th": "เปรียบเทียบข้อความ 2 ฉบับเพื่อพบการหักหลัง",
+      "en": "Compare two messages to uncover a double cross."
+    },
+    "choice": {
+      "th": "ให้มะม่วงเปิดเผยว่าคนกลางหลอกทั้งสองทีม",
+      "en": "Let Midnight Mango reveal the broker deceived both crews."
+    },
+    "alternate": {
+      "th": "ให้เสือกระดาษเป็นผู้เปิดเผย",
+      "en": "Let Paper Tiger make the reveal."
+    },
+    "consequence": {
+      "th": "ทีมที่เปิดเผยได้เครดิต; อีกทีมเริ่มยอมสงบศึก",
+      "en": "The revealing crew earns credit; the other considers a truce."
+    }
+  },
+  {
+    "id": "crew-01-06",
+    "arc": "A stolen race trophy and an unlikely truce",
+    "episode": 7,
+    "number": 17,
+    "crews": [
+      "Midnight Mango racers",
+      "Paper Tiger print crew"
+    ],
+    "next": "crew-01-07",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "ช่วยใครก่อน",
+      "en": "First to Help"
+    },
+    "objective": {
+      "th": "ช่วยทีมหนึ่งเก็บโทเคนเสบียง 3 ชิ้นในลานดอยจำลอง",
+      "en": "Help one crew collect three supply tokens in the fictional hill plaza."
+    },
+    "choice": {
+      "th": "ช่วยมะม่วงเที่ยงคืน",
+      "en": "Help Midnight Mango."
+    },
+    "alternate": {
+      "th": "ช่วยเสือกระดาษ",
+      "en": "Help Paper Tiger."
+    },
+    "consequence": {
+      "th": "ทีมที่ช่วยไว้ร่วมค้นหา; อีกทีมมาถึงทีหลัง",
+      "en": "The helped crew joins the search; the other arrives later."
+    }
+  },
+  {
+    "id": "crew-01-07",
+    "arc": "A stolen race trophy and an unlikely truce",
+    "episode": 8,
+    "number": 18,
+    "crews": [
+      "Midnight Mango racers",
+      "Paper Tiger print crew"
+    ],
+    "next": "crew-01-08",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "เบาะแสที่ศาลา",
+      "en": "A Token at the Pavilion"
+    },
+    "objective": {
+      "th": "เก็บโทเคนหลักฐาน 1 ชิ้นจากศาลาโคมไฟจำลอง",
+      "en": "Retrieve one evidence token from the fictional lantern pavilion."
+    },
+    "choice": {
+      "th": "ให้มะม่วงถือหลักฐานไปพบหัวหน้าคู่แข่ง",
+      "en": "Let Midnight Mango carry it to the rival leader."
+    },
+    "alternate": {
+      "th": "ให้เสือกระดาษถือหลักฐานไป",
+      "en": "Let Paper Tiger carry it instead."
+    },
+    "consequence": {
+      "th": "ผู้ถือหลักฐานได้พูดก่อนเมื่อพบหัวหน้าคู่แข่ง",
+      "en": "The carrying crew speaks first when the rival leader appears."
+    }
+  },
+  {
+    "id": "crew-01-08",
+    "arc": "A stolen race trophy and an unlikely truce",
+    "episode": 9,
+    "number": 19,
+    "crews": [
+      "Midnight Mango racers",
+      "Paper Tiger print crew"
+    ],
+    "next": "crew-01-09",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "หัวหน้าคนกลาง",
+      "en": "The Broker's Boss"
+    },
+    "objective": {
+      "th": "คุยกับหัวหน้าคนกลางและเปิดหลักฐาน 1 ชิ้น",
+      "en": "Face the broker's leader and present one evidence token."
+    },
+    "choice": {
+      "th": "ให้มะม่วงขอคืนถ้วยต่อหน้าทุกคน",
+      "en": "Let Midnight Mango publicly demand the trophy's return."
+    },
+    "alternate": {
+      "th": "ให้เสือกระดาษขอคืนถ้วยต่อหน้าทุกคน",
+      "en": "Let Paper Tiger make the public demand."
+    },
+    "consequence": {
+      "th": "ทีมที่เลือกได้เครดิต; หัวหน้ายอมคืนถ้วย",
+      "en": "The chosen crew earns credit; the leader returns the trophy."
+    }
+  },
+  {
+    "id": "crew-01-09",
+    "arc": "A stolen race trophy and an unlikely truce",
+    "episode": 10,
+    "number": 20,
+    "crews": [
+      "Midnight Mango racers",
+      "Paper Tiger print crew"
+    ],
+    "next": "crew-02-00",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "ศึกสงบ",
+      "en": "Truce at Dawn"
+    },
+    "objective": {
+      "th": "วางถ้วยบนแท่นและตกลงบทสนทนา 1 ครั้ง",
+      "en": "Place the trophy on its stand and finalize one dialogue agreement."
+    },
+    "choice": {
+      "th": "ให้มะม่วงนำงานฉลองสงบศึก",
+      "en": "Let Midnight Mango lead the truce celebration."
+    },
+    "alternate": {
+      "th": "ให้เสือกระดาษนำงานฉลอง",
+      "en": "Let Paper Tiger lead the celebration."
+    },
+    "consequence": {
+      "th": "ทีมที่นำงานได้ชื่อเสียง; ทั้งสองทีมแบ่งถ้วยและยอมรับความเสียหายต่อชื่อเสียง",
+      "en": "The host gains reputation; both share the trophy and accept reputational damage."
+    }
+  },
+  {
+    "id": "crew-02-00",
+    "arc": "Counterfeit concert tickets in a night bazaar",
+    "episode": 1,
+    "number": 21,
+    "crews": [
+      "Paper Tiger print crew",
+      "Violet Static bootleg radio"
+    ],
+    "next": "crew-02-01",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "ข่าวร้ายยามค่ำ",
+      "en": "Bad News at Night"
+    },
+    "objective": {
+      "th": "คุยกับผู้แจ้งข่าวผู้ใหญ่หนึ่งคนที่ตลาดโคมค่ำ",
+      "en": "Speak to one adult tipster at Lantern Night Bazaar."
+    },
+    "choice": {
+      "th": "ส่งข่าวตั๋วปลอมให้พยัคฆ์กระดาษ",
+      "en": "Share the counterfeit ticket tip with Paper Tiger."
+    },
+    "alternate": {
+      "th": "ส่งข่าวให้ไวโอเล็ตสแตติก",
+      "en": "Share the tip with Violet Static."
+    },
+    "consequence": {
+      "th": "พยัคฆ์ได้ข่าวก่อน หรือไวโอเล็ตได้ข่าวก่อน",
+      "en": "Paper Tiger hears first, or Violet Static does."
+    }
+  },
+  {
+    "id": "crew-02-01",
+    "arc": "Counterfeit concert tickets in a night bazaar",
+    "episode": 2,
+    "number": 22,
+    "crews": [
+      "Paper Tiger print crew",
+      "Violet Static bootleg radio"
+    ],
+    "next": "crew-02-02",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "รอยบนตั๋ว",
+      "en": "Mark on the Ticket"
+    },
+    "objective": {
+      "th": "ตรวจตั๋วต้องสงสัยหนึ่งใบที่แผงโคม",
+      "en": "Inspect one suspicious ticket at the lantern stall."
+    },
+    "choice": {
+      "th": "มอบตั๋วให้พยัคฆ์ตรวจ",
+      "en": "Let Paper Tiger examine the ticket."
+    },
+    "alternate": {
+      "th": "มอบตั๋วให้ไวโอเล็ตตรวจ",
+      "en": "Let Violet Static examine the ticket."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกได้ตั๋ว และทั้งคู่เห็นสัญลักษณ์นก",
+      "en": "The chosen crew gets the ticket; both see a bird symbol."
+    }
+  },
+  {
+    "id": "crew-02-02",
+    "arc": "Counterfeit concert tickets in a night bazaar",
+    "episode": 3,
+    "number": 23,
+    "crews": [
+      "Paper Tiger print crew",
+      "Violet Static bootleg radio"
+    ],
+    "next": "crew-02-03",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "เงาผ่านตรอก",
+      "en": "Shadow Through the Alley"
+    },
+    "objective": {
+      "th": "วิ่งตามคู่แข่งผ่านประตูแข่งสามแห่งถึงลานน้ำพุ",
+      "en": "Follow the rival through three race gates to Fountain Court."
+    },
+    "choice": {
+      "th": "ชี้เส้นทางให้พยัคฆ์",
+      "en": "Point Paper Tiger toward the route."
+    },
+    "alternate": {
+      "th": "ชี้เส้นทางให้ไวโอเล็ต",
+      "en": "Point Violet Static toward the route."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกถึงลานก่อน และพบพยานลังเล",
+      "en": "The chosen crew arrives first and finds a reluctant witness."
+    }
+  },
+  {
+    "id": "crew-02-03",
+    "arc": "Counterfeit concert tickets in a night bazaar",
+    "episode": 4,
+    "number": 24,
+    "crews": [
+      "Paper Tiger print crew",
+      "Violet Static bootleg radio"
+    ],
+    "next": "crew-02-04",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "ปากคำใต้โคม",
+      "en": "Words Under Lanterns"
+    },
+    "objective": {
+      "th": "เลือกบทสนทนาสองครั้งเพื่อให้พยานผู้ใหญ่ยอมพูด",
+      "en": "Choose two dialogue options to persuade the adult witness."
+    },
+    "choice": {
+      "th": "ให้พยัคฆ์รับฟังพยาน",
+      "en": "Let Paper Tiger hear the witness."
+    },
+    "alternate": {
+      "th": "ให้ไวโอเล็ตรับฟังพยาน",
+      "en": "Let Violet Static hear the witness."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกได้คำให้การ และรู้เรื่องการแข่งขันที่ลานกลอง",
+      "en": "The chosen crew gets testimony and learns of the Drum Court contest."
+    }
+  },
+  {
+    "id": "crew-02-04",
+    "arc": "Counterfeit concert tickets in a night bazaar",
+    "episode": 5,
+    "number": 25,
+    "crews": [
+      "Paper Tiger print crew",
+      "Violet Static bootleg radio"
+    ],
+    "next": "crew-02-05",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "จังหวะลานกลอง",
+      "en": "Drum Court Rhythm"
+    },
+    "objective": {
+      "th": "ชนะเกมจังหวะโดยกดถูกแปดจากสิบครั้ง",
+      "en": "Win the rhythm game by hitting eight of ten beats."
+    },
+    "choice": {
+      "th": "แข่งในนามพยัคฆ์",
+      "en": "Compete for Paper Tiger."
+    },
+    "alternate": {
+      "th": "แข่งในนามไวโอเล็ต",
+      "en": "Compete for Violet Static."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกได้ชื่อเสียง และเปิดห้องรางวัล",
+      "en": "The chosen crew gains reputation, and the prize room opens."
+    }
+  },
+  {
+    "id": "crew-02-05",
+    "arc": "Counterfeit concert tickets in a night bazaar",
+    "episode": 6,
+    "number": 26,
+    "crews": [
+      "Paper Tiger print crew",
+      "Violet Static bootleg radio"
+    ],
+    "next": "crew-02-06",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "คำสัญญาซ้อน",
+      "en": "Double Promise"
+    },
+    "objective": {
+      "th": "อ่านบันทึกสองฉบับในห้องรางวัล",
+      "en": "Read two notes in the prize room."
+    },
+    "choice": {
+      "th": "แจ้งพยัคฆ์ว่าผู้จัดหักหลังทั้งคู่",
+      "en": "Tell Paper Tiger the organizer betrayed both crews."
+    },
+    "alternate": {
+      "th": "แจ้งไวโอเล็ตว่าผู้จัดหักหลังทั้งคู่",
+      "en": "Tell Violet Static the organizer betrayed both crews."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกเตรียมรับมือก่อน และรู้ว่าหลักฐานหาย",
+      "en": "The chosen crew prepares first and learns the evidence is missing."
+    }
+  },
+  {
+    "id": "crew-02-06",
+    "arc": "Counterfeit concert tickets in a night bazaar",
+    "episode": 7,
+    "number": 27,
+    "crews": [
+      "Paper Tiger print crew",
+      "Violet Static bootleg radio"
+    ],
+    "next": "crew-02-07",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "เลือกข้าง",
+      "en": "Choose a Side"
+    },
+    "objective": {
+      "th": "คุยกับตัวแทนสองฝ่ายที่สะพานริมน้ำ แล้วเลือกช่วยหนึ่งฝ่าย",
+      "en": "Talk to both representatives at Riverside Bridge; choose one crew."
+    },
+    "choice": {
+      "th": "ช่วยพยัคฆ์ค้นหาหลักฐาน",
+      "en": "Help Paper Tiger search for evidence."
+    },
+    "alternate": {
+      "th": "ช่วยไวโอเล็ตค้นหาหลักฐาน",
+      "en": "Help Violet Static search for evidence."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกนำทางไปสวนระฆัง อีกฝ่ายตามไป",
+      "en": "The chosen crew leads to Bell Garden; the other follows."
+    }
+  },
+  {
+    "id": "crew-02-07",
+    "arc": "Counterfeit concert tickets in a night bazaar",
+    "episode": 8,
+    "number": 28,
+    "crews": [
+      "Paper Tiger print crew",
+      "Violet Static bootleg radio"
+    ],
+    "next": "crew-02-08",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "หลักฐานในสวน",
+      "en": "Evidence in the Garden"
+    },
+    "objective": {
+      "th": "เก็บโทเคนสามชิ้น แล้วนำกล่องหลักฐานกลับมา",
+      "en": "Collect three tokens, then retrieve the evidence box."
+    },
+    "choice": {
+      "th": "ส่งกล่องให้พยัคฆ์",
+      "en": "Give the box to Paper Tiger."
+    },
+    "alternate": {
+      "th": "ส่งกล่องให้ไวโอเล็ต",
+      "en": "Give the box to Violet Static."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกถือหลักฐาน และอีกฝ่ายเรียกพบหัวหน้าที่เวที",
+      "en": "The chosen crew holds the evidence; the other summons its leader to the stage."
+    }
+  },
+  {
+    "id": "crew-02-08",
+    "arc": "Counterfeit concert tickets in a night bazaar",
+    "episode": 9,
+    "number": 29,
+    "crews": [
+      "Paper Tiger print crew",
+      "Violet Static bootleg radio"
+    ],
+    "next": "crew-02-09",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "เผชิญหน้าบนเวที",
+      "en": "Stage Confrontation"
+    },
+    "objective": {
+      "th": "ตอบหัวหน้าฝ่ายตรงข้ามสามครั้งบนเวที",
+      "en": "Answer the opposing leader three times onstage."
+    },
+    "choice": {
+      "th": "ขอให้พยัคฆ์นำเสนอหลักฐาน",
+      "en": "Ask Paper Tiger to present the evidence."
+    },
+    "alternate": {
+      "th": "ขอให้ไวโอเล็ตนำเสนอหลักฐาน",
+      "en": "Ask Violet Static to present the evidence."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกได้พูดก่อน และหัวหน้าอีกฝ่ายยอมเจรจา",
+      "en": "The chosen crew speaks first; the opposing leader agrees to negotiate."
+    }
+  },
+  {
+    "id": "crew-02-09",
+    "arc": "Counterfeit concert tickets in a night bazaar",
+    "episode": 10,
+    "number": 30,
+    "crews": [
+      "Paper Tiger print crew",
+      "Violet Static bootleg radio"
+    ],
+    "next": "crew-03-00",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "ชื่อเสียงหลังม่าน",
+      "en": "Reputation After the Curtain"
+    },
+    "objective": {
+      "th": "เลือกข้อตกลงหนึ่งข้อ แล้วคุยกับหัวหน้าทั้งสอง",
+      "en": "Choose one agreement, then speak to both leaders."
+    },
+    "choice": {
+      "th": "ให้พยัคฆ์นำการชี้แจง",
+      "en": "Let Paper Tiger lead the public explanation."
+    },
+    "alternate": {
+      "th": "ให้ไวโอเล็ตนำการชี้แจง",
+      "en": "Let Violet Static lead the public explanation."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกได้ชื่อเสียง อีกฝ่ายเสียชื่อ ทั้งคู่ตกลงคืนเงินผู้ชม",
+      "en": "The chosen crew gains reputation; the other loses some. Both refund audiences."
+    }
+  },
+  {
+    "id": "crew-03-00",
+    "arc": "A pirate broadcast and the missing tape",
+    "episode": 1,
+    "number": 31,
+    "crews": [
+      "Violet Static bootleg radio",
+      "Brass Gecko garage"
+    ],
+    "next": "crew-03-01",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "ข่าวรบกวน",
+      "en": "Troubling Signal"
+    },
+    "objective": {
+      "th": "รับข่าวเทปหายจากนักจัดรายการ แล้วเก็บโทเคนสามชิ้น",
+      "en": "Get the missing-tape tip from the broadcaster and collect three tokens."
+    },
+    "choice": {
+      "th": "ส่งข่าวให้ไวโอเลตสแตติก",
+      "en": "Send the tip to Violet Static."
+    },
+    "alternate": {
+      "th": "ส่งข่าวให้อู่บราสเกกโค",
+      "en": "Send the tip to Brass Gecko."
+    },
+    "consequence": {
+      "th": "ไวโอเลตได้เครดิต; หรือบราสได้เครดิต ทั้งคู่มุ่งหน้าสู่ตลาด",
+      "en": "Violet gains credit, or Brass does; both head to the market."
+    }
+  },
+  {
+    "id": "crew-03-01",
+    "arc": "A pirate broadcast and the missing tape",
+    "episode": 2,
+    "number": 32,
+    "crews": [
+      "Violet Static bootleg radio",
+      "Brass Gecko garage"
+    ],
+    "next": "crew-03-02",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "รอยบนปก",
+      "en": "Sleeve Marks"
+    },
+    "objective": {
+      "th": "ตรวจปกเทปที่ตลาดโค้ง แล้วพบสัญลักษณ์สามแห่ง",
+      "en": "Inspect the sleeve at Curved Market and find three symbols."
+    },
+    "choice": {
+      "th": "ให้ไวโอเลตเก็บปก",
+      "en": "Let Violet keep the sleeve."
+    },
+    "alternate": {
+      "th": "ให้บราสเก็บปก",
+      "en": "Let Brass keep the sleeve."
+    },
+    "consequence": {
+      "th": "ผู้เก็บได้ชื่อเสียง อีกฝ่ายได้สำเนา ทั้งคู่เห็นรอยรองเท้า",
+      "en": "The holder gains reputation; the other gets a copy. Both spot footprints."
+    }
+  },
+  {
+    "id": "crew-03-02",
+    "arc": "A pirate broadcast and the missing tape",
+    "episode": 3,
+    "number": 33,
+    "crews": [
+      "Violet Static bootleg radio",
+      "Brass Gecko garage"
+    ],
+    "next": "crew-03-03",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "นักวิ่งริมคลอง",
+      "en": "The Canal Runner"
+    },
+    "objective": {
+      "th": "เดินตามนักวิ่งคู่แข่งผ่านประตูสี่แห่งไปยังคลอง",
+      "en": "Follow the rival runner on foot through four gates to the canal."
+    },
+    "choice": {
+      "th": "บอกไวโอเลตว่าคู่แข่งไปไหน",
+      "en": "Tell Violet where the rival went."
+    },
+    "alternate": {
+      "th": "บอกบราสว่าคู่แข่งไปไหน",
+      "en": "Tell Brass where the rival went."
+    },
+    "consequence": {
+      "th": "ทีมที่เลือกถึงคลองก่อน อีกทีมตามทันและพบพยาน",
+      "en": "The chosen crew reaches the canal first; the other catches up and finds a witness."
+    }
+  },
+  {
+    "id": "crew-03-03",
+    "arc": "A pirate broadcast and the missing tape",
+    "episode": 4,
+    "number": 34,
+    "crews": [
+      "Violet Static bootleg radio",
+      "Brass Gecko garage"
+    ],
+    "next": "crew-03-04",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "มะลิยอมเปิดปาก",
+      "en": "Mali Breaks Her Silence"
+    },
+    "objective": {
+      "th": "คุยกับมะลิ พยานผู้ใหญ่ สามรอบจนรู้จุดนัดพบ",
+      "en": "Complete three dialogue rounds with Mali, an adult witness, to learn the meeting place."
+    },
+    "choice": {
+      "th": "ให้ไวโอเลตรับรองความปลอดภัยของมะลิ",
+      "en": "Have Violet reassure Mali about her safety."
+    },
+    "alternate": {
+      "th": "ให้บราสรับรองความปลอดภัยของมะลิ",
+      "en": "Have Brass reassure Mali about her safety."
+    },
+    "consequence": {
+      "th": "มะลิเชื่อใจทีมที่เลือก และบอกทั้งคู่เรื่องลานประลอง",
+      "en": "Mali trusts the chosen crew and tells both about the challenge yard."
+    }
+  },
+  {
+    "id": "crew-03-04",
+    "arc": "A pirate broadcast and the missing tape",
+    "episode": 5,
+    "number": 35,
+    "crews": [
+      "Violet Static bootleg radio",
+      "Brass Gecko garage"
+    ],
+    "next": "crew-03-05",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "ลานประลองฝีมือ",
+      "en": "Challenge Yard"
+    },
+    "objective": {
+      "th": "ผ่านประตูทักษะห้าแห่งก่อนหมดเวลา",
+      "en": "Clear five skill gates before time expires."
+    },
+    "choice": {
+      "th": "แข่งในนามไวโอเลต",
+      "en": "Compete for Violet."
+    },
+    "alternate": {
+      "th": "แข่งในนามบราส",
+      "en": "Compete for Brass."
+    },
+    "consequence": {
+      "th": "ทีมที่เลือกได้ถ้วย ทั้งคู่ได้ฟังข้อความจากเทป",
+      "en": "The chosen crew wins the trophy; both hear a tape message."
+    }
+  },
+  {
+    "id": "crew-03-05",
+    "arc": "A pirate broadcast and the missing tape",
+    "episode": 6,
+    "number": 36,
+    "crews": [
+      "Violet Static bootleg radio",
+      "Brass Gecko garage"
+    ],
+    "next": "crew-03-06",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "คลื่นซ่าสามช่วง",
+      "en": "Three Pieces of Static"
+    },
+    "objective": {
+      "th": "ฟังข้อความสามช่วงเพื่อพบว่านักวิ่งหลอกทั้งสองทีม",
+      "en": "Hear three message segments revealing the runner deceived both crews."
+    },
+    "choice": {
+      "th": "ให้ไวโอเลตเปิดโปงนักวิ่ง",
+      "en": "Let Violet expose the runner."
+    },
+    "alternate": {
+      "th": "ให้บราสเปิดโปงนักวิ่ง",
+      "en": "Let Brass expose the runner."
+    },
+    "consequence": {
+      "th": "ทีมที่เลือกได้เครดิต นักวิ่งหนีไปทิ้งเบาะแสที่ศาลาริมน้ำ",
+      "en": "The chosen crew gains credit; the runner flees, leaving a riverside clue."
+    }
+  },
+  {
+    "id": "crew-03-06",
+    "arc": "A pirate broadcast and the missing tape",
+    "episode": 7,
+    "number": 37,
+    "crews": [
+      "Violet Static bootleg radio",
+      "Brass Gecko garage"
+    ],
+    "next": "crew-03-07",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "สองทางช่วย",
+      "en": "Two Calls for Help"
+    },
+    "objective": {
+      "th": "ส่งโทเคนช่วยเหลือสองชิ้นให้ทีมหนึ่งที่ศาลาริมน้ำ",
+      "en": "Deliver two aid tokens to one crew at the riverside pavilion."
+    },
+    "choice": {
+      "th": "ช่วยไวโอเลตจัดบูธ",
+      "en": "Help Violet set up its booth."
+    },
+    "alternate": {
+      "th": "ช่วยบราสจัดบูธ",
+      "en": "Help Brass set up its booth."
+    },
+    "consequence": {
+      "th": "บูธทีมที่เลือกพร้อมก่อน อีกทีมพบแผนที่เทป",
+      "en": "The chosen booth is ready first; the other crew finds a tape map."
+    }
+  },
+  {
+    "id": "crew-03-07",
+    "arc": "A pirate broadcast and the missing tape",
+    "episode": 8,
+    "number": 38,
+    "crews": [
+      "Violet Static bootleg radio",
+      "Brass Gecko garage"
+    ],
+    "next": "crew-03-08",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "ตามหาเทป",
+      "en": "Recover the Tape"
+    },
+    "objective": {
+      "th": "ใช้แผนที่ผ่านประตูสามแห่ง แล้วเก็บเทปจากหอเก่า",
+      "en": "Use the map, clear three gates, and collect the tape from the old tower."
+    },
+    "choice": {
+      "th": "ฝากเทปไว้กับไวโอเลต",
+      "en": "Entrust the tape to Violet."
+    },
+    "alternate": {
+      "th": "ฝากเทปไว้กับบราส",
+      "en": "Entrust the tape to Brass."
+    },
+    "consequence": {
+      "th": "ทีมที่ถือเทปได้ชื่อเสียง ทั้งคู่ไปพบหัวหน้าคู่แข่ง",
+      "en": "The tape holder gains reputation; both meet the rival leader."
+    }
+  },
+  {
+    "id": "crew-03-08",
+    "arc": "A pirate broadcast and the missing tape",
+    "episode": 9,
+    "number": 39,
+    "crews": [
+      "Violet Static bootleg radio",
+      "Brass Gecko garage"
+    ],
+    "next": "crew-03-09",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "เปิดเสียงให้หัวหน้าฟัง",
+      "en": "Playback for the Boss"
+    },
+    "objective": {
+      "th": "คุยกับหัวหน้าคู่แข่งสี่รอบและเล่นเทปหนึ่งครั้ง",
+      "en": "Complete four dialogue rounds with the rival leader and play the tape once."
+    },
+    "choice": {
+      "th": "ให้ไวโอเลตนำการเจรจา",
+      "en": "Let Violet lead negotiations."
+    },
+    "alternate": {
+      "th": "ให้บราสนำการเจรจา",
+      "en": "Let Brass lead negotiations."
+    },
+    "consequence": {
+      "th": "ทีมที่เลือกได้หน้า หัวหน้ายอมรับว่านักวิ่งแต่งเรื่อง",
+      "en": "The chosen crew gains prestige; the leader admits the runner fabricated the story."
+    }
+  },
+  {
+    "id": "crew-03-09",
+    "arc": "A pirate broadcast and the missing tape",
+    "episode": 10,
+    "number": 40,
+    "crews": [
+      "Violet Static bootleg radio",
+      "Brass Gecko garage"
+    ],
+    "next": "crew-04-00",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "เสียงหลังข้อยุติ",
+      "en": "After the Resolution"
+    },
+    "objective": {
+      "th": "ประกาศข้อยุติที่ลานเทศกาล แล้วรับฟังปฏิกิริยาสองทีม",
+      "en": "Announce the settlement at Festival Square and hear both crews' reactions."
+    },
+    "choice": {
+      "th": "ยกเวทีปิดงานให้ไวโอเลต",
+      "en": "Give Violet the closing stage."
+    },
+    "alternate": {
+      "th": "ยกเวทีปิดงานให้บราส",
+      "en": "Give Brass the closing stage."
+    },
+    "consequence": {
+      "th": "ทีมที่เลือกได้แฟนเพิ่ม อีกทีมผิดหวัง แต่ทั้งคู่ยอมคืนดี",
+      "en": "The chosen crew gains fans; the other is disappointed, but both reconcile."
+    }
+  },
+  {
+    "id": "crew-04-00",
+    "arc": "Recovering an impounded show car",
+    "episode": 1,
+    "number": 41,
+    "crews": [
+      "Brass Gecko garage",
+      "Copper Kite couriers"
+    ],
+    "next": "crew-04-01",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "สายข่าวประตูเหนือ",
+      "en": "The North Gate Informant"
+    },
+    "objective": {
+      "th": "คุยกับผู้แจ้งข่าวที่ลานประตูเหนือและรับเบาะแส 1 ชิ้น",
+      "en": "Talk to the informant at North Gate Plaza and receive one clue."
+    },
+    "choice": {
+      "th": "ส่งข่าวให้อู่ตุ๊กแกทองเหลือง",
+      "en": "Share the tip with Brass Gecko."
+    },
+    "alternate": {
+      "th": "ส่งข่าวให้ผู้ส่งสารว่าวทองแดง",
+      "en": "Share the tip with Copper Kite."
+    },
+    "consequence": {
+      "th": "ตุ๊กแกได้ข่าวก่อน หรือว่าวได้ข่าวก่อนตามฝ่ายที่เลือก",
+      "en": "The chosen crew receives the tip first."
+    }
+  },
+  {
+    "id": "crew-04-01",
+    "arc": "Recovering an impounded show car",
+    "episode": 2,
+    "number": 42,
+    "crews": [
+      "Brass Gecko garage",
+      "Copper Kite couriers"
+    ],
+    "next": "crew-04-02",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "รอยประทับ",
+      "en": "The Stamp"
+    },
+    "objective": {
+      "th": "ตรวจใบยึดรถโชว์และรอยประทับ 2 จุดที่อู่",
+      "en": "Inspect the show car's impound notice and two stamps at the garage."
+    },
+    "choice": {
+      "th": "มอบสำเนาให้อู่ตุ๊กแกทองเหลือง",
+      "en": "Give the copy to Brass Gecko."
+    },
+    "alternate": {
+      "th": "มอบสำเนาให้ผู้ส่งสารว่าวทองแดง",
+      "en": "Give the copy to Copper Kite."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกได้สำเนา ส่วนอีกฝ่ายต้องรอฟังรายงาน",
+      "en": "The chosen crew gets the copy; the other awaits a report."
+    }
+  },
+  {
+    "id": "crew-04-02",
+    "arc": "Recovering an impounded show car",
+    "episode": 3,
+    "number": 43,
+    "crews": [
+      "Brass Gecko garage",
+      "Copper Kite couriers"
+    ],
+    "next": "crew-04-03",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "เว้นระยะไว้",
+      "en": "Keep Your Distance"
+    },
+    "objective": {
+      "th": "เดินตามคู่แข่งผ่านจุดตรวจ 3 จุดโดยรักษาระยะ",
+      "en": "Follow the rival on foot through three checkpoints while keeping your distance."
+    },
+    "choice": {
+      "th": "รายงานเส้นทางให้อู่ตุ๊กแกทองเหลือง",
+      "en": "Report the route to Brass Gecko."
+    },
+    "alternate": {
+      "th": "รายงานเส้นทางให้ผู้ส่งสารว่าวทองแดง",
+      "en": "Report the route to Copper Kite."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกไปถึงจุดนัดก่อน ส่วนอีกฝ่ายมาทีหลัง",
+      "en": "The chosen crew reaches the meeting point first; the other arrives later."
+    }
+  },
+  {
+    "id": "crew-04-03",
+    "arc": "Recovering an impounded show car",
+    "episode": 4,
+    "number": 44,
+    "crews": [
+      "Brass Gecko garage",
+      "Copper Kite couriers"
+    ],
+    "next": "crew-04-04",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "เสียงกระซิบที่ตลาดโคม",
+      "en": "Lantern Market Whispers"
+    },
+    "objective": {
+      "th": "คุยกับพยานผู้ใหญ่ที่ตลาดโคมจนได้คำให้การ 1 ฉบับ",
+      "en": "Talk to the adult witness at Lantern Market and obtain one statement."
+    },
+    "choice": {
+      "th": "ให้ตุ๊กแกเป็นผู้รับคำให้การ",
+      "en": "Let Brass Gecko receive the statement."
+    },
+    "alternate": {
+      "th": "ให้ว่าวเป็นผู้รับคำให้การ",
+      "en": "Let Copper Kite receive the statement."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกได้รับความไว้วางใจ ส่วนอีกฝ่ายได้เพียงสรุป",
+      "en": "The chosen crew earns trust; the other receives only a summary."
+    }
+  },
+  {
+    "id": "crew-04-04",
+    "arc": "Recovering an impounded show car",
+    "episode": 5,
+    "number": 45,
+    "crews": [
+      "Brass Gecko garage",
+      "Copper Kite couriers"
+    ],
+    "next": "crew-04-05",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "ด่านทักษะ",
+      "en": "Skills Gates"
+    },
+    "objective": {
+      "th": "ผ่านประตูห้าจุดในสนามทดสอบรถโชว์และเก็บเหรียญอู่สามเหรียญ",
+      "en": "Clear five gates in the show car trial and pick up three garage tokens."
+    },
+    "choice": {
+      "th": "แข่งในนามอู่ตุ๊กแกทองเหลือง",
+      "en": "Compete for Brass Gecko."
+    },
+    "alternate": {
+      "th": "แข่งในนามผู้ส่งสารว่าวทองแดง",
+      "en": "Compete for Copper Kite."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกได้ชื่อเสียง ส่วนอีกฝ่ายยอมรับผล",
+      "en": "The chosen crew gains reputation; the other accepts the result."
+    }
+  },
+  {
+    "id": "crew-04-05",
+    "arc": "Recovering an impounded show car",
+    "episode": 6,
+    "number": 46,
+    "crews": [
+      "Brass Gecko garage",
+      "Copper Kite couriers"
+    ],
+    "next": "crew-04-06",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "บันทึกสลับชุด",
+      "en": "The Swapped Records"
+    },
+    "objective": {
+      "th": "เปรียบเทียบบันทึก 2 ฉบับและพบว่าคนกลางสลับหลักฐาน",
+      "en": "Compare two records and discover that an intermediary swapped the evidence."
+    },
+    "choice": {
+      "th": "แจ้งความจริงให้อู่ตุ๊กแกทองเหลือง",
+      "en": "Tell Brass Gecko the truth."
+    },
+    "alternate": {
+      "th": "แจ้งความจริงให้ผู้ส่งสารว่าวทองแดง",
+      "en": "Tell Copper Kite the truth."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกเตือนพวกพ้องก่อน ส่วนอีกฝ่ายระวังคนกลางช้ากว่า",
+      "en": "The chosen crew warns its members first; the other reacts later."
+    }
+  },
+  {
+    "id": "crew-04-06",
+    "arc": "Recovering an impounded show car",
+    "episode": 7,
+    "number": 47,
+    "crews": [
+      "Brass Gecko garage",
+      "Copper Kite couriers"
+    ],
+    "next": "crew-04-07",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "แบ่งแรงช่วย",
+      "en": "A Helping Hand"
+    },
+    "objective": {
+      "th": "ส่งกล่องอุปกรณ์ 2 ใบให้ทีมเดียวก่อนหมดเวลา",
+      "en": "Deliver two supply boxes to one crew before time expires."
+    },
+    "choice": {
+      "th": "ช่วยอู่ตุ๊กแกทองเหลืองเตรียมเอกสาร",
+      "en": "Help Brass Gecko prepare documents."
+    },
+    "alternate": {
+      "th": "ช่วยผู้ส่งสารว่าวทองแดงจัดเส้นทาง",
+      "en": "Help Copper Kite organize routes."
+    },
+    "consequence": {
+      "th": "ตุ๊กแกทำเอกสารเร็วขึ้น หรือว่าวจัดเส้นทางเร็วขึ้นตามฝ่ายที่เลือก",
+      "en": "Brass Gecko finishes paperwork sooner, or Copper Kite organizes routes sooner."
+    }
+  },
+  {
+    "id": "crew-04-07",
+    "arc": "Recovering an impounded show car",
+    "episode": 8,
+    "number": 48,
+    "crews": [
+      "Brass Gecko garage",
+      "Copper Kite couriers"
+    ],
+    "next": "crew-04-08",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "ซองที่หายไป",
+      "en": "The Missing Envelope"
+    },
+    "objective": {
+      "th": "รับหลักฐานที่หายไป 1 ซองจากเคาน์เตอร์รับฝาก",
+      "en": "Collect one envelope of missing evidence from the deposit counter."
+    },
+    "choice": {
+      "th": "ให้อู่ตุ๊กแกทองเหลืองถือซอง",
+      "en": "Let Brass Gecko carry the envelope."
+    },
+    "alternate": {
+      "th": "ให้ผู้ส่งสารว่าวทองแดงถือซอง",
+      "en": "Let Copper Kite carry the envelope."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกนำหลักฐานไปยื่น ส่วนอีกฝ่ายตามไปเป็นพยาน",
+      "en": "The chosen crew presents the evidence; the other follows as witness."
+    }
+  },
+  {
+    "id": "crew-04-08",
+    "arc": "Recovering an impounded show car",
+    "episode": 9,
+    "number": 49,
+    "crews": [
+      "Brass Gecko garage",
+      "Copper Kite couriers"
+    ],
+    "next": "crew-04-09",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "ว่าวทองแดงเรียกพบ",
+      "en": "Copper Kite Calls"
+    },
+    "objective": {
+      "th": "แสดงหลักฐานต่อหัวหน้าผู้ใหญ่ของว่าวทองแดงและจบบทสนทนา 3 ช่วง",
+      "en": "Show the evidence to Copper Kite's adult leader and complete three dialogue stages."
+    },
+    "choice": {
+      "th": "ขอให้หัวหน้าขอโทษตุ๊กแกต่อหน้าทุกคน",
+      "en": "Ask the leader to apologize publicly to Brass Gecko."
+    },
+    "alternate": {
+      "th": "ขอให้หัวหน้าชี้แจงแทนทีมว่าว",
+      "en": "Ask the leader to explain Copper Kite's actions."
+    },
+    "consequence": {
+      "th": "ตุ๊กแกได้คำขอโทษ หรือว่าวได้โอกาสชี้แจง",
+      "en": "Brass Gecko receives an apology, or Copper Kite gets to explain."
+    }
+  },
+  {
+    "id": "crew-04-09",
+    "arc": "Recovering an impounded show car",
+    "episode": 10,
+    "number": 50,
+    "crews": [
+      "Brass Gecko garage",
+      "Copper Kite couriers"
+    ],
+    "next": "crew-05-00",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "คืนรถ คืนชื่อ",
+      "en": "Car and Reputation Restored"
+    },
+    "objective": {
+      "th": "ส่งหลักฐานที่ลานรับรถและรับรถโชว์คืน 1 คัน",
+      "en": "Submit the evidence at the impound lot and reclaim one show car."
+    },
+    "choice": {
+      "th": "ประกาศยกเครดิตให้อู่ตุ๊กแกทองเหลือง",
+      "en": "Publicly credit Brass Gecko."
+    },
+    "alternate": {
+      "th": "ประกาศยกเครดิตให้ผู้ส่งสารว่าวทองแดง",
+      "en": "Publicly credit Copper Kite."
+    },
+    "consequence": {
+      "th": "ข้อพิพาทยุติ ฝ่ายที่เลือกได้ชื่อเสียง อีกฝ่ายผิดหวัง",
+      "en": "The dispute ends; the chosen crew gains reputation, while the other is disappointed."
+    }
+  },
+  {
+    "id": "crew-05-00",
+    "arc": "The courier double-cross at sunrise",
+    "episode": 1,
+    "number": 51,
+    "crews": [
+      "Copper Kite couriers",
+      "Midnight Mango racers"
+    ],
+    "next": "crew-05-01",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "ข่าวยามรุ่ง",
+      "en": "Dawn Tip"
+    },
+    "objective": {
+      "th": "คุยกับผู้ส่งข่าวที่ประตูหมอก 1 คน",
+      "en": "Speak to one informant at Mist Gate."
+    },
+    "choice": {
+      "th": "ส่งข่าวให้ว่าวทองแดง",
+      "en": "Share the tip with Copper Kite."
+    },
+    "alternate": {
+      "th": "ส่งข่าวให้มะม่วงเที่ยงคืน",
+      "en": "Share the tip with Midnight Mango."
+    },
+    "consequence": {
+      "th": "ว่าวได้เบาะแสก่อน หรือมะม่วงได้เบาะแสก่อน",
+      "en": "Copper Kite or Midnight Mango receives the lead first."
+    }
+  },
+  {
+    "id": "crew-05-01",
+    "arc": "The courier double-cross at sunrise",
+    "episode": 2,
+    "number": 52,
+    "crews": [
+      "Copper Kite couriers",
+      "Midnight Mango racers"
+    ],
+    "next": "crew-05-02",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "ตราบนซอง",
+      "en": "The Envelope Mark"
+    },
+    "objective": {
+      "th": "ตรวจตราบนซอง 1 จุดที่ลานโคม",
+      "en": "Inspect one mark on the envelope at Lantern Square."
+    },
+    "choice": {
+      "th": "ให้ว่าวทองแดงจดรอยตรา",
+      "en": "Let Copper Kite copy the mark."
+    },
+    "alternate": {
+      "th": "ให้มะม่วงเที่ยงคืนจดรอยตรา",
+      "en": "Let Midnight Mango copy the mark."
+    },
+    "consequence": {
+      "th": "ทีมที่เลือกได้สำเนา ทั้งคู่รู้ว่ารอยชี้ไปทางตลาด",
+      "en": "The chosen crew gets a copy; both learn it points to the market."
+    }
+  },
+  {
+    "id": "crew-05-02",
+    "arc": "The courier double-cross at sunrise",
+    "episode": 3,
+    "number": 53,
+    "crews": [
+      "Copper Kite couriers",
+      "Midnight Mango racers"
+    ],
+    "next": "crew-05-03",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "เงาในตลาด",
+      "en": "Market Shadow"
+    },
+    "objective": {
+      "th": "เดินตามนักแข่งคู่แข่งผ่านจุดติดตาม 3 จุด",
+      "en": "Follow the rival racer on foot through three tracking points."
+    },
+    "choice": {
+      "th": "ให้ว่าวทองแดงนำทาง",
+      "en": "Let Copper Kite lead."
+    },
+    "alternate": {
+      "th": "ให้มะม่วงเที่ยงคืนนำทาง",
+      "en": "Let Midnight Mango lead."
+    },
+    "consequence": {
+      "th": "ทีมที่นำได้ชื่อพยานก่อน อีกทีมตามทัน",
+      "en": "The leading crew learns the witness's name first; the other catches up."
+    }
+  },
+  {
+    "id": "crew-05-03",
+    "arc": "The courier double-cross at sunrise",
+    "episode": 4,
+    "number": 54,
+    "crews": [
+      "Copper Kite couriers",
+      "Midnight Mango racers"
+    ],
+    "next": "crew-05-04",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "ที่สะพานไผ่",
+      "en": "At Bamboo Bridge"
+    },
+    "objective": {
+      "th": "คุยกับพยานผู้ใหญ่ที่สะพานไผ่จนได้คำใบ้ 1 ข้อ",
+      "en": "Talk to the adult witness at Bamboo Bridge and gain one clue."
+    },
+    "choice": {
+      "th": "ให้ว่าวทองแดงถามพยาน",
+      "en": "Let Copper Kite question the witness."
+    },
+    "alternate": {
+      "th": "ให้มะม่วงเที่ยงคืนถามพยาน",
+      "en": "Let Midnight Mango question the witness."
+    },
+    "consequence": {
+      "th": "ทีมที่ถามได้ความไว้ใจ พยานชี้ไปสนามทักษะ",
+      "en": "The questioning crew earns trust; the witness points to the skills course."
+    }
+  },
+  {
+    "id": "crew-05-04",
+    "arc": "The courier double-cross at sunrise",
+    "episode": 5,
+    "number": 55,
+    "crews": [
+      "Copper Kite couriers",
+      "Midnight Mango racers"
+    ],
+    "next": "crew-05-05",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "สนามไหวพริบ",
+      "en": "Skills Course"
+    },
+    "objective": {
+      "th": "ชนะโดยเก็บโทเคน 5 เหรียญและผ่านประตูแข่ง 3 ประตู",
+      "en": "Win by collecting five tokens and passing three race gates."
+    },
+    "choice": {
+      "th": "แข่งให้ว่าวทองแดง",
+      "en": "Compete for Copper Kite."
+    },
+    "alternate": {
+      "th": "แข่งให้มะม่วงเที่ยงคืน",
+      "en": "Compete for Midnight Mango."
+    },
+    "consequence": {
+      "th": "ทีมที่เลือกได้ชื่อเสียง และทั้งคู่ได้คุยกับกรรมการ",
+      "en": "The chosen crew gains reputation; both can speak to the judge."
+    }
+  },
+  {
+    "id": "crew-05-05",
+    "arc": "The courier double-cross at sunrise",
+    "episode": 6,
+    "number": 56,
+    "crews": [
+      "Copper Kite couriers",
+      "Midnight Mango racers"
+    ],
+    "next": "crew-05-06",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "หักหลังยามอรุณ",
+      "en": "Sunrise Double-Cross"
+    },
+    "objective": {
+      "th": "ฟังบทสนทนา 2 ช่วงเพื่อเปิดเผยการหักหลังของคนนำส่ง",
+      "en": "Hear two dialogue segments revealing the courier's double-cross."
+    },
+    "choice": {
+      "th": "ขอให้ว่าวทองแดงประกาศความจริง",
+      "en": "Ask Copper Kite to announce the truth."
+    },
+    "alternate": {
+      "th": "ขอให้มะม่วงเที่ยงคืนประกาศความจริง",
+      "en": "Ask Midnight Mango to announce the truth."
+    },
+    "consequence": {
+      "th": "ทีมที่ประกาศได้ความเชื่อถือ แต่หลักฐานหายไป",
+      "en": "The announcing crew gains credibility, but the evidence is missing."
+    }
+  },
+  {
+    "id": "crew-05-06",
+    "arc": "The courier double-cross at sunrise",
+    "episode": 7,
+    "number": 57,
+    "crews": [
+      "Copper Kite couriers",
+      "Midnight Mango racers"
+    ],
+    "next": "crew-05-07",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "สองทางเลือก",
+      "en": "Two Routes"
+    },
+    "objective": {
+      "th": "เลือกช่วย 1 ทีมค้นหาหลักฐานก่อนเสียงระฆัง",
+      "en": "Choose one crew to help search before the bell."
+    },
+    "choice": {
+      "th": "ช่วยว่าวทองแดงค้นสวน",
+      "en": "Help Copper Kite search the garden."
+    },
+    "alternate": {
+      "th": "ช่วยมะม่วงเที่ยงคืนค้นศาลา",
+      "en": "Help Midnight Mango search the pavilion."
+    },
+    "consequence": {
+      "th": "ทีมที่ช่วยได้ทางลัด ทั้งสองทางนำไปหอเก็บของ",
+      "en": "The aided crew gets a shortcut; both routes lead to the storeroom."
+    }
+  },
+  {
+    "id": "crew-05-07",
+    "arc": "The courier double-cross at sunrise",
+    "episode": 8,
+    "number": 58,
+    "crews": [
+      "Copper Kite couriers",
+      "Midnight Mango racers"
+    ],
+    "next": "crew-05-08",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "สามเหรียญเปิดห้องเก็บของ",
+      "en": "Three Tokens for a Key"
+    },
+    "objective": {
+      "th": "เก็บโทเคน 3 เหรียญเพื่อเปิดหอ แล้วหยิบหลักฐาน 1 ชิ้น",
+      "en": "Collect three tokens to open the storeroom and retrieve one evidence item."
+    },
+    "choice": {
+      "th": "ให้ว่าวทองแดงถือหลักฐาน",
+      "en": "Entrust the evidence to Copper Kite."
+    },
+    "alternate": {
+      "th": "ให้มะม่วงเที่ยงคืนถือหลักฐาน",
+      "en": "Entrust the evidence to Midnight Mango."
+    },
+    "consequence": {
+      "th": "ทีมที่เลือกถือหลักฐานไว้ อีกทีมขอดูต่อหน้าหัวหน้า",
+      "en": "The chosen crew holds the evidence; the other asks to see it in front of the leader."
+    }
+  },
+  {
+    "id": "crew-05-08",
+    "arc": "The courier double-cross at sunrise",
+    "episode": 9,
+    "number": 59,
+    "crews": [
+      "Copper Kite couriers",
+      "Midnight Mango racers"
+    ],
+    "next": "crew-05-09",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "สองคำตอบยามรุ่งสาง",
+      "en": "Two Answers at Dawn"
+    },
+    "objective": {
+      "th": "แสดงหลักฐานและตอบหัวหน้าทีมคู่แข่ง 2 ครั้ง",
+      "en": "Present the evidence and answer the rival leader twice."
+    },
+    "choice": {
+      "th": "สนับสนุนคำอธิบายของว่าวทองแดง",
+      "en": "Support Copper Kite's account."
+    },
+    "alternate": {
+      "th": "สนับสนุนคำอธิบายของมะม่วงเที่ยงคืน",
+      "en": "Support Midnight Mango's account."
+    },
+    "consequence": {
+      "th": "ทีมที่สนับสนุนได้กล่าวก่อน หัวหน้ายอมร่วมไกล่เกลี่ย",
+      "en": "The supported crew speaks first; the leader agrees to mediation."
+    }
+  },
+  {
+    "id": "crew-05-09",
+    "arc": "The courier double-cross at sunrise",
+    "episode": 10,
+    "number": 60,
+    "crews": [
+      "Copper Kite couriers",
+      "Midnight Mango racers"
+    ],
+    "next": "crew-06-00",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "ชื่อเสียงหลังรุ่งสาง",
+      "en": "Reputation After Sunrise"
+    },
+    "objective": {
+      "th": "ตกลงผลไกล่เกลี่ยและคุยกับตัวแทนทั้ง 2 ทีม",
+      "en": "Agree to a settlement and speak with both crew representatives."
+    },
+    "choice": {
+      "th": "ให้ว่าวทองแดงนำการประกาศร่วม",
+      "en": "Let Copper Kite lead the joint announcement."
+    },
+    "alternate": {
+      "th": "ให้มะม่วงเที่ยงคืนนำการประกาศร่วม",
+      "en": "Let Midnight Mango lead the joint announcement."
+    },
+    "consequence": {
+      "th": "ทั้งคู่คืนดีกัน ทีมที่นำได้ชื่อเสียง อีกทีมขอแข่งกระชับมิตร",
+      "en": "Both reconcile; the leading crew gains reputation, and the other requests a friendly race."
+    }
+  },
+  {
+    "id": "crew-06-00",
+    "arc": "An underground race league losing its best driver",
+    "episode": 1,
+    "number": 61,
+    "crews": [
+      "Midnight Mango racers",
+      "Paper Tiger print crew"
+    ],
+    "next": "crew-06-01",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "คนส่งข่าวที่ประตู",
+      "en": "Messenger at the Gate"
+    },
+    "objective": {
+      "th": "คุยกับผู้ส่งสารและเก็บโทเคน 2 ชิ้นที่ประตูเมือง",
+      "en": "Talk to the messenger and collect 2 tokens at the city gate."
+    },
+    "choice": {
+      "th": "ส่งข่าวให้นักแข่งมะม่วงเที่ยงคืน",
+      "en": "Share the tip with Midnight Mango."
+    },
+    "alternate": {
+      "th": "ส่งข่าวให้ทีมพยัคฆ์กระดาษ",
+      "en": "Share the tip with Paper Tiger."
+    },
+    "consequence": {
+      "th": "มะม่วงได้เริ่มค้นหาก่อน หรือพยัคฆ์ได้เริ่มค้นหาก่อน",
+      "en": "Mango searches first, or Tiger searches first."
+    }
+  },
+  {
+    "id": "crew-06-01",
+    "arc": "An underground race league losing its best driver",
+    "episode": 2,
+    "number": 62,
+    "crews": [
+      "Midnight Mango racers",
+      "Paper Tiger print crew"
+    ],
+    "next": "crew-06-02",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "รอยหมึกบนหมวก",
+      "en": "Ink on the Helmet"
+    },
+    "objective": {
+      "th": "ตรวจรอยหมึก 3 จุดบนหมวกของนักแข่งที่หายไป",
+      "en": "Inspect 3 ink marks on the missing driver's helmet."
+    },
+    "choice": {
+      "th": "มอบภาพรอยหมึกให้มะม่วง",
+      "en": "Give the ink images to Mango."
+    },
+    "alternate": {
+      "th": "มอบภาพรอยหมึกให้พยัคฆ์",
+      "en": "Give the ink images to Tiger."
+    },
+    "consequence": {
+      "th": "มะม่วงได้เบาะแสก่อน หรือพยัคฆ์ได้เบาะแสก่อน",
+      "en": "Mango gets the clue first, or Tiger does."
+    }
+  },
+  {
+    "id": "crew-06-02",
+    "arc": "An underground race league losing its best driver",
+    "episode": 3,
+    "number": 63,
+    "crews": [
+      "Midnight Mango racers",
+      "Paper Tiger print crew"
+    ],
+    "next": "crew-06-03",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "เงาริมคูเมือง",
+      "en": "Shadow by the Moat"
+    },
+    "objective": {
+      "th": "เดินตามสมาชิกพยัคฆ์ผ่านจุดตรวจ 4 จุด",
+      "en": "Follow a Tiger member on foot through 4 checkpoints."
+    },
+    "choice": {
+      "th": "รายงานเส้นทางให้มะม่วง",
+      "en": "Report the route to Mango."
+    },
+    "alternate": {
+      "th": "เตือนพยัคฆ์ว่าถูกติดตาม",
+      "en": "Warn Tiger about the pursuit."
+    },
+    "consequence": {
+      "th": "มะม่วงรู้จุดนัดหมาย หรือพยัคฆ์รู้ว่ามีคนตาม",
+      "en": "Mango learns the meeting place, or Tiger learns about the tail."
+    }
+  },
+  {
+    "id": "crew-06-03",
+    "arc": "An underground race league losing its best driver",
+    "episode": 4,
+    "number": 64,
+    "crews": [
+      "Midnight Mango racers",
+      "Paper Tiger print crew"
+    ],
+    "next": "crew-06-04",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "สามคำถามกลางตลาด",
+      "en": "Three Questions at the Market"
+    },
+    "objective": {
+      "th": "คุยกับพยานผู้ใหญ่ที่ตลาดโคมและถามคำถาม 3 ข้อ",
+      "en": "Meet the adult witness at Lantern Market and ask 3 questions."
+    },
+    "choice": {
+      "th": "ให้มะม่วงรับฟังคำให้การ",
+      "en": "Let Mango hear the testimony."
+    },
+    "alternate": {
+      "th": "ให้พยัคฆ์รับฟังคำให้การ",
+      "en": "Let Tiger hear the testimony."
+    },
+    "consequence": {
+      "th": "ทีมที่เลือกได้ยินว่าคนขับไปที่อู่เนินหมอก",
+      "en": "The chosen crew hears that the driver went to Mist Hill Garage."
+    }
+  },
+  {
+    "id": "crew-06-04",
+    "arc": "An underground race league losing its best driver",
+    "episode": 5,
+    "number": 65,
+    "crews": [
+      "Midnight Mango racers",
+      "Paper Tiger print crew"
+    ],
+    "next": "crew-06-05",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "ประตูแห่งทักษะ",
+      "en": "Gates of Skill"
+    },
+    "objective": {
+      "th": "ชนะการแข่งขันทักษะโดยผ่านประตู 8 จุดภายใน 90 วินาที",
+      "en": "Win the skills challenge by clearing 8 gates within 90 seconds."
+    },
+    "choice": {
+      "th": "แข่งในสีของมะม่วง",
+      "en": "Race in Mango colors."
+    },
+    "alternate": {
+      "th": "แข่งในสีของพยัคฆ์",
+      "en": "Race in Tiger colors."
+    },
+    "consequence": {
+      "th": "ทีมที่เลือกได้ชื่อเสียงและสิทธิ์เข้าอู่เนินหมอก",
+      "en": "The chosen crew gains reputation and access to Mist Hill Garage."
+    }
+  },
+  {
+    "id": "crew-06-05",
+    "arc": "An underground race league losing its best driver",
+    "episode": 6,
+    "number": 66,
+    "crews": [
+      "Midnight Mango racers",
+      "Paper Tiger print crew"
+    ],
+    "next": "crew-06-06",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "ร่องรอยในอู่",
+      "en": "Garage Paper Trail"
+    },
+    "objective": {
+      "th": "ตรวจบันทึก 2 ชิ้นในอู่เพื่อพบการหักหลัง",
+      "en": "Inspect 2 garage records to uncover a double cross."
+    },
+    "choice": {
+      "th": "บอกมะม่วงว่าหัวหน้าพยัคฆ์ซ่อนหลักฐาน",
+      "en": "Tell Mango that Tiger's leader hid the evidence."
+    },
+    "alternate": {
+      "th": "บอกพยัคฆ์ว่าหัวหน้าของตนซ่อนหลักฐาน",
+      "en": "Tell Tiger that their leader hid the evidence."
+    },
+    "consequence": {
+      "th": "มะม่วงเตรียมทวงหลักฐาน หรือพยัคฆ์เริ่มสงสัยหัวหน้า",
+      "en": "Mango prepares to reclaim evidence, or Tiger questions its leader."
+    }
+  },
+  {
+    "id": "crew-06-06",
+    "arc": "An underground race league losing its best driver",
+    "episode": 7,
+    "number": 67,
+    "crews": [
+      "Midnight Mango racers",
+      "Paper Tiger print crew"
+    ],
+    "next": "crew-06-07",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "สองสายเรียก",
+      "en": "Two Calls"
+    },
+    "objective": {
+      "th": "คุยกับตัวแทนทั้งสองทีม แล้วเลือกช่วยหนึ่งทีม",
+      "en": "Talk to both crew representatives, then choose one to help."
+    },
+    "choice": {
+      "th": "ช่วยมะม่วงเปิดเส้นทางไปหาคนขับ",
+      "en": "Help Mango open a route to the driver."
+    },
+    "alternate": {
+      "th": "ช่วยพยัคฆ์ตามรอยหลักฐานที่หายไป",
+      "en": "Help Tiger trace the missing evidence."
+    },
+    "consequence": {
+      "th": "มะม่วงพบคนขับปลอดภัย หรือพยัคฆ์พบที่ซ่อนหลักฐาน",
+      "en": "Mango finds the driver safe, or Tiger finds the evidence cache."
+    }
+  },
+  {
+    "id": "crew-06-07",
+    "arc": "An underground race league losing its best driver",
+    "episode": 8,
+    "number": 68,
+    "crews": [
+      "Midnight Mango racers",
+      "Paper Tiger print crew"
+    ],
+    "next": "crew-06-08",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "หลักฐานใต้โคม",
+      "en": "Evidence Under Lanterns"
+    },
+    "objective": {
+      "th": "เก็บหลักฐาน 1 ชิ้นจากที่ซ่อนในลานโคม",
+      "en": "Retrieve 1 piece of evidence from the lantern courtyard cache."
+    },
+    "choice": {
+      "th": "ส่งหลักฐานให้มะม่วง",
+      "en": "Deliver the evidence to Mango."
+    },
+    "alternate": {
+      "th": "ส่งหลักฐานให้พยัคฆ์",
+      "en": "Deliver the evidence to Tiger."
+    },
+    "consequence": {
+      "th": "ทีมที่เลือกได้บันทึกที่พิสูจน์ว่าคนขับลาออกเอง",
+      "en": "The chosen crew receives proof that the driver left voluntarily."
+    }
+  },
+  {
+    "id": "crew-06-08",
+    "arc": "An underground race league losing its best driver",
+    "episode": 9,
+    "number": 69,
+    "crews": [
+      "Midnight Mango racers",
+      "Paper Tiger print crew"
+    ],
+    "next": "crew-06-09",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "เงื่อนไขของเสือ",
+      "en": "The Tiger's Terms"
+    },
+    "objective": {
+      "th": "พบหัวหน้าพยัคฆ์และเลือกบทสนทนา 3 ครั้ง",
+      "en": "Meet Tiger's leader and make 3 dialogue choices."
+    },
+    "choice": {
+      "th": "เรียกร้องคำขอโทษต่อมะม่วง",
+      "en": "Demand an apology to Mango."
+    },
+    "alternate": {
+      "th": "ขอให้หัวหน้าอธิบายต่อพยัคฆ์",
+      "en": "Ask the leader to explain to Tiger."
+    },
+    "consequence": {
+      "th": "มะม่วงได้คำขอโทษ หรือพยัคฆ์ได้ฟังคำสารภาพ",
+      "en": "Mango receives an apology, or Tiger hears a confession."
+    }
+  },
+  {
+    "id": "crew-06-09",
+    "arc": "An underground race league losing its best driver",
+    "episode": 10,
+    "number": 70,
+    "crews": [
+      "Midnight Mango racers",
+      "Paper Tiger print crew"
+    ],
+    "next": "crew-07-00",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "ชื่อเสียงหลังเส้นชัย",
+      "en": "Reputation at the Finish"
+    },
+    "objective": {
+      "th": "นำเสนอหลักฐานและผ่านประตูปิดฉาก 1 จุด",
+      "en": "Present the evidence and cross 1 closing gate."
+    },
+    "choice": {
+      "th": "เสนอให้มะม่วงจัดงานอำลาคนขับ",
+      "en": "Propose a Mango farewell for the driver."
+    },
+    "alternate": {
+      "th": "เสนอให้พยัคฆ์พิมพ์คำชี้แจงร่วม",
+      "en": "Propose a Tiger-printed joint statement."
+    },
+    "consequence": {
+      "th": "ข้อพิพาทยุติ มะม่วงได้งานอำลา หรือพยัคฆ์ได้แก้ข่าว",
+      "en": "The dispute ends; Mango hosts a farewell, or Tiger corrects the record."
+    }
+  },
+  {
+    "id": "crew-07-00",
+    "arc": "The lost ledger of a fictional chop shop",
+    "episode": 1,
+    "number": 71,
+    "crews": [
+      "Paper Tiger print crew",
+      "Violet Static bootleg radio"
+    ],
+    "next": "crew-07-01",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "ประตูจำลอง",
+      "en": "A Replica Gate"
+    },
+    "objective": {
+      "th": "คุยกับผู้แจ้งข่าวหนึ่งคนที่ประตูเมืองจำลอง",
+      "en": "Speak to one informant at the replica city gate."
+    },
+    "choice": {
+      "th": "ส่งข่าวให้ทีมพิมพ์เสือกระดาษ",
+      "en": "Share the tip with Paper Tiger printers."
+    },
+    "alternate": {
+      "th": "ส่งข่าวให้ทีมวิทยุไวโอเลตสแตติก",
+      "en": "Share the tip with Violet Static radio."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่ได้รับข่าวได้ชื่อเสียง และทั้งคู่มุ่งหน้าสู่เบาะแส",
+      "en": "The informed crew gains reputation; both head toward the clue."
+    }
+  },
+  {
+    "id": "crew-07-01",
+    "arc": "The lost ledger of a fictional chop shop",
+    "episode": 2,
+    "number": 72,
+    "crews": [
+      "Paper Tiger print crew",
+      "Violet Static bootleg radio"
+    ],
+    "next": "crew-07-02",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "คราบหมึกใต้โคม",
+      "en": "Ink Under Lanterns"
+    },
+    "objective": {
+      "th": "ตรวจรอยหมึกสามจุดในตลาดโคมจำลอง",
+      "en": "Inspect three ink marks in the replica lantern market."
+    },
+    "choice": {
+      "th": "ให้เสือกระดาษบันทึกรอย",
+      "en": "Let Paper Tiger record the marks."
+    },
+    "alternate": {
+      "th": "ให้ไวโอเลตสแตติกบรรยายรอย",
+      "en": "Let Violet Static describe the marks."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่บอกรอยได้ชื่อเสียง และรอยชี้ไปยังคู่แข่ง",
+      "en": "The crew that reports the marks gains reputation; the marks point to a rival."
+    }
+  },
+  {
+    "id": "crew-07-02",
+    "arc": "The lost ledger of a fictional chop shop",
+    "episode": 3,
+    "number": 73,
+    "crews": [
+      "Paper Tiger print crew",
+      "Violet Static bootleg radio"
+    ],
+    "next": "crew-07-03",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "สี่ประตูด้วยสองเท้า",
+      "en": "Four Gates on Foot"
+    },
+    "objective": {
+      "th": "ตามคู่แข่งผ่านประตูวิ่งสี่จุดโดยเดินเท้า",
+      "en": "Follow the rival through four race gates on foot."
+    },
+    "choice": {
+      "th": "ให้เสือกระดาษรายงานเส้นทาง",
+      "en": "Let Paper Tiger report the route."
+    },
+    "alternate": {
+      "th": "ให้ไวโอเลตสแตติกกระจายข่าวเส้นทาง",
+      "en": "Let Violet Static broadcast the route."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่รายงานได้ชื่อเสียง และเส้นทางนำไปหาพยาน",
+      "en": "The reporting crew gains reputation; the route leads to a witness."
+    }
+  },
+  {
+    "id": "crew-07-03",
+    "arc": "The lost ledger of a fictional chop shop",
+    "episode": 4,
+    "number": 74,
+    "crews": [
+      "Paper Tiger print crew",
+      "Violet Static bootleg radio"
+    ],
+    "next": "crew-07-04",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "พยานสมุดบัญชี",
+      "en": "The Ledger Witness"
+    },
+    "objective": {
+      "th": "เลือกบทสนทนาสามครั้งกับพยานที่ศาลาจำลอง",
+      "en": "Complete three dialogue selections with the witness at the replica pavilion."
+    },
+    "choice": {
+      "th": "ให้เสือกระดาษถามพยาน",
+      "en": "Let Paper Tiger question the witness."
+    },
+    "alternate": {
+      "th": "ให้ไวโอเลตสแตติกถามพยาน",
+      "en": "Let Violet Static question the witness."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่ถามได้ชื่อเสียง พยานบอกเรื่องการแข่งทักษะ",
+      "en": "The questioning crew gains reputation; the witness reveals a skills contest."
+    }
+  },
+  {
+    "id": "crew-07-04",
+    "arc": "The lost ledger of a fictional chop shop",
+    "episode": 5,
+    "number": 75,
+    "crews": [
+      "Paper Tiger print crew",
+      "Violet Static bootleg radio"
+    ],
+    "next": "crew-07-05",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "สนามประลอง",
+      "en": "Skills Contest"
+    },
+    "objective": {
+      "th": "เก็บโทเคนเกมห้าเหรียญก่อนหมดเวลาเพื่อชนะ",
+      "en": "Collect five game tokens before time expires to win."
+    },
+    "choice": {
+      "th": "มอบชัยชนะให้เสือกระดาษ",
+      "en": "Dedicate the win to Paper Tiger."
+    },
+    "alternate": {
+      "th": "มอบชัยชนะให้ไวโอเลตสแตติก",
+      "en": "Dedicate the win to Violet Static."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่ได้รับชัยชนะได้ชื่อเสียง และปลดล็อกข้อความลับ",
+      "en": "The honored crew gains reputation and unlocks a secret message."
+    }
+  },
+  {
+    "id": "crew-07-05",
+    "arc": "The lost ledger of a fictional chop shop",
+    "episode": 6,
+    "number": 76,
+    "crews": [
+      "Paper Tiger print crew",
+      "Violet Static bootleg radio"
+    ],
+    "next": "crew-07-06",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "ความลับริมน้ำ",
+      "en": "A Riverside Secret"
+    },
+    "objective": {
+      "th": "เปิดข้อความลับหนึ่งฉบับที่ลานริมน้ำจำลอง",
+      "en": "Open one secret message at the fictional riverside plaza."
+    },
+    "choice": {
+      "th": "ให้เสือกระดาษเปิดเผยการหักหลัง",
+      "en": "Let Paper Tiger reveal the double cross."
+    },
+    "alternate": {
+      "th": "ให้ไวโอเลตสแตติกเปิดเผยการหักหลัง",
+      "en": "Let Violet Static reveal the double cross."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เปิดเผยได้ชื่อเสียง ทั้งคู่รู้ว่าพยานถูกหลอก",
+      "en": "The revealing crew gains reputation; both learn the witness was deceived."
+    }
+  },
+  {
+    "id": "crew-07-06",
+    "arc": "The lost ledger of a fictional chop shop",
+    "episode": 7,
+    "number": 77,
+    "crews": [
+      "Paper Tiger print crew",
+      "Violet Static bootleg radio"
+    ],
+    "next": "crew-07-07",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "แบ่งกำลัง",
+      "en": "Divided Support"
+    },
+    "objective": {
+      "th": "เลือกช่วยหนึ่งทีมแล้วคุยกับสมาชิกหนึ่งคน",
+      "en": "Choose one crew and speak to one member."
+    },
+    "choice": {
+      "th": "ช่วยเสือกระดาษตามรอยบัญชี",
+      "en": "Help Paper Tiger trace the ledger."
+    },
+    "alternate": {
+      "th": "ช่วยไวโอเลตสแตติกตามรอยบัญชี",
+      "en": "Help Violet Static trace the ledger."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่ช่วยได้ชื่อเสียง และพบที่ซ่อนหลักฐานเดียวกัน",
+      "en": "The supported crew gains reputation; either finds the same evidence cache."
+    }
+  },
+  {
+    "id": "crew-07-07",
+    "arc": "The lost ledger of a fictional chop shop",
+    "episode": 8,
+    "number": 78,
+    "crews": [
+      "Paper Tiger print crew",
+      "Violet Static bootleg radio"
+    ],
+    "next": "crew-07-08",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "บัญชีหาย",
+      "en": "Missing Ledger"
+    },
+    "objective": {
+      "th": "เก็บบัญชีหลักฐานหนึ่งเล่มจากห้องจัดแสดงจำลอง",
+      "en": "Retrieve one evidence ledger from the fictional exhibit room."
+    },
+    "choice": {
+      "th": "ให้เสือกระดาษถือบัญชี",
+      "en": "Let Paper Tiger carry the ledger."
+    },
+    "alternate": {
+      "th": "ให้ไวโอเลตสแตติกถือบัญชี",
+      "en": "Let Violet Static carry the ledger."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่ถือได้ชื่อเสียง และนำบัญชีไปพบหัวหน้าคู่แข่ง",
+      "en": "The carrying crew gains reputation and brings it to the rival leader."
+    }
+  },
+  {
+    "id": "crew-07-08",
+    "arc": "The lost ledger of a fictional chop shop",
+    "episode": 9,
+    "number": 79,
+    "crews": [
+      "Paper Tiger print crew",
+      "Violet Static bootleg radio"
+    ],
+    "next": "crew-07-09",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "ชี้แจงบัญชี",
+      "en": "The Ledger Hearing"
+    },
+    "objective": {
+      "th": "เลือกบทสนทนาสามครั้งกับหัวหน้าคู่แข่งที่ลานโคม",
+      "en": "Complete three dialogue selections with the rival leader at Lantern Plaza."
+    },
+    "choice": {
+      "th": "ให้เสือกระดาษเสนอหลักฐาน",
+      "en": "Let Paper Tiger present the evidence."
+    },
+    "alternate": {
+      "th": "ให้ไวโอเลตสแตติกเสนอหลักฐาน",
+      "en": "Let Violet Static present the evidence."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เสนอได้ชื่อเสียง หัวหน้ายอมร่วมเจรจา",
+      "en": "The presenting crew gains reputation; the leader agrees to negotiate."
+    }
+  },
+  {
+    "id": "crew-07-09",
+    "arc": "The lost ledger of a fictional chop shop",
+    "episode": 10,
+    "number": 80,
+    "crews": [
+      "Paper Tiger print crew",
+      "Violet Static bootleg radio"
+    ],
+    "next": "crew-08-00",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "บทสรุป",
+      "en": "Resolution"
+    },
+    "objective": {
+      "th": "เลือกข้อตกลงหนึ่งข้อและคุยกับทั้งสองทีม",
+      "en": "Choose one agreement and speak with both crews."
+    },
+    "choice": {
+      "th": "ให้เสือกระดาษจัดแสดงบัญชี",
+      "en": "Let Paper Tiger exhibit the ledger."
+    },
+    "alternate": {
+      "th": "ให้ไวโอเลตสแตติกเล่าเรื่องบัญชีทางวิทยุ",
+      "en": "Let Violet Static tell the ledger's story on radio."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เผยแพร่ได้ชื่อเสียง อีกฝ่ายยอมรับผลและข้อพิพาทยุติ",
+      "en": "The presenting crew gains reputation; the other accepts the outcome, ending the dispute."
+    }
+  },
+  {
+    "id": "crew-08-00",
+    "arc": "A rival DJ who sold the same slot twice",
+    "episode": 1,
+    "number": 81,
+    "crews": [
+      "Violet Static bootleg radio",
+      "Brass Gecko garage"
+    ],
+    "next": "crew-08-01",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "ข่าวกลางคลื่น",
+      "en": "Trouble on Air"
+    },
+    "objective": {
+      "th": "รับฟังข่าวลือจากผู้ส่งสารที่ลานโคม",
+      "en": "Hear the courier's tip in Lantern Square."
+    },
+    "choice": {
+      "th": "ส่งข่าวให้ไวโอเลตสแตติก",
+      "en": "Tell Violet Static."
+    },
+    "alternate": {
+      "th": "ส่งข่าวให้โรงรถบราสเก็กโค",
+      "en": "Tell Brass Gecko garage."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่ได้รับข่าวเริ่มสืบก่อน อีกฝ่ายตามมาทีหลัง",
+      "en": "The informed crew investigates first; the other follows later."
+    }
+  },
+  {
+    "id": "crew-08-01",
+    "arc": "A rival DJ who sold the same slot twice",
+    "episode": 2,
+    "number": 82,
+    "crews": [
+      "Violet Static bootleg radio",
+      "Brass Gecko garage"
+    ],
+    "next": "crew-08-02",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "รอยบนบัตร",
+      "en": "Marked Ticket"
+    },
+    "objective": {
+      "th": "ตรวจบัตรคิวปริศนาและรอยประทับสองจุด",
+      "en": "Inspect the mysterious slot ticket and its two stamps."
+    },
+    "choice": {
+      "th": "ให้ไวโอเลตสแตติกเก็บบัตร",
+      "en": "Let Violet Static hold the ticket."
+    },
+    "alternate": {
+      "th": "ให้บราสเก็กโคเก็บบัตร",
+      "en": "Let Brass Gecko hold the ticket."
+    },
+    "consequence": {
+      "th": "ผู้ถือบัตรได้เครดิตการค้นพบ แต่อีกฝ่ายได้สำเนา",
+      "en": "The holder earns discovery credit; the other crew gets a copy."
+    }
+  },
+  {
+    "id": "crew-08-02",
+    "arc": "A rival DJ who sold the same slot twice",
+    "episode": 3,
+    "number": 83,
+    "crews": [
+      "Violet Static bootleg radio",
+      "Brass Gecko garage"
+    ],
+    "next": "crew-08-03",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "ฝีเท้าข้างคูเมือง",
+      "en": "Moat Footsteps"
+    },
+    "objective": {
+      "th": "เดินตามดีเจคู่แข่งผ่านประตูติดตามสามจุด",
+      "en": "Follow the rival DJ through three tracking gates on foot."
+    },
+    "choice": {
+      "th": "ส่งตำแหน่งให้ไวโอเลตสแตติก",
+      "en": "Share the location with Violet Static."
+    },
+    "alternate": {
+      "th": "ส่งตำแหน่งให้บราสเก็กโค",
+      "en": "Share the location with Brass Gecko."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกไปถึงก่อน แต่อีกฝ่ายเห็นจุดหมายเช่นกัน",
+      "en": "The chosen crew arrives first; the other also learns the destination."
+    }
+  },
+  {
+    "id": "crew-08-03",
+    "arc": "A rival DJ who sold the same slot twice",
+    "episode": 4,
+    "number": 84,
+    "crews": [
+      "Violet Static bootleg radio",
+      "Brass Gecko garage"
+    ],
+    "next": "crew-08-04",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "คนจัดตาราง",
+      "en": "The Booking Clerk"
+    },
+    "objective": {
+      "th": "คุยกับผู้จัดคิวผู้ใหญ่และเลือกบทสนทนาสามครั้ง",
+      "en": "Meet the adult scheduler and select three dialogue responses."
+    },
+    "choice": {
+      "th": "ขอให้พยานคุยกับไวโอเลตสแตติก",
+      "en": "Ask the witness to speak with Violet Static."
+    },
+    "alternate": {
+      "th": "ขอให้พยานคุยกับบราสเก็กโค",
+      "en": "Ask the witness to speak with Brass Gecko."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกได้ความไว้วางใจ แต่ทั้งคู่ได้ยินเรื่องสมุดคิว",
+      "en": "The chosen crew gains trust; both hear about the schedule ledger."
+    }
+  },
+  {
+    "id": "crew-08-04",
+    "arc": "A rival DJ who sold the same slot twice",
+    "episode": 5,
+    "number": 85,
+    "crews": [
+      "Violet Static bootleg radio",
+      "Brass Gecko garage"
+    ],
+    "next": "crew-08-05",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "จังหวะทดสอบ",
+      "en": "Rhythm Trial"
+    },
+    "objective": {
+      "th": "เก็บโทเคนจังหวะสิบชิ้นก่อนหมดเวลา",
+      "en": "Collect ten rhythm tokens before time expires."
+    },
+    "choice": {
+      "th": "แข่งขันในนามไวโอเลตสแตติก",
+      "en": "Compete for Violet Static."
+    },
+    "alternate": {
+      "th": "แข่งขันในนามบราสเก็กโค",
+      "en": "Compete for Brass Gecko."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกได้ชื่อเสียง ทั้งสองได้สิทธิ์ดูสมุดคิว",
+      "en": "The chosen crew gains reputation; both earn access to the ledger."
+    }
+  },
+  {
+    "id": "crew-08-05",
+    "arc": "A rival DJ who sold the same slot twice",
+    "episode": 6,
+    "number": 86,
+    "crews": [
+      "Violet Static bootleg radio",
+      "Brass Gecko garage"
+    ],
+    "next": "crew-08-06",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "คิวซ้ำ",
+      "en": "Double Booking"
+    },
+    "objective": {
+      "th": "เปรียบเทียบรายการสองบรรทัดในสมุดคิว",
+      "en": "Compare the two entries in the schedule ledger."
+    },
+    "choice": {
+      "th": "ให้ไวโอเลตสแตติกประกาศผลก่อน",
+      "en": "Let Violet Static announce the finding first."
+    },
+    "alternate": {
+      "th": "ให้บราสเก็กโคประกาศผลก่อน",
+      "en": "Let Brass Gecko announce the finding first."
+    },
+    "consequence": {
+      "th": "ผู้ประกาศได้เครดิต ทั้งคู่รู้ว่าดีเจขายคิวเดียวกันสองครั้ง",
+      "en": "The announcer gets credit; both learn the DJ sold one slot twice."
+    }
+  },
+  {
+    "id": "crew-08-06",
+    "arc": "A rival DJ who sold the same slot twice",
+    "episode": 7,
+    "number": 87,
+    "crews": [
+      "Violet Static bootleg radio",
+      "Brass Gecko garage"
+    ],
+    "next": "crew-08-07",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "แบ่งแรง",
+      "en": "Divided Effort"
+    },
+    "objective": {
+      "th": "เลือกช่วยหนึ่งฝ่ายเตรียมเวทีภายในเวลาที่กำหนด",
+      "en": "Help one crew prepare its stage before time expires."
+    },
+    "choice": {
+      "th": "ช่วยไวโอเลตสแตติกจัดเวที",
+      "en": "Help Violet Static set up."
+    },
+    "alternate": {
+      "th": "ช่วยบราสเก็กโคจัดเวที",
+      "en": "Help Brass Gecko set up."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่ช่วยพร้อมก่อน อีกฝ่ายเสียชื่อเสียงเล็กน้อย",
+      "en": "The helped crew finishes first; the other loses some reputation."
+    }
+  },
+  {
+    "id": "crew-08-07",
+    "arc": "A rival DJ who sold the same slot twice",
+    "episode": 8,
+    "number": 88,
+    "crews": [
+      "Violet Static bootleg radio",
+      "Brass Gecko garage"
+    ],
+    "next": "crew-08-08",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "แข่งตามใบเสร็จ",
+      "en": "Racing for Receipts"
+    },
+    "objective": {
+      "th": "ผ่านประตูแข่งสี่จุดและเก็บสำเนาใบเสร็จ",
+      "en": "Pass four race gates and collect the receipt copies."
+    },
+    "choice": {
+      "th": "มอบสำเนาให้ไวโอเลตสแตติก",
+      "en": "Give the copies to Violet Static."
+    },
+    "alternate": {
+      "th": "มอบสำเนาให้บราสเก็กโค",
+      "en": "Give the copies to Brass Gecko."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่ถือสำเนาได้เครดิต แต่อีกฝ่ายตรวจหลักฐานได้",
+      "en": "The holder gains credit; the other crew can inspect the evidence."
+    }
+  },
+  {
+    "id": "crew-08-08",
+    "arc": "A rival DJ who sold the same slot twice",
+    "episode": 9,
+    "number": 89,
+    "crews": [
+      "Violet Static bootleg radio",
+      "Brass Gecko garage"
+    ],
+    "next": "crew-08-09",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "หลักฐานการจ่ายเงิน",
+      "en": "Proof of Payment"
+    },
+    "objective": {
+      "th": "แสดงใบเสร็จและเลือกบทสนทนาสองครั้งต่อหน้าดีเจ",
+      "en": "Show the receipts and select two dialogue responses facing the DJ."
+    },
+    "choice": {
+      "th": "ให้ไวโอเลตสแตติกนำการเจรจา",
+      "en": "Let Violet Static lead negotiations."
+    },
+    "alternate": {
+      "th": "ให้บราสเก็กโคนำการเจรจา",
+      "en": "Let Brass Gecko lead negotiations."
+    },
+    "consequence": {
+      "th": "ผู้นำเจรจาได้ชื่อเสียง ดีเจยอมรับว่าขายคิวซ้ำ",
+      "en": "The negotiating crew gains reputation; the DJ admits the double sale."
+    }
+  },
+  {
+    "id": "crew-08-09",
+    "arc": "A rival DJ who sold the same slot twice",
+    "episode": 10,
+    "number": 90,
+    "crews": [
+      "Violet Static bootleg radio",
+      "Brass Gecko garage"
+    ],
+    "next": "crew-09-00",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "แบ่งเวที",
+      "en": "Shared Stage"
+    },
+    "objective": {
+      "th": "ตกลงตารางใหม่และฟังปฏิกิริยาของทั้งสองฝ่าย",
+      "en": "Agree on a new schedule and hear both crews' reactions."
+    },
+    "choice": {
+      "th": "ให้ไวโอเลตสแตติกเล่นก่อน",
+      "en": "Give Violet Static the opening slot."
+    },
+    "alternate": {
+      "th": "ให้บราสเก็กโคเล่นก่อน",
+      "en": "Give Brass Gecko the opening slot."
+    },
+    "consequence": {
+      "th": "ฝ่ายเปิดได้ชื่อเสียง ฝ่ายหลังได้เวลาเพิ่ม ดีเจเสียความน่าเชื่อถือ",
+      "en": "The opener gains reputation; the second gets extra time; the DJ loses trust."
+    }
+  },
+  {
+    "id": "crew-09-00",
+    "arc": "A final festival relay ends the crew feud",
+    "episode": 1,
+    "number": 91,
+    "crews": [
+      "Brass Gecko garage",
+      "Copper Kite couriers"
+    ],
+    "next": "crew-09-01",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "ข่าวก่อนเทศกาล",
+      "en": "Festival Tip"
+    },
+    "objective": {
+      "th": "คุยกับผู้แจ้งข่าวหนึ่งคนที่ประตูเหนือ",
+      "en": "Speak to the tipster at North Gate."
+    },
+    "choice": {
+      "th": "ส่งข่าวเรื่องคะแนนหายให้อู่ตุ๊กแกทองเหลือง",
+      "en": "Tell the Brass Gecko garage about the missing scores."
+    },
+    "alternate": {
+      "th": "ส่งข่าวให้กลุ่มส่งสารว่าวทองแดง",
+      "en": "Tell the Copper Kite couriers instead."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกได้เตรียมตัวก่อน อีกฝ่ายต้องรอข่าว",
+      "en": "The chosen crew prepares first; the other waits for news."
+    }
+  },
+  {
+    "id": "crew-09-01",
+    "arc": "A final festival relay ends the crew feud",
+    "episode": 2,
+    "number": 92,
+    "crews": [
+      "Brass Gecko garage",
+      "Copper Kite couriers"
+    ],
+    "next": "crew-09-02",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "รอยบนกระดาน",
+      "en": "Marks on the Board"
+    },
+    "objective": {
+      "th": "ตรวจรอยสามจุดบนกระดานคะแนนริมคูเมือง",
+      "en": "Inspect three marks on the canal score board."
+    },
+    "choice": {
+      "th": "มอบภาพรอยให้อู่ตุ๊กแก",
+      "en": "Give the mark images to Gecko."
+    },
+    "alternate": {
+      "th": "มอบภาพให้ว่าวทองแดง",
+      "en": "Give the images to Kite."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกเห็นเบาะแสก่อน อีกฝ่ายได้รับสำเนาภายหลัง",
+      "en": "The chosen crew sees the clue first; the other gets copies later."
+    }
+  },
+  {
+    "id": "crew-09-02",
+    "arc": "A final festival relay ends the crew feud",
+    "episode": 3,
+    "number": 93,
+    "crews": [
+      "Brass Gecko garage",
+      "Copper Kite couriers"
+    ],
+    "next": "crew-09-03",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "ตามคนส่งของ",
+      "en": "Catch the Courier"
+    },
+    "objective": {
+      "th": "เดินตามผู้ส่งสารคู่แข่งผ่านประตูติดตามสี่จุด",
+      "en": "Follow the rival courier through four tracking gates on foot."
+    },
+    "choice": {
+      "th": "บอกอู่ตุ๊กแกว่าผู้ส่งสารมุ่งหน้าไปตลาดโคม",
+      "en": "Tell Gecko the courier headed to Lantern Market."
+    },
+    "alternate": {
+      "th": "บอกว่าวทองแดงว่าผู้ส่งสารถูกติดตาม",
+      "en": "Tell Kite its courier was followed."
+    },
+    "consequence": {
+      "th": "อู่ตุ๊กแกรู้เส้นทางก่อน หรือว่าวทองแดงเตือนผู้ส่งสารได้ก่อน",
+      "en": "Gecko learns the route first, or Kite warns its courier first."
+    }
+  },
+  {
+    "id": "crew-09-03",
+    "arc": "A final festival relay ends the crew feud",
+    "episode": 4,
+    "number": 94,
+    "crews": [
+      "Brass Gecko garage",
+      "Copper Kite couriers"
+    ],
+    "next": "crew-09-04",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "พยานในงานเทศกาล",
+      "en": "A Festival Witness"
+    },
+    "objective": {
+      "th": "ถามพยานที่ตลาดโคมให้ครบสามคำถาม",
+      "en": "Ask the Lantern Market witness three questions."
+    },
+    "choice": {
+      "th": "ขอให้พยานคุยกับอู่ตุ๊กแกก่อน",
+      "en": "Ask the witness to speak to Gecko first."
+    },
+    "alternate": {
+      "th": "ขอให้พยานคุยกับว่าวทองแดงก่อน",
+      "en": "Ask the witness to speak to Kite first."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกได้ยินเรื่องกล่องบันทึกก่อน อีกฝ่ายรู้ภายหลัง",
+      "en": "The chosen crew hears about the record box first; the other learns later."
+    }
+  },
+  {
+    "id": "crew-09-04",
+    "arc": "A final festival relay ends the crew feud",
+    "episode": 5,
+    "number": 95,
+    "crews": [
+      "Brass Gecko garage",
+      "Copper Kite couriers"
+    ],
+    "next": "crew-09-05",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "พิสูจน์ฝีมือ",
+      "en": "Prove Your Skill"
+    },
+    "objective": {
+      "th": "เก็บโทเคนห้าเหรียญและผ่านประตูทักษะสามจุด",
+      "en": "Collect five tokens and clear three skills gates."
+    },
+    "choice": {
+      "th": "แข่งในสีของอู่ตุ๊กแก",
+      "en": "Compete in Gecko colors."
+    },
+    "alternate": {
+      "th": "แข่งในสีของว่าวทองแดง",
+      "en": "Compete in Kite colors."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกได้ชื่อเสียงและสิทธิ์เปิดกล่อง อีกฝ่ายเสียเปรียบ",
+      "en": "The chosen crew gains reputation and box access; the other falls behind."
+    }
+  },
+  {
+    "id": "crew-09-05",
+    "arc": "A final festival relay ends the crew feud",
+    "episode": 6,
+    "number": 96,
+    "crews": [
+      "Brass Gecko garage",
+      "Copper Kite couriers"
+    ],
+    "next": "crew-09-06",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "กล่องกับการหักหลัง",
+      "en": "The Box and the Betrayal"
+    },
+    "objective": {
+      "th": "เปิดกล่องและตรวจข้อความสองฉบับ",
+      "en": "Open the box and inspect two messages."
+    },
+    "choice": {
+      "th": "แสดงข้อความให้อู่ตุ๊กแกก่อน",
+      "en": "Show Gecko the messages first."
+    },
+    "alternate": {
+      "th": "แสดงข้อความให้ว่าวทองแดงก่อน",
+      "en": "Show Kite the messages first."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกพบก่อนว่าผู้จัดหลอกทั้งสองฝ่ายและย้ายหลักฐาน",
+      "en": "The chosen crew first learns an organizer deceived both crews and moved evidence."
+    }
+  },
+  {
+    "id": "crew-09-06",
+    "arc": "A final festival relay ends the crew feud",
+    "episode": 7,
+    "number": 97,
+    "crews": [
+      "Brass Gecko garage",
+      "Copper Kite couriers"
+    ],
+    "next": "crew-09-07",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "สองทางหนึ่งเวลา",
+      "en": "Two Routes, One Moment"
+    },
+    "objective": {
+      "th": "เลือกช่วยหนึ่งทีมและผ่านประตูนำทางสามจุด",
+      "en": "Help one crew through three navigation gates."
+    },
+    "choice": {
+      "th": "นำอู่ตุ๊กแกไปยังศาลาริมน้ำ",
+      "en": "Guide Gecko to the riverside pavilion."
+    },
+    "alternate": {
+      "th": "นำว่าวทองแดงไปยังลานกังหัน",
+      "en": "Guide Kite to Windmill Yard."
+    },
+    "consequence": {
+      "th": "ทีมที่ช่วยถึงจุดนัดก่อน อีกทีมมาถึงช้า",
+      "en": "The helped crew reaches its meeting point first; the other arrives late."
+    }
+  },
+  {
+    "id": "crew-09-07",
+    "arc": "A final festival relay ends the crew feud",
+    "episode": 8,
+    "number": 98,
+    "crews": [
+      "Brass Gecko garage",
+      "Copper Kite couriers"
+    ],
+    "next": "crew-09-08",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "หลักฐานที่ซ่อน",
+      "en": "Hidden Evidence"
+    },
+    "objective": {
+      "th": "เก็บโทเคนเบาะแสสามเหรียญแล้วนำบันทึกจริงจากศาลา",
+      "en": "Collect three clue tokens and retrieve the true record from the pavilion."
+    },
+    "choice": {
+      "th": "ฝากบันทึกไว้กับอู่ตุ๊กแก",
+      "en": "Entrust the record to Gecko."
+    },
+    "alternate": {
+      "th": "ฝากบันทึกไว้กับว่าวทองแดง",
+      "en": "Entrust the record to Kite."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกถือบันทึกไปเวที อีกฝ่ายได้ตรวจสำเนา",
+      "en": "The chosen crew carries the record to the stage; the other checks copies."
+    }
+  },
+  {
+    "id": "crew-09-08",
+    "arc": "A final festival relay ends the crew feud",
+    "episode": 9,
+    "number": 99,
+    "crews": [
+      "Brass Gecko garage",
+      "Copper Kite couriers"
+    ],
+    "next": "crew-09-09",
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "เผชิญหน้าหัวหน้าคู่แข่ง",
+      "en": "Facing the Rival Leader"
+    },
+    "objective": {
+      "th": "แสดงบันทึกและตอบบทสนทนาสามครั้งบนเวที",
+      "en": "Present the record and complete three dialogue exchanges onstage."
+    },
+    "choice": {
+      "th": "ให้อู่ตุ๊กแกเสนอวิ่งผลัดกระชับมิตร",
+      "en": "Let Gecko propose a goodwill relay."
+    },
+    "alternate": {
+      "th": "ให้ว่าวทองแดงเสนอวิ่งผลัดกระชับมิตร",
+      "en": "Let Kite propose a goodwill relay."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกได้รับคำชม อีกฝ่ายยอมรับข้อเสนอ",
+      "en": "The chosen crew earns praise; the other accepts the proposal."
+    }
+  },
+  {
+    "id": "crew-09-09",
+    "arc": "A final festival relay ends the crew feud",
+    "episode": 10,
+    "number": 100,
+    "crews": [
+      "Brass Gecko garage",
+      "Copper Kite couriers"
+    ],
+    "next": null,
+    "deltas": [
+      [
+        2,
+        -1
+      ],
+      [
+        -1,
+        2
+      ]
+    ],
+    "title": {
+      "th": "ผลัดสุดท้าย",
+      "en": "Final Relay"
+    },
+    "objective": {
+      "th": "ผ่านประตูผลัดหกจุดและร่วมประกาศคะแนนจริง",
+      "en": "Clear six relay gates and announce the true scores together."
+    },
+    "choice": {
+      "th": "ให้อู่ตุ๊กแกวิ่งช่วงสุดท้าย",
+      "en": "Give Gecko the final relay leg."
+    },
+    "alternate": {
+      "th": "ให้ว่าวทองแดงวิ่งช่วงสุดท้าย",
+      "en": "Give Kite the final relay leg."
+    },
+    "consequence": {
+      "th": "ฝ่ายที่เลือกได้รับเสียงเชียร์ ทั้งคู่คืนดีกัน และผู้จัดพ้นจากหน้าที่",
+      "en": "The chosen crew earns cheers; both reconcile, and the organizer loses their role."
+    }
+  }
+]

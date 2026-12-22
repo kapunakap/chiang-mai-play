@@ -1,0 +1,1346 @@
+[
+  {
+    "id": "show-00",
+    "language": "th",
+    "file": "show-00.mp3",
+    "voice": "coral",
+    "seconds": 80.4,
+    "similarity": 0.9883,
+    "format": "deadpan weather desk parody",
+    "title": {
+      "th": "พยากรณ์ผีหน้ามอ",
+      "en": "The Ghost Forecast at the University Gate"
+    },
+    "script": "บริเวณประตูหน้ามหาวิทยาลัยเชียงใหม่ เช้าวันนี้อากาศเย็นเล็กน้อย มีหมอกบาง และมีเครื่องซักผ้าหยอดเหรียญหนึ่งเครื่องที่ชาวซอยยืนยันว่ามีผีสิง ความชื้นสัมพัทธ์อยู่ในระดับที่ผ้าไม่มีวันแห้งทันใจ ส่วนโอกาสที่เครื่องจะคืนเหรียญเป็นศูนย์ เจ้าหน้าที่พยากรณ์จึงแนะนำให้เตรียมร่ม เสื้อคลุม และเหรียญสำรอง\n\nเมื่อสายที่ผ่านมา เครื่องเริ่มหมุนเองทั้งที่ไม่มีผ้า ผู้เห็นเหตุการณ์บอกว่าฝาถังเปิดออกช้า ๆ ก่อนมีเสียงถามว่าเอาน้ำยาปรับผ้านุ่มไหม เราตรวจสอบแล้วพบว่าร้านข้าง ๆ ปิดอยู่ จึงยังยืนยันแหล่งที่มาของเสียงไม่ได้\n\nช่วงบ่ายคาดว่าลมจะเปลี่ยนทิศ ผีอาจย้ายจากถังซักไปสิงเครื่องอบ ประชาชนที่นำผ้ามาใช้บริการควรแยกผ้าขาว ผ้าสี และผ้าที่ไม่ใช่ของตัวเองออกจากกัน ขณะนี้มีผู้พบถุงเท้าหนึ่งข้างวางพาดอยู่บนเครื่อง พร้อมเหรียญหนึ่งเหรียญ\n\nสำนักพยากรณ์ขอแก้ไขรายงาน เครื่องมีโอกาสคืนเหรียญ แต่เฉพาะให้เจ้าของถุงเท้า"
+  },
+  {
+    "id": "show-01",
+    "language": "en",
+    "file": "show-01.mp3",
+    "voice": "ash",
+    "seconds": 59.064,
+    "similarity": 0.9805,
+    "format": "deadpan weather desk parody",
+    "title": {
+      "th": "พยากรณ์รองเท้าแตะหาย",
+      "en": "The Missing Flip-Flop Forecast"
+    },
+    "script": "A single flip-flop remains missing near Ang Kaew Reservoir, and the weather desk advises residents to expect a widening area of mild concern. Its partner was last seen beside a bench, facing west, as if waiting for an explanation.\n\nConditions this morning are dry underfoot, except for one suspiciously damp patch. Officials stress that the patch may be ordinary water. They have asked the public not to jump to conclusions, or into the patch.\n\nBy afternoon, a light breeze could carry the missing flip-flop toward the path, the grass, or an entirely different person's foot. A lone sock has been questioned and released. It had an airtight alibi, though several holes elsewhere.\n\nThe outlook for tomorrow is partly hopeful, with a chance of an awkward reunion. Until then, the remaining flip-flop will stay beside the bench, facing west. The weather desk has asked it to turn east, but it remains firmly in place."
+  },
+  {
+    "id": "show-02",
+    "language": "th",
+    "file": "show-02.mp3",
+    "voice": "nova",
+    "seconds": 74.208,
+    "similarity": 0.9869,
+    "format": "deadpan weather desk parody",
+    "title": {
+      "th": "พยากรณ์ช้อนสุดท้าย",
+      "en": "Forecast for the Last Spoon"
+    },
+    "script": "ที่ตลาดใกล้สี่แยกรินคำ ขณะนี้ช้อนคันสุดท้ายวางอยู่บนโต๊ะก๋วยเตี๋ยว สภาพอากาศรอบช้อนยังทรงตัว แต่บริเวณมือของลูกค้าสองรายเริ่มมีความกดอากาศต่ำ\n\nแม่ค้าแจ้งว่าช้อนที่เหลืออยู่ระหว่างล้าง จึงขอให้ทั้งสองท่านผลัดกันใช้ คาดว่าคำขอนี้จะเคลื่อนผ่านบริเวณโต๊ะโดยไม่มีผู้ใดรับฟัง\n\nเมื่อครู่มีลมพัดกระดาษทิชชูมาคลุมช้อน เจ้าหน้าที่ประจำโต๊ะตีความว่าเป็นเมฆหมอก และแนะนำให้ชะลอการตักน้ำซุปจนกว่าทัศนวิสัยจะดีขึ้น\n\nล่าสุดลูกค้ารายแรกยื่นมือไปทางช้อน ขณะที่อีกรายยื่นมือไปทางพริกป่น ทั้งสองหยุดนิ่งเพื่อประเมินทิศทางกันและกัน ทำให้น้ำซุปเย็นลงเร็วกว่าค่าปกติ\n\nแม่ค้านำช้อนที่ล้างแล้วกลับมาเพิ่มหนึ่งกำมือ สถานการณ์จึงคลี่คลาย แต่ช้อนคันสุดท้ายเดิมยังอยู่ที่เดิม เพราะไม่มีใครแน่ใจว่ามันสะอาดหรือยัง\n\nพยากรณ์ช่วงบ่ายคาดว่าฝนจะตก ส่วนช้อนคันนั้นจะยังทรงตัว"
+  },
+  {
+    "id": "show-03",
+    "language": "en",
+    "file": "show-03.mp3",
+    "voice": "sage",
+    "seconds": 62.952,
+    "similarity": 1.0,
+    "format": "deadpan weather desk parody",
+    "title": {
+      "th": "พยากรณ์อากาศกับรถสองแถวขี้อาย",
+      "en": "The Forecast and the Shy Songthaew"
+    },
+    "script": "Near Malin Plaza, a songthaew has stopped beneath a clear sky and refuses to perform its usual route. The driver says it was fine until three passengers looked at it at once.\n\nConditions remain calm, although a small crowd has gathered to offer encouragement. One student called it a very capable vehicle. The songthaew responded by closing one window.\n\nOur forecast suggests increasing pressure as another passenger approaches with exact change. Officials advise everyone to look casually at their phones and avoid asking where the songthaew is going. It knows where it is going. That is not the issue.\n\nA brief shower is possible this afternoon. The driver has parked under a tree, partly for shelter and partly because the leaves make an excellent curtain.\n\nIf the vehicle has not moved by evening, commuters should expect delays. The sky, meanwhile, remains clear. It has asked us not to mention that anyone is watching."
+  },
+  {
+    "id": "show-04",
+    "language": "th",
+    "file": "show-04.mp3",
+    "voice": "onyx",
+    "seconds": 77.568,
+    "similarity": 0.9932,
+    "format": "deadpan weather desk parody",
+    "title": {
+      "th": "พยากรณ์จากปลายหาง",
+      "en": "Forecast from the Tip of a Tail"
+    },
+    "script": "พยากรณ์อากาศเชียงใหม่วันนี้มาจากแมวที่นั่งอยู่ใกล้แยกนิมมาน แมวเขียนไว้บนกระดาษว่า ตอนเช้าแดดอุ่น ตอนบ่ายฝนอาจตก และตลอดวันควรเปิดประตูทิ้งไว้\n\nฝ่ายอากาศตรวจสอบแล้วพบว่า ข้อแรกตรงกับภาพถ่ายดาวเทียม ส่วนข้อสองตรงกับเมฆที่กำลังก่อตัว ส่วนข้อสามยังไม่ใช่ปรากฏการณ์ทางอุตุนิยมวิทยา\n\nพอถามรายละเอียดเพิ่มเติม แมวขีดเส้นใต้คำว่าเปิดประตูสามครั้ง แล้วเติมว่า ลมจะพัดจากห้องครัวมาทางโซฟา พร้อมกลิ่นปลาย่างเป็นบางแห่ง\n\nเทศบาลจึงขอให้ประชาชนแยกพยากรณ์อากาศออกจากความต้องการส่วนตัวของผู้พยากรณ์ โดยเฉพาะข้อความที่ว่า คืนนี้อุณหภูมิจะลดลงจนทุกบ้านต้องมีผ้าห่มวางไว้ริมหน้าต่าง\n\nล่าสุดฝนเริ่มตกจริง เจ้าหน้าที่กลับไปขอพยากรณ์วันพรุ่งนี้ แต่แมวไม่อยู่ เหลือเพียงกระดาษแผ่นใหม่เขียนว่า เปิดประตูด้วย"
+  },
+  {
+    "id": "show-05",
+    "language": "en",
+    "file": "show-05.mp3",
+    "voice": "echo",
+    "seconds": 50.664,
+    "similarity": 0.9918,
+    "format": "deadpan weather desk parody",
+    "title": {
+      "th": "พยากรณ์อากาศแถวรอแถว",
+      "en": "The Queue for the Queue Forecast"
+    },
+    "script": "The queue on a Nimman side street is now twelve people long, with a light breeze from the noodle stall. Nobody knows what the queue is for. The person at the front says she is waiting to find out where the queue begins.\n\nBy late morning, conditions are expected to become complicated. A second queue has formed behind a man who was tying his shoe. He has finished tying it, but cannot leave without losing his place in the first queue.\n\nThe weather desk advises carrying water, an umbrella, and a clear idea of which line you joined. This afternoon, a brief shower may cause both queues to merge under an awning. Visibility will remain good, although the purpose of waiting will remain uncertain.\n\nOur forecast for tomorrow is partly cloudy, with a chance of answers. The woman at the front says she'll let us know as soon as she reaches the beginning."
+  },
+  {
+    "id": "show-06",
+    "language": "th",
+    "file": "show-06.mp3",
+    "voice": "alloy",
+    "seconds": 76.416,
+    "similarity": 0.9938,
+    "format": "deadpan weather desk parody",
+    "title": {
+      "th": "พยากรณ์รถเข็น",
+      "en": "The Trolley Forecast"
+    },
+    "script": "ขณะนี้บริเวณห้องสมุดใกล้ถนนห้วยแก้วมีเสียงเอี๊ยดเป็นระยะจากรถเข็นหนังสือ คาดว่าเสียงจะเคลื่อนจากชั้นประวัติศาสตร์ไปถึงโต๊ะคืนหนังสือภายในไม่กี่นาที หากไม่มีใครหยุดอ่านปกหลังระหว่างทาง\n\nเจ้าหน้าที่ตรวจพบว่าเสียงดังขึ้นเมื่อรถเลี้ยวซ้าย แต่เงียบสนิทเมื่อเลี้ยวขวา จึงแนะนำให้ผู้ที่ต้องการความสงบเดินตามรถทางด้านขวา ทั้งนี้ไม่ควรยืนขวางรถ เพราะจะทำให้รถต้องเลี้ยวซ้ายอีกครั้ง\n\nในช่วงบ่าย รถเข็นบรรทุกหนังสือเพิ่มจนเกิดเสียงเอี๊ยดต่อเนื่อง ผู้อ่านบางส่วนเข้าใจว่าห้องสมุดกำลังปิด จึงนำหนังสือมาคืนพร้อมกัน ส่งผลให้ต้องใช้รถเข็นอีกคัน ซึ่งล้อเงียบกว่า แต่มีด้ามจับสั่นเมื่อผ่านชั้นภูมิศาสตร์\n\nแนวโน้มช่วงเย็น เจ้าหน้าที่จะหยดน้ำมันที่ล้อและทดสอบการเลี้ยวซ้าย หากเสียงยังไม่หาย ขอให้ประชาชนวางใจ ห้องสมุดจะจัดพื้นที่เงียบไว้ทางด้านขวาของรถตามเดิม"
+  },
+  {
+    "id": "show-07",
+    "language": "en",
+    "file": "show-07.mp3",
+    "voice": "shimmer",
+    "seconds": 60.048,
+    "similarity": 1.0,
+    "format": "deadpan weather desk parody",
+    "title": {
+      "th": "พยากรณ์หมวกสลับ",
+      "en": "The Helmet Mix-Up Forecast"
+    },
+    "script": "Near the main gate of Chiang Mai University, a scooter rider has put on the wrong helmet. Conditions are otherwise stable. The helmet is black, slightly warm, and apparently belongs to a person waiting beside an identical scooter.\n\nThe rider reports a snug fit and an unexpected pair of sunglasses in the visor. The other person reports that their helmet contains a grocery list and smells faintly of mango.\n\nOur weather desk predicts a brief exchange, followed by clearing. However, a third black helmet has arrived on a third identical scooter. It contains both sunglasses and a grocery list, raising the possibility of a wider system.\n\nVisibility remains good, but confidence is low. Officials advise riders to check the stickers inside their helmets before putting them on. One rider has done so and discovered the name of a fourth person, who is now approaching on foot.\n\nThe original rider remains stable, slightly warm, and apparently wearing the weather desk's helmet."
+  },
+  {
+    "id": "show-08",
+    "language": "th",
+    "file": "show-08.mp3",
+    "voice": "coral",
+    "seconds": 88.608,
+    "similarity": 0.9604,
+    "format": "deadpan weather desk parody",
+    "title": {
+      "th": "พยากรณ์นกที่อ่างแก้ว",
+      "en": "The Ang Kaew Bird Forecast"
+    },
+    "script": "เช้านี้บริเวณอ่างแก้ว อากาศเย็นสบาย ลมอ่อน และมีนกอยู่บนผิวน้ำประมาณยี่สิบตัว ทั้งนี้ตัวเลขนกเป็นผลสำรวจ ไม่ใช่อุณหภูมิ\nเจ้าหน้าที่เริ่มนับจากฝั่งเหนือไปฝั่งใต้ แต่เมื่อเดินถึงปลายอ่าง นกกลุ่มแรกก็บินตามมาถึงพอดี จึงต้องตรวจสอบว่ามีประชากรเพิ่มขึ้น หรือคณะสำรวจเดินช้าเกินไป\nเพื่อความแม่นยำ ทีมงานขอให้นกอยู่นิ่งเป็นเวลาหนึ่งนาที นกตอบรับด้วยการบินขึ้นพร้อมกัน ทำให้ท้องฟ้ามีเมฆเป็นหย่อม ๆ นานประมาณสามวินาที\nขณะนี้ตัวเลขเบื้องต้นอยู่ระหว่างสิบสองถึงสี่สิบตัว ขึ้นอยู่กับว่านกตัวสีน้ำตาลที่ว่ายผ่านโต๊ะสำรวจสามรอบเป็นตัวเดิมหรือไม่ เจ้าหน้าที่เรียกมันว่าผู้ให้ข้อมูลประจำพื้นที่ และขอให้มันผ่านอีกครั้งเพื่อยืนยัน\nพยากรณ์ช่วงบ่าย คาดว่าลมจะเปลี่ยนทิศ ส่วนจำนวนนกอาจเปลี่ยนตามทิศที่เจ้าหน้าที่หันหน้า รายงานฉบับสมบูรณ์จะออกหลังตรวจภาพถ่ายและพักสายตา\nสำหรับผู้ที่จะมาเดินเล่น อุณหภูมิกำลังสบาย ส่วนตัวเลขยี่สิบที่แจ้งไว้ตอนต้นยังคงเป็นจำนวนนก เว้นแต่นกจะบินกลับมาซ้ำอีกครั้ง"
+  },
+  {
+    "id": "show-09",
+    "language": "en",
+    "file": "show-09.mp3",
+    "voice": "ash",
+    "seconds": 54.768,
+    "similarity": 0.9979,
+    "format": "deadpan weather desk parody",
+    "title": {
+      "th": "พยากรณ์โปสเตอร์หลุด",
+      "en": "The Runaway Poster Forecast"
+    },
+    "script": "At the Nimman intersection, a concert poster has detached from its pole and is moving east at the speed of a mildly concerned pedestrian. The weather desk can confirm that the wind is responsible, although the wind has not returned our request for comment.\n\nThe poster first crossed the road on a green light, then wrapped itself around a traffic cone. Officials described this as a brief attempt to form a band. No tickets were sold.\n\nConditions worsened when a second gust lifted the poster onto a passing bicycle. The cyclist remained calm, but the poster appeared to be advertising a concert directly to his back.\n\nResidents are advised to secure loose paper and refrain from chasing the forecast. Visibility is good, humidity is high, and the chance of an encore is increasing.\n\nAt last report, the poster had returned to the intersection. The traffic cone is considering a reunion."
+  },
+  {
+    "id": "show-10",
+    "language": "th",
+    "file": "show-10.mp3",
+    "voice": "nova",
+    "seconds": 75.552,
+    "similarity": 0.9827,
+    "format": "deadpan weather desk parody",
+    "title": {
+      "th": "พยากรณ์อากาศไร้เสียง",
+      "en": "The Silent Forecast"
+    },
+    "script": "บริเวณใกล้มาลินพลาซ่า เช้านี้อากาศโปร่ง ลมอ่อน และมีการแข่งขันคาราโอเกะเงียบ ผู้เข้าแข่งขันต้องขยับปากให้ตรงเพลงโดยไม่เปล่งเสียง ส่วนกรรมการจะตัดสินจากความมั่นใจและความสามารถในการไม่ไอ\n\nช่วงบ่ายคาดว่าจะมีลมแรงขึ้นเล็กน้อย อาจทำให้เนื้อเพลงบนกระดาษปลิว ผู้เข้าแข่งขันจึงต้องร้องท่อนที่ยังจำได้ หรือทำหน้าเหมือนท่อนที่ลืมเป็นช่วงดนตรีบรรเลง\n\nเจ้าหน้าที่แจ้งว่า หากฝนตก การแข่งขันจะย้ายเข้าใต้ชายคา แต่คะแนนความเงียบจะยังวัดจากจุดเดิม เพื่อความเป็นธรรมต่อผู้ชมที่ยืนตากฝนอยู่ด้านนอก\n\nขณะนี้เกิดข้อโต้แย้ง หลังผู้เข้าแข่งขันคนหนึ่งเปิดร่มแล้วร่มดังพรึ่บ กรรมการกำลังพิจารณาว่าเป็นเสียงประกอบหรือการร้องโน้ตยาว ผู้เข้าแข่งขันยืนยันว่าเป็นร่ม และขอให้สอบปากคำร่มได้ทันที\n\nพยากรณ์คืนนี้อุณหภูมิจะลดลงเล็กน้อย ผู้ชมควรพกเสื้อกันหนาวและกระดาษเช็ดหน้า ส่วนกรรมการแนะนำให้นำร่มมาได้ตามปกติ แต่ขอให้ฝึกเปิดในใจมาก่อน"
+  },
+  {
+    "id": "show-11",
+    "language": "en",
+    "file": "show-11.mp3",
+    "voice": "sage",
+    "seconds": 60.504,
+    "similarity": 0.9973,
+    "format": "deadpan weather desk parody",
+    "title": {
+      "th": "พยากรณ์อากาศฉบับร่มดื้อ",
+      "en": "The Stubborn Umbrella Forecast"
+    },
+    "script": "The umbrella near One Nimman has refused to open, despite steady rain and three polite requests from its owner. The weather desk can confirm that the rain is falling vertically, so this is not a problem of approach.\n\nAt noon, the owner tried the button again. The umbrella remained closed but made a small click, which officials are treating as an acknowledgment rather than a commitment.\n\nConditions worsened when a second umbrella opened nearby without difficulty. Our umbrella then turned slightly inside its sleeve, though experts caution that this may have been the wind.\n\nThe owner has now taken shelter under an awning. The umbrella, still dry enough to maintain its position, has been placed against a chair and given time to reflect.\n\nRain is expected to continue through the afternoon. The umbrella is expected to remain closed through further negotiations, which, like the rain, are falling on deaf ears."
+  },
+  {
+    "id": "show-12",
+    "language": "th",
+    "file": "show-12.mp3",
+    "voice": "onyx",
+    "seconds": 76.008,
+    "similarity": 0.9818,
+    "format": "deadpan weather desk parody",
+    "title": {
+      "th": "พยากรณ์อากาศหลงซอย",
+      "en": "The Lost-in-the-Soi Forecast"
+    },
+    "script": "บริเวณซอยข้างนิมมานเช้านี้ ท้องฟ้าโปร่ง ลมอ่อน และมีโอกาสเดินเลยร้านกาแฟสูง โดยเฉพาะผู้ที่ตั้งใจออกมาซื้อข้าวเหนียวเพียงห้านาที\n\nเมื่อเวลาเก้าโมง ชาวบ้านคนหนึ่งเลี้ยวหลบแอ่งน้ำ ก่อนพบกำแพงสีฟ้าที่ไม่เคยเห็น จึงเลี้ยวอีกครั้งเพื่อกลับถนนใหญ่ แต่กลับพบกำแพงสีฟ้าอีกด้านหนึ่ง ขณะนี้ยังยืนยันไม่ได้ว่าเป็นกำแพงเดิม หรือเป็นกำแพงที่ให้ความร่วมมือกับสภาพอากาศ\n\nกรมพยากรณ์ประจำซอยคาดว่า ช่วงสายจะมีผู้ร่วมเดินทางเพิ่ม หลังมีคนถามว่าทางลัดไปถนนใหญ่อยู่ไหน และได้รับคำตอบว่าเดินตามมาได้เลย ทั้งกลุ่มจึงผ่านต้นมะม่วงสามรอบ โดยแต่ละรอบมีการชี้ชมต้นไม้ต้นใหม่\n\nประชาชนควรพกร่ม น้ำดื่ม และความมั่นใจสำรอง หากพบกำแพงสีฟ้า ขอให้สังเกตตำแหน่งดวงอาทิตย์ หากดวงอาทิตย์อยู่ด้านหลัง แสดงว่าท่านหันหน้าเข้าหากำแพง ส่วนข้าวเหนียวยังคงมีโอกาสตกถึงมือสูง เมื่อร้านเปิดอีกครั้งในวันพรุ่งนี้"
+  },
+  {
+    "id": "show-13",
+    "language": "en",
+    "file": "show-13.mp3",
+    "voice": "echo",
+    "seconds": 49.848,
+    "similarity": 0.9944,
+    "format": "deadpan weather desk parody",
+    "title": {
+      "th": "พยากรณ์อากาศตามเวลาหอนาฬิกา",
+      "en": "The Clock-Time Forecast"
+    },
+    "script": "The town clock near Huay Kaew Road is running seven minutes slow, so the weather desk has adjusted today's forecast accordingly. Rain is expected at three, although the clock maintains it will not arrive until seven minutes after it has already started.\n\nResidents may notice puddles appearing ahead of schedule. These are not early puddles; they are on time and have been asked not to make the clock feel worse.\n\nBy late afternoon, clouds will gather over the road. The clock has requested that they wait, but the clouds say they have another appointment in Mae Rim. An umbrella remains advisable, particularly for anyone relying on the clock to decide when to open it.\n\nThe municipal office says repairs are planned for tomorrow. Until then, our advice is to dress for the weather outside, not the weather seven minutes ago. Yesterday's sunshine, in particular, is no longer available."
+  },
+  {
+    "id": "show-14",
+    "language": "th",
+    "file": "show-14.mp3",
+    "voice": "alloy",
+    "seconds": 86.52,
+    "similarity": 0.9916,
+    "format": "deadpan weather desk parody",
+    "title": {
+      "th": "พยากรณ์น้ำแข็งหน้าประตู",
+      "en": "The Gate-Side Ice Forecast"
+    },
+    "script": "ขณะนี้บริเวณประตูหน้ามหาวิทยาลัยเชียงใหม่ รถเคลื่อนตัวช้ากว่าก้อนน้ำแข็งที่วางอยู่บนเบาะหลังรถคันหนึ่งเล็กน้อย ก้อนน้ำแข็งออกจากบ้านมาเพื่อไปร่วมงานเลี้ยง และยังมีรูปร่างเป็นก้อนเมื่อถึงแยกแรก\n\nจากการสังเกตล่าสุด น้ำแข็งเริ่มละลาย ส่วนรถยังอยู่ที่เดิม เจ้าของรถจึงเปิดกระจกเพื่อให้อากาศถ่ายเท ผลคืออากาศร้อนเข้ามาช่วยทำงานอย่างเต็มกำลัง\n\nเจ้าหน้าที่พยากรณ์ประเมินว่า หากการจราจรไม่เปลี่ยนแปลง น้ำแข็งจะถึงงานก่อนรถในรูปของไอน้ำ ขณะนี้ถุงที่ใส่น้ำแข็งมีน้ำเพิ่มขึ้นต่อเนื่อง และได้รับการเลื่อนสถานะเป็นภาชนะบรรจุเครื่องดื่มชั่วคราว\n\nผู้ขับขี่พยายามย้ายถุงไปไว้ใต้เบาะเพื่อหลบแดด แต่พบว่าใต้เบาะมีรองเท้าหนึ่งคู่ จึงต้องเลือกระหว่างรักษาอุณหภูมิกับรักษาความแห้งของรองเท้า รายงานยืนยันว่ารองเท้าแพ้\n\nสำหรับผู้ที่รอน้ำแข็งอยู่ในงาน ขอให้งดเติมน้ำลงในแก้วไปก่อน เพราะเมื่อรถคันนี้มาถึง สิ่งที่เคยเป็นน้ำแข็งจะพร้อมเสิร์ฟในฐานะน้ำอุณหภูมิห้อง ส่วนก้อนน้ำแข็งที่ออกเดินทางมาร่วมงานนั้น ได้เข้าร่วมไปแล้วระหว่างทาง"
+  },
+  {
+    "id": "show-15",
+    "language": "en",
+    "file": "show-15.mp3",
+    "voice": "shimmer",
+    "seconds": 52.008,
+    "similarity": 0.9876,
+    "format": "deadpan weather desk parody",
+    "title": {
+      "th": "พยากรณ์อากาศวงกระดิ่งจักรยาน",
+      "en": "The Bicycle Bell Weather Forecast"
+    },
+    "script": "At Ang Kaew Reservoir, the weather is clear, with a light breeze from the north and a bicycle bell orchestra assembling beside the path. Visibility is excellent, although the conductor cannot see the back row because everyone has parked in a straight line.\n\nThe forecast calls for scattered ringing by noon. Cyclists approaching from the east should expect a brief solo, followed by a thirty percent chance of someone asking to get past.\n\nConditions may change this afternoon. The breeze has turned the sheet music, the percussion section has rolled downhill, and one bell has been promoted to conductor after correctly predicting a cloud.\n\nOfficials recommend carrying water and giving the orchestra plenty of room. They also advise against ringing your own bell unless you are prepared to join the rehearsal.\n\nThe weather remains clear. The path, however, is now under a light to moderate encore."
+  },
+  {
+    "id": "show-16",
+    "language": "th",
+    "file": "show-16.mp3",
+    "voice": "coral",
+    "seconds": 70.8,
+    "similarity": 0.9934,
+    "format": "deadpan weather desk parody",
+    "title": {
+      "th": "พยากรณ์เส้นและกาต้มน้ำ",
+      "en": "Noodle Forecast from the Kettle"
+    },
+    "script": "ขณะนี้บริเวณใกล้แยกรินคำ ท้องฟ้าโปร่ง มีไอน้ำหนาแน่นเฉพาะเหนือชามก๋วยเตี๋ยว กาต้มน้ำที่ตั้งอยู่ข้างร้านรายงานว่า เส้นลวกได้กำลังดี น้ำซุปร้อนสม่ำเสมอ และหมูไม่แสดงท่าทีว่าจะจม\n\nอย่างไรก็ตาม ลมจากรถที่ผ่านมาทำให้ต้นหอมเคลื่อนตัวไปทางทิศเหนือ กาต้มน้ำจึงปรับคำวิจารณ์จากหอมสดชื่นเป็นหอมกระจาย และเตือนให้ผู้รับประทานระวังพริกป่นฟุ้งเป็นหย่อม ๆ\n\nล่าสุดมีเมฆปกคลุมปากชาม หลังลูกค้าก้มลงเป่า เส้นสองเส้นได้รับผลกระทบ แต่ยังไม่พบความเสียหายต่อเนื้อสัมผัส ทางร้านยืนยันว่ามีช้อนพร้อมรับสถานการณ์ และขอให้ประชาชนอย่าตื่นตระหนกหากเห็นลูกชิ้นลอยขึ้นมา เพราะเป็นการลอยตามปกติ\n\nส่วนกาต้มน้ำยังคงยืนยันคะแนนเดิม แต่ขอแก้ไขรายงานเรื่องหมูไม่จม เนื่องจากตรวจพบว่าหมูติดอยู่ใต้ช้อน จึงไม่ใช่ปรากฏการณ์ทางอากาศ"
+  },
+  {
+    "id": "show-17",
+    "language": "en",
+    "file": "show-17.mp3",
+    "voice": "ash",
+    "seconds": 54.768,
+    "similarity": 1.0,
+    "format": "deadpan weather desk parody",
+    "title": {
+      "th": "พยากรณ์อากาศพิพิธภัณฑ์กรวย",
+      "en": "The Cone Museum Forecast"
+    },
+    "script": "At the unofficial traffic cone museum near Malin Plaza, the weather is partly cloudy, with a strong chance of someone moving the exhibits. The museum has no walls, no tickets, and no official connection to the road. It does have seventeen cones, although that number depends on whether the orange bucket is feeling included.\n\nBy noon, a light breeze is expected to rotate the smallest cone, creating the museum’s first interactive exhibition. Drivers may interpret this as a change in traffic direction. Please do not. The cone is expressing itself.\n\nLater, scattered showers could form a reflective pool around the collection. Curators recommend viewing it from the pavement, provided the pavement has not also become an exhibit.\n\nTemperatures will remain warm, visibility will be good, and the bucket is now on its side. The museum reports eighteen cones and one visiting sculpture."
+  },
+  {
+    "id": "show-18",
+    "language": "th",
+    "file": "show-18.mp3",
+    "voice": "nova",
+    "seconds": 76.416,
+    "similarity": 0.9899,
+    "format": "deadpan weather desk parody",
+    "title": {
+      "th": "พยากรณ์เสื้อกันฝน",
+      "en": "The Raincoat Forecast"
+    },
+    "script": "บริเวณย่านนิมมานวันนี้มีเมฆมากและมีการประกวดแฟชั่นเสื้อกันฝนหน้าลานเล็ก ฝ่ายพยากรณ์คาดว่าฝนจะตกหลังกรรมการนั่งครบสามคนพอดี ผู้เข้าแข่งขันคนแรกสวมเสื้อใสจนกรรมการมองไม่เห็นผลงาน จึงให้คะแนนจากความมั่นใจของไม้แขวนเสื้อแทน\nคนต่อมาสวมเสื้อกันฝนยาวถึงพื้น เดินได้เพียงสองก้าวก็มีน้ำขังอยู่ด้านใน เจ้าตัวยืนยันว่าเป็นกระเป๋าใส่ร่ม ส่วนกรรมการขอเวลาตรวจสอบว่าเจ้าตัวยังแห้งอยู่หรือไม่\nเมื่อฝนเริ่มตก ผู้ชมทุกคนกางร่มพร้อมกัน ทำให้มองไม่เห็นเวที ผู้จัดจึงขอให้ผู้เข้าแข่งขันเดินออกมารับคะแนนใต้ร่มทีละคัน ระหว่างนั้นลมพัดป้ายประกวดไปติดบนหลังกรรมการ ซึ่งสวมเสื้อกันฝนสีเหลืองและกำลังเดินตามเก็บคะแนน\nกรรมการคนดังกล่าวได้รับคะแนนจากผู้ชมสูงสุด แต่ไม่อาจรับรางวัลได้ เพราะระเบียบกำหนดให้ผู้ชนะต้องขึ้นเวที ฝ่ายพยากรณ์จึงคาดว่าฝนจะหยุดหลังกรรมการนั่งครบสามคนอีกครั้ง"
+  },
+  {
+    "id": "show-19",
+    "language": "en",
+    "file": "show-19.mp3",
+    "voice": "sage",
+    "seconds": 54.048,
+    "similarity": 0.9926,
+    "format": "deadpan weather desk parody",
+    "title": {
+      "th": "พยากรณ์นักศึกษาหลงทาง",
+      "en": "The Lost Student Forecast"
+    },
+    "script": "A student reported lost near the Nimman side streets has been found beside a small café, where the forecast remains mostly confused.\n\nThe student set out this morning to find the library. Conditions were clear until the first right turn, followed by two identical lanes and a dog that appeared to be giving directions. By noon, the student had passed the same potted fern three times. The fern declined to comment.\n\nA search team was dispatched with a map, but returned shortly afterward to ask whether the café had moved. It had not. The library, meanwhile, confirmed that it was exactly where it had always been, a statement officials described as unhelpful but accurate.\n\nThe student is now safe and has been given a fresh map. Tomorrow’s outlook calls for light winds, scattered confidence, and a high chance of seeing that fern again."
+  },
+  {
+    "id": "show-20",
+    "language": "th",
+    "file": "show-20.mp3",
+    "voice": "onyx",
+    "seconds": 73.008,
+    "similarity": 0.9972,
+    "format": "deadpan weather desk parody",
+    "title": {
+      "th": "พัสดุโปร่งใสในพยากรณ์",
+      "en": "Invisible Parcels in the Forecast"
+    },
+    "script": "บริเวณใกล้ถนนห้วยแก้วเช้านี้ ท้องฟ้าโปร่ง ลมอ่อน และมีพัสดุมองไม่เห็นส่งถึงหน้าบ้านหลายหลัง เจ้าหน้าที่พยากรณ์อากาศยืนยันว่าไม่ใช่หมอก เพราะหมอกไม่เคาะประตูแล้วขอลายเซ็น\n\nผู้รับรายหนึ่งบอกว่าเซ็นรับแล้ว แต่หากล่องไม่เจอ จึงวางความว่างเปล่าไว้บนโต๊ะ ผ่านไปครู่หนึ่งโต๊ะดูเหมือนจะเต็ม เจ้าหน้าที่แนะนำให้นำพัสดุไปไว้ในที่ร่ม แม้ยังไม่มีหลักฐานว่าแดดทำให้ของที่มองไม่เห็นซีดได้\n\nช่วงบ่ายคาดว่าลมจะเปลี่ยนทิศ ขอให้ผู้ที่รอพัสดุปิดหน้าต่างและตรวจสอบมุมห้องอย่างละเอียด หากพบพื้นที่ว่างมากผิดปกติ อาจเป็นของเพื่อนบ้าน กรุณาอย่าแกะจนกว่าจะยืนยันที่อยู่ได้\n\nล่าสุดศูนย์กระจายพัสดุแจ้งว่ารถส่งของมาถึงครบแล้ว แต่ยังนับกล่องไม่ได้ จึงขอให้ทุกบ้านรออยู่กับที่ ส่วนพยากรณ์วันพรุ่งนี้ยังคงท้องฟ้าโปร่ง และถ้ามีใครเคาะประตู อาจเป็นหมอกที่เตรียมปากกามาเอง"
+  },
+  {
+    "id": "show-21",
+    "language": "en",
+    "file": "show-21.mp3",
+    "voice": "echo",
+    "seconds": 51.168,
+    "similarity": 1.0,
+    "format": "deadpan weather desk parody",
+    "title": {
+      "th": "พยากรณ์กระดานเมนูหาย",
+      "en": "The Vanishing Menu Forecast"
+    },
+    "script": "At the main gate of Chiang Mai University, the chalkboard menu has vanished again. Conditions are otherwise calm, with a light breeze and three students waiting for noodles.\n\nThe weather desk first attributed the disappearance to a sudden gust. This theory weakened when the gust was interviewed and said it had been indoors all morning.\n\nA second chalkboard was placed outside at noon. By one, the writing had faded. By two, the board had turned around. By three, it was offering directions to another noodle stall.\n\nForecasters now advise diners to expect scattered menus and a high chance of guessing. Anyone who sees the original board should approach slowly and ask what is available. Do not ask for prices; that may cause further movement.\n\nThe three students are still waiting. The breeze has joined them and would like noodles without coriander."
+  },
+  {
+    "id": "show-22",
+    "language": "th",
+    "file": "show-22.mp3",
+    "voice": "alloy",
+    "seconds": 91.848,
+    "similarity": 0.9987,
+    "format": "deadpan weather desk parody",
+    "title": {
+      "th": "พยากรณ์เค้กผิดก้อน",
+      "en": "Forecast for the Wrong Cake"
+    },
+    "script": "บริเวณใกล้อ่างแก้ววันนี้ ท้องฟ้าโปร่ง ลมตะวันออกพัดอ่อน และมีเค้กวันเกิดผิดก้อนตั้งอยู่บนม้านั่งหนึ่งก้อน คาดว่าอุณหภูมิจะสูงขึ้นเล็กน้อย ส่วนเจ้าของเค้กยังไม่ปรากฏตัว\n\nเค้กก้อนนี้เขียนว่า สุขสันต์วันเกิดคุณยาย แต่ผู้ที่มารับแจ้งว่าวันนี้เป็นวันเกิดของหลาน และหลานยังอ่านหนังสือไม่ออก จึงไม่น่าจะเป็นปัญหา อย่างไรก็ตาม เทียนบนเค้กมีจำนวนมากกว่าที่สั่งไว้ เจ้าหน้าที่จึงแนะนำให้จุดเท่าที่จำเป็น และเก็บที่เหลือไว้ใช้ในปีต่อไป\n\nช่วงบ่ายมีลมแรงขึ้น ทำให้ป้ายชื่อปลิวจากกล่องเค้กไปติดกล่องข้าวเหนียวมะม่วง ขณะนี้ทั้งสองกล่องอ้างว่าเป็นของคุณยาย และยังไม่มีหลักฐานเพียงพอที่จะยืนยันฝ่ายใด ขอประชาชนหลีกเลี่ยงการตัดสินจากหน้าตา โดยเฉพาะหน้าครีม\n\nสำหรับพรุ่งนี้ คาดว่าจะมีเมฆบางส่วน และอาจมีคุณยายมารับข้าวเหนียวมะม่วงผิดกล่อง ส่วนหลานยังอ่านหนังสือไม่ออก จึงไม่น่าจะเป็นปัญหา"
+  },
+  {
+    "id": "show-23",
+    "language": "en",
+    "file": "show-23.mp3",
+    "voice": "shimmer",
+    "seconds": 51.72,
+    "similarity": 1.0,
+    "format": "deadpan weather desk parody",
+    "title": {
+      "th": "พยากรณ์อากาศสัมภาษณ์งาน",
+      "en": "Interview Weather"
+    },
+    "script": "At Lantern intersection in Chiang Mai, a pigeon is waiting for a job interview beneath a perfectly clear sky. The weather desk can confirm that the candidate arrived early, dressed in gray, and has already inspected the crumbs outside the office.\n\nConditions are expected to remain calm until the interviewer asks about previous experience. The pigeon has listed navigation, public speaking, and the ability to work on a ledge under pressure.\n\nA brief shower is now developing inside the building. Management says this is unrelated to the forecast and has asked the candidate to leave the umbrella stand alone.\n\nThe interview has moved to the balcony. Winds are light, visibility is excellent, and the pigeon has been offered a position in communications. Salary negotiations are continuing over a biscuit.\n\nWe will keep watching the intersection. The sky remains clear, but management is expecting another shower."
+  },
+  {
+    "id": "show-24",
+    "language": "th",
+    "file": "show-24.mp3",
+    "voice": "coral",
+    "seconds": 94.8,
+    "similarity": 0.9865,
+    "format": "one-person comedy sketch playing both parts of a call-in",
+    "title": {
+      "th": "คิวของคิว",
+      "en": "The Queue for the Queue"
+    },
+    "script": "คุณผู้ฟังบอกว่าตอนนี้กำลังต่อแถวอยู่ใกล้ลานมาลิน ต่อซื้ออะไรครับ\n\nไม่ทราบครับ เห็นแถวยาวดีเลยมายืน เผื่อของหมด\n\nแล้วคนข้างหน้าทราบไหมครับ\n\nเขาบอกว่าต่อคิวเพื่อถามคนข้างหน้าว่าต่อคิวอะไร แต่ยังถามไม่ได้ เพราะต้องรอให้ถึงคิวถาม\n\nฟังเป็นระบบดีนะครับ ต้นแถวอยู่ตรงไหน\n\nเมื่อกี้อยู่ริมถนนครับ แต่พอผมเดินไปดู คนท้ายแถวก็ตามมา ตอนนี้ต้นแถวเลยกลายเป็นท้ายแถว\n\nงั้นก็ถามคนที่ยืนอยู่ตรงกลางสิครับ\n\nถามแล้วครับ เขาบอกว่าเป็นเจ้าหน้าที่แจกบัตรคิว แต่บัตรหมด ต้องต่ออีกแถวเพื่อรับบัตรรับบัตรคิว\n\nแถวนั้นยาวไหมครับ\n\nไม่ยาวครับ มีผมคนเดียว แต่เจ้าหน้าที่บอกว่าต้องมีคนอย่างน้อยสองคนถึงจะเรียกว่าแถว\n\nแล้วคุณจะแก้ยังไงครับ\n\nผมโทรมาชวนคุณนี่แหละครับ มายืนข้างหลังผมหน่อย\n\nผมไปไม่ได้ครับ กำลังจัดรายการอยู่\n\nไม่เป็นไรครับ ผมจองที่ให้แล้ว วางโทรศัพท์ไว้บนเก้าอี้ เจ้าหน้าที่นับให้\n\nแล้วตอนนี้ได้บัตรหรือยังครับ\n\nยังครับ เก้าอี้มาทีหลังแต่แซงผมไปแล้ว เจ้าหน้าที่บอกว่าเก้าอี้นั่งรอได้ ส่วนผมต้องไปต่อคิวถามว่าทำไมครับ"
+  },
+  {
+    "id": "show-25",
+    "language": "en",
+    "file": "show-25.mp3",
+    "voice": "ash",
+    "seconds": 49.968,
+    "similarity": 0.9983,
+    "format": "one-person comedy sketch playing both parts of a call-in",
+    "title": {
+      "th": "รถเข็นจอมเอี๊ยด",
+      "en": "The Squeaky Trolley"
+    },
+    "script": "“The library trolley near Nimman squeaks every time I return a book.”\n\n“Have you tried lifting the book off it?”\n\n“I did. The squeaking followed me to the poetry shelf.”\n\n“That’s unusual. Are you certain it was the trolley?”\n\n“It had four wheels and a biography of a mango farmer.”\n\n“Sounds like our trolley. The librarian says it squeaks when someone has an overdue book.”\n\n“Mine aren’t overdue.”\n\n“Have you checked your pockets?”\n\n“Just a receipt, a mint, and a very small book about folding paper.”\n\n“When was it due?”\n\n“Last rainy season. But I folded it so neatly, I thought it was a napkin.”\n\n“Please return it to the trolley.”\n\n“I have. The squeaking stopped.”\n\n“Excellent. Anything else?”\n\n“The trolley’s following the librarian now.”\n\n“Check the librarian’s pockets.”"
+  },
+  {
+    "id": "show-26",
+    "language": "th",
+    "file": "show-26.mp3",
+    "voice": "nova",
+    "seconds": 79.656,
+    "similarity": 0.9852,
+    "format": "one-person comedy sketch playing both parts of a call-in",
+    "title": {
+      "th": "หมวกใครในซอยนิมมาน",
+      "en": "Whose Helmet in the Nimman Lane?"
+    },
+    "script": "หมวกกันน็อกผมหายครับ จอดสกู๊ตเตอร์ไว้ตรงซอยข้างนิมมาน กลับมาเหลือหมวกสีครีมหน้าตาเหมือนกันทุกอย่าง\nแล้วรู้ได้ยังไงว่าไม่ใช่ของคุณ\nของผมมีสติกเกอร์รูปแมวครับ ใบนี้มีแมวเหมือนกัน แต่แมวใส่แว่น\nอาจมีคนเอาแว่นไปติดให้แมวคุณก็ได้\nผมก็คิดอย่างนั้น เลยใส่กลับบ้าน พอเปิดช่องเก็บของ เจอถุงลำไย\nหมวกเกี่ยวอะไรกับช่องเก็บของ\nไม่เกี่ยวครับ แต่สกู๊ตเตอร์ก็ไม่ใช่ของผมเหมือนกัน\nคุณขี่รถคนอื่นกลับบ้านได้ยังไง\nยังไม่ได้ขี่ครับ ผมมัวแต่หากุญแจใต้เบาะ เจ้าของเลยเดินมาเจอพอดี\nแล้วเขาว่ายังไง\nเขาบอกหมวกใบนั้นเป็นของเขา ส่วนรถก็ไม่ใช่ของเขา เขาแค่มาหาลำไยที่ลืมไว้\nสรุปเจ้าของรถอยู่ไหน\nยืนฟังเราสองคนเถียงกันครับ เขาบอกว่าซอยนี้มีรถสีครีมสามคัน หมวกแมวสามใบ และทุกคนจำผิด\nแล้วได้หมวกคุณคืนหรือยัง\nได้แล้วครับ แมวไม่ใส่แว่นแน่นอน แต่ตอนนี้ผมหารถตัวเองไม่เจอ\nดูทะเบียนสิครับ\nกำลังดูครับ ขอให้เจ้าของลำไยขยับรถออกจากป้ายก่อน"
+  },
+  {
+    "id": "show-27",
+    "language": "en",
+    "file": "show-27.mp3",
+    "voice": "sage",
+    "seconds": 53.952,
+    "similarity": 0.9939,
+    "format": "one-person comedy sketch playing both parts of a call-in",
+    "title": {
+      "th": "นับนกริมทะเลสาบ",
+      "en": "The Lake Bird Count"
+    },
+    "script": "“The lake bird census near Huay Kaew Road is under way. How many birds have you counted?”\n\n“One, but it keeps moving.”\n\n“Then count it once.”\n\n“I did. Then it flew behind a tree and came out with a friend.”\n\n“So, two.”\n\n“That’s what I thought, until one went behind the tree again and came out alone. Now I don’t know which one owes me a count.”\n\n“Describe them.”\n\n“One has a beak.”\n\n“And the other?”\n\n“Suspiciously similar.”\n\n“Mark their positions on your form.”\n\n“I can’t. They’ve landed on it.”\n\n“Wait until they leave.”\n\n“They’re inspecting my pencil. Oh, now one is making marks.”\n\n“Can you read them?”\n\n“Two humans, one tree, and a very confused official.”\n\n“There’s only one human there.”\n\n“That’s what I told the bird. But I went behind the tree earlier, and apparently I came out with a friend.”"
+  },
+  {
+    "id": "show-28",
+    "language": "th",
+    "file": "show-28.mp3",
+    "voice": "onyx",
+    "seconds": 82.56,
+    "similarity": 0.9943,
+    "format": "one-person comedy sketch playing both parts of a call-in",
+    "title": {
+      "th": "โปสเตอร์หนีงาน",
+      "en": "The Runaway Poster"
+    },
+    "script": "โปสเตอร์คอนเสิร์ตของผมวิ่งหนีอยู่หน้าประตูหลักมหาวิทยาลัยเชียงใหม่ครับ\n\nแน่ใจนะว่าเป็นโปสเตอร์ ไม่ใช่นักร้องที่เห็นคนดูแล้วเปลี่ยนใจ\n\nเป็นกระดาษครับ ผมติดไว้กับบอร์ด พอลมพัดมันก็ปลิวลงทางเท้า ตอนนี้คนทั้งแถวช่วยกันไล่จับแล้ว\n\nอย่าเพิ่งวิ่งไล่ครับ ยืนดักข้างหน้าแทน\n\nลองแล้วครับ มันเลี้ยวหลบไปติดหลังรถเข็นขายกล้วยปิ้ง แม่ค้าก็เข็นต่อไปโดยไม่รู้ตัว คนเลยเดินตามกันเป็นขบวน\n\nบอกแม่ค้าให้หยุดสิครับ\n\nบอกแล้วครับ แต่คนข้างหลังนึกว่าให้หยุดเดิน ก็หยุดจนแถวขดกลับมาถึงประตู มหาวิทยาลัยดูเหมือนมีคอนเสิร์ตจริง ๆ\n\nแล้วจับโปสเตอร์ได้หรือยัง\n\nได้แล้วครับ แม่ค้าแกะออกจากรถเข็นเรียบร้อย แต่คนที่ต่อแถวไม่ยอมไปไหน บอกว่ารอซื้อบัตร\n\nก็บอกไปว่าคอนเสิร์ตจัดวันพรุ่งนี้\n\nบอกแล้วครับ ตอนนี้ทุกคนซื้อกล้วยปิ้งแทน บัตรยังไม่ขายสักใบ\n\nดีครับ อย่างน้อยนักร้องก็ไม่ต้องเปลี่ยนใจเพราะไม่มีคนดู\n\nนักร้องเปลี่ยนใจไปแล้วครับ ขอเปิดร้านกล้วยปิ้งหน้าเวทีแทน"
+  },
+  {
+    "id": "show-29",
+    "language": "en",
+    "file": "show-29.mp3",
+    "voice": "echo",
+    "seconds": 56.712,
+    "similarity": 0.9711,
+    "format": "one-person comedy sketch playing both parts of a call-in",
+    "title": {
+      "th": "คาราโอเกะเงียบข้างอ่างแก้ว",
+      "en": "Silent Karaoke by Ang Kaew"
+    },
+    "script": "“You’re calling about the silent karaoke contest near Ang Kaew Reservoir. How does it work?”\n\n“Everyone wears headphones and sings without making a sound. The judges award points for expression.”\n\n“So, mime with a microphone?”\n\n“Yes, but the microphone is a cucumber. We’re keeping costs down.”\n\n“What’s the complication?”\n\n“The winner sang so convincingly that three people cried and one offered him a recording contract.”\n\n“Surely the judge knew he was silent?”\n\n“She did, until he reached the high note. Then her headphones fell off and she thought she’d gone deaf.”\n\n“Did anyone explain?”\n\n“We tried, but the audience was applauding silently. She thought they were all waving goodbye.”\n\n“How did you settle it?”\n\n“We asked the winner to repeat the performance without headphones. He opened his mouth, looked at the cucumber, and took a bite.”\n\n“And the judge?”\n\n“She gave him first prize for the crunch. Turns out it wasn’t a silent contest anymore.”"
+  },
+  {
+    "id": "show-30",
+    "language": "th",
+    "file": "show-30.mp3",
+    "voice": "alloy",
+    "seconds": 95.4,
+    "similarity": 0.9901,
+    "format": "one-person comedy sketch playing both parts of a call-in",
+    "title": {
+      "th": "ร่มไม่ยอมกลับ",
+      "en": "The Umbrella That Wouldn’t Go Home"
+    },
+    "script": "โทรมาเรื่องอะไรครับ\n\nร่มผมไม่ยอมกลับบ้านครับ ตอนนี้กางอยู่ตรงทางเท้าใกล้แยกรินคำ\n\nลมแรงจนหุบไม่ได้หรือครับ\n\nหุบได้ครับ แต่พอผมจับด้าม มันหันปลายหนี พอปล่อยมือก็กางรอเหมือนเดิม\n\nแล้วคุณแน่ใจนะว่าเป็นร่มคุณ\n\nแน่ใจครับ ผมเขียนชื่อไว้ข้างใน แต่ตอนนี้มันหมุนหนีจนอ่านไม่ทัน\n\nลองขอความช่วยเหลือจากคนแถวนั้นหรือยังครับ\n\nลองแล้วครับ มีคนช่วยจับสามคน ร่มยอมให้จับทุกคน ยกเว้นผม ตอนนี้เขาเถียงกันว่าใครจะถือกลับบ้าน\n\nคุณทำอะไรให้ร่มน้อยใจหรือเปล่า\n\nเมื่อเช้าผมบอกว่าฝนคงไม่ตก แล้วใช้มันเขี่ยรองเท้าออกจากใต้เตียงครับ\n\nงั้นลองขอโทษดีไหมครับ\n\nขอโทษแล้วครับ มันยอมหุบเลย แต่คนที่ถืออยู่เดินข้ามถนนไปแล้ว\n\nก็ตามไปบอกว่าเป็นของคุณสิครับ\n\nบอกแล้วครับ เขาขอดูชื่อ ผมเลยต้องรอให้ฝนตก จะได้เห็นข้างใน\n\nแล้วฝนตกล่ะครับ\n\nตกแล้วครับ เขากางร่มอ่านชื่อให้ผมฟัง ถูกทุกตัวเลย แล้วเดินต่อ บอกว่าค่อยคืนตอนฝนหยุด\n\nอย่างน้อยร่มก็ยอมกลับบ้านนะครับ\n\nครับ แต่กลับกับคนที่ไม่เคยใช้มันเขี่ยรองเท้า"
+  },
+  {
+    "id": "show-31",
+    "language": "en",
+    "file": "show-31.mp3",
+    "voice": "shimmer",
+    "seconds": 46.92,
+    "similarity": 1.0,
+    "format": "one-person comedy sketch playing both parts of a call-in",
+    "title": {
+      "th": "ทัวร์เดินหลงหน้ากาด",
+      "en": "The Accidental Walking Tour"
+    },
+    "script": "“You’re on the air. Why are twelve people following you near Malin Plaza?”\n\n“Thirteen. One just joined while I was counting. I stopped to tie my shoe, pointed at a mango tree, and said, ‘This way.’”\n\n“Were you talking to the crowd?”\n\n“My shoelace. It had gone under my foot.”\n\n“Can’t you explain?”\n\n“I tried. They thought ‘I’m not a guide’ was the name of the tour. Someone gave me a little flag.”\n\n“Put it down.”\n\n“I did. Now they’re photographing it as a local landmark.”\n\n“Where are you going?”\n\n“Back to the mango tree. I left my shopping bag there.”\n\n“Tell them the tour ends there.”\n\n“I did. They applauded the circular route. One person asked when the advanced tour starts.”\n\n“What did you say?”\n\n“Nothing. I pointed at my other shoe. Fourteen people are now waiting for it to lead.”"
+  },
+  {
+    "id": "show-32",
+    "language": "th",
+    "file": "show-32.mp3",
+    "voice": "coral",
+    "seconds": 87.504,
+    "similarity": 0.9853,
+    "format": "one-person comedy sketch playing both parts of a call-in",
+    "title": {
+      "th": "นาฬิกาขอเวลาหน่อย",
+      "en": "The Clock Needs a Minute"
+    },
+    "script": "“คุณโทรมาเรื่องนาฬิกาเมืองแถวนิมมานที่เดินช้าใช่ไหมครับ”\n\n“ใช่ค่ะ เมื่อเช้ามันช้าไปสิบนาที ฉันเลยไปทำงานสาย แต่หัวหน้าบอกว่านาฬิกาเรือนนั้นยังเร็วกว่าเหตุผลของฉันอยู่ห้านาที”\n\n“เราแจ้งช่างแล้วครับ เขาไปถึงตรงเวลา แต่นาฬิกาบอกว่าเขามาเร็ว เลยให้เขารอ”\n\n“แล้วช่างรอนานไหมคะ”\n\n“ตามเวลาจริงครึ่งชั่วโมงครับ ตามนาฬิกาเมืองเพิ่งผ่านไปสิบนาที ตอนนี้ช่างเริ่มสงสัยว่าคิดค่าจ้างตามเรือนไหนดี”\n\n“ฉันนัดเพื่อนไว้ใต้หอนาฬิกาตอนเที่ยง เพื่อนมาถึงก่อนฉัน แต่เรือนนั้นบอกว่าฉันมาก่อน เลยเถียงกันจนบ่าย”\n\n“ขออภัยครับ เรากำลังตั้งเวลาใหม่ แต่พอหมุนเข็มไปข้างหน้า คนที่นัดบ่ายโมงก็โวยว่าพลาดนัด ส่วนคนที่นัดบ่ายสองยืนยันว่ามาถึงเร็วเกินไป”\n\n“ตกลงจะแก้ยังไงคะ”\n\n“คืนนี้ช่างจะหยุดนาฬิกาไว้ก่อน พอเวลาจริงตรงกับหน้าปัดก็เริ่มเดินใหม่ครับ”\n\n“แล้วช่างจะรู้ได้ยังไงว่าถึงเวลาแล้ว”\n\n“เขาตั้งปลุกในมือถือครับ แต่หัวหน้าบอกว่าให้มาตรงเวลา ช่างเลยขอรอนาฬิกาเมืองก่อน”"
+  },
+  {
+    "id": "show-33",
+    "language": "en",
+    "file": "show-33.mp3",
+    "voice": "ash",
+    "seconds": 49.656,
+    "similarity": 1.0,
+    "format": "one-person comedy sketch playing both parts of a call-in",
+    "title": {
+      "th": "น้ำแข็งติดไฟแดง",
+      "en": "Ice at the Red Light"
+    },
+    "script": "“You’re on air. What’s happening near the Nimman side streets?”\n\n“I bought a bag of ice. At the first red light, it became a bag of hope.”\n\n“How long have you been in traffic?”\n\n“Long enough to watch one cube retire. It gave the others a little farewell drip.”\n\n“Can you turn up the air conditioning?”\n\n“I did. Now the ice is comfortable, but the windows are fogged. A scooter rider wrote ‘good luck’ on my windshield.”\n\n“Take the next side street.”\n\n“I did. It led me back to the ice shop. The owner waved, then offered me a straw.”\n\n“Put the bag in your lap.”\n\n“Too late. The bag is now a small lake. I’ve named it after my destination, so technically I’ve arrived.”\n\n“And the last cube?”\n\n“It’s still hanging on. If traffic moves, I’ll let it take the wheel.”"
+  },
+  {
+    "id": "show-34",
+    "language": "th",
+    "file": "show-34.mp3",
+    "voice": "nova",
+    "seconds": 72.912,
+    "similarity": 0.9966,
+    "format": "one-person comedy sketch playing both parts of a call-in",
+    "title": {
+      "th": "วงออร์เคสตรากระดิ่งจักรยาน",
+      "en": "The Bicycle Bell Orchestra"
+    },
+    "script": "คุณผู้ฟังโทรมาเรื่องวงออร์เคสตรากระดิ่งจักรยานแถวถนนห้วยแก้วใช่ไหมครับ\nใช่ค่ะ ฉันเป็นวาทยกร เราซ้อมกันตรงลานข้างทาง ทุกคนจอดจักรยานเรียบร้อยแล้วค่อยกดกระดิ่ง\nฟังดูเป็นระเบียบ แล้วมีปัญหาอะไรครับ\nเมื่อเช้าคนปั่นผ่านได้ยินท่อนเปิด นึกว่าเราขอทาง เลยหลบเข้ามาในวงค่ะ\nก็เชิญเขาร่วมบรรเลงเลยสิครับ\nเชิญแล้วค่ะ แต่กระดิ่งเขาดังแค่ตอนเลี้ยวซ้าย เราเลยต้องเข็นเขาวนเป็นวงกลม\nอย่างน้อยก็คงได้เสียงตามจังหวะนะครับ\nได้ค่ะ จนคนขายผลไม้เห็นเราวน ก็นึกว่าเราจะซื้อส้ม เขาเลยเข็นรถตามมา ตอนนี้ท่อนเร็วมีส้มกลิ้งเป็นจังหวะด้วย\nแล้วจะจบการแสดงยังไงครับ\nฉันยกมือให้ทุกคนหยุดค่ะ แต่คนปั่นนึกว่าฉันจะเลี้ยวซ้าย เลยพากันหลบ แล้ววงก็เริ่มใหม่\nถ้าอย่างนั้นผมขอเสนอให้ติดป้ายบอกคนผ่านครับ\nติดแล้วค่ะ เขียนว่าขอทางให้วงออร์เคสตรา ตอนนี้ทั้งลานว่าง เหลือแต่ฉันกับส้มลูกเดียวที่ยังไม่ยอมหลบ"
+  },
+  {
+    "id": "show-35",
+    "language": "en",
+    "file": "show-35.mp3",
+    "voice": "sage",
+    "seconds": 53.904,
+    "similarity": 1.0,
+    "format": "one-person comedy sketch playing both parts of a call-in",
+    "title": {
+      "th": "กาต้มน้ำรีวิวเส้น",
+      "en": "The Kettle’s Noodle Review"
+    },
+    "script": "“You gave the noodle cart by the CMU main gate one star. What went wrong?”\n\n“The kettle reviewed it, not me.”\n\n“Your kettle has opinions?”\n\n“Only when it boils. I asked how the broth was, and it whistled for a full minute.”\n\n“That sounds enthusiastic.”\n\n“I thought so too, until it tipped over my notebook and underlined ‘lukewarm’ with its cord.”\n\n“Perhaps it wanted hotter broth.”\n\n“Perhaps. But then the cart owner offered it a taste. The kettle said the noodles lacked bounce, the bean sprouts lacked confidence, and the spoon seemed underemployed.”\n\n“Did the owner respond?”\n\n“She hired the spoon as manager and asked the kettle to leave.”\n\n“Fair enough.”\n\n“Now the kettle’s posted a second review. Five stars.”\n\n“What changed?”\n\n“The owner put it on the stove. Apparently the broth wasn’t lukewarm. The critic was.”"
+  },
+  {
+    "id": "show-36",
+    "language": "th",
+    "file": "show-36.mp3",
+    "voice": "onyx",
+    "seconds": 70.56,
+    "similarity": 0.9738,
+    "format": "one-person comedy sketch playing both parts of a call-in",
+    "title": {
+      "th": "พิพิธภัณฑ์กรวยจราจร",
+      "en": "The Traffic Cone Museum"
+    },
+    "script": "คุณผู้ฟังบอกว่าเปิดพิพิธภัณฑ์กรวยจราจรแถวอ่างแก้วหรือครับ\nค่ะ เป็นพิพิธภัณฑ์แบบไม่เป็นทางการ เปิดเฉพาะตอนที่ฉันหากรวยเจอ\nมีจัดแสดงกี่ชิ้นครับ\nตอนแรกมีสามชิ้นค่ะ ชิ้นแรกตั้งตรง ชิ้นที่สองเอียง ชิ้นที่สามฉันนั่งทับไปแล้ว เลยตั้งชื่อว่ายุคแบน\nแล้วเก็บค่าเข้าชมหรือเปล่าครับ\nไม่เก็บค่ะ แต่ขอให้ผู้ชมช่วยตั้งกรวยที่ล้ม ถ้าตั้งผิดที่ก็ถือว่าเป็นนิทรรศการหมุนเวียน\nฟังดูเรียบร้อยนะครับ\nเมื่อเช้ามีคนมาเพิ่มอีกสี่กรวยค่ะ ฉันดีใจมาก นึกว่ามีผู้บริจาค\nแล้วไม่ใช่หรือครับ\nไม่ใช่ค่ะ เขากำลังซ่อมทาง เดินกลับมาเอากรวยแล้วถามว่าทำไมมีป้ายห้ามจับ\nคุณตอบว่าอย่างไรครับ\nฉันบอกว่าเป็นป้ายประจำชิ้นงาน เขาเลยยกไปทั้งกรวยทั้งป้าย ตอนนี้พิพิธภัณฑ์เหลือที่นั่งหนึ่งตัว\nเก้าอี้หรือครับ\nกรวยยุคแบนค่ะ แต่ห้ามนั่งนะ กำลังรอซ่อมเหมือนกัน"
+  },
+  {
+    "id": "show-37",
+    "language": "en",
+    "file": "show-37.mp3",
+    "voice": "echo",
+    "seconds": 50.304,
+    "similarity": 0.996,
+    "format": "one-person comedy sketch playing both parts of a call-in",
+    "title": {
+      "th": "เสื้อกันฝนเดินแบบ",
+      "en": "Raincoat Runway"
+    },
+    "script": "“The raincoat fashion contest starts at the big intersection in Chiang Mai in ten minutes. What are you wearing?”\n\n“A transparent raincoat over my best suit.”\n\n“Bold. And what makes it fashion?”\n\n“The suit is also transparent.”\n\n“Sir, this is a family event.”\n\n“Relax. I’m wearing a second raincoat underneath.”\n\n“Excellent planning. Can you walk the runway?”\n\n“I was going to, but the wind has inflated me. I’m hovering beside the traffic light.”\n\n“Hold on to something!”\n\n“I did. The judge’s umbrella. She’s coming with me.”\n\n“Is she judging your outfit?”\n\n“She says the silhouette is strong, but the landing needs work.”\n\n“Try opening your raincoat to let the air out.”\n\n“I can’t. The zipper is on the inside.”\n\n“Then ask the judge to help.”\n\n“She can’t reach it. She’s inside the suit.”\n\n“Why?”\n\n“She wanted a closer look at the strong silhouette.”"
+  },
+  {
+    "id": "show-38",
+    "language": "th",
+    "file": "show-38.mp3",
+    "voice": "alloy",
+    "seconds": 89.76,
+    "similarity": 0.9843,
+    "format": "one-person comedy sketch playing both parts of a call-in",
+    "title": {
+      "th": "นักศึกษาหาย ได้คืนร่ม",
+      "en": "Lost Student, Found Umbrella"
+    },
+    "script": "“รายการรับแจ้งของหายค่ะ หายอะไรแถวหลังมอ”\n“ผมหายครับ ตอนนี้อยู่ใกล้มาลินพลาซ่า”\n“นักศึกษาหายเหรอคะ แล้วใครโทรมา”\n“นักศึกษาที่หายนี่แหละครับ ผมเดินตามแผนที่จนแผนที่บอกว่าถึงแล้ว แต่ผมไม่เห็นหอ”\n“เห็นอะไรบ้างคะ”\n“ร้านขายร่มครับ ผมเลยซื้อร่มมาหนึ่งคัน เผื่อฝนตก”\n“ดีค่ะ ยืนรอตรงร้านนะ เดี๋ยวให้เพื่อนไปรับ เพื่อนจำคุณได้ไหม”\n“ได้ครับ ผมบอกว่าใส่เสื้อขาว ถือร่มสีแดง”\n“แล้วตอนนี้เพื่อนอยู่ไหน”\n“อยู่ร้านขายร่มเหมือนกันครับ แต่ไม่เห็นผม”\n“ลองกางร่มสิคะ”\n“กางแล้วครับ เพื่อนบอกเห็นร่มแดงเต็มไปหมด ฝนเพิ่งตก”\n“งั้นบอกรูปพรรณเพิ่มค่ะ”\n“ผมใส่รองเท้าแตะข้างเดียว อีกข้างติดอยู่ในร่องฝาท่อ”\n“เพื่อนเห็นแล้วค่ะ เขากำลังเดินไปหา คุณอยู่กับที่นะ”\n“สายไปแล้วครับ ผมเห็นคนใส่เสื้อขาวถือร่มแดง ก็เลยเดินตามไป”\n“นั่นเพื่อนหรือเปล่า”\n“ไม่ใช่ครับ แต่เขาบอกว่าหอผมอยู่ตรงนี้เอง”\n“โล่งอก แล้วเพื่อนล่ะคะ”\n“ยังอยู่ร้านร่มครับ เขาฝากแจ้งคนหาย บอกว่าใส่เสื้อขาว รองเท้าแตะข้างเดียว”\n“บอกเพื่อนด้วยค่ะ ว่าของหายเจอแล้ว เหลือรองเท้าอีกข้าง”"
+  },
+  {
+    "id": "show-39",
+    "language": "en",
+    "file": "show-39.mp3",
+    "voice": "shimmer",
+    "seconds": 60.12,
+    "similarity": 0.9915,
+    "format": "one-person comedy sketch playing both parts of a call-in",
+    "title": {
+      "th": "พัสดุที่มองไม่เห็น",
+      "en": "The Invisible Parcel"
+    },
+    "script": "“Your parcel is outside, near Nimman.”\n“I’m outside too. I can’t see it.”\n“That’s correct. You ordered invisible delivery.”\n“I ordered a lamp.”\n“And we delivered it invisibly. Please sign for the parcel.”\n“I can’t find the pen.”\n“The pen is visible. You’re holding it.”\n“Oh. Then what am I standing on?”\n“According to my screen, a second invisible parcel.”\n“I only ordered one lamp.”\n“The second parcel belongs to your neighbor. Could you move it to their door?”\n“Gladly. Where is it?”\n“Under your foot.”\n“I’ve stepped aside.”\n“Excellent. Now lift carefully.”\n“I’m lifting nothing.”\n“Perfect. Your neighbor’s door is three steps to the left.”\n“I’ve arrived. Nobody’s answering.”\n“Leave it on the ground.”\n“Done. Now, where’s my lamp?”\n“Right behind you.”\n“There’s nothing there.”\n“Check again. The lamp is visible.”"
+  },
+  {
+    "id": "show-40",
+    "language": "th",
+    "file": "show-40.mp3",
+    "voice": "coral",
+    "seconds": 95.304,
+    "similarity": 0.9943,
+    "format": "one-person comedy sketch playing both parts of a call-in",
+    "title": {
+      "th": "เมนูหายข้างนิมมาน",
+      "en": "The Vanishing Menu off Nimman"
+    },
+    "script": "“ป้ายเมนูชอล์กตรงซอยข้างนิมมานหายไปไหนครับ เมื่อเช้ายังบอกราคาข้าวซอยอยู่เลย”\n\n“คุณผู้ฟังแน่ใจนะว่าดูถูกซอย แถวนั้นมีซอยที่เลี้ยวแล้วกลับมาเจอตัวเองด้วย”\n\n“แน่ใจครับ ผมจำกระถางหน้าร้านได้ ต้นไม้ยังอยู่ แต่ตอนนี้กระถางเขียนว่า วันนี้มีข้าวซอย”\n\n“แสดงว่าเจ้าของร้านอาจย้ายเมนูไปเขียนบนกระถาง ประหยัดพื้นที่ดีออก”\n\n“ผมก็คิดอย่างนั้น เลยถามราคา เจ้าของชี้ไปที่แมว แมวนั่งทับคำว่าหกสิบพอดี ผมต้องรอให้มันลุกก่อนถึงจะรู้ว่าพอจ่ายไหม”\n\n“แล้วได้กินหรือเปล่าครับ”\n\n“ยังครับ พอแมวลุก เจ้าของบอกว่าราคานั้นของเมื่อวาน วันนี้ดูที่ประตู ผมเปิดประตู ราคาก็หายไปอีก เพราะเขาเขียนไว้ด้านหลัง”\n\n“เอาอย่างนี้ คุณปิดประตู อ่านราคา แล้วค่อยเปิดเข้าไปสั่ง”\n\n“ทำแล้วครับ แต่พอเข้าไปถึงโต๊ะ เขาบอกว่าเมนูวันนี้อยู่บนหลังพนักงาน พนักงานกำลังเดินส่งอาหาร ผมเลยเดินตามอ่านจนครบสามรอบ”\n\n“ตกลงข้าวซอยเท่าไรครับ”\n\n“ไม่รู้ครับ ผมอ่านทันแค่ว่าหมดแล้ว แต่เขาแนะนำให้กลับมาพรุ่งนี้”\n\n“แล้วพรุ่งนี้ดูเมนูตรงไหน”\n\n“เขาบอกให้ผมใส่เสื้อดำไปครับ จะได้เขียนไว้บนหลังผม ประหยัดพื้นที่ดีออก”"
+  },
+  {
+    "id": "show-41",
+    "language": "en",
+    "file": "show-41.mp3",
+    "voice": "ash",
+    "seconds": 58.464,
+    "similarity": 0.9643,
+    "format": "one-person comedy sketch playing both parts of a call-in",
+    "title": {
+      "th": "เค้กสองวันเกิด",
+      "en": "The Cake With Two Birthdays"
+    },
+    "script": "“You’re on air. What happened to the birthday cake?”\n\n“I collected one near Huay Kaew Road. It said, ‘Happy Birthday, Auntie Mali.’ My aunt is named Dao.”\n\n“Perhaps they gave you someone else’s cake.”\n\n“That’s what I thought, until Auntie Mali called. She had a cake saying, ‘Happy Birthday, Auntie Dao.’”\n\n“Easy swap.”\n\n“We tried. But her dog had eaten Dao’s name, and my uncle had eaten Mali’s.”\n\n“So you each had a cake saying, ‘Happy Birthday, Auntie.’”\n\n“Exactly. We agreed to keep them. Then a third aunt called. Her cake said, ‘Congratulations on your retirement.’”\n\n“Was she retiring?”\n\n“No. The baker was.”\n\n“Can’t you scrape off the icing?”\n\n“We did. Underneath it said, ‘Happy Birthday, Auntie Mali.’”\n\n“Then who has the retirement cake?”\n\n“My uncle. He says the dog can have the name, but the pension is his.”"
+  },
+  {
+    "id": "show-42",
+    "language": "th",
+    "file": "show-42.mp3",
+    "voice": "nova",
+    "seconds": 82.512,
+    "similarity": 0.9955,
+    "format": "one-person comedy sketch playing both parts of a call-in",
+    "title": {
+      "th": "พิราบสมัครงาน",
+      "en": "The Pigeon Applies for a Job"
+    },
+    "script": "“คุณโทรมาเรื่องสัมภาษณ์งานแถวประตูหน้ามหาวิทยาลัยเชียงใหม่ใช่ไหม”\n“ใช่ค่ะ ผู้สมัครมาถึงก่อนเวลาครึ่งชั่วโมง แต่เกาะอยู่บนป้ายรถเมล์”\n“เขาหลงทางหรือเปล่า”\n“ไม่น่าค่ะ เขาเป็นพิราบ แล้วบินตามฉันเข้าห้องสัมภาษณ์มาเอง”\n“คุณบอกเขาหรือยังว่าต้องมีประวัติการทำงาน”\n“บอกแล้วค่ะ เขาจิกกระดาษจนเป็นรู ฉันเลยถือว่าเชี่ยวชาญงานเอกสาร”\n“ตำแหน่งที่เปิดรับคืออะไร”\n“พนักงานต้อนรับค่ะ พอถามว่ารับมือกับลูกค้ายาก ๆ ยังไง เขาก็เดินหนีไปกินข้าวใต้โต๊ะ”\n“ฟังดูรักษาความสงบได้ดีนะ”\n“แต่พอฉันถามเงินเดือนที่ต้องการ เขากลับจ้องขนมปังในมือฉันไม่กะพริบ”\n“ก็ต่อรองเป็นอาหารกลางวันสิ”\n“ลองแล้วค่ะ เขารับขนมปังไปทั้งชิ้น แถมพาเพื่อนมาสมัครอีกเต็มขอบหน้าต่าง”\n“แล้วคุณเลือกคนไหน”\n“ยังเลือกไม่ได้ค่ะ คนแรกยึดเก้าอี้ฉันไปแล้ว ส่วนฉันต้องนั่งสัมภาษณ์อยู่บนขอบหน้าต่าง”\n“ระวังนะ เดี๋ยวเขาจะขอประวัติการทำงานคุณ”\n“ขอแล้วค่ะ ฉันยื่นให้ เขาจิกเป็นรูแล้วบอกว่าฉันเก่งงานเอกสาร”"
+  },
+  {
+    "id": "show-43",
+    "language": "en",
+    "file": "show-43.mp3",
+    "voice": "sage",
+    "seconds": 58.104,
+    "similarity": 0.977,
+    "format": "one-person comedy sketch playing both parts of a call-in",
+    "title": {
+      "th": "เครื่องซักผีหยอดเหรียญ",
+      "en": "The Haunted Coin Washer"
+    },
+    "script": "“The coin washer near Ang Kaew Reservoir is haunted. It ate my ten baht and whispered, ‘Insufficient sacrifice.’”\n\n“Are you sure that was a ghost and not the machine asking for another coin?”\n\n“I thought so, until my socks came out folded into a tiny apology.”\n\n“That sounds helpful.”\n\n“It apologized for shrinking my shirt. Then it demanded a second load to prove it could do better.”\n\n“Did you call the owner?”\n\n“Yes. She said there’s no owner. The washer appeared one morning beside a basket labeled ‘lost souls and delicates.’”\n\n“Have you tried unplugging it?”\n\n“I did. It kept spinning, but slower, like it was disappointed in me.”\n\n“Perhaps leave it an offering.”\n\n“I left another ten baht. Now it wants fabric softener, a larger basket, and weekends off.”\n\n“Fair enough. What happened to your shirt?”\n\n“It fits perfectly. I’m the one that shrank.”\n\n“Well, at least your apology fits.”"
+  },
+  {
+    "id": "show-44",
+    "language": "th",
+    "file": "show-44.mp3",
+    "voice": "onyx",
+    "seconds": 91.416,
+    "similarity": 0.9914,
+    "format": "one-person comedy sketch playing both parts of a call-in",
+    "title": {
+      "th": "รองเท้าแตะข้างที่หาย",
+      "en": "The Missing Flip-Flop"
+    },
+    "script": "“สายนี้แจ้งเรื่องอะไรครับ”\n“รองเท้าแตะชุมชนหายไปข้างหนึ่งครับ แถวแยกหน้าห้างย่านนิมมาน”\n“รองเท้าชุมชนคืออะไรครับ”\n“ทุกบ้านตกลงวางไว้หน้าซอย ใครจะเดินไปทิ้งขยะก็ยืมใส่ได้ครับ”\n“แล้วอีกข้างยังอยู่ไหม”\n“อยู่ครับ แต่ตอนนี้ไม่มีใครกล้าใส่ กลัวเดินวนกลับมาหาคู่มันทั้งวัน”\n“แจ้งลักษณะข้างที่หายหน่อยครับ”\n“สีฟ้า เบอร์ประมาณเท้าลุงผม พื้นสึกตรงส้น และมีเสียงแปะเฉพาะตัว”\n“เสียงเป็นยังไงครับ”\n“แปะครับ แต่ฟังแล้วรู้ว่าเหนื่อย”\n“มีเบาะแสไหมครับ”\n“มีคนเห็นรองเท้าสีฟ้าอยู่ป้ายรถเมล์ แต่พอไปดูเป็นใบปลิวรูปทะเล อีกคนบอกเห็นลอยในคูเมือง ส่งคนไปช่วย ที่แท้เป็นปลาทำหน้าท้อ”\n“แล้วข้างที่เหลือล่ะครับ”\n“เพิ่งหายไปเหมือนกันครับ ผมเลยประกาศตามหาสองข้าง”\n“เดี๋ยวนะครับ เมื่อกี้ผมเห็นคนใส่รองเท้าแตะสีฟ้าเดินผ่านหน้าต่างสถานี”\n“เดินสองเท้าเลยเหรอครับ”\n“ครับ อ้าว เขากำลังกลับมาแล้ว”\n“เขาพูดว่าอะไรครับ”\n“บอกว่าขอยืมไปทิ้งขยะ แล้วฝากถามว่าทำไมทุกคนยืนมองเท้าเขา”\n“ฝากบอกด้วยครับว่าข้างซ้ายฟังดูเหนื่อย ให้พักบ้าง”"
+  },
+  {
+    "id": "show-45",
+    "language": "en",
+    "file": "show-45.mp3",
+    "voice": "echo",
+    "seconds": 47.568,
+    "similarity": 0.976,
+    "format": "one-person comedy sketch playing both parts of a call-in",
+    "title": {
+      "th": "ช้อนคันสุดท้าย",
+      "en": "The Last Spoon"
+    },
+    "script": "“There’s one spoon left at the market near Malin Plaza, and the vendor says it’s mine.”\n\n“Then why are you calling?”\n\n“Because another customer says it’s hers. We both touched it at once.”\n\n“Could you share it?”\n\n“We tried. She had soup, I had mango. Now we both have mango soup.”\n\n“Buy another spoon tomorrow.”\n\n“The vendor says this is the last spoon she’ll ever sell. She’s switching to hats.”\n\n“Can’t you use a fork?”\n\n“For soup?”\n\n“Drink from the bowl.”\n\n“The bowl belongs to the customer. She says I can borrow it if she keeps the spoon.”\n\n“That sounds fair.”\n\n“Except the vendor wants the bowl back. She says it’s the perfect shape for a hat.”\n\n“So who has the spoon now?”\n\n“The vendor. She’s using it to measure my head.”\n\n“And the mango soup?”\n\n“I’m wearing it. Apparently it comes with the hat.”"
+  },
+  {
+    "id": "show-46",
+    "language": "th",
+    "file": "show-46.mp3",
+    "voice": "alloy",
+    "seconds": 89.304,
+    "similarity": 0.9922,
+    "format": "one-person comedy sketch playing both parts of a call-in",
+    "title": {
+      "th": "รถแดงกลัวเวที",
+      "en": "The Stage-Shy Songthaew"
+    },
+    "script": "รถแดงของผมจอดอยู่ใกล้แยกนิมมานครับ แต่ไม่ยอมรับผู้โดยสาร\n\nน้ำมันหมดหรือเปล่า\n\nน้ำมันเต็มครับ คนขับก็พร้อม แต่รถบอกว่ากลัวเวที\n\nรถบอกคุณได้ด้วยหรือ\n\nไฟหน้ามันกะพริบเป็นจังหวะ แล้วแตรก็ร้องเบาจนเหมือนกระซิบว่าอย่ามองฉัน\n\nลองบอกว่าถนนไม่ใช่เวทีสิ\n\nบอกแล้วครับ มันถามว่าทำไมมีคนยืนล้อม แถมทุกคนยกมือถือ\n\nเขาแค่รอข้ามถนนกับดูแผนที่\n\nผมก็อธิบายอย่างนั้น แต่มันเห็นป้ายรถอีกคันเขียนว่ารับจ้าง เลยคิดว่ามีกรรมการมาออดิชัน\n\nถ้างั้นให้เริ่มจากผู้โดยสารคนเดียว\n\nลองแล้วครับ พอเขาถามว่าไปประตูท่าแพเท่าไร รถก็ตื่นเต้นจนปัดน้ำฝนตอบแทน\n\nแล้วตกลงค่าโดยสารกันได้ไหม\n\nได้ครับ ผู้โดยสารบอกว่าไม่ต้องรีบ เขานั่งรอจนรถตั้งสติ ตอนนี้รถยอมออกตัวแล้ว\n\nดีเลย จะได้ไปรับคนอื่นต่อ\n\nยังครับ เราวนกลับมาที่เดิม รถขอซ้อมส่งผู้โดยสารอีกครั้ง กลัวลงท้ายไม่ประทับใจ\n\nฝากบอกมันด้วยว่าไม่ต้องโค้งคำนับ\n\nสายไปแล้วครับ มันเลี้ยวเข้าซอยไปโค้งหนึ่งเต็มๆ"
+  },
+  {
+    "id": "show-47",
+    "language": "en",
+    "file": "show-47.mp3",
+    "voice": "shimmer",
+    "seconds": 49.608,
+    "similarity": 0.9847,
+    "format": "one-person comedy sketch playing both parts of a call-in",
+    "title": {
+      "th": "พยากรณ์แมวข้างนิมมาน",
+      "en": "The Nimman Cat Forecast"
+    },
+    "script": "“The forecast for the Nimman side streets says ninety percent chance of fish. Should I take an umbrella?”\n\n“Only if it opens into a bowl. The forecast was written by a cat.”\n\n“That explains the paw print where the temperature should be. What does three mice mean?”\n\n“Warm enough to nap, but keep one ear open.”\n\n“I’m outside now. There’s no fish, just a cloud and a motorbike.”\n\n“The cat has issued an update. The cloud resembles a fish, and the motorbike resembles a threat.”\n\n“Now it says strong winds from the kitchen.”\n\n“Someone opened a tin.”\n\n“Should the neighborhood prepare?”\n\n“Yes. Secure loose napkins, protect your lunch, and do not make eye contact with the forecaster.”\n\n“Too late. The forecaster is on my umbrella.”\n\n“Is it open?”\n\n“Yes.”\n\n“Excellent. Please leave the bowl where it is.”"
+  },
+  {
+    "id": "show-48",
+    "language": "th",
+    "file": "show-48.mp3",
+    "voice": "coral",
+    "seconds": 73.752,
+    "similarity": 0.9887,
+    "format": "fictional commercial parody",
+    "title": {
+      "th": "ประกวดคาราโอเกะเงียบ",
+      "en": "The Silent Karaoke Contest"
+    },
+    "script": "คืนนี้ใกล้ถนนห้วยแก้วมีประกวดคาราโอเกะเงียบนะ แค่ขยับปากให้ตรงเพลงในหูฟัง ใครดูเหมือนร้องเพราะที่สุดรับถ้วยกลับบ้าน\nแล้วกรรมการรู้ได้ไงว่าตรงเพลง\nกรรมการก็ใส่หูฟังเพลงเดียวกันสิ\nเมื่อกี้คนแรกขึ้นเวที ทำไมกรรมการพยักหน้ากันใหญ่\nเขานึกว่าท่อนฮุก ที่แท้ผู้เข้าแข่งขันกำลังเคี้ยวข้าวเหนียวติดฟัน\nแล้วคนที่สองล่ะ ทำไมกรรมการยืนปรบมือเงียบ ๆ\nหูฟังเขาไม่ได้เปิดเพลง เขากำลังขอเปลี่ยนถ่าน แต่สีหน้าสะเทือนใจมาก\nงั้นคนสุดท้ายที่ยืนนิ่ง หลับตา ไม่ขยับปากเลย ต้องตกรอบแน่\nกลับได้คะแนนเต็ม กรรมการบอกว่าถ่ายทอดช่วงพักหายใจได้ลึกซึ้ง\nเขาไม่ได้แข่ง เขามารอรับน้องกลับบ้าน\nถ้วยอยู่ไหนแล้ว\nน้องถือกลับไปด้วย บอกว่าเก็บไว้ให้พี่เคี้ยวข้าวเหนียวบนเวทีปีหน้า"
+  },
+  {
+    "id": "show-49",
+    "language": "en",
+    "file": "show-49.mp3",
+    "voice": "ash",
+    "seconds": 59.664,
+    "similarity": 1.0,
+    "format": "fictional commercial parody",
+    "title": {
+      "th": "ร่มดื้อหน้าประตูมหาวิทยาลัยเชียงใหม่",
+      "en": "The Stubborn Umbrella at Chiang Mai University’s Main Gate"
+    },
+    "script": "The rain stopped ten minutes ago. Why is your umbrella still open?\n\nBecause it disagrees with the sky.\n\nWe’re standing near Chiang Mai University’s main gate. People are trying to get past.\n\nIt says the clouds look suspicious.\n\nNow it’s blocking a bicycle.\n\nIt’s protecting the bicycle from future rain.\n\nThe cyclist has gone around. The umbrella is following him.\n\nThat’s our new Stubborn Umbrella: the only umbrella that refuses to close until it’s personally satisfied. Try to fold it, and it opens wider. Ask politely, and it requests a second opinion from a weather forecast.\n\nWhat happens when the sun comes out?\n\nIt calls that a temporary clearing.\n\nDoes it come in different colors?\n\nOnly gray. It insists gray is prepared.\n\nAnd if I leave it outside overnight?\n\nIt’ll be waiting by the gate in the morning, still open, protecting the bicycle from yesterday’s rain."
+  },
+  {
+    "id": "show-50",
+    "language": "th",
+    "file": "show-50.mp3",
+    "voice": "nova",
+    "seconds": 76.968,
+    "similarity": 0.9925,
+    "format": "fictional commercial parody",
+    "title": {
+      "th": "ทัวร์ที่ไม่ได้ตั้งใจ",
+      "en": "The Accidental Tour"
+    },
+    "script": "ขอโทษนะ ทางไปอ่างแก้วไปทางไหน\nเดินตามฉันมาเลย ฉันก็กำลังหาอยู่เหมือนกัน\nผ่านไปสิบนาที คนที่เดินตามเรามีเจ็ดคนแล้วนะ\nไม่ต้องตกใจ ฉันแค่ชี้ไปที่ต้นไม้ แล้วทุกคนก็จดใส่สมุด\nเมื่อกี้คุณพูดว่าอะไร\nบอกว่าต้นนี้มีร่มเงา ทุกคนปรบมือด้วย\nตอนนี้มีคนยื่นเงินให้แล้ว เขาถามว่าทัวร์รวมอาหารไหม\nบอกไปว่ายังไม่รวม เพราะฉันก็หิว พักก่อนก็ได้\nเดี๋ยวนะ ทำไมเรากลับมาหน้าป้ายเดิมอีกแล้ว\nเพราะฉันให้ทุกคนเลี้ยวตามคนข้างหน้า และคนข้างหน้าก็เดินตามฉัน\nดีเลย ถือเป็นเส้นทางวงกลม ได้ชมป้ายเดียวกันครบทุกมุม\nแล้วจะทำยังไงกับเงินค่าทัวร์\nคืนเขาสิ เราไม่ได้ตั้งใจจะพาเที่ยว\nคืนแล้ว ทุกคนบอกว่าสนุกกว่าทัวร์จริงอีก พรุ่งนี้จะชวนเพื่อนมาเพิ่ม\nงั้นต้องบอกให้ชัดว่านี่ไม่ใช่ทัวร์\nบอกแล้ว เขาขอจองที่นั่งแถวหน้าสำหรับทัวร์ที่ไม่ใช่ทัวร์\nแต่เรายังไม่ถึงอ่างแก้วเลยนะ\nไม่เป็นไร พรุ่งนี้ถามทางเขาอีกที"
+  },
+  {
+    "id": "show-51",
+    "language": "en",
+    "file": "show-51.mp3",
+    "voice": "sage",
+    "seconds": 63.168,
+    "similarity": 1.0,
+    "format": "fictional commercial parody",
+    "title": {
+      "th": "นาฬิกาช้า เวลายืด",
+      "en": "Slow Clock, Long Day"
+    },
+    "script": "The town clock near the big shopping intersection is seven minutes slow. I know because my noodles arrived before I ordered them.\n\nThat was yesterday’s lunch. You’re still waiting for today’s.\n\nThen I need the new Clock Catcher, the only appointment service that schedules you according to the clock you can actually see.\n\nDoes it work?\n\nBeautifully. My dentist booked me for noon. I arrived at noon by the town clock, and the dentist had already gone home. But the receptionist was still there, waiting for yesterday’s noodles.\n\nWhat happens when they fix the clock?\n\nClock Catcher automatically moves every appointment forward seven minutes.\n\nThat sounds sensible.\n\nIt did until the clockmaker arrived seven minutes early and found himself locked outside his own workshop.\n\nSo the clock is still slow?\n\nOf course. But good news: your noodles are finally ready.\n\nWhich ones?\n\nTomorrow’s. You ordered them yesterday."
+  },
+  {
+    "id": "show-52",
+    "language": "th",
+    "file": "show-52.mp3",
+    "voice": "onyx",
+    "seconds": 76.32,
+    "similarity": 0.9902,
+    "format": "fictional commercial parody",
+    "title": {
+      "th": "น้ำแข็งติดแยก",
+      "en": "Ice at the Intersection"
+    },
+    "script": "พี่คะ น้ำแข็งถุงนี้ยังทันถึงบ้านไหม รถติดหน้าแยกใกล้มาลินพลาซ่ามาสิบนาทีแล้ว\nทันสิจ๊ะ ถ้าบ้านอยู่ในรถ\nเมื่อกี้หนูซื้อเป็นก้อน ตอนนี้ซื้อหลอดแถมมาคงดื่มได้เลย\nนั่นแหละโอกาสของคนเมือง เราขอเสนอถุงน้ำแข็งอดทน ถุงหนาพิเศษ หูหิ้วแน่น แม้น้ำแข็งละลายก็ยังหิ้วกลับได้ครบทุกหยด\nแล้วมันช่วยให้เย็นนานขึ้นไหมคะ\nถ้าถือไว้ในรถแอร์เย็น ก็ช่วยให้มือเย็นนานขึ้นจ้ะ\nอ้าว รถขยับแล้วค่ะ\nดีเลย อีกนิดก็พ้นแยก\nเดี๋ยวนะ รถข้างหน้าเลี้ยวเข้ามาจอดซื้อข้าว หนูต้องรออีกแล้ว น้ำในถุงเริ่มอุ่นด้วย\nไม่ต้องห่วง เรามีรุ่นเสริม ใส่ถุงซ้อนอีกชั้น เผื่อถุงแรกเหงา\nหนูเอาสองชั้นค่ะ จะได้กลับบ้านพร้อมน้ำเย็น\nได้เลยจ้ะ แต่อย่าลืมปิดปากถุง\nทำไมคะ\nรถขยับอีกที น้ำจะได้ไม่ถึงบ้านก่อนเรา\nแล้วน้ำแข็งล่ะคะ\nถ้าบ้านอยู่ในรถ ถึงแล้วจ้ะ"
+  },
+  {
+    "id": "show-53",
+    "language": "en",
+    "file": "show-53.mp3",
+    "voice": "echo",
+    "seconds": 54.264,
+    "similarity": 0.9827,
+    "format": "fictional commercial parody",
+    "title": {
+      "th": "วงออร์เคสตรากระดิ่งจักรยาน",
+      "en": "The Bicycle Bell Orchestra"
+    },
+    "script": "Your bicycle bell is sharp. Park it beside the mango cart and join our orchestra near One Nimman.\n\nI only stopped to ask for directions.\n\nPerfect. We need someone who can follow them. Our conductor points left for a gentle ring and right for a triumphant ring.\n\nWhat happens when she points up?\n\nUsually rain. But tonight it means the grand finale.\n\nWhy is everyone pedaling in circles?\n\nThe second violin borrowed our brakes. We're still negotiating.\n\nAnd that enormous bell?\n\nOur bass section. It belongs to a delivery bicycle, so the musician has to leave whenever someone orders noodles.\n\nIs this really an advertisement?\n\nAbsolutely. Join the Bicycle Bell Orchestra. No experience needed, just a bicycle, a bell, and the courage to ring slightly after everyone else.\n\nBut I still need directions.\n\nOf course. The conductor will point left, then right, then up. If it rains, you've gone too far."
+  },
+  {
+    "id": "show-54",
+    "language": "th",
+    "file": "show-54.mp3",
+    "voice": "alloy",
+    "seconds": 77.808,
+    "similarity": 0.9948,
+    "format": "fictional commercial parody",
+    "title": {
+      "th": "กาน้ำรีวิวก๋วยเตี๋ยว",
+      "en": "The Kettle’s Noodle Review"
+    },
+    "script": "ซอยหลังนิมมานวันนี้ รถติดจนฉันต้มน้ำเดือดไปสองรอบแล้ว แต่กลิ่นก๋วยเตี๋ยวร้านนี้ลอยมาถึงปลั๊กเลย\n\nเดี๋ยวนะ เธอเป็นกาน้ำไฟฟ้า จะรีวิวก๋วยเตี๋ยวยังไง?\n\nฉันเชี่ยวชาญเรื่องน้ำร้อน น้ำซุปร้านนี้หอมกระดูก เค็มพอดี เส้นนุ่มแต่ยังมีแรงสู้ตะเกียบ ขอให้สี่ดาวครึ่ง อีกครึ่งรอให้เขายกชามมาใกล้ปลั๊ก\n\nปัญหาคือเจ้าของร้านเห็นรีวิวแล้วเอาเธอไปตั้งหน้าร้าน บอกว่าเป็นผู้เชี่ยวชาญประจำซอย\n\nลูกค้าคนแรกถามว่าควรเติมพริกไหม ฉันตอบว่าแล้วแต่ชอบ คนที่สองถามราคาทอง ฉันตอบว่าแล้วแต่ชอบเหมือนกัน ตอนนี้มีคนเอาบะหมี่มาขอคำปรึกษาเรื่องความรักแล้ว\n\nทางร้านเลยออกสินค้าพิเศษ ก๋วยเตี๋ยวชุดปรึกษากา ได้เส้นหนึ่งชามกับเวลาคุยหนึ่งนาที ถ้ากาเงียบแปลว่ากำลังคิด หรือไม่ก็ถอดปลั๊กอยู่\n\nแล้วเรื่องความรักของบะหมี่ล่ะ?\n\nฉันบอกให้รอก่อน อย่าเพิ่งผูกมัด เขายังไม่ทันตอบ เจ้าของร้านก็ยกชามมาใกล้ปลั๊กพอดี ได้เวลาปรับรีวิวเป็นห้าดาวแล้ว"
+  },
+  {
+    "id": "show-55",
+    "language": "en",
+    "file": "show-55.mp3",
+    "voice": "shimmer",
+    "seconds": 51.6,
+    "similarity": 0.9967,
+    "format": "fictional commercial parody",
+    "title": {
+      "th": "พิพิธภัณฑ์กรวยจราจรนอกตำรา",
+      "en": "The Unofficial Traffic Cone Museum"
+    },
+    "script": "Careful where you park. That orange cone is our oldest exhibit.\n\nI thought it was saving a space.\n\nIt is. The space is part of the exhibit. Welcome to the unofficial traffic cone museum near Huay Kaew Road, where every cone has a story, and none has a receipt.\n\nHow much is admission?\n\nFree, unless you move a cone. Then you become a curator.\n\nWhat does a curator do?\n\nPut it back exactly where you found it.\n\nBut there are cones all over the pavement.\n\nOur last curator said the same thing. Now she manages the entire collection.\n\nWhy is that one wearing a hat?\n\nThat's our director. Please don't ask him for directions; he points everywhere at once.\n\nAnd the empty space by the entrance?\n\nOur newest exhibit: the place where your car used to be.\n\nWhere is it now?\n\nCongratulations. You're the curator."
+  },
+  {
+    "id": "show-56",
+    "language": "th",
+    "file": "show-56.mp3",
+    "voice": "coral",
+    "seconds": 83.064,
+    "similarity": 0.9859,
+    "format": "fictional commercial parody",
+    "title": {
+      "th": "เสื้อกันฝนตัวเต็ง",
+      "en": "The Raincoat Front-Runner"
+    },
+    "script": "พี่ครับ ตรงประตูหน้ามหาวิทยาลัยเชียงใหม่เขาต่อแถวทำอะไรกัน ฝนยังไม่ตกเลย\n\nประกวดแฟชั่นเสื้อกันฝนจ้ะ ใครเดินจากประตูไปถึงซุ้มแล้วแห้งที่สุด รับรางวัลร่มหนึ่งคัน\n\nผมสมัครได้ไหม เสื้อผมมีฮู้ด มีซิป แล้วยังมีกระเป๋าใส่ข้าวเหนียว\n\nได้สิ แต่กรรมการเพิ่งเพิ่มกติกา ต้องเดินให้สง่างามตอนมีคนถือบัวรดน้ำตามหลัง\n\nแค่นั้นเองหรือครับ ผมเดินแบบได้ตั้งแต่ปากซอยยันปากถุงข้าวเหนียว\n\nใจเย็นจ้ะ รอบแรกใช้บัวรดน้ำ รอบสองใช้สายยาง รอบชิงให้เพื่อนผู้เข้าแข่งขันสลัดเสื้อกันฝนใส่\n\nงั้นผมขอยืมเสื้อกันฝนอีกตัวคลุมตัวแรก\n\nได้ แต่ต้องติดเบอร์ทั้งสองตัว กรรมการจะได้นับถูกว่าใครเข้าแข่ง\n\nแล้วทำไมเสื้อตัวนอกของผมได้คะแนนสูงกว่าผมล่ะครับ\n\nกรรมการบอกว่ามันเดินนิ่งกว่า แถมข้าวเหนียวในกระเป๋ายังแห้งสนิท\n\nผู้ชนะเชิญมารับร่มค่ะ\n\nนี่ครับ ผมเป็นคนใส่เสื้อ\n\nขอโทษจ้ะ ร่มเป็นของเสื้อตัวนอก ส่วนเธอช่วยถือให้มันด้วย"
+  },
+  {
+    "id": "show-57",
+    "language": "en",
+    "file": "show-57.mp3",
+    "voice": "ash",
+    "seconds": 60.6,
+    "similarity": 0.9971,
+    "format": "fictional commercial parody",
+    "title": {
+      "th": "นักศึกษาหายที่อ่างแก้ว",
+      "en": "The Student Lost at Ang Kaew"
+    },
+    "script": "I asked for directions to class, and now I’m back at Ang Kaew Reservoir for the third time.\n\nHave you tried following the signs?\n\nI did. One said “You are here,” which felt judgmental.\n\nYou need the Student Lost and Found, conveniently located wherever you finally stop walking in circles.\n\nDo you return students to their classrooms?\n\nUsually. First, describe yours.\n\nIt has chairs, a door, and a lecturer who’s probably taking attendance.\n\nThat narrows it down to every classroom on campus. Do you have anything more specific?\n\nMy notebook says “Tuesday.”\n\nToday is Wednesday.\n\nThen I’ve been lost since yesterday?\n\nNot necessarily. That could be last Tuesday’s notebook. For a small fee, our trained volunteers will escort you to the nearest timetable and point at it encouragingly.\n\nAnd if that doesn’t work?\n\nWe’ll bring you back here. The sign already knows where you are."
+  },
+  {
+    "id": "show-58",
+    "language": "th",
+    "file": "show-58.mp3",
+    "voice": "nova",
+    "seconds": 87.552,
+    "similarity": 0.9902,
+    "format": "fictional commercial parody",
+    "title": {
+      "th": "พัสดุที่มองไม่เห็น",
+      "en": "The Invisible Parcel"
+    },
+    "script": "พี่ครับ ผมมาส่งพัสดุที่แยกรินคำ แต่หากล่องไม่เจอ\n\nก็วางอยู่ตรงหน้าคุณนั่นไง ของมองไม่เห็น ต้องใช้บริการส่งแบบมองไม่เห็นสิ\n\nอ๋อ งั้นขอลายเซ็นรับของด้วยครับ\n\nเซ็นแล้ว บนกระดาษที่มองไม่เห็น\n\nแต่ปากกาผมมองเห็นนะครับ แบบนี้ถือว่าผิดขั้นตอนหรือเปล่า\n\nไม่ผิดจ้ะ แต่อย่าเผลอเอาปากกาใส่กล่อง เดี๋ยวคนอื่นจะเห็นว่ากล่องลอยได้\n\nสายไปแล้วครับ รถติดอยู่ทั้งแยก ทุกคนกำลังถ่ายรูปปากกาลอยน้ำอยู่\n\nนั่นไม่ใช่น้ำ นั่นพัสดุของฉัน ข้างในเป็นบ่อน้ำมองไม่เห็น\n\nบ่อน้ำเหรอครับ แล้วทำไมต้องส่งมาที่แยก\n\nฉันสั่งไปไว้ในสวน คนส่งบอกหาบ้านไม่เจอ ก็เลยนัดรับตรงนี้\n\nแย่แล้วครับ มีคนเดินชนบ่อไปสามคน อีกคนโยนเหรียญขอพรด้วย\n\nฝากบอกเขาหน่อยว่าบ่อนี้ไม่มีน้ำ แล้วเหรียญอยู่ไหน\n\nเห็นลอยอยู่ตรงไฟแดงครับ ตำรวจกำลังโบกให้มันชิดซ้าย\n\nงั้นรีบเก็บบ่อขึ้นรถเถอะ ก่อนจะโดนปรับข้อหาจอดในที่ห้ามจอด\n\nขึ้นไม่ได้ครับ คนที่มองไม่เห็นขับรถมองไม่เห็นของผมไปแล้ว\n\nอย่างน้อยเขาทิ้งลายเซ็นไว้ไหม\n\nทิ้งครับ บนกระดาษที่มองไม่เห็น ข้างปากกาที่กำลังลอยหนีไปทางไฟแดง"
+  },
+  {
+    "id": "show-59",
+    "language": "en",
+    "file": "show-59.mp3",
+    "voice": "sage",
+    "seconds": 54.216,
+    "similarity": 0.9819,
+    "format": "fictional commercial parody",
+    "title": {
+      "th": "เมนูชอล์กหายตัว",
+      "en": "The Vanishing Chalkboard Menu"
+    },
+    "script": "“The chalkboard by Malin Plaza said mango toast was forty baht. I went to get my friend, and now it says grilled mushrooms.”\n\n“That’s because you’re reading the back. The front is currently around the corner, advertising soup.”\n\n“Does it always travel?”\n\n“Only when the owner changes the menu. Yesterday, three customers followed it to a bicycle repair shop and ordered two tires with extra chili.”\n\n“Did they get them?”\n\n“No, but the mechanic makes a lovely dipping sauce.”\n\n“Try Chalk Chase, the new commercial service that keeps an eye on your favorite disappearing menu. For one small fee, our spotters will locate the board, read today’s specials, and tell you which way it’s facing.”\n\n“What if it disappears again?”\n\n“Then your next search is free.”\n\n“Excellent. Where do I sign up?”\n\n“On the chalkboard.”"
+  },
+  {
+    "id": "show-60",
+    "language": "th",
+    "file": "show-60.mp3",
+    "voice": "onyx",
+    "seconds": 71.52,
+    "similarity": 0.9888,
+    "format": "fictional commercial parody",
+    "title": {
+      "th": "เค้กผิดวัน",
+      "en": "The Wrong Birthday Cake"
+    },
+    "script": "ขอโทษนะคะ เค้กวันเกิดที่สั่งไว้แถววันนิมมาน ก้อนนี้ใช่ไหม\nใช่ครับ หน้าเค้กเขียนว่า สุขสันต์วันเกิดคุณป้า\nแต่ฉันสั่งให้หลานอายุเจ็ดขวบค่ะ\nอ้าว งั้นคุณป้าอาจกำลังเป่าเค้กรูปรถดับเพลิงอยู่\nเปลี่ยนกันทันไหมคะ หลานรออยู่ที่โต๊ะแล้ว\nผมโทรหาคนรับอีกก้อนก่อนครับ อ้าว เขาบอกว่าคุณป้าชอบรถดับเพลิงมาก และกำลังถ่ายรูปกับเค้ก\nแล้วหลานฉันจะทำยังไง เขาอ่านหนังสือออกแล้วนะ\nเราขอเสนอป้ายช็อกโกแลตเขียนชื่อหลานปิดคำว่าคุณป้าครับ\nปิดได้แค่คำว่าป้า เหลือคำว่าคุณอยู่\nไม่เป็นไรครับ ฟังดูสุภาพ เหมาะกับการเข้าเรียนปีหน้า\nแต่หลานอยากได้รถดับเพลิงค่ะ\nงั้นผมปั้นรถจากครีมให้ครับ ล้ออาจไม่เท่ากัน แต่มีไซเรนเป็นเชอร์รี\nร้านคุณแก้ปัญหาเก่งจัง\nแน่นอนครับ สั่งเค้กกับเรา ถ้าได้ก้อนผิด เราจะช่วยแต่งจนเหมือนตั้งใจ\nหลานบอกว่าชอบแล้วค่ะ แต่ฝากถามว่าคุณป้าจะมาเป่าเทียนด้วยไหม"
+  },
+  {
+    "id": "show-61",
+    "language": "en",
+    "file": "show-61.mp3",
+    "voice": "echo",
+    "seconds": 66.552,
+    "similarity": 0.9961,
+    "format": "fictional commercial parody",
+    "title": {
+      "th": "ผู้สมัครติดปีก",
+      "en": "The Winged Applicant"
+    },
+    "script": "“Your résumé says you’re a street-level operations specialist.”\n\n“Correct. I’m a pigeon. I work the Nimman side streets.”\n\n“And your strongest skill?”\n\n“Finding crumbs before anyone else knows there are crumbs.”\n\n“Impressive. This position involves delivering important messages.”\n\n“I can do that. Is lunch included?”\n\n“Possibly. First, take this envelope to the office across the lane.”\n\n“Done.”\n\n“You haven’t moved.”\n\n“I sent my cousin. We’re a team.”\n\n“Your cousin is eating the envelope.”\n\n“He’s checking the contents.”\n\n“Now six more pigeons are checking the contents.”\n\n“That’s quality control.”\n\n“And now they’re following a tourist carrying a pastry.”\n\n“Recruitment drive.”\n\n“This is a disaster. The envelope contained your employment contract.”\n\n“Then I accept the position.”\n\n“You can’t. The contract is gone.”\n\n“Not entirely. Your sleeve has crumbs.”\n\n“For businesses that need results, try Crumbfinder Employment. Our candidates are outstanding in their field. Mostly because they refuse to come inside.”"
+  },
+  {
+    "id": "show-62",
+    "language": "th",
+    "file": "show-62.mp3",
+    "voice": "alloy",
+    "seconds": 62.4,
+    "similarity": 0.9957,
+    "format": "fictional commercial parody",
+    "title": {
+      "th": "เครื่องซักผ้าหยอดเหรียญผีสิง",
+      "en": "The Haunted Coin Washer"
+    },
+    "script": "“เครื่องซักผ้าหยอดเหรียญตรงถนนห้วยแก้วนี่ว่างพอดี ใส่ผ้าเลยนะ”\n“เดี๋ยว เครื่องนั้นมีผีสิง เขาว่าซักแล้วผ้าจะหายไปหนึ่งชิ้น”\n“ผีก็เอาถุงเท้าไปสิ ฉันมีคู่เดียวมาเป็นปีแล้ว”\n“เมื่อกี้เธอหยอดไปกี่เหรียญ”\n“สามเหรียญ ทำไมล่ะ”\n“ป้ายเขียนว่าสี่”\n“อ้าว แล้วใครกดเริ่มเครื่องให้”\n“ฉันเองจ้ะ เป็นผีประจำเครื่อง แต่ขออีกเหรียญก่อน น้ำยังไม่เข้า”\n“นี่ผีหรือพนักงาน”\n“เป็นผีที่รับผิดชอบงานบริการจ้ะ ตายแล้วก็ยังโดนลูกค้าถามหาร้านอื่น”\n“งั้นช่วยดูด้วยนะ เสื้อขาวฉันอย่าให้ติดสี”\n“ได้เลย แต่เสื้อแดงตัวนั้นจะไปอยู่กับผ้าเช็ดเท้าแทนนะ เขาไม่ถูกกัน”\n“แล้วถุงเท้าฉันล่ะ”\n“เจอคู่แล้วจ้ะ อยู่หลังเครื่องมาสามปี”\n“เยี่ยมเลย ซักให้หน่อยสิ”\n“ได้จ้ะ หยอดเพิ่มอีกสี่เหรียญ”"
+  },
+  {
+    "id": "show-63",
+    "language": "en",
+    "file": "show-63.mp3",
+    "voice": "shimmer",
+    "seconds": 54.264,
+    "similarity": 1.0,
+    "format": "fictional commercial parody",
+    "title": {
+      "th": "รองเท้าแตะหายหน้าประตูมหาวิทยาลัย",
+      "en": "The Flip-Flop at the University Gate"
+    },
+    "script": "“Your left flip-flop is missing near the main gate of Chiang Mai University. The right one is waiting by the noodle cart, trying not to look worried.\n\nCall the Neighborhood Flip-Flop Recovery Service. We interview witnesses, examine sidewalk dust, and ask the noodle vendor whether your shoe ordered lunch.\n\nOur basic search covers the gate, the bus stop, and that suspicious pile of footwear outside the copy shop. Upgrade to our deluxe package and we’ll also check the other foot.\n\nLast week, one customer reported a missing sandal. We found it beside a bicycle, wearing a leaf like a tiny hat. The customer insisted it wasn’t his. The sandal refused to comment.\n\nIf we can’t find your flip-flop, we’ll provide a cardboard replacement and a map of every puddle on your route.\n\nCall today. Your right flip-flop has already ordered noodles, and it’s getting tired of paying for two.”"
+  },
+  {
+    "id": "show-64",
+    "language": "th",
+    "file": "show-64.mp3",
+    "voice": "coral",
+    "seconds": 68.52,
+    "similarity": 0.9874,
+    "format": "fictional commercial parody",
+    "title": {
+      "th": "ช้อนสุดท้ายแห่งอ่างแก้ว",
+      "en": "The Last Spoon at Ang Kaew"
+    },
+    "script": "“ช้อนคันนี้เท่าไรจ๊ะ ทำไมวางเดี่ยวอยู่กลางถาด”\n“คันสุดท้ายของตลาดใกล้อ่างแก้วจ้ะ ซื้อข้าวซอยแถมช้อน แต่วันนี้ข้าวซอยหมดก่อน เหลือแต่แถม”\n“งั้นฉันซื้อช้อน เอาข้าวซอยเป็นของแถมได้ไหม”\n“ได้จ้ะ แต่ต้องรอแม่ค้าทำพรุ่งนี้”\n“พรุ่งนี้ฉันต้องไปทำงาน เอาไปใช้ตักข้าวเที่ยงวันนี้”\n“ถ้ารีบ มีบริการเช่าช้อน คืนก่อนพระอาทิตย์ตก ล้างมาให้ด้วยนะ”\n“แล้วคนที่ต่อแถวข้างหลังมองฉันทำไม”\n“เขาจองช้อนไว้ตักลอดช่องตอนบ่าย ส่วนอีกคนจองไว้คนกาแฟ เราจัดตารางให้แล้ว”\n“ช้อนคันเดียวมีคิวแน่นกว่าหมอฟันอีก”\n“พิเศษวันนี้ เช่าช้อนครบสามมื้อ รับสิทธิ์จับสลากซื้อช้อนคันสุดท้าย”\n“ถ้าฉันจับได้ล่ะ”\n“ก็ซื้อกลับบ้านได้เลยจ้ะ แต่พรุ่งนี้เอามาคืนด้วย แม่ค้าข้าวซอยจะได้มีของแถม”"
+  },
+  {
+    "id": "show-65",
+    "language": "en",
+    "file": "show-65.mp3",
+    "voice": "ash",
+    "seconds": 58.968,
+    "similarity": 0.9884,
+    "format": "fictional commercial parody",
+    "title": {
+      "th": "รถแดงขี้อาย",
+      "en": "The Shy Songthaew"
+    },
+    "script": "“Why are we stopped at the intersection?”\n\n“My songthaew has stage fright. It saw everyone waiting at the lights.”\n\n“Tell it they’re just pedestrians.”\n\n“I did. Now it thinks they’re critics.”\n\nIntroducing the Confidence Cushion, the first seat cushion designed for a nervous songthaew. Simply place it on the driver’s seat and say, “You are a capable red truck.”\n\nResults may vary. This morning, my songthaew drove three whole meters before asking whether its turn signal looked awkward. Then a tourist took a photograph, and it tried to hide behind a bicycle.\n\nWe gave it a pep talk. We gave it a practice route. We even gave it a little curtain for privacy.\n\nNow it’s ready to perform! It rolls into the intersection, pauses dramatically, and opens its doors.\n\nUnfortunately, nobody gets in. The songthaew has decided the pedestrians are critics again, and it’s waiting for their reviews."
+  },
+  {
+    "id": "show-66",
+    "language": "th",
+    "file": "show-66.mp3",
+    "voice": "nova",
+    "seconds": 68.304,
+    "similarity": 0.9878,
+    "format": "fictional commercial parody",
+    "title": {
+      "th": "พยากรณ์อากาศฉบับแมว",
+      "en": "The Cat’s Weather Forecast"
+    },
+    "script": "พกร่มมาทำไม แดดออกขนาดนี้\n\nก็พยากรณ์บอกว่าบ่ายนี้ฝนตกหนัก แถวข้างมาลินพลาซ่า ใครเปียกคืนเงิน\n\nพยากรณ์ที่เขียนโดยแมวตัวนั้นน่ะหรือ มันนั่งทับกระดาษอยู่ตั้งแต่เช้า\n\nถูกต้อง บริการพยากรณ์อากาศฉบับแมว อ่านเมฆด้วยตา วัดลมด้วยหนวด และรับค่าบริการเป็นปลาทู\n\nแล้วมันเขียนคำทำนายยังไง\n\nเอาอุ้งเท้าแตะหมึกแล้วเดินผ่านแผนที่ หนึ่งรอยแปลว่าฝน สองรอยแปลว่าฝนหนัก\n\nตรงบ้านฉันมีตั้งสิบรอย!\n\nอ๋อ ตรงนั้นวางปลาทูไว้\n\nเดี๋ยวนะ ตอนนี้ลมแรงแล้ว เมฆก็มืดด้วย หรือมันจะทายถูกจริง ๆ\n\nรีบกางร่มเลย แต่ระวังหน่อย แมวกำลังเดินมาทางนี้\n\nมันกระโดดขึ้นร่มฉันแล้ว! ทำไมเปียกหมดเลยล่ะ\n\nน้ำจากถังข้างทางน่ะ มันเพิ่งชนล้มเมื่อกี้\n\nไหนบอกใครเปียกคืนเงิน\n\nคืนแน่ แต่ต้องเอาปลาทูไปขอจากแมวเอง"
+  },
+  {
+    "id": "show-67",
+    "language": "en",
+    "file": "show-67.mp3",
+    "voice": "sage",
+    "seconds": 55.512,
+    "similarity": 0.9864,
+    "format": "fictional commercial parody",
+    "title": {
+      "th": "คิวซ้อนคิว",
+      "en": "The Queue Within the Queue"
+    },
+    "script": "“Excuse me, what’s this queue for?”\n\n“It’s the queue for the mysterious queue near the Nimman crossroads.”\n\n“Wonderful. What’s the mysterious queue for?”\n\n“Nobody knows. That’s why there’s a queue to find out.”\n\n“Can I join?”\n\n“Certainly. First, take a number from the person at the front.”\n\n“But the person at the front is waiting for a number from the person behind me.”\n\n“Good news! You’re now the person behind yourself. That makes you eligible for our express queue.”\n\n“Where is it?”\n\n“Inside the regular queue. Please turn slightly to your left.”\n\n“Now I’m facing a wall.”\n\n“Congratulations! You’ve reached the counter. Would you like to purchase our Queue Confidence Package? It includes a folding stool, a reassuring nod, and a second number in case you lose the first.”\n\n“How much?”\n\n“To find out, please join the mysterious queue.”"
+  },
+  {
+    "id": "show-68",
+    "language": "th",
+    "file": "show-68.mp3",
+    "voice": "onyx",
+    "seconds": 71.856,
+    "similarity": 0.9881,
+    "format": "fictional commercial parody",
+    "title": {
+      "th": "รถเข็นประกาศตัว",
+      "en": "The Self-Announcing Trolley"
+    },
+    "script": "เลี้ยวเข้าซอยหลังนิมมานแล้วได้ยินเสียงเอี๊ยดไหม นั่นรถเข็นหนังสือห้องสมุดกำลังขึ้นทางลาด ไม่ใช่นกหายาก\n\nตอนแรกบรรณารักษ์หยอดน้ำมัน ล้อเงียบไปสามวัน สมาชิกเลยหาไม่เจอว่าหนังสือคืนแล้วอยู่ตรงไหน พอกลับมาเอี๊ยดอีกที ทุกคนเดินตามเสียงมาถูกชั้น แถมมีคนต่อแถวคืนหนังสือเองด้วย\n\nแต่เมื่อวานเสียงดังขึ้นอีกนิด คนในซอยนึกว่ามีลดราคา ข้ามถนนมาถามหาขนม บรรณารักษ์เลยติดป้ายว่า ที่นี่มีแต่หนังสือ ขนมกรุณาถามร้านข้างนอก\n\nวันนี้ขอเสนอรถเข็นห้องสมุดรุ่นประกาศตัว ไม่ต้องกดกริ่ง ไม่ต้องเรียกหา แค่เข็นช้า ๆ ก็มีคนรู้ว่าหนังสือมาแล้ว เหมาะสำหรับห้องสมุดที่อยากให้สมาชิกคืนหนังสือตรงเวลา โดยไม่ต้องจ้องหน้าใคร\n\nสนใจทดลองได้ที่ห้องสมุดใกล้ซอยนิมมาน กรุณานำหนังสือมาคืนด้วย และถ้าได้ยินเสียงเอี๊ยดตรงทางลาด ไม่ต้องหยิบกล้องขึ้นมาส่องนก ช่วยจับประตูให้รถเข็นก็พอ"
+  },
+  {
+    "id": "show-69",
+    "language": "en",
+    "file": "show-69.mp3",
+    "voice": "echo",
+    "seconds": 48.408,
+    "similarity": 0.9918,
+    "format": "fictional commercial parody",
+    "title": {
+      "th": "หมวกซ้อนหมวก",
+      "en": "Helmet on Helmet"
+    },
+    "script": "I parked my scooter near Huay Kaew Road and grabbed my helmet. At the noodle stall, I noticed the visor had tiny painted eyebrows. Mine had a scratch shaped like a banana.\n\n“Those eyebrows belong to my helmet,” said a woman beside me.\n\nI handed her a helmet. She handed me one with a banana scratch. I put it on.\n\n“That's my soup helmet you've got,” the stall owner told her. “Keeps the broth warm on deliveries.”\n\n“So where's mine?”\n\n“On your head,” he said.\n\nWe all stared. I was wearing two helmets. The top one had the banana scratch. The bottom one had eyebrows.\n\nThe woman frowned. “Then whose helmet did I just take?”\n\nThe stall owner lifted the lid off his pot. “Mine. At our noodle stall, every delivery arrives protected.”\n\n“Is that safe?”\n\n“Of course. The helmet stays outside the broth. The eyebrows are extra.”"
+  },
+  {
+    "id": "show-70",
+    "language": "th",
+    "file": "show-70.mp3",
+    "voice": "alloy",
+    "seconds": 68.064,
+    "similarity": 0.9953,
+    "format": "fictional commercial parody",
+    "title": {
+      "th": "นับนกไม่ตกหล่น",
+      "en": "The No-Bird-Left-Uncounted Census"
+    },
+    "script": "“ตรงทะเลสาบใกล้ประตูหน้ามหาวิทยาลัยเชียงใหม่ วันนี้เรากำลังสำรวจจำนวนนกนะครับ เห็นกี่ตัวก็กดเครื่องนับได้เลย”\n“เห็นสามตัวค่ะ แต่ตัวที่สี่เดินอ้อมต้นไม้ไปเมื่อกี้ จะรู้ได้ยังไงว่าไม่ใช่ตัวแรกที่เดินกลับมา”\n“ลองจำหน้าครับ”\n“มันหันหลังให้หมดเลยค่ะ”\n“ถ้าอย่างนั้นขอแนะนำสมุดจดนกไม่ตกหล่น! มีช่องให้บันทึกสี ขนาด และทิศทางเดิน ช่วยให้คุณตัดสินใจได้อย่างรอบคอบ”\n“ตัวนี้สีเทา เดินไปทางซ้ายค่ะ”\n“จดเลยครับ”\n“อ้าว มันกลับมาทางขวา แล้วพาเพื่อนมาอีกสองตัว”\n“จดเพิ่มครับ แต่อย่าเพิ่งนับตัวที่กลับมาซ้ำ”\n“ทีนี้ทั้งสามตัวลงน้ำ ว่ายเป็นวง แล้วขึ้นมาอีกฝั่ง ใครเป็นใครคะ”\n“ขอดูสมุดหน่อยครับ”\n“เปียกไปแล้วค่ะ นกตัวหนึ่งคาบลงน้ำ”\n“ไม่เป็นไรครับ สมุดยังลอยอยู่ นับนกที่คาบได้ไหมครับ”\n“ไม่ได้ค่ะ มันหันหลังให้”"
+  },
+  {
+    "id": "show-71",
+    "language": "en",
+    "file": "show-71.mp3",
+    "voice": "shimmer",
+    "seconds": 54.408,
+    "similarity": 0.9963,
+    "format": "fictional commercial parody",
+    "title": {
+      "th": "โปสเตอร์หนีเที่ยว",
+      "en": "The Poster That Got Away"
+    },
+    "script": "That concert poster just slipped off the noticeboard near Ang Kaew Reservoir and sailed past my bicycle.\n\nDon't chase it. That's a Runaway Poster, the only advertisement that comes to you, then changes its mind.\n\nIt says the concert starts at six, but every gust moves the arrow. First it pointed toward the reservoir, then the snack stall, and now it's stuck to a passing umbrella.\n\nA small crowd is following the umbrella. The umbrella's owner thinks they're on a guided walk and has started explaining the trees.\n\nRunaway Poster uses our special Almost Sticky paste: strong enough to survive a glance, but never a firm opinion.\n\nOrder one today and give your event the excitement of a moving venue, without booking any venue at all.\n\nThe crowd has reached the noticeboard. The poster is back where it started.\n\nExcellent. Now tell the umbrella it's headlining."
+  },
+  {
+    "id": "show-72",
+    "language": "th",
+    "file": "show-72.mp3",
+    "voice": "coral",
+    "seconds": 78.648,
+    "similarity": 0.9871,
+    "format": "local diary with a ridiculous payoff",
+    "title": {
+      "th": "วงออร์เคสตรากระดิ่งจักรยาน",
+      "en": "The Bicycle Bell Orchestra"
+    },
+    "script": "เช้านี้ฉันปั่นจักรยานมาถึงแยกรินคำ แล้วเจอคนห้าคนจอดเรียงกันอยู่ ทุกคนมีกระดิ่ง แต่ไม่มีใครยอมกด เพราะชายคนหน้าสุดบอกว่ากำลังซ้อมวงออร์เคสตรา เขาแจกกระดาษโน้ตให้คนละแผ่น ของฉันเขียนไว้คำเดียวว่า รอ พอไฟแดงมา เขายกมือให้สัญญาณ คนแรกกดหนึ่งที คนที่สองกดสองที ส่วนคนที่สามกดค้างจนตะกร้าหน้ารถสั่น คนเดินเท้าหันมามองกันทั้งแยก หัวหน้าวงรีบกระซิบว่าเบาหน่อย เรากำลังเล่นท่อนพระอาทิตย์ขึ้น แต่คนที่สี่ดันกดตอบเสียงนกบนต้นไม้ นกเลยร้องกลับมาอีก หัวหน้าวงตื่นเต้นมาก บอกว่าเราได้นักร้องรับเชิญแล้ว จากนั้นไฟเขียว ทุกคนปั่นออกไปพร้อมกัน ฉันรีบกดกระดิ่งตามโน้ตที่เพิ่งได้อ่านด้านหลัง เขียนว่า รอจนทุกคนไปก่อน แล้วกดเรียก เพราะหัวหน้าวงลืมปลดขาตั้ง ฉันกดทัน เขาหยุดปลดขาตั้ง แล้วโค้งให้นกหนึ่งที"
+  },
+  {
+    "id": "show-73",
+    "language": "en",
+    "file": "show-73.mp3",
+    "voice": "ash",
+    "seconds": 59.712,
+    "similarity": 0.9986,
+    "format": "local diary with a ridiculous payoff",
+    "title": {
+      "th": "กาต้มน้ำวิจารณ์ก๋วยเตี๋ยว",
+      "en": "The Kettle’s Noodle Review"
+    },
+    "script": "This morning near Malin Plaza, I found a kettle beside a noodle stall, wearing a paper badge that said food critic. The owner explained that it had opinions whenever the water boiled.\n\nI ordered a bowl and waited. The kettle hissed. The owner nodded and added more lime. It hissed again, so she added bean sprouts. By the third hiss, a small crowd had gathered, and someone offered the kettle a notebook.\n\nThe review became increasingly demanding. More herbs. Less broth. A spoon with confidence. One customer asked whether the kettle had actually tasted anything. The owner looked at it, then at the plug lying on the counter.\n\nThe hissing was coming from a bicycle tyre behind the stall.\n\nWe finally tried the noodles ourselves. Delicious. The cyclist agreed, though he requested more air. The owner handed him the paper badge. Apparently, the kettle had been getting all the credit for his reviews."
+  },
+  {
+    "id": "show-74",
+    "language": "th",
+    "file": "show-74.mp3",
+    "voice": "nova",
+    "seconds": 76.368,
+    "similarity": 0.9692,
+    "format": "local diary with a ridiculous payoff",
+    "title": {
+      "th": "พิพิธภัณฑ์กรวยแห่งนิมมาน",
+      "en": "The Nimman Cone Museum"
+    },
+    "script": "เช้านี้ฉันเดินเลี้ยวจากถนนนิมมานเหมินท์เข้าซอย แล้วเจอกรวยจราจรวางเรียงอยู่หน้าตึกเก่า มีป้ายเขียนด้วยลายมือว่า พิพิธภัณฑ์กรวยอย่างไม่เป็นทางการ เข้าชมฟรี แต่ห้ามย้ายผลงาน\n\nกรวยใบแรกชื่อ ยอดเขาสีส้ม ใบที่สองชื่อ ยอดเขาสีส้มในวันที่ฝุ่นเยอะ ส่วนใบที่สามนอนตะแคง ชื่อ ศิลปินต้องการพัก ฉันกำลังอ่านป้ายเพลิน ๆ ก็มีคุณป้าถือไม้กวาดเดินมาบอกว่า เมื่อเช้ามีคนขอซื้อใบที่สาม เพราะคิดว่าเป็นงานศิลปะร่วมสมัย\n\nยังไม่ทันถามราคา รถส่งของก็ถอยเข้าซอย ป้าจึงขอให้ฉันช่วยขยับกรวย แต่พอจับใบแรก นักท่องเที่ยวกลุ่มหนึ่งก็ปรบมือ นึกว่าฉันเป็นภัณฑารักษ์กำลังจัดแสดงสด พอฉันวางมันหลบรถ ทุกคนก็ถ่ายรูปกรวยจากมุมใหม่กันใหญ่\n\nป้าถอนใจแล้วเขียนป้ายเพิ่มว่า ผลงานชั่วคราวชื่อ กรวยหลีกทางให้รถ จากนั้นมีคนถามว่าซื้อได้ไหม ป้าบอกได้ แต่ต้องรอรถส่งของออกไปก่อน เพราะตอนนี้ศิลปินใบที่สามยังพักอยู่"
+  },
+  {
+    "id": "show-75",
+    "language": "en",
+    "file": "show-75.mp3",
+    "voice": "sage",
+    "seconds": 60.408,
+    "similarity": 0.9943,
+    "format": "local diary with a ridiculous payoff",
+    "title": {
+      "th": "เสื้อกันฝนหลุดรันเวย์",
+      "en": "Raincoat Runway"
+    },
+    "script": "I was walking down a side street near Nimman when a handwritten sign invited everyone to a raincoat fashion contest. The prize was a mango and the respect of the neighborhood.\n\nI borrowed a yellow raincoat from my neighbor and practiced a dramatic turn beside a puddle. Unfortunately, the coat had a very long belt. It caught a passing bicycle basket, and I followed the bicycle for half a block, waving like royalty at a parade nobody had organized.\n\nThe judges were impressed by what they called my moving entrance. Then a dog stole the belt, a sudden shower arrived, and every contestant ran under the same awning. We stood there dripping, arguing over whose hood had the best silhouette.\n\nThe dog won. It wore the belt beautifully and accepted the mango with dignity. My neighbor asked for her coat back, but the neighborhood has agreed to call it the dog’s moving entrance."
+  },
+  {
+    "id": "show-76",
+    "language": "th",
+    "file": "show-76.mp3",
+    "voice": "onyx",
+    "seconds": 87.456,
+    "similarity": 0.9951,
+    "format": "local diary with a ridiculous payoff",
+    "title": {
+      "th": "หลงทางอย่างมีทิศทาง",
+      "en": "Lost With a Sense of Direction"
+    },
+    "script": "วันนี้ฉันจดไว้ในไดอารี่ว่า ตอนบ่ายเจอนักศึกษาคนหนึ่งยืนหมุนแผนที่อยู่ใกล้ถนนห้วยแก้ว เขาบอกว่ากำลังหาห้องสมุด แต่เดินผ่านร้านขายต้นไม้ต้นเดิมมาสามรอบแล้ว เจ้าของร้านเลยยกกระถางมาไว้หน้าประตู เผื่อรอบหน้าจะจำได้\n\nฉันอาสาพาไป นักศึกษามั่นใจมากว่าต้องเลี้ยวซ้ายตรงต้นไม้ใหญ่ เราเลี้ยวซ้ายแล้วเจอต้นไม้ใหญ่อีกต้น เลี้ยวอีกทีก็เจอร้านขายต้นไม้ เจ้าของร้านโบกมือเหมือนรอญาติกลับบ้าน\n\nสุดท้ายเราถามคนกวาดถนน เขาชี้ไปฝั่งตรงข้าม ห้องสมุดอยู่ตรงนั้นเอง นักศึกษานิ่งไปพักหนึ่งก่อนเปิดกระเป๋า หยิบบัตรห้องสมุดออกมา บนบัตรมีแผนที่พิมพ์อยู่ด้านหลังอย่างชัดเจน\n\nเขาขอบคุณฉัน แล้วเดินข้ามถนนอย่างมั่นใจ สิบนาทีต่อมาเขากลับมาที่ร้านต้นไม้ บอกว่าหลงอีกแล้ว คราวนี้เขาหาทางออกจากห้องสมุดไม่เจอ เลยถามเจ้าหน้าที่จนถูกพามาส่ง เจ้าของร้านจึงยื่นกระถางให้เขาถือไว้ นักศึกษาถามว่าให้ทำไม เจ้าของร้านบอกว่า เผื่อหลงกลับมาอีก จะได้รู้ว่าออกไปจากต้นเดิมแล้วจริง ๆ"
+  },
+  {
+    "id": "show-77",
+    "language": "en",
+    "file": "show-77.mp3",
+    "voice": "echo",
+    "seconds": 53.52,
+    "similarity": 0.9826,
+    "format": "local diary with a ridiculous payoff",
+    "title": {
+      "th": "พัสดุล่องหน",
+      "en": "The Invisible Parcels"
+    },
+    "script": "At the CMU main gate this morning, a delivery rider handed me an empty receipt and asked me to sign for twelve invisible parcels. I said I could only see eleven. He looked relieved and marked one as missing.\n\nBy noon, the parcels had apparently blocked the pavement. A student walked around them, a dog walked through them, and a security guard asked whose they were. I showed him the receipt. He studied the blank page and said the paperwork looked complete.\n\nThen a second rider arrived to collect the missing parcel. We searched under a bench, behind a tree, and inside a very confused taxi. Finally, the dog sat down beside me and refused to move.\n\nThe rider scanned the air above its head and declared the parcel found. He thanked me, handed the dog an invisible treat, and charged me for twelve parcels plus one storage fee. Apparently, I'd been sitting on the warehouse."
+  },
+  {
+    "id": "show-78",
+    "language": "th",
+    "file": "show-78.mp3",
+    "voice": "alloy",
+    "seconds": 75.0,
+    "similarity": 0.9916,
+    "format": "local diary with a ridiculous payoff",
+    "title": {
+      "th": "เมนูที่หายไปข้างอ่างแก้ว",
+      "en": "The Vanishing Menu by Ang Kaew"
+    },
+    "script": "เช้านี้ฉันเดินเลียบอ่างแก้ว หวังจะซื้อข้าวต้มจากร้านเล็กตรงทางโค้ง แต่กระดานเมนูหน้าร้านหายไป เหลือแต่ขาตั้งกับเศษชอล์กสีชมพู แม่ค้าบอกว่าเมื่อวานยังเขียนราคาข้าวต้มไว้ชัดเจน แถมขีดเส้นใต้คำว่าไข่ลวกตั้งสองเส้น\n\nฉันช่วยตามหา เริ่มจากถามคนกวาดใบไม้ เขาเห็นกระดานเคลื่อนผ่านไปทางน้ำ แต่ยืนยันว่าไม่มีใครถือ ต่อมาคนขายน้ำบอกว่าเห็นเมนูเลี้ยวหลบจักรยานได้ด้วย เราจึงเดินตามรอยชอล์กไปจนถึงพุ่มไม้ข้างทาง\n\nพอแหวกใบไม้ออกก็เจอกระดานตั้งอยู่บนหลังกระดองเต่าตัวใหญ่ เชือกที่ผูกขาตั้งคงหลุดไปคล้องกระดองมันตั้งแต่เมื่อวาน แม่ค้าเพ่งดูแล้วถอนใจ รายการข้าวต้มโดนกิ่งไม้ลบหมด เหลือแต่คำว่าไข่ลวกกับเส้นใต้สองเส้น\n\nวันนี้ร้านเลยมีเมนูพิเศษชื่อเต่าเดินเส้น สั่งแล้วได้ข้าวต้มใส่ไข่ลวก ส่วนเต่าได้แตงกวาหนึ่งจาน และตำแหน่งพนักงานส่งเมนูประจำร้าน"
+  },
+  {
+    "id": "show-79",
+    "language": "en",
+    "file": "show-79.mp3",
+    "voice": "shimmer",
+    "seconds": 47.256,
+    "similarity": 0.9698,
+    "format": "local diary with a ridiculous payoff",
+    "title": {
+      "th": "เค้กผิดวัน",
+      "en": "The Wrong Birthday Cake"
+    },
+    "script": "I was waiting at the Nimman and Huay Kaew intersection with a birthday cake on my lap when a stranger tapped the car window and asked, “Is that for Auntie?”\n\nI said yes. It was for my auntie. Apparently, it was also for his.\n\nHe inspected the box and frowned. “Ours should say, ‘Happy birthday, magnificent queen of the garden.’”\n\nMine said, “Happy birthday, magnificent bean of the garden.” The baker had apologized, but my auntie grows beans, so I thought it was perfect.\n\nThe stranger waved over his family. They surrounded the car, debating whether their auntie would notice one missing letter. Then my auntie arrived, carrying another cake.\n\nIts icing read, “Happy birthday, magnificent queen of the garden.”\n\nShe opened my box, considered the bean, and nodded. “Good. Now the cakes can introduce each other.”"
+  },
+  {
+    "id": "show-80",
+    "language": "th",
+    "file": "show-80.mp3",
+    "voice": "coral",
+    "seconds": 69.552,
+    "similarity": 0.9962,
+    "format": "local diary with a ridiculous payoff",
+    "title": {
+      "th": "นกพิราบกับตำแหน่งงานในฝัน",
+      "en": "The Pigeon and the Dream Job"
+    },
+    "script": "เช้านี้ฉันไปสัมภาษณ์งานแถวกาดมาลินพลาซ่า ถือแฟ้มแน่นจนมุมกระดาษงอ พอนั่งรอหน้าห้องก็มีนกพิราบตัวหนึ่งเดินเข้ามา คาบเศษขนมปัง แล้วนั่งลงข้างฉันเหมือนมีนัดเหมือนกัน\n\nพนักงานเรียกชื่อฉัน นกกลับเดินนำเข้าไปก่อน ฉันเลยรีบตาม กลัวมันจะแย่งเก้าอี้ พอกรรมการถามว่าทำงานภายใต้ความกดดันได้ไหม ฉันยังไม่ทันตอบ เจ้านกก็ถ่ายลงบนแฟ้มฉันอย่างแม่นยำ\n\nกรรมการพยักหน้าแล้วจดอะไรบางอย่าง ฉันพยายามอธิบายว่านี่ไม่ใช่ผลงานของฉัน แต่นกดันคาบกระดาษใบนั้นไปวางบนโต๊ะ ราวกับเป็นฝ่ายนำเสนอโครงการเอง\n\nสุดท้ายกรรมการบอกว่านกได้งาน เพราะตำแหน่งนี้ต้องการคนกล้าตัดสินใจ ส่วนฉันได้เป็นผู้ช่วย หน้าที่แรกคือถือแฟ้มให้มัน ฉันถามว่าต้องทำถึงเมื่อไหร่ กรรมการบอกว่าจนกว่าหัวหน้าจะเลิกทำงานภายใต้ความกดดัน"
+  },
+  {
+    "id": "show-81",
+    "language": "en",
+    "file": "show-81.mp3",
+    "voice": "ash",
+    "seconds": 63.168,
+    "similarity": 1.0,
+    "format": "local diary with a ridiculous payoff",
+    "title": {
+      "th": "เครื่องซักผีหยอดเหรียญ",
+      "en": "The Coin Washer’s Ghost"
+    },
+    "script": "This morning, I carried my laundry down a soi near Nimman and found a coin washer with a handwritten sign: PLEASE KNOCK BEFORE LOADING. I knocked. The lid opened by itself.\n\nI put in my shirts and one sock. A voice whispered, “Two socks.” Fair enough. I found the other in my pocket.\n\nHalfway through the wash, the machine demanded fabric softener. Then it asked me to separate my whites. Then it complained that my towel had unresolved issues.\n\nBy noon, three neighbors were gathered around, offering laundry advice to the ghost. One brought incense. Another brought a stain remover. The ghost rejected both and asked for a receipt.\n\nFinally, the lid opened and my clothes came out neatly folded, except for one sock. A note inside the drum said, “You forgot to knock before unloading.”\n\nSo I knocked again. The machine gave me back my sock, plus a tiny invoice for emotional labor."
+  },
+  {
+    "id": "show-82",
+    "language": "th",
+    "file": "show-82.mp3",
+    "voice": "nova",
+    "seconds": 67.92,
+    "similarity": 0.9888,
+    "format": "local diary with a ridiculous payoff",
+    "title": {
+      "th": "แตะที่หายไป",
+      "en": "The Missing Flip-Flop"
+    },
+    "script": "เช้านี้หน้าปากซอยฝั่งนิมมานมีรองเท้าแตะข้างเดียววางอยู่ข้างกระถาง ทุกคนจำได้ว่าเมื่อวานมันอยู่หน้าร้านข้าว แปลว่ามันย้ายที่เอง หรือไม่ก็มีคนย้ายให้ ซึ่งเป็นเบาะแสที่ยังไม่ช่วยอะไรเลย\n\nป้าข้างบ้านเอากระดาษมาเขียนว่า ใครเป็นเจ้าของกรุณารับกลับ ก่อนเอากระถางทับไว้กันปลิว พอตกบ่ายกระดาษหาย เหลือแต่รองเท้า คราวนี้คนในซอยเริ่มจดบันทึก มีคนเห็นมันอยู่หน้าตู้ไปรษณีย์ บ้างว่าอยู่ใต้ต้นมะม่วง เด็กแถวบ้านถึงกับวาดแผนที่เส้นทางเดิน แต่ไม่มีใครเห็นรองเท้าตอนกำลังเดินสักคน\n\nเย็นนี้เฉลยแล้ว ลุงคนกวาดซอยเป็นคนย้ายทุกครั้ง เพราะมันขวางทางกวาด พอมีคนถามว่าทำไมไม่เก็บเข้าบ้าน ลุงบอกว่ารอเจ้าของมารับ ป้าจึงถามว่าแล้วรองเท้าอีกข้างอยู่ไหน ลุงชี้ไปที่เท้าตัวเอง บอกว่าเดินหามาตั้งแต่เช้า แต่ไม่กล้าแตะของกลาง"
+  },
+  {
+    "id": "show-83",
+    "language": "en",
+    "file": "show-83.mp3",
+    "voice": "sage",
+    "seconds": 63.864,
+    "similarity": 0.9953,
+    "format": "local diary with a ridiculous payoff",
+    "title": {
+      "th": "ช้อนคันสุดท้าย",
+      "en": "The Last Spoon"
+    },
+    "script": "At the market near Huay Kaew Road, I asked for a spoon to eat my mango sticky rice. The vendor checked her drawer, her apron, and a suspiciously shiny flowerpot. One spoon remained.\n\nBefore I could take it, a man buying soup claimed he had spotted it first. A woman with a coconut said spotting was not the same as needing. The vendor proposed a contest: whoever could explain their need in the fewest words would win.\n\n“Soup,” said the man.\n\n“Coconut,” said the woman.\n\nI pointed at my rice. “Sticky.”\n\nThe vendor nodded, picked up the spoon, and used it to tap a little bell. Her neighbor arrived carrying a whole basket of spoons.\n\nApparently, the last spoon was only the emergency spoon. The man got his soup, the woman got her coconut, and I got a very useful lesson: never underestimate a suspiciously shiny flowerpot."
+  },
+  {
+    "id": "show-84",
+    "language": "th",
+    "file": "show-84.mp3",
+    "voice": "onyx",
+    "seconds": 82.104,
+    "similarity": 0.9947,
+    "format": "local diary with a ridiculous payoff",
+    "title": {
+      "th": "รถแดงกลัวเวที",
+      "en": "The Songthaew with Stage Fright"
+    },
+    "script": "เช้านี้ฉันยืนรอรถแดงอยู่ใกล้ประตูหน้ามหาวิทยาลัยเชียงใหม่ คนขับจอดเทียบแล้วบอกว่าเชิญขึ้นได้เลย แต่พอฉันจับราว รถกลับสะดุ้งถอยไปนิดหนึ่ง คนขับถอนหายใจ บอกว่ารถคันนี้กลัวเวที โดยเฉพาะเวลามีคนยืนมองเกินสามคน\nฉันนึกว่าล้อเล่น จนเพื่อนฉันเดินมาอีกสองคน รถก็ดับเครื่องทันที คนขับเลยขอให้พวกเราหันหลังแล้วค่อยขึ้น เราทำตาม แต่พอมีนักศึกษากลุ่มใหญ่เดินผ่านมา รถก็บีบแตรสั้น ๆ เหมือนขอโทษแล้วปิดประตูเอง\nคนขับปลอบอยู่นาน บอกว่านี่ไม่ใช่การแสดง แค่รับคนไปตลาด รถยอมติดเครื่อง แต่ไม่ยอมออกจากขอบทาง เพราะมีคนรอข้ามถนนมองมาอีกแล้ว สุดท้ายเราจึงช่วยกันยืนบังรถไว้ คนขับค่อย ๆ เลื่อนออกมาได้อย่างสง่างาม\nพอถึงตลาดฉันถามว่าค่าโดยสารเท่าไร คนขับบอกไม่คิด ขอแค่ช่วยปรบมือให้รถหน่อย วันนี้มันกล้าออกจากประตูหน้ามหาวิทยาลัยได้แล้ว เราเลยปรบให้เบา ๆ รถเขินจนดับเครื่อง คราวนี้จอดบังทางเข้าตลาดทั้งคัน"
+  },
+  {
+    "id": "show-85",
+    "language": "en",
+    "file": "show-85.mp3",
+    "voice": "echo",
+    "seconds": 53.952,
+    "similarity": 0.9776,
+    "format": "local diary with a ridiculous payoff",
+    "title": {
+      "th": "พยากรณ์อากาศฉบับแมวอ่างแก้ว",
+      "en": "The Ang Kaew Cat Forecast"
+    },
+    "script": "At Ang Kaew Reservoir this morning, I found a weather forecast pinned to a bench. It had been written by a cat. I know because the signature was a paw print, and the paper smelled faintly of fish.\n\nThe forecast said: “Sunny until the big splash. Then cloudy, with a chance of another big splash.”\n\nBy noon, everyone was watching the water. A jogger stopped jogging. A student closed her umbrella for a better view. Even the ducks formed what looked like a committee.\n\nThen a coconut fell into the reservoir. Big splash. A cloud covered the sun. The crowd gasped.\n\nThe cat appeared, inspected its forecast, and added one final line: “Another big splash expected immediately.”\n\nWe waited. Nothing happened. The cat stared at us, stared at the coconut, and pushed the entire bench into the water.\n\nThe ducks approved the forecast unanimously."
+  },
+  {
+    "id": "show-86",
+    "language": "th",
+    "file": "show-86.mp3",
+    "voice": "alloy",
+    "seconds": 82.656,
+    "similarity": 0.9929,
+    "format": "local diary with a ridiculous payoff",
+    "title": {
+      "th": "คิวลึกลับตรงแยกรินคำ",
+      "en": "The Mysterious Queue at Rin Kham"
+    },
+    "script": "เช้านี้ฉันปั่นจักรยานผ่านแยกรินคำ เห็นคนยืนต่อแถวยาวเลี้ยวไปถึงต้นไม้ ไม่มีป้าย ไม่มีโต๊ะ มีแค่คุณป้าถือร่มอยู่หัวแถว ฉันถามคนท้ายสุดว่าเข้าคิวอะไร เขาบอกไม่รู้ แต่เห็นคนเยอะเลยคิดว่าต้องคุ้ม ฉันจึงจอดรถแล้วต่อบ้าง เผื่อมีของฟรี\nผ่านไปครึ่งชั่วโมง แถวไม่ขยับ แต่มีคนมาต่อข้างหลังอีกสิบคน มีคนตั้งเวรซื้อข้าวเหนียวหมูปิ้ง มีคนจดชื่อกันแซง ฉันได้บัตรคิวเขียนว่าเจ็ดสิบสอง ทั้งที่ข้างหน้ามีไม่ถึงสามสิบคน คนจดบอกเลขต้น ๆ เป็นคิวออนไลน์ ฉันถามว่าจองที่ไหน เขาบอกยังหาลิงก์ไม่เจอ\nพอสาย คุณป้าหุบร่มแล้วเดินกลับมา ทุกคนแตกตื่นนึกว่าของหมด คุณป้าบอกไม่ได้แจกอะไร แค่ยืนรอหลานตรงต้นไม้ แล้วก็ย้ายไปยืนใต้ร่มเพราะแดดแรง คนทั้งแถวเงียบอยู่พักหนึ่ง ก่อนมีคนถามว่าหลานมาเมื่อไร คุณป้าบอกไม่รู้ แต่ถ้าอยากรอเป็นเพื่อน ให้ไปต่อท้ายแถว ทุกคนจึงหันมามองฉัน เพราะฉันยังถือบัตรเจ็ดสิบสองอยู่ และคนจดบอกว่าคิวออนไลน์ยังมาก่อนไม่ได้"
+  },
+  {
+    "id": "show-87",
+    "language": "en",
+    "file": "show-87.mp3",
+    "voice": "shimmer",
+    "seconds": 55.368,
+    "similarity": 0.9946,
+    "format": "local diary with a ridiculous payoff",
+    "title": {
+      "th": "รถเข็นผู้รักษาความเงียบ",
+      "en": "The Trolley That Kept the Peace"
+    },
+    "script": "The library trolley near Malin Plaza squeaked every time someone borrowed a book. On Monday, I counted eleven squeaks and one apology from a dictionary.\n\nOn Tuesday, the librarian oiled its wheels. The trolley rolled silently for three glorious seconds, then squeaked from somewhere underneath the atlas.\n\nBy Wednesday, readers were placing returns on the floor to avoid disturbing it. The pile grew so high that a geography student planted a flag on the summit and asked for a blanket.\n\nOn Thursday, the librarian held a meeting. We agreed the trolley should carry a polite notice: Please respect the quiet.\n\nOn Friday, a repairman finally found the problem. The trolley was perfectly fine. The squeak came from a tiny rubber duck wedged between two cookbooks.\n\nThe librarian removed it, squeezed it once, and put it at the front desk. Now every borrower gets a reminder to be quiet. The dictionary has apologized again."
+  },
+  {
+    "id": "show-88",
+    "language": "th",
+    "file": "show-88.mp3",
+    "voice": "coral",
+    "seconds": 72.768,
+    "similarity": 0.9738,
+    "format": "local diary with a ridiculous payoff",
+    "title": {
+      "th": "หมวกใครใส่กลับบ้าน",
+      "en": "Whose Helmet Came Home?"
+    },
+    "script": "บ่ายนี้ฉันจอดสกู๊ตเตอร์ตรงมุมถนนนิมมานเหมินท์ตัดห้วยแก้ว แล้วถอดหมวกกันน็อกสีครีมแขวนไว้ที่แฮนด์ ก่อนเดินไปซื้อข้าวเหนียวมะม่วง พอกลับมา หมวกยังสีครีมเหมือนเดิม แต่มีสติกเกอร์รูปแมวทำหน้าดุแปะอยู่ ฉันนึกว่าตัวเองลืมไปว่าเคยติด จึงสวมแล้วขี่กลับบ้าน\n\nถึงหน้าบ้านฉันล้วงหากุญแจในช่องเล็กข้างหมวก เจอกระดาษเขียนว่า กรุณาคืนหมวกให้แมวด้วย ฉันรีบขี่กลับไปที่เดิม เห็นคนขายผลไม้กำลังมองหมวกของฉันซึ่งแขวนอยู่บนรถเข็น แกบอกว่าหยิบไปผิดเพราะสีเหมือนกัน แต่ยังสงสัยว่าแมวฝากข้อความได้ยังไง\n\nเราสลับหมวกคืนกัน ฉันเพิ่งเห็นว่าข้อความอีกด้านเขียนว่า แมวชื่อหมวก เป็นคนเฝ้ารถเข็น แกเลยตะโกนเรียกแมวออกมารับหมวก มันเดินมาดมหมวกของฉันหนึ่งที แล้วนั่งทับถุงข้าวเหนียวมะม่วง ฉันเลยได้แต่ยืนรอให้หมวกคืนข้าว"
+  },
+  {
+    "id": "show-89",
+    "language": "en",
+    "file": "show-89.mp3",
+    "voice": "ash",
+    "seconds": 56.76,
+    "similarity": 0.9843,
+    "format": "local diary with a ridiculous payoff",
+    "title": {
+      "th": "สำมะโนเป็ดข้างนิมมาน",
+      "en": "The Nimman Duck Census"
+    },
+    "script": "By eight this morning, I was at the little lake off a Nimman side street, volunteering for the bird census. The instructions were simple: count every bird once, and don't count the same bird twice.\n\nA duck paddled past me, so I marked one. It disappeared behind a bush and came back wearing a leaf on its head. I marked one again, just in case. Then three ducks arrived, each with a leaf. One had two leaves, which felt like a supervisor.\n\nBy noon, my notebook listed forty-seven ducks, a possible heron, and one floating mango. The census leader inspected the lake and found four ducks in total. Apparently, they'd been circling the island and collecting leaves from the same branch.\n\nI apologized for the error. She said not to worry: the duck with two leaves had already submitted a complaint about my attendance."
+  },
+  {
+    "id": "show-90",
+    "language": "th",
+    "file": "show-90.mp3",
+    "voice": "nova",
+    "seconds": 82.8,
+    "similarity": 0.9914,
+    "format": "local diary with a ridiculous payoff",
+    "title": {
+      "th": "โปสเตอร์หนีเที่ยว",
+      "en": "The Runaway Poster"
+    },
+    "script": "เมื่อเช้าฉันเดินเลียบถนนห้วยแก้ว เห็นโปสเตอร์คอนเสิร์ตแผ่นหนึ่งหลุดจากเสาแล้วปลิวผ่านหน้า ข้อความตัวโตเขียนว่า «ห้ามพลาดแม้แต่นาทีเดียว» ฉันเลยวิ่งตามไป จะเอากลับมาติดให้เจ้าของ\nโปสเตอร์เลี้ยวเข้าซอยไปแปะหน้าอกคุณลุงที่กำลังรดน้ำต้นไม้ ลุงอ่านจบก็ถามว่าคอนเสิร์ตเริ่มกี่โมง พอฉันชี้วันที่ให้ดู ลมก็ดึงโปสเตอร์ออกจากลุงไปติดรถเข็นขนม คนขายอ่านแล้วเข็นตามมาด้วย บอกว่าถ้าคนดูหิวจะได้มีอะไรกิน\nเราสามคนตามมันไปถึงลานวัด โปสเตอร์หมุนอยู่เหนือหัว ก่อนจะตกลงบนกระดานประกาศพอดี ฉันรีบหยิบเทปจากกระเป๋ามาติดมุมทั้งสี่แน่นหนา ลุงยืนปรบมือ คนขายจอดรถเข็นรอ แล้วฉันเพิ่งเห็นตัวหนังสือเล็กข้างล่าง คอนเสิร์ตจัดที่ลานนี้เอง แต่จัดไปเมื่อวาน\nคนขายมองโปสเตอร์แล้วถามว่า ยังขายขนมได้ไหม ลุงตอบว่าได้สิ ตอนนี้มีคนดูตั้งสามคน ส่วนฉันขอถอนคำที่วิ่งตะโกนตามมาตลอดทางก็แล้วกัน โปสเตอร์จ๋า เธอพลาดไปแล้วทั้งวัน"
+  },
+  {
+    "id": "show-91",
+    "language": "en",
+    "file": "show-91.mp3",
+    "voice": "sage",
+    "seconds": 60.504,
+    "similarity": 1.0,
+    "format": "local diary with a ridiculous payoff",
+    "title": {
+      "th": "ประกวดคาราโอเกะไร้เสียง",
+      "en": "The Silent Karaoke Contest"
+    },
+    "script": "Outside Chiang Mai University's main gate, someone taped a sign to a noodle cart: SILENT KARAOKE CONTEST. Bring your own song. Leave your voice at home.\n\nI entered with a dramatic ballad and a face prepared for heartbreak. The first contestant mouthed every word so fiercely that three students offered her water. The second brought a microphone made from a cucumber and bowed after each invisible chorus.\n\nThen the judge announced a technical problem: nobody could tell when a song had ended. One man kept performing through two sunsets on his phone. A woman demanded a rematch because her rival had allegedly hummed.\n\nFinally, the noodle seller suggested a simple test. Everyone should stop at once, and whoever looked most like a singer would win.\n\nThe cucumber won. Its owner accepted the prize on its behalf: a free bowl of noodles, served without a sound."
+  },
+  {
+    "id": "show-92",
+    "language": "th",
+    "file": "show-92.mp3",
+    "voice": "onyx",
+    "seconds": 80.856,
+    "similarity": 0.9881,
+    "format": "local diary with a ridiculous payoff",
+    "title": {
+      "th": "ร่มผู้ดื้อดึงแห่งอ่างแก้ว",
+      "en": "The Stubborn Umbrella of Ang Kaew"
+    },
+    "script": "บ่ายนี้ฉันเดินเลียบอ่างแก้วพร้อมร่มคันเก่าที่กางไม่ออก ฟ้าเริ่มครึ้ม ฉันเลยกดปุ่มที่ด้ามหนึ่งที ร่มไม่ขยับ กดอีกที มันกางออกนิดเดียวเหมือนกำลังแอบดูว่าฝนตกจริงหรือเปล่า\n\nฉันลองคุยดี ๆ บอกว่าถ้ากางตอนนี้จะได้กลับบ้านแห้ง ๆ ร่มก็ยังเฉย พอฉันถอดใจจะเก็บ มันกลับกางพรึ่บทันที แต่กางกลับด้านจนเหมือนชามใบใหญ่ คนเดินผ่านแนะนำให้หมุนด้าม ฉันหมุนแล้วร่มก็หมุนตามอย่างสง่างาม โดยที่ยังเป็นชามอยู่เหมือนเดิม\n\nในที่สุดฝนก็ตก ฉันยืนประคองชามร่มรับน้ำ ส่วนตัวเองเปียกตั้งแต่หัวจดรองเท้า พอฝนหยุด ฉันเทน้ำทิ้งและชมมันว่าอย่างน้อยก็ช่วยรองน้ำได้ ร่มหุบทันที หนีบนิ้วฉันไว้แน่น ราวกับจะบอกว่าเรื่องเปียกไม่เกี่ยวกับมัน\n\nกลับถึงบ้านฉันเอาร่มไปผึ่งที่ระเบียง คราวนี้มันกางเต็มที่รับแดดอย่างภาคภูมิ พรุ่งนี้ฉันจะเอามันไปอ่างแก้วอีก ไม่ได้หวังกันฝนหรอก แค่จะเอาไปดูว่าถ้ามันดื้อพอ น้ำในอ่างจะยอมหลบให้ไหม"
+  },
+  {
+    "id": "show-93",
+    "language": "en",
+    "file": "show-93.mp3",
+    "voice": "echo",
+    "seconds": 60.36,
+    "similarity": 0.9987,
+    "format": "local diary with a ridiculous payoff",
+    "title": {
+      "th": "ทัวร์เดินตามแมว",
+      "en": "The Cat-Led Walking Tour"
+    },
+    "script": "I stopped near the Nimman intersection to check my diary and wrote, “Today I will take a short walk.” Then a cat marched past, so confidently that I followed it down a side street.\n\nA couple fell in behind me. I assumed they were going somewhere important. They assumed I was their walking tour guide. When I paused to tie my shoe, they took photographs of the pavement.\n\nBy the next corner, we had six people. Someone asked about local architecture, so I pointed at a balcony and said, “Excellent shade.” Everyone wrote it down.\n\nThe cat led us through an alley, around a flower stall, and back to the intersection. There, it sat beside a cardboard sign reading, “Free walking tour starts here.”\n\nA woman holding a map arrived and apologized for being late. Apparently she was the guide. The cat was just following its usual route to the flower stall, where it gets free chicken.\n\nMy diary now says, “Today I took a short walk. The pavement was excellent.”"
+  },
+  {
+    "id": "show-94",
+    "language": "th",
+    "file": "show-94.mp3",
+    "voice": "alloy",
+    "seconds": 85.056,
+    "similarity": 0.9981,
+    "format": "local diary with a ridiculous payoff",
+    "title": {
+      "th": "นาฬิกาขอพัก",
+      "en": "The Clock Takes a Break"
+    },
+    "script": "เมื่อเช้าฉันนัดเพื่อนกินข้าวซอยข้างนาฬิกาประจำเมืองใกล้มาลินพลาซ่า พอไปถึง เข็มชี้สิบเอ็ดโมงตรง ร้านเพิ่งตั้งหม้อ ฉันเลยนั่งรออย่างสบายใจ สักพักแม่ค้าบอกว่าเส้นหมดแล้ว ฉันแย้งว่ายังไม่เที่ยง แม่ค้าชี้ไปที่เงาต้นไม้ซึ่งยาวไปถึงร้านถัดไป แล้วบอกว่าเที่ยงผ่านไปนานจนแมวประจำร้านกินมื้อบ่ายแล้ว\n\nฉันลองจับเวลาด้วยนาฬิกาข้อมือ พบว่านาฬิกาประจำเมืองเดินช้าสิบนาทีในทุกชั่วโมง พอบอกเพื่อน เพื่อนรีบโทรเลื่อนนัดทันที แต่ดันดูเวลาจากนาฬิกาเรือนเดียวกัน เราเลยผลัดกันมาถึงก่อนนัดอยู่สามรอบ จนแม่ค้าสงสาร ตักน้ำแกงก้นหม้อให้คนละถ้วย\n\nตอนเย็นเทศบาลส่งช่างมาตรวจ ทุกคนล้อมดูด้วยความหวัง ช่างเปิดฝาหลังแล้วเงียบไป ก่อนหยิบกระดาษแผ่นเล็กออกมา ในนั้นเขียนว่า ขอพักสิบนาทีทุกชั่วโมง ลงชื่อนาฬิกา แม่ค้าอ่านจบก็พยักหน้า บอกว่าถ้าจะพักเป็นเวลาแบบนี้ พรุ่งนี้มาช่วยเฝ้าหม้อด้วย ส่วนฉันกับเพื่อนนัดกินข้าวซอยใหม่ คราวนี้นัดตอนแมวหิว"
+  },
+  {
+    "id": "show-95",
+    "language": "en",
+    "file": "show-95.mp3",
+    "voice": "shimmer",
+    "seconds": 49.2,
+    "similarity": 0.9705,
+    "format": "local diary with a ridiculous payoff",
+    "title": {
+      "th": "ไดอารี่น้ำแข็งติดไฟแดง",
+      "en": "The Ice Cube’s Traffic Diary"
+    },
+    "script": "At the Nimman intersection, I bought a bag of ice for my iced tea. The vendor tied it neatly and said, “Go straight home.”\n\nI tried. Three cars, two scooters, and a delivery bicycle were all trying to become the same piece of road. My ice began as proud, sharp cubes. By the first red light, they looked like worried teeth.\n\nAt the second light, I put the bag in the shade of my helmet. A helpful stranger suggested wrapping it in my jacket. Another suggested taking it to a temple. I chose the jacket. Now my jacket was wet and my ice was soup.\n\nBy the time traffic moved, the bag contained one tiny cube floating like a ferry passenger. I carried it home, poured the water into my glass, and dropped in the cube.\n\nMy tea was warm. My jacket was cold. At least somebody went straight home."
+  }
+]

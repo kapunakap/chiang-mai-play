@@ -1,0 +1,362 @@
+[
+  {
+    "id": "wildlife-00-0",
+    "category": "wildlife",
+    "subject": "sandy street dog",
+    "variant": "standing in profile"
+  },
+  {
+    "id": "wildlife-00-1",
+    "category": "wildlife",
+    "subject": "sandy street dog",
+    "variant": "turning toward viewer"
+  },
+  {
+    "id": "wildlife-00-2",
+    "category": "wildlife",
+    "subject": "sandy street dog",
+    "variant": "resting"
+  },
+  {
+    "id": "wildlife-00-3",
+    "category": "wildlife",
+    "subject": "sandy street dog",
+    "variant": "moving forward"
+  },
+  {
+    "id": "wildlife-00-4",
+    "category": "wildlife",
+    "subject": "sandy street dog",
+    "variant": "looking upward"
+  },
+  {
+    "id": "wildlife-01-0",
+    "category": "wildlife",
+    "subject": "black and tan village dog",
+    "variant": "standing in profile"
+  },
+  {
+    "id": "wildlife-01-1",
+    "category": "wildlife",
+    "subject": "black and tan village dog",
+    "variant": "turning toward viewer"
+  },
+  {
+    "id": "wildlife-01-2",
+    "category": "wildlife",
+    "subject": "black and tan village dog",
+    "variant": "resting"
+  },
+  {
+    "id": "wildlife-01-3",
+    "category": "wildlife",
+    "subject": "black and tan village dog",
+    "variant": "moving forward"
+  },
+  {
+    "id": "wildlife-01-4",
+    "category": "wildlife",
+    "subject": "black and tan village dog",
+    "variant": "looking upward"
+  },
+  {
+    "id": "wildlife-02-0",
+    "category": "wildlife",
+    "subject": "white spotted dog",
+    "variant": "standing in profile"
+  },
+  {
+    "id": "wildlife-02-1",
+    "category": "wildlife",
+    "subject": "white spotted dog",
+    "variant": "turning toward viewer"
+  },
+  {
+    "id": "wildlife-02-2",
+    "category": "wildlife",
+    "subject": "white spotted dog",
+    "variant": "resting"
+  },
+  {
+    "id": "wildlife-02-3",
+    "category": "wildlife",
+    "subject": "white spotted dog",
+    "variant": "moving forward"
+  },
+  {
+    "id": "wildlife-02-4",
+    "category": "wildlife",
+    "subject": "white spotted dog",
+    "variant": "looking upward"
+  },
+  {
+    "id": "wildlife-03-0",
+    "category": "wildlife",
+    "subject": "ginger cat",
+    "variant": "standing in profile"
+  },
+  {
+    "id": "wildlife-03-1",
+    "category": "wildlife",
+    "subject": "ginger cat",
+    "variant": "turning toward viewer"
+  },
+  {
+    "id": "wildlife-03-2",
+    "category": "wildlife",
+    "subject": "ginger cat",
+    "variant": "resting"
+  },
+  {
+    "id": "wildlife-03-3",
+    "category": "wildlife",
+    "subject": "ginger cat",
+    "variant": "moving forward"
+  },
+  {
+    "id": "wildlife-03-4",
+    "category": "wildlife",
+    "subject": "ginger cat",
+    "variant": "looking upward"
+  },
+  {
+    "id": "wildlife-04-0",
+    "category": "wildlife",
+    "subject": "tortoiseshell cat",
+    "variant": "standing in profile"
+  },
+  {
+    "id": "wildlife-04-1",
+    "category": "wildlife",
+    "subject": "tortoiseshell cat",
+    "variant": "turning toward viewer"
+  },
+  {
+    "id": "wildlife-04-2",
+    "category": "wildlife",
+    "subject": "tortoiseshell cat",
+    "variant": "resting"
+  },
+  {
+    "id": "wildlife-04-3",
+    "category": "wildlife",
+    "subject": "tortoiseshell cat",
+    "variant": "moving forward"
+  },
+  {
+    "id": "wildlife-04-4",
+    "category": "wildlife",
+    "subject": "tortoiseshell cat",
+    "variant": "looking upward"
+  },
+  {
+    "id": "wildlife-05-0",
+    "category": "wildlife",
+    "subject": "grey tabby cat",
+    "variant": "standing in profile"
+  },
+  {
+    "id": "wildlife-05-1",
+    "category": "wildlife",
+    "subject": "grey tabby cat",
+    "variant": "turning toward viewer"
+  },
+  {
+    "id": "wildlife-05-2",
+    "category": "wildlife",
+    "subject": "grey tabby cat",
+    "variant": "resting"
+  },
+  {
+    "id": "wildlife-05-3",
+    "category": "wildlife",
+    "subject": "grey tabby cat",
+    "variant": "moving forward"
+  },
+  {
+    "id": "wildlife-05-4",
+    "category": "wildlife",
+    "subject": "grey tabby cat",
+    "variant": "looking upward"
+  },
+  {
+    "id": "wildlife-06-0",
+    "category": "wildlife",
+    "subject": "common myna",
+    "variant": "standing in profile"
+  },
+  {
+    "id": "wildlife-06-1",
+    "category": "wildlife",
+    "subject": "common myna",
+    "variant": "turning toward viewer"
+  },
+  {
+    "id": "wildlife-06-2",
+    "category": "wildlife",
+    "subject": "common myna",
+    "variant": "resting"
+  },
+  {
+    "id": "wildlife-06-3",
+    "category": "wildlife",
+    "subject": "common myna",
+    "variant": "moving forward"
+  },
+  {
+    "id": "wildlife-06-4",
+    "category": "wildlife",
+    "subject": "common myna",
+    "variant": "looking upward"
+  },
+  {
+    "id": "wildlife-07-0",
+    "category": "wildlife",
+    "subject": "spotted dove",
+    "variant": "standing in profile"
+  },
+  {
+    "id": "wildlife-07-1",
+    "category": "wildlife",
+    "subject": "spotted dove",
+    "variant": "turning toward viewer"
+  },
+  {
+    "id": "wildlife-07-2",
+    "category": "wildlife",
+    "subject": "spotted dove",
+    "variant": "resting"
+  },
+  {
+    "id": "wildlife-07-3",
+    "category": "wildlife",
+    "subject": "spotted dove",
+    "variant": "moving forward"
+  },
+  {
+    "id": "wildlife-07-4",
+    "category": "wildlife",
+    "subject": "spotted dove",
+    "variant": "looking upward"
+  },
+  {
+    "id": "wildlife-08-0",
+    "category": "wildlife",
+    "subject": "red whiskered bulbul",
+    "variant": "standing in profile"
+  },
+  {
+    "id": "wildlife-08-1",
+    "category": "wildlife",
+    "subject": "red whiskered bulbul",
+    "variant": "turning toward viewer"
+  },
+  {
+    "id": "wildlife-08-2",
+    "category": "wildlife",
+    "subject": "red whiskered bulbul",
+    "variant": "resting"
+  },
+  {
+    "id": "wildlife-08-3",
+    "category": "wildlife",
+    "subject": "red whiskered bulbul",
+    "variant": "moving forward"
+  },
+  {
+    "id": "wildlife-08-4",
+    "category": "wildlife",
+    "subject": "red whiskered bulbul",
+    "variant": "looking upward"
+  },
+  {
+    "id": "wildlife-09-0",
+    "category": "wildlife",
+    "subject": "Eurasian tree sparrow",
+    "variant": "standing in profile"
+  },
+  {
+    "id": "wildlife-09-1",
+    "category": "wildlife",
+    "subject": "Eurasian tree sparrow",
+    "variant": "turning toward viewer"
+  },
+  {
+    "id": "wildlife-09-2",
+    "category": "wildlife",
+    "subject": "Eurasian tree sparrow",
+    "variant": "resting"
+  },
+  {
+    "id": "wildlife-09-3",
+    "category": "wildlife",
+    "subject": "Eurasian tree sparrow",
+    "variant": "moving forward"
+  },
+  {
+    "id": "wildlife-09-4",
+    "category": "wildlife",
+    "subject": "Eurasian tree sparrow",
+    "variant": "looking upward"
+  },
+  {
+    "id": "wildlife-10-0",
+    "category": "wildlife",
+    "subject": "Asian water monitor",
+    "variant": "standing in profile"
+  },
+  {
+    "id": "wildlife-10-1",
+    "category": "wildlife",
+    "subject": "Asian water monitor",
+    "variant": "turning toward viewer"
+  },
+  {
+    "id": "wildlife-10-2",
+    "category": "wildlife",
+    "subject": "Asian water monitor",
+    "variant": "resting"
+  },
+  {
+    "id": "wildlife-10-3",
+    "category": "wildlife",
+    "subject": "Asian water monitor",
+    "variant": "moving forward"
+  },
+  {
+    "id": "wildlife-10-4",
+    "category": "wildlife",
+    "subject": "Asian water monitor",
+    "variant": "looking upward"
+  },
+  {
+    "id": "wildlife-11-0",
+    "category": "wildlife",
+    "subject": "tree squirrel",
+    "variant": "standing in profile"
+  },
+  {
+    "id": "wildlife-11-1",
+    "category": "wildlife",
+    "subject": "tree squirrel",
+    "variant": "turning toward viewer"
+  },
+  {
+    "id": "wildlife-11-2",
+    "category": "wildlife",
+    "subject": "tree squirrel",
+    "variant": "resting"
+  },
+  {
+    "id": "wildlife-11-3",
+    "category": "wildlife",
+    "subject": "tree squirrel",
+    "variant": "moving forward"
+  },
+  {
+    "id": "wildlife-11-4",
+    "category": "wildlife",
+    "subject": "tree squirrel",
+    "variant": "looking upward"
+  }
+]

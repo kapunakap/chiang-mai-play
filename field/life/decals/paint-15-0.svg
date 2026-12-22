@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="256" viewBox="0 0 1024 256">
+<g fill="#FFD166"><path d="M14 127 L308 49 L817 88 L1010 26 L808 138 L320 96Z"/></g>
+<path d="M38 148L324 110 818 151 964 84" fill="none" stroke="#F04E23" stroke-width="5"/>
+<g transform="translate(330 128) rotate(-9)">
+<circle r="96" fill="#14213D" stroke="#FFD166" stroke-width="8"/>
+<circle r="81" fill="none" stroke="#F04E23" stroke-width="3"/>
+<g color="#F04E23" fill="#F04E23"><g transform="rotate(0)"><rect x="-5" y="-56" width="10" height="32" rx="4"/></g><g transform="rotate(30)"><rect x="-5" y="-56" width="10" height="32" rx="4"/></g><g transform="rotate(60)"><rect x="-5" y="-56" width="10" height="32" rx="4"/></g><g transform="rotate(90)"><rect x="-5" y="-56" width="10" height="32" rx="4"/></g><g transform="rotate(120)"><rect x="-5" y="-56" width="10" height="32" rx="4"/></g><g transform="rotate(150)"><rect x="-5" y="-56" width="10" height="32" rx="4"/></g><g transform="rotate(180)"><rect x="-5" y="-56" width="10" height="32" rx="4"/></g><g transform="rotate(210)"><rect x="-5" y="-56" width="10" height="32" rx="4"/></g><g transform="rotate(240)"><rect x="-5" y="-56" width="10" height="32" rx="4"/></g><g transform="rotate(270)"><rect x="-5" y="-56" width="10" height="32" rx="4"/></g><g transform="rotate(300)"><rect x="-5" y="-56" width="10" height="32" rx="4"/></g><g transform="rotate(330)"><rect x="-5" y="-56" width="10" height="32" rx="4"/></g></g>
+</g></svg>

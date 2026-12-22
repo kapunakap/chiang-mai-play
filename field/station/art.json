@@ -1,0 +1,686 @@
+[
+  {
+    "id": "landmark-0-0",
+    "name": "CMU main gate",
+    "wide": true,
+    "file": "landmark-0-0.webp"
+  },
+  {
+    "id": "landmark-0-1",
+    "name": "CMU main gate",
+    "wide": true,
+    "file": "landmark-0-1.webp"
+  },
+  {
+    "id": "landmark-0-2",
+    "name": "CMU main gate",
+    "wide": true,
+    "file": "landmark-0-2.webp"
+  },
+  {
+    "id": "landmark-0-3",
+    "name": "CMU main gate",
+    "wide": true,
+    "file": "landmark-0-3.webp"
+  },
+  {
+    "id": "landmark-1-0",
+    "name": "Ang Kaew Reservoir",
+    "wide": true,
+    "file": "landmark-1-0.webp"
+  },
+  {
+    "id": "landmark-1-1",
+    "name": "Ang Kaew Reservoir",
+    "wide": true,
+    "file": "landmark-1-1.webp"
+  },
+  {
+    "id": "landmark-1-2",
+    "name": "Ang Kaew Reservoir",
+    "wide": true,
+    "file": "landmark-1-2.webp"
+  },
+  {
+    "id": "landmark-1-3",
+    "name": "Ang Kaew Reservoir",
+    "wide": true,
+    "file": "landmark-1-3.webp"
+  },
+  {
+    "id": "landmark-2-0",
+    "name": "MAYA intersection",
+    "wide": true,
+    "file": "landmark-2-0-b.webp"
+  },
+  {
+    "id": "landmark-2-1",
+    "name": "MAYA intersection",
+    "wide": true,
+    "file": "landmark-2-1-b.webp"
+  },
+  {
+    "id": "landmark-2-2",
+    "name": "MAYA intersection",
+    "wide": true,
+    "file": "landmark-2-2-b.webp"
+  },
+  {
+    "id": "landmark-2-3",
+    "name": "MAYA intersection",
+    "wide": true,
+    "file": "landmark-2-3-b.webp"
+  },
+  {
+    "id": "landmark-3-0",
+    "name": "Malin Plaza",
+    "wide": true,
+    "file": "landmark-3-0-b.webp"
+  },
+  {
+    "id": "landmark-3-1",
+    "name": "Malin Plaza",
+    "wide": true,
+    "file": "landmark-3-1-b.webp"
+  },
+  {
+    "id": "landmark-3-2",
+    "name": "Malin Plaza",
+    "wide": true,
+    "file": "landmark-3-2-b.webp"
+  },
+  {
+    "id": "landmark-3-3",
+    "name": "Malin Plaza",
+    "wide": true,
+    "file": "landmark-3-3-b.webp"
+  },
+  {
+    "id": "landmark-4-0",
+    "name": "One Nimman",
+    "wide": true,
+    "file": "landmark-4-0.webp"
+  },
+  {
+    "id": "landmark-4-1",
+    "name": "One Nimman",
+    "wide": true,
+    "file": "landmark-4-1.webp"
+  },
+  {
+    "id": "landmark-4-2",
+    "name": "One Nimman",
+    "wide": true,
+    "file": "landmark-4-2.webp"
+  },
+  {
+    "id": "landmark-4-3",
+    "name": "One Nimman",
+    "wide": true,
+    "file": "landmark-4-3.webp"
+  },
+  {
+    "id": "facade-00-0",
+    "name": "copy studio",
+    "wide": false,
+    "file": "facade-00-0.webp"
+  },
+  {
+    "id": "facade-00-1",
+    "name": "copy studio",
+    "wide": false,
+    "file": "facade-00-1.webp"
+  },
+  {
+    "id": "facade-01-0",
+    "name": "pharmacy",
+    "wide": false,
+    "file": "facade-01-0.webp"
+  },
+  {
+    "id": "facade-01-1",
+    "name": "pharmacy",
+    "wide": false,
+    "file": "facade-01-1.webp"
+  },
+  {
+    "id": "facade-02-0",
+    "name": "bike repair",
+    "wide": false,
+    "file": "facade-02-0.webp"
+  },
+  {
+    "id": "facade-02-1",
+    "name": "bike repair",
+    "wide": false,
+    "file": "facade-02-1.webp"
+  },
+  {
+    "id": "facade-03-0",
+    "name": "flower shop",
+    "wide": false,
+    "file": "facade-03-0.webp"
+  },
+  {
+    "id": "facade-03-1",
+    "name": "flower shop",
+    "wide": false,
+    "file": "facade-03-1.webp"
+  },
+  {
+    "id": "facade-04-0",
+    "name": "record shop",
+    "wide": false,
+    "file": "facade-04-0.webp"
+  },
+  {
+    "id": "facade-04-1",
+    "name": "record shop",
+    "wide": false,
+    "file": "facade-04-1.webp"
+  },
+  {
+    "id": "facade-05-0",
+    "name": "coffee bar",
+    "wide": false,
+    "file": "facade-05-0.webp"
+  },
+  {
+    "id": "facade-05-1",
+    "name": "coffee bar",
+    "wide": false,
+    "file": "facade-05-1.webp"
+  },
+  {
+    "id": "facade-06-0",
+    "name": "laundry",
+    "wide": false,
+    "file": "facade-06-0.webp"
+  },
+  {
+    "id": "facade-06-1",
+    "name": "laundry",
+    "wide": false,
+    "file": "facade-06-1.webp"
+  },
+  {
+    "id": "facade-07-0",
+    "name": "noodle house",
+    "wide": false,
+    "file": "facade-07-0.webp"
+  },
+  {
+    "id": "facade-07-1",
+    "name": "noodle house",
+    "wide": false,
+    "file": "facade-07-1.webp"
+  },
+  {
+    "id": "facade-08-0",
+    "name": "fruit stall",
+    "wide": false,
+    "file": "facade-08-0.webp"
+  },
+  {
+    "id": "facade-08-1",
+    "name": "fruit stall",
+    "wide": false,
+    "file": "facade-08-1.webp"
+  },
+  {
+    "id": "facade-09-0",
+    "name": "tea room",
+    "wide": false,
+    "file": "facade-09-0.webp"
+  },
+  {
+    "id": "facade-09-1",
+    "name": "tea room",
+    "wide": false,
+    "file": "facade-09-1.webp"
+  },
+  {
+    "id": "facade-10-0",
+    "name": "bookshop",
+    "wide": false,
+    "file": "facade-10-0.webp"
+  },
+  {
+    "id": "facade-10-1",
+    "name": "bookshop",
+    "wide": false,
+    "file": "facade-10-1.webp"
+  },
+  {
+    "id": "facade-11-0",
+    "name": "tailor",
+    "wide": false,
+    "file": "facade-11-0.webp"
+  },
+  {
+    "id": "facade-11-1",
+    "name": "tailor",
+    "wide": false,
+    "file": "facade-11-1.webp"
+  },
+  {
+    "id": "facade-12-0",
+    "name": "ceramics",
+    "wide": false,
+    "file": "facade-12-0.webp"
+  },
+  {
+    "id": "facade-12-1",
+    "name": "ceramics",
+    "wide": false,
+    "file": "facade-12-1.webp"
+  },
+  {
+    "id": "facade-13-0",
+    "name": "key cutter",
+    "wide": false,
+    "file": "facade-13-0.webp"
+  },
+  {
+    "id": "facade-13-1",
+    "name": "key cutter",
+    "wide": false,
+    "file": "facade-13-1.webp"
+  },
+  {
+    "id": "facade-14-0",
+    "name": "bakery",
+    "wide": false,
+    "file": "facade-14-0.webp"
+  },
+  {
+    "id": "facade-14-1",
+    "name": "bakery",
+    "wide": false,
+    "file": "facade-14-1.webp"
+  },
+  {
+    "id": "cab-00-0",
+    "name": "step-through scooter",
+    "wide": true,
+    "file": "cab-00-0.webp"
+  },
+  {
+    "id": "cab-00-1",
+    "name": "step-through scooter",
+    "wide": true,
+    "file": "cab-00-1.webp"
+  },
+  {
+    "id": "cab-01-0",
+    "name": "motorbike",
+    "wide": true,
+    "file": "cab-01-0.webp"
+  },
+  {
+    "id": "cab-01-1",
+    "name": "motorbike",
+    "wide": true,
+    "file": "cab-01-1.webp"
+  },
+  {
+    "id": "cab-02-0",
+    "name": "songthaew",
+    "wide": true,
+    "file": "cab-02-0.webp"
+  },
+  {
+    "id": "cab-02-1",
+    "name": "songthaew",
+    "wide": true,
+    "file": "cab-02-1.webp"
+  },
+  {
+    "id": "cab-03-0",
+    "name": "tuk tuk",
+    "wide": true,
+    "file": "cab-03-0.webp"
+  },
+  {
+    "id": "cab-03-1",
+    "name": "tuk tuk",
+    "wide": true,
+    "file": "cab-03-1.webp"
+  },
+  {
+    "id": "cab-04-0",
+    "name": "hatchback",
+    "wide": true,
+    "file": "cab-04-0.webp"
+  },
+  {
+    "id": "cab-04-1",
+    "name": "hatchback",
+    "wide": true,
+    "file": "cab-04-1.webp"
+  },
+  {
+    "id": "cab-05-0",
+    "name": "pickup truck",
+    "wide": true,
+    "file": "cab-05-0.webp"
+  },
+  {
+    "id": "cab-05-1",
+    "name": "pickup truck",
+    "wide": true,
+    "file": "cab-05-1.webp"
+  },
+  {
+    "id": "cab-06-0",
+    "name": "campus shuttle",
+    "wide": true,
+    "file": "cab-06-0.webp"
+  },
+  {
+    "id": "cab-06-1",
+    "name": "campus shuttle",
+    "wide": true,
+    "file": "cab-06-1.webp"
+  },
+  {
+    "id": "cab-07-0",
+    "name": "delivery van",
+    "wide": true,
+    "file": "cab-07-0.webp"
+  },
+  {
+    "id": "cab-07-1",
+    "name": "delivery van",
+    "wide": true,
+    "file": "cab-07-1.webp"
+  },
+  {
+    "id": "cab-08-0",
+    "name": "bicycle",
+    "wide": true,
+    "file": "cab-08-0.webp"
+  },
+  {
+    "id": "cab-08-1",
+    "name": "bicycle",
+    "wide": true,
+    "file": "cab-08-1.webp"
+  },
+  {
+    "id": "cab-09-0",
+    "name": "sedan",
+    "wide": true,
+    "file": "cab-09-0.webp"
+  },
+  {
+    "id": "cab-09-1",
+    "name": "sedan",
+    "wide": true,
+    "file": "cab-09-1.webp"
+  },
+  {
+    "id": "street-00",
+    "name": "tangled cable concrete utility pole",
+    "wide": false,
+    "file": "street-00.webp"
+  },
+  {
+    "id": "street-01",
+    "name": "covered songthaew waiting bench",
+    "wide": false,
+    "file": "street-01.webp"
+  },
+  {
+    "id": "street-02",
+    "name": "orange traffic barrier",
+    "wide": false,
+    "file": "street-02.webp"
+  },
+  {
+    "id": "street-03",
+    "name": "steel noodle trolley",
+    "wide": false,
+    "file": "street-03.webp"
+  },
+  {
+    "id": "street-04",
+    "name": "motorcycle taxi stand",
+    "wide": false,
+    "file": "street-04.webp"
+  },
+  {
+    "id": "street-05",
+    "name": "twin green recycling bins",
+    "wide": false,
+    "file": "street-05.webp"
+  },
+  {
+    "id": "street-06",
+    "name": "tiled spirit house on pedestal",
+    "wide": false,
+    "file": "street-06.webp"
+  },
+  {
+    "id": "street-07",
+    "name": "folding flower stand",
+    "wide": false,
+    "file": "street-07.webp"
+  },
+  {
+    "id": "street-08",
+    "name": "stainless drinking fountain",
+    "wide": false,
+    "file": "street-08.webp"
+  },
+  {
+    "id": "street-09",
+    "name": "blue striped sidewalk canopy",
+    "wide": false,
+    "file": "street-09.webp"
+  },
+  {
+    "id": "street-10",
+    "name": "cast concrete plant tubs",
+    "wide": false,
+    "file": "street-10.webp"
+  },
+  {
+    "id": "street-11",
+    "name": "wooden lake bench",
+    "wide": false,
+    "file": "street-11.webp"
+  },
+  {
+    "id": "street-12",
+    "name": "red and white kerb divider",
+    "wide": false,
+    "file": "street-12.webp"
+  },
+  {
+    "id": "street-13",
+    "name": "green metal public post box",
+    "wide": false,
+    "file": "street-13.webp"
+  },
+  {
+    "id": "street-14",
+    "name": "orange convex street mirror",
+    "wide": false,
+    "file": "street-14.webp"
+  },
+  {
+    "id": "street-15",
+    "name": "covered coin laundry machine",
+    "wide": false,
+    "file": "street-15.webp"
+  },
+  {
+    "id": "street-16",
+    "name": "steel bicycle hoop rack",
+    "wide": false,
+    "file": "street-16.webp"
+  },
+  {
+    "id": "street-17",
+    "name": "tea urn on low stool",
+    "wide": false,
+    "file": "street-17.webp"
+  },
+  {
+    "id": "street-18",
+    "name": "portable floodlight tower",
+    "wide": false,
+    "file": "street-18.webp"
+  },
+  {
+    "id": "street-19",
+    "name": "tall festival lantern post",
+    "wide": false,
+    "file": "street-19.webp"
+  },
+  {
+    "id": "portrait-0",
+    "name": "Nok",
+    "wide": false,
+    "file": "portrait-0.webp"
+  },
+  {
+    "id": "loading-0",
+    "name": "Nok",
+    "wide": true,
+    "file": "loading-0.webp"
+  },
+  {
+    "id": "portrait-1",
+    "name": "Ton",
+    "wide": false,
+    "file": "portrait-1.webp"
+  },
+  {
+    "id": "loading-1",
+    "name": "Ton",
+    "wide": true,
+    "file": "loading-1.webp"
+  },
+  {
+    "id": "portrait-2",
+    "name": "Pim",
+    "wide": false,
+    "file": "portrait-2.webp"
+  },
+  {
+    "id": "loading-2",
+    "name": "Pim",
+    "wide": true,
+    "file": "loading-2-b.webp"
+  },
+  {
+    "id": "portrait-3",
+    "name": "Som",
+    "wide": false,
+    "file": "portrait-3.webp"
+  },
+  {
+    "id": "loading-3",
+    "name": "Som",
+    "wide": true,
+    "file": "loading-3.webp"
+  },
+  {
+    "id": "portrait-4",
+    "name": "Lek",
+    "wide": false,
+    "file": "portrait-4.webp"
+  },
+  {
+    "id": "loading-4",
+    "name": "Lek",
+    "wide": true,
+    "file": "loading-4.webp"
+  },
+  {
+    "id": "portrait-5",
+    "name": "Win",
+    "wide": false,
+    "file": "portrait-5.webp"
+  },
+  {
+    "id": "loading-5",
+    "name": "Win",
+    "wide": true,
+    "file": "loading-5.webp"
+  },
+  {
+    "id": "keepsake-00",
+    "name": "cracked red cassette",
+    "wide": false,
+    "file": "keepsake-00.webp"
+  },
+  {
+    "id": "keepsake-01",
+    "name": "tiny brass bicycle bell",
+    "wide": false,
+    "file": "keepsake-01.webp"
+  },
+  {
+    "id": "keepsake-02",
+    "name": "folded indigo umbrella",
+    "wide": false,
+    "file": "keepsake-02.webp"
+  },
+  {
+    "id": "keepsake-03",
+    "name": "green ceramic noodle bowl",
+    "wide": false,
+    "file": "keepsake-03.webp"
+  },
+  {
+    "id": "keepsake-04",
+    "name": "embroidered cloth key sleeve",
+    "wide": false,
+    "file": "keepsake-04.webp"
+  },
+  {
+    "id": "keepsake-05",
+    "name": "spool of orange cable",
+    "wide": false,
+    "file": "keepsake-05.webp"
+  },
+  {
+    "id": "keepsake-06",
+    "name": "paper lantern",
+    "wide": false,
+    "file": "keepsake-06.webp"
+  },
+  {
+    "id": "keepsake-07",
+    "name": "worn blue bus ticket",
+    "wide": false,
+    "file": "keepsake-07.webp"
+  },
+  {
+    "id": "keepsake-08",
+    "name": "old pocket recorder",
+    "wide": false,
+    "file": "keepsake-08.webp"
+  },
+  {
+    "id": "keepsake-09",
+    "name": "hand-stamped coffee cup",
+    "wide": false,
+    "file": "keepsake-09.webp"
+  },
+  {
+    "id": "keepsake-10",
+    "name": "tiny wooden red truck",
+    "wide": false,
+    "file": "keepsake-10.webp"
+  },
+  {
+    "id": "keepsake-11",
+    "name": "silver microphone",
+    "wide": false,
+    "file": "keepsake-11.webp"
+  }
+]

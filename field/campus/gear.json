@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "gear-00-0",
+    "category": "gear",
+    "subject": "open face scooter helmet",
+    "variant": "indigo and white stripes"
+  },
+  {
+    "id": "gear-00-1",
+    "category": "gear",
+    "subject": "open face scooter helmet",
+    "variant": "ochre and dark teak"
+  },
+  {
+    "id": "gear-00-2",
+    "category": "gear",
+    "subject": "open face scooter helmet",
+    "variant": "turquoise with red piping"
+  },
+  {
+    "id": "gear-00-3",
+    "category": "gear",
+    "subject": "open face scooter helmet",
+    "variant": "matte terracotta and ivory"
+  },
+  {
+    "id": "gear-00-4",
+    "category": "gear",
+    "subject": "open face scooter helmet",
+    "variant": "jade and gold"
+  },
+  {
+    "id": "gear-00-5",
+    "category": "gear",
+    "subject": "open face scooter helmet",
+    "variant": "charcoal with citrus trim"
+  },
+  {
+    "id": "gear-00-6",
+    "category": "gear",
+    "subject": "open face scooter helmet",
+    "variant": "rose and plum"
+  },
+  {
+    "id": "gear-00-7",
+    "category": "gear",
+    "subject": "open face scooter helmet",
+    "variant": "cobalt with cream checks"
+  },
+  {
+    "id": "gear-01-0",
+    "category": "gear",
+    "subject": "full face motorcycle helmet",
+    "variant": "indigo and white stripes"
+  },
+  {
+    "id": "gear-01-1",
+    "category": "gear",
+    "subject": "full face motorcycle helmet",
+    "variant": "ochre and dark teak"
+  },
+  {
+    "id": "gear-01-2",
+    "category": "gear",
+    "subject": "full face motorcycle helmet",
+    "variant": "turquoise with red piping"
+  },
+  {
+    "id": "gear-01-3",
+    "category": "gear",
+    "subject": "full face motorcycle helmet",
+    "variant": "matte terracotta and ivory"
+  },
+  {
+    "id": "gear-01-4",
+    "category": "gear",
+    "subject": "full face motorcycle helmet",
+    "variant": "jade and gold"
+  },
+  {
+    "id": "gear-01-5",
+    "category": "gear",
+    "subject": "full face motorcycle helmet",
+    "variant": "charcoal with citrus trim"
+  },
+  {
+    "id": "gear-01-6",
+    "category": "gear",
+    "subject": "full face motorcycle helmet",
+    "variant": "rose and plum"
+  },
+  {
+    "id": "gear-01-7",
+    "category": "gear",
+    "subject": "full face motorcycle helmet",
+    "variant": "cobalt with cream checks"
+  },
+  {
+    "id": "gear-02-0",
+    "category": "gear",
+    "subject": "retro bubble helmet",
+    "variant": "indigo and white stripes"
+  },
+  {
+    "id": "gear-02-1",
+    "category": "gear",
+    "subject": "retro bubble helmet",
+    "variant": "ochre and dark teak"
+  },
+  {
+    "id": "gear-02-2",
+    "category": "gear",
+    "subject": "retro bubble helmet",
+    "variant": "turquoise with red piping"
+  },
+  {
+    "id": "gear-02-3",
+    "category": "gear",
+    "subject": "retro bubble helmet",
+    "variant": "matte terracotta and ivory"
+  },
+  {
+    "id": "gear-02-4",
+    "category": "gear",
+    "subject": "retro bubble helmet",
+    "variant": "jade and gold"
+  },
+  {
+    "id": "gear-02-5",
+    "category": "gear",
+    "subject": "retro bubble helmet",
+    "variant": "charcoal with citrus trim"
+  },
+  {
+    "id": "gear-02-6",
+    "category": "gear",
+    "subject": "retro bubble helmet",
+    "variant": "rose and plum"
+  },
+  {
+    "id": "gear-02-7",
+    "category": "gear",
+    "subject": "retro bubble helmet",
+    "variant": "cobalt with cream checks"
+  },
+  {
+    "id": "gear-03-0",
+    "category": "gear",
+    "subject": "off road motorcycle helmet",
+    "variant": "indigo and white stripes"
+  },
+  {
+    "id": "gear-03-1",
+    "category": "gear",
+    "subject": "off road motorcycle helmet",
+    "variant": "ochre and dark teak"
+  },
+  {
+    "id": "gear-03-2",
+    "category": "gear",
+    "subject": "off road motorcycle helmet",
+    "variant": "turquoise with red piping"
+  },
+  {
+    "id": "gear-03-3",
+    "category": "gear",
+    "subject": "off road motorcycle helmet",
+    "variant": "matte terracotta and ivory"
+  },
+  {
+    "id": "gear-03-4",
+    "category": "gear",
+    "subject": "off road motorcycle helmet",
+    "variant": "jade and gold"
+  },
+  {
+    "id": "gear-03-5",
+    "category": "gear",
+    "subject": "off road motorcycle helmet",
+    "variant": "charcoal with citrus trim"
+  },
+  {
+    "id": "gear-03-6",
+    "category": "gear",
+    "subject": "off road motorcycle helmet",
+    "variant": "rose and plum"
+  },
+  {
+    "id": "gear-03-7",
+    "category": "gear",
+    "subject": "off road motorcycle helmet",
+    "variant": "cobalt with cream checks"
+  },
+  {
+    "id": "gear-04-0",
+    "category": "gear",
+    "subject": "cycle helmet",
+    "variant": "indigo and white stripes"
+  },
+  {
+    "id": "gear-04-1",
+    "category": "gear",
+    "subject": "cycle helmet",
+    "variant": "ochre and dark teak"
+  },
+  {
+    "id": "gear-04-2",
+    "category": "gear",
+    "subject": "cycle helmet",
+    "variant": "turquoise with red piping"
+  },
+  {
+    "id": "gear-04-3",
+    "category": "gear",
+    "subject": "cycle helmet",
+    "variant": "matte terracotta and ivory"
+  },
+  {
+    "id": "gear-04-4",
+    "category": "gear",
+    "subject": "cycle helmet",
+    "variant": "jade and gold"
+  },
+  {
+    "id": "gear-04-5",
+    "category": "gear",
+    "subject": "cycle helmet",
+    "variant": "charcoal with citrus trim"
+  },
+  {
+    "id": "gear-04-6",
+    "category": "gear",
+    "subject": "cycle helmet",
+    "variant": "rose and plum"
+  },
+  {
+    "id": "gear-04-7",
+    "category": "gear",
+    "subject": "cycle helmet",
+    "variant": "cobalt with cream checks"
+  },
+  {
+    "id": "gear-05-0",
+    "category": "gear",
+    "subject": "scooter top box",
+    "variant": "indigo and white stripes"
+  },
+  {
+    "id": "gear-05-1",
+    "category": "gear",
+    "subject": "scooter top box",
+    "variant": "ochre and dark teak"
+  },
+  {
+    "id": "gear-05-2",
+    "category": "gear",
+    "subject": "scooter top box",
+    "variant": "turquoise with red piping"
+  },
+  {
+    "id": "gear-05-3",
+    "category": "gear",
+    "subject": "scooter top box",
+    "variant": "matte terracotta and ivory"
+  },
+  {
+    "id": "gear-05-4",
+    "category": "gear",
+    "subject": "scooter top box",
+    "variant": "jade and gold"
+  },
+  {
+    "id": "gear-05-5",
+    "category": "gear",
+    "subject": "scooter top box",
+    "variant": "charcoal with citrus trim"
+  },
+  {
+    "id": "gear-05-6",
+    "category": "gear",
+    "subject": "scooter top box",
+    "variant": "rose and plum"
+  },
+  {
+    "id": "gear-05-7",
+    "category": "gear",
+    "subject": "scooter top box",
+    "variant": "cobalt with cream checks"
+  },
+  {
+    "id": "gear-06-0",
+    "category": "gear",
+    "subject": "scooter saddle",
+    "variant": "indigo and white stripes"
+  },
+  {
+    "id": "gear-06-1",
+    "category": "gear",
+    "subject": "scooter saddle",
+    "variant": "ochre and dark teak"
+  },
+  {
+    "id": "gear-06-2",
+    "category": "gear",
+    "subject": "scooter saddle",
+    "variant": "turquoise with red piping"
+  },
+  {
+    "id": "gear-06-3",
+    "category": "gear",
+    "subject": "scooter saddle",
+    "variant": "matte terracotta and ivory"
+  },
+  {
+    "id": "gear-06-4",
+    "category": "gear",
+    "subject": "scooter saddle",
+    "variant": "jade and gold"
+  },
+  {
+    "id": "gear-06-5",
+    "category": "gear",
+    "subject": "scooter saddle",
+    "variant": "charcoal with citrus trim"
+  },
+  {
+    "id": "gear-06-6",
+    "category": "gear",
+    "subject": "scooter saddle",
+    "variant": "rose and plum"
+  },
+  {
+    "id": "gear-06-7",
+    "category": "gear",
+    "subject": "scooter saddle",
+    "variant": "cobalt with cream checks"
+  },
+  {
+    "id": "gear-07-0",
+    "category": "gear",
+    "subject": "motorcycle panniers",
+    "variant": "indigo and white stripes"
+  },
+  {
+    "id": "gear-07-1",
+    "category": "gear",
+    "subject": "motorcycle panniers",
+    "variant": "ochre and dark teak"
+  },
+  {
+    "id": "gear-07-2",
+    "category": "gear",
+    "subject": "motorcycle panniers",
+    "variant": "turquoise with red piping"
+  },
+  {
+    "id": "gear-07-3",
+    "category": "gear",
+    "subject": "motorcycle panniers",
+    "variant": "matte terracotta and ivory"
+  },
+  {
+    "id": "gear-07-4",
+    "category": "gear",
+    "subject": "motorcycle panniers",
+    "variant": "jade and gold"
+  },
+  {
+    "id": "gear-07-5",
+    "category": "gear",
+    "subject": "motorcycle panniers",
+    "variant": "charcoal with citrus trim"
+  },
+  {
+    "id": "gear-07-6",
+    "category": "gear",
+    "subject": "motorcycle panniers",
+    "variant": "rose and plum"
+  },
+  {
+    "id": "gear-07-7",
+    "category": "gear",
+    "subject": "motorcycle panniers",
+    "variant": "cobalt with cream checks"
+  },
+  {
+    "id": "gear-08-0",
+    "category": "gear",
+    "subject": "pickup tailgate",
+    "variant": "indigo and white stripes"
+  },
+  {
+    "id": "gear-08-1",
+    "category": "gear",
+    "subject": "pickup tailgate",
+    "variant": "ochre and dark teak"
+  },
+  {
+    "id": "gear-08-2",
+    "category": "gear",
+    "subject": "pickup tailgate",
+    "variant": "turquoise with red piping"
+  },
+  {
+    "id": "gear-08-3",
+    "category": "gear",
+    "subject": "pickup tailgate",
+    "variant": "matte terracotta and ivory"
+  },
+  {
+    "id": "gear-08-4",
+    "category": "gear",
+    "subject": "pickup tailgate",
+    "variant": "jade and gold"
+  },
+  {
+    "id": "gear-08-5",
+    "category": "gear",
+    "subject": "pickup tailgate",
+    "variant": "charcoal with citrus trim"
+  },
+  {
+    "id": "gear-08-6",
+    "category": "gear",
+    "subject": "pickup tailgate",
+    "variant": "rose and plum"
+  },
+  {
+    "id": "gear-08-7",
+    "category": "gear",
+    "subject": "pickup tailgate",
+    "variant": "cobalt with cream checks"
+  },
+  {
+    "id": "gear-09-0",
+    "category": "gear",
+    "subject": "tuk tuk canopy",
+    "variant": "indigo and white stripes"
+  },
+  {
+    "id": "gear-09-1",
+    "category": "gear",
+    "subject": "tuk tuk canopy",
+    "variant": "ochre and dark teak"
+  },
+  {
+    "id": "gear-09-2",
+    "category": "gear",
+    "subject": "tuk tuk canopy",
+    "variant": "turquoise with red piping"
+  },
+  {
+    "id": "gear-09-3",
+    "category": "gear",
+    "subject": "tuk tuk canopy",
+    "variant": "matte terracotta and ivory"
+  },
+  {
+    "id": "gear-09-4",
+    "category": "gear",
+    "subject": "tuk tuk canopy",
+    "variant": "jade and gold"
+  },
+  {
+    "id": "gear-09-5",
+    "category": "gear",
+    "subject": "tuk tuk canopy",
+    "variant": "charcoal with citrus trim"
+  },
+  {
+    "id": "gear-09-6",
+    "category": "gear",
+    "subject": "tuk tuk canopy",
+    "variant": "rose and plum"
+  },
+  {
+    "id": "gear-09-7",
+    "category": "gear",
+    "subject": "tuk tuk canopy",
+    "variant": "cobalt with cream checks"
+  },
+  {
+    "id": "gear-10-0",
+    "category": "gear",
+    "subject": "songthaew bench upholstery",
+    "variant": "indigo and white stripes"
+  },
+  {
+    "id": "gear-10-1",
+    "category": "gear",
+    "subject": "songthaew bench upholstery",
+    "variant": "ochre and dark teak"
+  },
+  {
+    "id": "gear-10-2",
+    "category": "gear",
+    "subject": "songthaew bench upholstery",
+    "variant": "turquoise with red piping"
+  },
+  {
+    "id": "gear-10-3",
+    "category": "gear",
+    "subject": "songthaew bench upholstery",
+    "variant": "matte terracotta and ivory"
+  },
+  {
+    "id": "gear-10-4",
+    "category": "gear",
+    "subject": "songthaew bench upholstery",
+    "variant": "jade and gold"
+  },
+  {
+    "id": "gear-10-5",
+    "category": "gear",
+    "subject": "songthaew bench upholstery",
+    "variant": "charcoal with citrus trim"
+  },
+  {
+    "id": "gear-10-6",
+    "category": "gear",
+    "subject": "songthaew bench upholstery",
+    "variant": "rose and plum"
+  },
+  {
+    "id": "gear-10-7",
+    "category": "gear",
+    "subject": "songthaew bench upholstery",
+    "variant": "cobalt with cream checks"
+  },
+  {
+    "id": "gear-11-0",
+    "category": "gear",
+    "subject": "motorcycle fairing",
+    "variant": "indigo and white stripes"
+  },
+  {
+    "id": "gear-11-1",
+    "category": "gear",
+    "subject": "motorcycle fairing",
+    "variant": "ochre and dark teak"
+  },
+  {
+    "id": "gear-11-2",
+    "category": "gear",
+    "subject": "motorcycle fairing",
+    "variant": "turquoise with red piping"
+  },
+  {
+    "id": "gear-11-3",
+    "category": "gear",
+    "subject": "motorcycle fairing",
+    "variant": "matte terracotta and ivory"
+  },
+  {
+    "id": "gear-11-4",
+    "category": "gear",
+    "subject": "motorcycle fairing",
+    "variant": "jade and gold"
+  },
+  {
+    "id": "gear-11-5",
+    "category": "gear",
+    "subject": "motorcycle fairing",
+    "variant": "charcoal with citrus trim"
+  },
+  {
+    "id": "gear-11-6",
+    "category": "gear",
+    "subject": "motorcycle fairing",
+    "variant": "rose and plum"
+  },
+  {
+    "id": "gear-11-7",
+    "category": "gear",
+    "subject": "motorcycle fairing",
+    "variant": "cobalt with cream checks"
+  },
+  {
+    "id": "gear-12-0",
+    "category": "gear",
+    "subject": "hatchback wheel rim",
+    "variant": "indigo and white stripes"
+  },
+  {
+    "id": "gear-12-1",
+    "category": "gear",
+    "subject": "hatchback wheel rim",
+    "variant": "ochre and dark teak"
+  },
+  {
+    "id": "gear-12-2",
+    "category": "gear",
+    "subject": "hatchback wheel rim",
+    "variant": "turquoise with red piping"
+  },
+  {
+    "id": "gear-12-3",
+    "category": "gear",
+    "subject": "hatchback wheel rim",
+    "variant": "matte terracotta and ivory"
+  },
+  {
+    "id": "gear-12-4",
+    "category": "gear",
+    "subject": "hatchback wheel rim",
+    "variant": "jade and gold"
+  },
+  {
+    "id": "gear-12-5",
+    "category": "gear",
+    "subject": "hatchback wheel rim",
+    "variant": "charcoal with citrus trim"
+  },
+  {
+    "id": "gear-12-6",
+    "category": "gear",
+    "subject": "hatchback wheel rim",
+    "variant": "rose and plum"
+  },
+  {
+    "id": "gear-12-7",
+    "category": "gear",
+    "subject": "hatchback wheel rim",
+    "variant": "cobalt with cream checks"
+  },
+  {
+    "id": "gear-13-0",
+    "category": "gear",
+    "subject": "racing gloves",
+    "variant": "indigo and white stripes"
+  },
+  {
+    "id": "gear-13-1",
+    "category": "gear",
+    "subject": "racing gloves",
+    "variant": "ochre and dark teak"
+  },
+  {
+    "id": "gear-13-2",
+    "category": "gear",
+    "subject": "racing gloves",
+    "variant": "turquoise with red piping"
+  },
+  {
+    "id": "gear-13-3",
+    "category": "gear",
+    "subject": "racing gloves",
+    "variant": "matte terracotta and ivory"
+  },
+  {
+    "id": "gear-13-4",
+    "category": "gear",
+    "subject": "racing gloves",
+    "variant": "jade and gold"
+  },
+  {
+    "id": "gear-13-5",
+    "category": "gear",
+    "subject": "racing gloves",
+    "variant": "charcoal with citrus trim"
+  },
+  {
+    "id": "gear-13-6",
+    "category": "gear",
+    "subject": "racing gloves",
+    "variant": "rose and plum"
+  },
+  {
+    "id": "gear-13-7",
+    "category": "gear",
+    "subject": "racing gloves",
+    "variant": "cobalt with cream checks"
+  },
+  {
+    "id": "gear-14-0",
+    "category": "gear",
+    "subject": "scooter leg shield",
+    "variant": "indigo and white stripes"
+  },
+  {
+    "id": "gear-14-1",
+    "category": "gear",
+    "subject": "scooter leg shield",
+    "variant": "ochre and dark teak"
+  },
+  {
+    "id": "gear-14-2",
+    "category": "gear",
+    "subject": "scooter leg shield",
+    "variant": "turquoise with red piping"
+  },
+  {
+    "id": "gear-14-3",
+    "category": "gear",
+    "subject": "scooter leg shield",
+    "variant": "matte terracotta and ivory"
+  },
+  {
+    "id": "gear-14-4",
+    "category": "gear",
+    "subject": "scooter leg shield",
+    "variant": "jade and gold"
+  },
+  {
+    "id": "gear-14-5",
+    "category": "gear",
+    "subject": "scooter leg shield",
+    "variant": "charcoal with citrus trim"
+  },
+  {
+    "id": "gear-14-6",
+    "category": "gear",
+    "subject": "scooter leg shield",
+    "variant": "rose and plum"
+  },
+  {
+    "id": "gear-14-7",
+    "category": "gear",
+    "subject": "scooter leg shield",
+    "variant": "cobalt with cream checks"
+  },
+  {
+    "id": "gear-15-0",
+    "category": "gear",
+    "subject": "hatchback body kit",
+    "variant": "indigo and white stripes"
+  },
+  {
+    "id": "gear-15-1",
+    "category": "gear",
+    "subject": "hatchback body kit",
+    "variant": "ochre and dark teak"
+  },
+  {
+    "id": "gear-15-2",
+    "category": "gear",
+    "subject": "hatchback body kit",
+    "variant": "turquoise with red piping"
+  },
+  {
+    "id": "gear-15-3",
+    "category": "gear",
+    "subject": "hatchback body kit",
+    "variant": "matte terracotta and ivory"
+  },
+  {
+    "id": "gear-15-4",
+    "category": "gear",
+    "subject": "hatchback body kit",
+    "variant": "jade and gold"
+  },
+  {
+    "id": "gear-15-5",
+    "category": "gear",
+    "subject": "hatchback body kit",
+    "variant": "charcoal with citrus trim"
+  },
+  {
+    "id": "gear-15-6",
+    "category": "gear",
+    "subject": "hatchback body kit",
+    "variant": "rose and plum"
+  },
+  {
+    "id": "gear-15-7",
+    "category": "gear",
+    "subject": "hatchback body kit",
+    "variant": "cobalt with cream checks"
+  },
+  {
+    "id": "gear-16-0",
+    "category": "gear",
+    "subject": "lightweight rain jacket outfit",
+    "variant": "indigo and white stripes"
+  },
+  {
+    "id": "gear-16-1",
+    "category": "gear",
+    "subject": "lightweight rain jacket outfit",
+    "variant": "ochre and dark teak"
+  },
+  {
+    "id": "gear-16-2",
+    "category": "gear",
+    "subject": "lightweight rain jacket outfit",
+    "variant": "turquoise with red piping"
+  },
+  {
+    "id": "gear-16-3",
+    "category": "gear",
+    "subject": "lightweight rain jacket outfit",
+    "variant": "matte terracotta and ivory"
+  },
+  {
+    "id": "gear-16-4",
+    "category": "gear",
+    "subject": "lightweight rain jacket outfit",
+    "variant": "jade and gold"
+  },
+  {
+    "id": "gear-16-5",
+    "category": "gear",
+    "subject": "lightweight rain jacket outfit",
+    "variant": "charcoal with citrus trim"
+  },
+  {
+    "id": "gear-16-6",
+    "category": "gear",
+    "subject": "lightweight rain jacket outfit",
+    "variant": "rose and plum"
+  },
+  {
+    "id": "gear-16-7",
+    "category": "gear",
+    "subject": "lightweight rain jacket outfit",
+    "variant": "cobalt with cream checks"
+  },
+  {
+    "id": "gear-17-0",
+    "category": "gear",
+    "subject": "campus casual outfit",
+    "variant": "indigo and white stripes"
+  },
+  {
+    "id": "gear-17-1",
+    "category": "gear",
+    "subject": "campus casual outfit",
+    "variant": "ochre and dark teak"
+  },
+  {
+    "id": "gear-17-2",
+    "category": "gear",
+    "subject": "campus casual outfit",
+    "variant": "turquoise with red piping"
+  },
+  {
+    "id": "gear-17-3",
+    "category": "gear",
+    "subject": "campus casual outfit",
+    "variant": "matte terracotta and ivory"
+  },
+  {
+    "id": "gear-17-4",
+    "category": "gear",
+    "subject": "campus casual outfit",
+    "variant": "jade and gold"
+  },
+  {
+    "id": "gear-17-5",
+    "category": "gear",
+    "subject": "campus casual outfit",
+    "variant": "charcoal with citrus trim"
+  },
+  {
+    "id": "gear-17-6",
+    "category": "gear",
+    "subject": "campus casual outfit",
+    "variant": "rose and plum"
+  },
+  {
+    "id": "gear-17-7",
+    "category": "gear",
+    "subject": "campus casual outfit",
+    "variant": "cobalt with cream checks"
+  },
+  {
+    "id": "gear-18-0",
+    "category": "gear",
+    "subject": "street market vendor outfit",
+    "variant": "indigo and white stripes"
+  },
+  {
+    "id": "gear-18-1",
+    "category": "gear",
+    "subject": "street market vendor outfit",
+    "variant": "ochre and dark teak"
+  },
+  {
+    "id": "gear-18-2",
+    "category": "gear",
+    "subject": "street market vendor outfit",
+    "variant": "turquoise with red piping"
+  },
+  {
+    "id": "gear-18-3",
+    "category": "gear",
+    "subject": "street market vendor outfit",
+    "variant": "matte terracotta and ivory"
+  },
+  {
+    "id": "gear-18-4",
+    "category": "gear",
+    "subject": "street market vendor outfit",
+    "variant": "jade and gold"
+  },
+  {
+    "id": "gear-18-5",
+    "category": "gear",
+    "subject": "street market vendor outfit",
+    "variant": "charcoal with citrus trim"
+  },
+  {
+    "id": "gear-18-6",
+    "category": "gear",
+    "subject": "street market vendor outfit",
+    "variant": "rose and plum"
+  },
+  {
+    "id": "gear-18-7",
+    "category": "gear",
+    "subject": "street market vendor outfit",
+    "variant": "cobalt with cream checks"
+  },
+  {
+    "id": "gear-19-0",
+    "category": "gear",
+    "subject": "linen summer outfit",
+    "variant": "indigo and white stripes"
+  },
+  {
+    "id": "gear-19-1",
+    "category": "gear",
+    "subject": "linen summer outfit",
+    "variant": "ochre and dark teak"
+  },
+  {
+    "id": "gear-19-2",
+    "category": "gear",
+    "subject": "linen summer outfit",
+    "variant": "turquoise with red piping"
+  },
+  {
+    "id": "gear-19-3",
+    "category": "gear",
+    "subject": "linen summer outfit",
+    "variant": "matte terracotta and ivory"
+  },
+  {
+    "id": "gear-19-4",
+    "category": "gear",
+    "subject": "linen summer outfit",
+    "variant": "jade and gold"
+  },
+  {
+    "id": "gear-19-5",
+    "category": "gear",
+    "subject": "linen summer outfit",
+    "variant": "charcoal with citrus trim"
+  },
+  {
+    "id": "gear-19-6",
+    "category": "gear",
+    "subject": "linen summer outfit",
+    "variant": "rose and plum"
+  },
+  {
+    "id": "gear-19-7",
+    "category": "gear",
+    "subject": "linen summer outfit",
+    "variant": "cobalt with cream checks"
+  },
+  {
+    "id": "gear-20-0",
+    "category": "gear",
+    "subject": "cycling outfit",
+    "variant": "indigo and white stripes"
+  },
+  {
+    "id": "gear-20-1",
+    "category": "gear",
+    "subject": "cycling outfit",
+    "variant": "ochre and dark teak"
+  },
+  {
+    "id": "gear-20-2",
+    "category": "gear",
+    "subject": "cycling outfit",
+    "variant": "turquoise with red piping"
+  },
+  {
+    "id": "gear-20-3",
+    "category": "gear",
+    "subject": "cycling outfit",
+    "variant": "matte terracotta and ivory"
+  },
+  {
+    "id": "gear-20-4",
+    "category": "gear",
+    "subject": "cycling outfit",
+    "variant": "jade and gold"
+  },
+  {
+    "id": "gear-20-5",
+    "category": "gear",
+    "subject": "cycling outfit",
+    "variant": "charcoal with citrus trim"
+  },
+  {
+    "id": "gear-20-6",
+    "category": "gear",
+    "subject": "cycling outfit",
+    "variant": "rose and plum"
+  },
+  {
+    "id": "gear-20-7",
+    "category": "gear",
+    "subject": "cycling outfit",
+    "variant": "cobalt with cream checks"
+  },
+  {
+    "id": "gear-21-0",
+    "category": "gear",
+    "subject": "night courier outfit",
+    "variant": "indigo and white stripes"
+  },
+  {
+    "id": "gear-21-1",
+    "category": "gear",
+    "subject": "night courier outfit",
+    "variant": "ochre and dark teak"
+  },
+  {
+    "id": "gear-21-2",
+    "category": "gear",
+    "subject": "night courier outfit",
+    "variant": "turquoise with red piping"
+  },
+  {
+    "id": "gear-21-3",
+    "category": "gear",
+    "subject": "night courier outfit",
+    "variant": "matte terracotta and ivory"
+  },
+  {
+    "id": "gear-21-4",
+    "category": "gear",
+    "subject": "night courier outfit",
+    "variant": "jade and gold"
+  },
+  {
+    "id": "gear-21-5",
+    "category": "gear",
+    "subject": "night courier outfit",
+    "variant": "charcoal with citrus trim"
+  },
+  {
+    "id": "gear-21-6",
+    "category": "gear",
+    "subject": "night courier outfit",
+    "variant": "rose and plum"
+  },
+  {
+    "id": "gear-21-7",
+    "category": "gear",
+    "subject": "night courier outfit",
+    "variant": "cobalt with cream checks"
+  },
+  {
+    "id": "gear-22-0",
+    "category": "gear",
+    "subject": "festival outfit",
+    "variant": "indigo and white stripes"
+  },
+  {
+    "id": "gear-22-1",
+    "category": "gear",
+    "subject": "festival outfit",
+    "variant": "ochre and dark teak"
+  },
+  {
+    "id": "gear-22-2",
+    "category": "gear",
+    "subject": "festival outfit",
+    "variant": "turquoise with red piping"
+  },
+  {
+    "id": "gear-22-3",
+    "category": "gear",
+    "subject": "festival outfit",
+    "variant": "matte terracotta and ivory"
+  },
+  {
+    "id": "gear-22-4",
+    "category": "gear",
+    "subject": "festival outfit",
+    "variant": "jade and gold"
+  },
+  {
+    "id": "gear-22-5",
+    "category": "gear",
+    "subject": "festival outfit",
+    "variant": "charcoal with citrus trim"
+  },
+  {
+    "id": "gear-22-6",
+    "category": "gear",
+    "subject": "festival outfit",
+    "variant": "rose and plum"
+  },
+  {
+    "id": "gear-22-7",
+    "category": "gear",
+    "subject": "festival outfit",
+    "variant": "cobalt with cream checks"
+  },
+  {
+    "id": "gear-23-0",
+    "category": "gear",
+    "subject": "coffee shop shift outfit",
+    "variant": "indigo and white stripes"
+  },
+  {
+    "id": "gear-23-1",
+    "category": "gear",
+    "subject": "coffee shop shift outfit",
+    "variant": "ochre and dark teak"
+  },
+  {
+    "id": "gear-23-2",
+    "category": "gear",
+    "subject": "coffee shop shift outfit",
+    "variant": "turquoise with red piping"
+  },
+  {
+    "id": "gear-23-3",
+    "category": "gear",
+    "subject": "coffee shop shift outfit",
+    "variant": "matte terracotta and ivory"
+  },
+  {
+    "id": "gear-23-4",
+    "category": "gear",
+    "subject": "coffee shop shift outfit",
+    "variant": "jade and gold"
+  },
+  {
+    "id": "gear-23-5",
+    "category": "gear",
+    "subject": "coffee shop shift outfit",
+    "variant": "charcoal with citrus trim"
+  },
+  {
+    "id": "gear-23-6",
+    "category": "gear",
+    "subject": "coffee shop shift outfit",
+    "variant": "rose and plum"
+  },
+  {
+    "id": "gear-23-7",
+    "category": "gear",
+    "subject": "coffee shop shift outfit",
+    "variant": "cobalt with cream checks"
+  },
+  {
+    "id": "gear-24-0",
+    "category": "gear",
+    "subject": "mechanic outfit",
+    "variant": "indigo and white stripes"
+  },
+  {
+    "id": "gear-24-1",
+    "category": "gear",
+    "subject": "mechanic outfit",
+    "variant": "ochre and dark teak"
+  },
+  {
+    "id": "gear-24-2",
+    "category": "gear",
+    "subject": "mechanic outfit",
+    "variant": "turquoise with red piping"
+  },
+  {
+    "id": "gear-24-3",
+    "category": "gear",
+    "subject": "mechanic outfit",
+    "variant": "matte terracotta and ivory"
+  },
+  {
+    "id": "gear-24-4",
+    "category": "gear",
+    "subject": "mechanic outfit",
+    "variant": "jade and gold"
+  },
+  {
+    "id": "gear-24-5",
+    "category": "gear",
+    "subject": "mechanic outfit",
+    "variant": "charcoal with citrus trim"
+  },
+  {
+    "id": "gear-24-6",
+    "category": "gear",
+    "subject": "mechanic outfit",
+    "variant": "rose and plum"
+  },
+  {
+    "id": "gear-24-7",
+    "category": "gear",
+    "subject": "mechanic outfit",
+    "variant": "cobalt with cream checks"
+  }
+]

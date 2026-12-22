@@ -1,0 +1,2602 @@
+[
+  {
+    "id": "paint-00-0",
+    "family": "jasmine petals",
+    "vehicle": "step-through scooter",
+    "name": {
+      "th": "กลีบมะลิรับอรุณ",
+      "en": "Dawn Jasmine"
+    },
+    "base": "#182A53",
+    "stripe": "#FFF4DF",
+    "flash": "#FFB84D",
+    "detail": "Jasmine petals sweep across the step-through scooter's side panels."
+  },
+  {
+    "id": "paint-00-1",
+    "family": "jasmine petals",
+    "vehicle": "motorbike",
+    "name": {
+      "th": "มะลิจันทรา",
+      "en": "Moon Jasmine"
+    },
+    "base": "#29213F",
+    "stripe": "#F4F1FF",
+    "flash": "#F2C94C",
+    "detail": "Crescent-shaped jasmine petals curl around the motorbike's tank."
+  },
+  {
+    "id": "paint-00-2",
+    "family": "jasmine petals",
+    "vehicle": "songthaew",
+    "name": {
+      "th": "มะลิแห่เมือง",
+      "en": "Jasmine Parade"
+    },
+    "base": "#A32135",
+    "stripe": "#FFF8E7",
+    "flash": "#36D7B7",
+    "detail": "Layered jasmine petals race along the songthaew's flanks."
+  },
+  {
+    "id": "paint-00-3",
+    "family": "jasmine petals",
+    "vehicle": "tuk tuk",
+    "name": {
+      "th": "มะลิหมุนลม",
+      "en": "Jasmine Whirl"
+    },
+    "base": "#075E68",
+    "stripe": "#FFFFFF",
+    "flash": "#FF783F",
+    "detail": "Spiraling jasmine petals wrap around the tuk tuk's canopy."
+  },
+  {
+    "id": "paint-00-4",
+    "family": "jasmine petals",
+    "vehicle": "hatchback",
+    "name": {
+      "th": "มะลิฝนแรก",
+      "en": "First Rain Jasmine"
+    },
+    "base": "#244D55",
+    "stripe": "#F3FFF9",
+    "flash": "#FFCF5C",
+    "detail": "Raindrop-shaped jasmine petals scatter over the hatchback's roof."
+  },
+  {
+    "id": "paint-00-5",
+    "family": "jasmine petals",
+    "vehicle": "pickup truck",
+    "name": {
+      "th": "มะลิภูผา",
+      "en": "Mountain Jasmine"
+    },
+    "base": "#4B5942",
+    "stripe": "#FFF9E8",
+    "flash": "#E86A42",
+    "detail": "Angular jasmine petals climb the pickup truck's bed sides."
+  },
+  {
+    "id": "paint-00-6",
+    "family": "jasmine petals",
+    "vehicle": "campus shuttle",
+    "name": {
+      "th": "มะลิร่มไม้",
+      "en": "Canopy Jasmine"
+    },
+    "base": "#174936",
+    "stripe": "#F9FFF0",
+    "flash": "#FFB5CE",
+    "detail": "Overlapping jasmine petals shade the campus shuttle's lower panels."
+  },
+  {
+    "id": "paint-00-7",
+    "family": "jasmine petals",
+    "vehicle": "delivery van",
+    "name": {
+      "th": "มะลิสายลม",
+      "en": "Jasmine Breeze"
+    },
+    "base": "#263E70",
+    "stripe": "#FFFFFF",
+    "flash": "#F58F29",
+    "detail": "Trailing jasmine petals stream across the delivery van's sides."
+  },
+  {
+    "id": "paint-00-8",
+    "family": "jasmine petals",
+    "vehicle": "bicycle",
+    "name": {
+      "th": "มะลิหยาดน้ำค้าง",
+      "en": "Dew Jasmine"
+    },
+    "base": "#583C68",
+    "stripe": "#FAFFF5",
+    "flash": "#5CE1D2",
+    "detail": "Tiny jasmine petals circle the bicycle's frame tubes."
+  },
+  {
+    "id": "paint-00-9",
+    "family": "jasmine petals",
+    "vehicle": "sedan",
+    "name": {
+      "th": "มะลียามเย็น",
+      "en": "Dusk Jasmine"
+    },
+    "base": "#522D3B",
+    "stripe": "#FFF1E5",
+    "flash": "#72D4E8",
+    "detail": "Slender jasmine petals arc across the sedan's hood."
+  },
+  {
+    "id": "paint-01-0",
+    "family": "folded origami bird",
+    "vehicle": "step-through scooter",
+    "name": {
+      "th": "นกกระจอกพับ",
+      "en": "Folded Sparrow"
+    },
+    "base": "#15324A",
+    "stripe": "#F7C948",
+    "flash": "#F05D5E",
+    "detail": "Scooter with angular sparrow wings sweeping across side panels."
+  },
+  {
+    "id": "paint-01-1",
+    "family": "folded origami bird",
+    "vehicle": "motorbike",
+    "name": {
+      "th": "เหยี่ยวพับ",
+      "en": "Folded Hawk"
+    },
+    "base": "#F2E9D8",
+    "stripe": "#B83B3B",
+    "flash": "#183A37",
+    "detail": "Motorbike with sharp hawk silhouettes diving along the fairing."
+  },
+  {
+    "id": "paint-01-2",
+    "family": "folded origami bird",
+    "vehicle": "songthaew",
+    "name": {
+      "th": "นกยูงพับ",
+      "en": "Folded Peacock"
+    },
+    "base": "#104E45",
+    "stripe": "#F4C542",
+    "flash": "#8E5AC8",
+    "detail": "Songthaew with geometric peacock tail fans across its flanks."
+  },
+  {
+    "id": "paint-01-3",
+    "family": "folded origami bird",
+    "vehicle": "tuk tuk",
+    "name": {
+      "th": "นกแอ่นพับ",
+      "en": "Folded Swift"
+    },
+    "base": "#462255",
+    "stripe": "#F6F4E6",
+    "flash": "#F28F3B",
+    "detail": "Tuk tuk with swift wings folding around the canopy."
+  },
+  {
+    "id": "paint-01-4",
+    "family": "folded origami bird",
+    "vehicle": "hatchback",
+    "name": {
+      "th": "นกกระเต็นพับ",
+      "en": "Folded Kingfisher"
+    },
+    "base": "#006D77",
+    "stripe": "#FFB15C",
+    "flash": "#F5F5F0",
+    "detail": "Hatchback with faceted kingfisher beak and layered wing shapes."
+  },
+  {
+    "id": "paint-01-5",
+    "family": "folded origami bird",
+    "vehicle": "pickup truck",
+    "name": {
+      "th": "นกเงือกพับ",
+      "en": "Folded Hornbill"
+    },
+    "base": "#242424",
+    "stripe": "#F4EBD0",
+    "flash": "#E87A41",
+    "detail": "Pickup truck with hornbill profiles spanning doors and bed."
+  },
+  {
+    "id": "paint-01-6",
+    "family": "folded origami bird",
+    "vehicle": "campus shuttle",
+    "name": {
+      "th": "นกกระยางพับ",
+      "en": "Folded Egret"
+    },
+    "base": "#D9EDF2",
+    "stripe": "#315B45",
+    "flash": "#E69F35",
+    "detail": "Campus shuttle with soaring egret folds across both sides."
+  },
+  {
+    "id": "paint-01-7",
+    "family": "folded origami bird",
+    "vehicle": "delivery van",
+    "name": {
+      "th": "นกปรอดพับ",
+      "en": "Folded Bulbul"
+    },
+    "base": "#E8DCC5",
+    "stripe": "#7A2E38",
+    "flash": "#3D6B35",
+    "detail": "Delivery van with clustered bulbul wings in staggered triangles."
+  },
+  {
+    "id": "paint-01-8",
+    "family": "folded origami bird",
+    "vehicle": "bicycle",
+    "name": {
+      "th": "นกนางแอ่นพับ",
+      "en": "Folded Swallow"
+    },
+    "base": "#25316D",
+    "stripe": "#F2F0DE",
+    "flash": "#E95252",
+    "detail": "Bicycle with forked swallow tails flowing along the frame."
+  },
+  {
+    "id": "paint-01-9",
+    "family": "folded origami bird",
+    "vehicle": "sedan",
+    "name": {
+      "th": "นกกระเรียนพับ",
+      "en": "Folded Crane"
+    },
+    "base": "#812D38",
+    "stripe": "#E6D8B8",
+    "flash": "#2D7770",
+    "detail": "Sedan with long crane wings folding over the roof."
+  },
+  {
+    "id": "paint-02-0",
+    "family": "mountain contour lines",
+    "vehicle": "step-through scooter",
+    "name": {
+      "th": "สันดอยรุ่งอรุณ",
+      "en": "Dawn Ridge"
+    },
+    "base": "#203A43",
+    "stripe": "#F6C85F",
+    "flash": "#F28F6B",
+    "detail": "Flowing ridge contours sweep beneath the scooter seat."
+  },
+  {
+    "id": "paint-02-1",
+    "family": "mountain contour lines",
+    "vehicle": "motorbike",
+    "name": {
+      "th": "เงาดอยอินทนนท์",
+      "en": "Inthanon Shadow"
+    },
+    "base": "#171D35",
+    "stripe": "#58D6C7",
+    "flash": "#F5F0DF",
+    "detail": "Sharp summit contours race along the fuel tank."
+  },
+  {
+    "id": "paint-02-2",
+    "family": "mountain contour lines",
+    "vehicle": "songthaew",
+    "name": {
+      "th": "ทางโค้งแม่ริม",
+      "en": "Mae Rim Bend"
+    },
+    "base": "#8C2633",
+    "stripe": "#F7E7CE",
+    "flash": "#2A9D8F",
+    "detail": "Layered hillside contours wrap around the passenger cabin."
+  },
+  {
+    "id": "paint-02-3",
+    "family": "mountain contour lines",
+    "vehicle": "tuk tuk",
+    "name": {
+      "th": "ลมดอยสุเทพ",
+      "en": "Suthep Wind"
+    },
+    "base": "#264653",
+    "stripe": "#E9C46A",
+    "flash": "#E76F51",
+    "detail": "Windlike contour arcs curl around the tuk tuk canopy."
+  },
+  {
+    "id": "paint-02-4",
+    "family": "mountain contour lines",
+    "vehicle": "hatchback",
+    "name": {
+      "th": "หมอกแม่กำปอง",
+      "en": "Mae Kampong Mist"
+    },
+    "base": "#DCE8E4",
+    "stripe": "#426B69",
+    "flash": "#D85A40",
+    "detail": "Soft contour bands rise from the wheel arches."
+  },
+  {
+    "id": "paint-02-5",
+    "family": "mountain contour lines",
+    "vehicle": "pickup truck",
+    "name": {
+      "th": "สันผาห้วยน้ำดัง",
+      "en": "Huai Nam Dang Crest"
+    },
+    "base": "#3A4937",
+    "stripe": "#E3B448",
+    "flash": "#F2EEE3",
+    "detail": "Bold ridgelines climb diagonally across the truck bed."
+  },
+  {
+    "id": "paint-02-6",
+    "family": "mountain contour lines",
+    "vehicle": "campus shuttle",
+    "name": {
+      "th": "ทางดอยสีคราม",
+      "en": "Indigo Mountain Route"
+    },
+    "base": "#253A70",
+    "stripe": "#F0DFAF",
+    "flash": "#EF8354",
+    "detail": "Evenly spaced contours span the shuttle sides."
+  },
+  {
+    "id": "paint-02-7",
+    "family": "mountain contour lines",
+    "vehicle": "delivery van",
+    "name": {
+      "th": "หุบเขาใบชา",
+      "en": "Tea Valley"
+    },
+    "base": "#E8DCC4",
+    "stripe": "#36745B",
+    "flash": "#B74835",
+    "detail": "Nested valley contours fan across the van panels."
+  },
+  {
+    "id": "paint-02-8",
+    "family": "mountain contour lines",
+    "vehicle": "bicycle",
+    "name": {
+      "th": "เส้นสันดอย",
+      "en": "Ridge Trace"
+    },
+    "base": "#F4B942",
+    "stripe": "#233D4D",
+    "flash": "#D94F4F",
+    "detail": "Fine topographic loops follow the bicycle frame tubes."
+  },
+  {
+    "id": "paint-02-9",
+    "family": "mountain contour lines",
+    "vehicle": "sedan",
+    "name": {
+      "th": "ดอยดาวยามค่ำ",
+      "en": "Doi Tao Twilight"
+    },
+    "base": "#302544",
+    "stripe": "#C5A3D5",
+    "flash": "#F5C96A",
+    "detail": "Twin contour streams taper toward the sedan tail."
+  },
+  {
+    "id": "paint-03-0",
+    "family": "monsoon drops",
+    "vehicle": "step-through scooter",
+    "name": {
+      "th": "หยดฝนลัดซอย",
+      "en": "Alley Raindrop"
+    },
+    "base": "#123B5D",
+    "stripe": "#F9D74E",
+    "flash": "#F7F5E8",
+    "detail": "Droplets sweep along the leg shield; no lettering."
+  },
+  {
+    "id": "paint-03-1",
+    "family": "monsoon drops",
+    "vehicle": "motorbike",
+    "name": {
+      "th": "สายฟ้าเหนือดอย",
+      "en": "Mountain Lightning"
+    },
+    "base": "#251D42",
+    "stripe": "#69F0C4",
+    "flash": "#FF765E",
+    "detail": "Jagged bolts cross the tank and tail; no lettering."
+  },
+  {
+    "id": "paint-03-2",
+    "family": "monsoon drops",
+    "vehicle": "songthaew",
+    "name": {
+      "th": "สายฝนสองแถว",
+      "en": "Rainline Songthaew"
+    },
+    "base": "#A52232",
+    "stripe": "#E7F4EE",
+    "flash": "#F6B73C",
+    "detail": "Slanted rain bands wrap the passenger canopy; no lettering."
+  },
+  {
+    "id": "paint-03-3",
+    "family": "monsoon drops",
+    "vehicle": "tuk tuk",
+    "name": {
+      "th": "ละอองฟ้าตุ๊กตุ๊ก",
+      "en": "Tuk-Tuk Sky Spray"
+    },
+    "base": "#007C83",
+    "stripe": "#FFCE45",
+    "flash": "#EF547B",
+    "detail": "Radiating splashes frame the canopy edges; no lettering."
+  },
+  {
+    "id": "paint-03-4",
+    "family": "monsoon drops",
+    "vehicle": "hatchback",
+    "name": {
+      "th": "วนฝนคูเมือง",
+      "en": "Moat Rain Swirl"
+    },
+    "base": "#EAE4D4",
+    "stripe": "#2659A3",
+    "flash": "#E65B38",
+    "detail": "Circular ripples sweep across doors and roof; no lettering."
+  },
+  {
+    "id": "paint-03-5",
+    "family": "monsoon drops",
+    "vehicle": "pickup truck",
+    "name": {
+      "th": "ธารฝนทางดิน",
+      "en": "Rainstream Trail"
+    },
+    "base": "#394B2F",
+    "stripe": "#F4A548",
+    "flash": "#BCE6E1",
+    "detail": "Forked streams run from hood to bed; no lettering."
+  },
+  {
+    "id": "paint-03-6",
+    "family": "monsoon drops",
+    "vehicle": "campus shuttle",
+    "name": {
+      "th": "เมฆผ่านร่มไม้",
+      "en": "Clouds Through Trees"
+    },
+    "base": "#D6E8D1",
+    "stripe": "#34596B",
+    "flash": "#F18B55",
+    "detail": "Cloud arcs weave between leaf silhouettes; no lettering."
+  },
+  {
+    "id": "paint-03-7",
+    "family": "monsoon drops",
+    "vehicle": "delivery van",
+    "name": {
+      "th": "คลื่นส่งฝน",
+      "en": "Rainwave Courier"
+    },
+    "base": "#283D72",
+    "stripe": "#FFDF69",
+    "flash": "#64D4D0",
+    "detail": "Broad waves roll across the cargo panels; no lettering."
+  },
+  {
+    "id": "paint-03-8",
+    "family": "monsoon drops",
+    "vehicle": "bicycle",
+    "name": {
+      "th": "หยดน้ำปั่นวน",
+      "en": "Spinning Droplets"
+    },
+    "base": "#F16D54",
+    "stripe": "#1C4C57",
+    "flash": "#F6ECCD",
+    "detail": "Tiny droplets spiral around the frame tubes; no lettering."
+  },
+  {
+    "id": "paint-03-9",
+    "family": "monsoon drops",
+    "vehicle": "sedan",
+    "name": {
+      "th": "ม่านฝนยามค่ำ",
+      "en": "Evening Rain Curtain"
+    },
+    "base": "#34313B",
+    "stripe": "#8DCCED",
+    "flash": "#F2A8C1",
+    "detail": "Fine diagonal streaks fade toward the rear; no lettering."
+  },
+  {
+    "id": "paint-04-0",
+    "family": "cassette tape loops",
+    "vehicle": "step-through scooter",
+    "name": {
+      "th": "วนเมืองเหนือ",
+      "en": "Northern Loop"
+    },
+    "base": "#152A52",
+    "stripe": "#FFD447",
+    "flash": "#F05A47",
+    "detail": "Cassette reels circle the side panels; ribbon curls around fenders."
+  },
+  {
+    "id": "paint-04-1",
+    "family": "cassette tape loops",
+    "vehicle": "motorbike",
+    "name": {
+      "th": "เทปสายหมอก",
+      "en": "Mist Tape"
+    },
+    "base": "#E8F1EF",
+    "stripe": "#293E68",
+    "flash": "#E85D3F",
+    "detail": "Twin reels stretch into sharp mountain-shaped streaks."
+  },
+  {
+    "id": "paint-04-2",
+    "family": "cassette tape loops",
+    "vehicle": "songthaew",
+    "name": {
+      "th": "จังหวะรถแดง",
+      "en": "Red Ride Rhythm"
+    },
+    "base": "#A71930",
+    "stripe": "#F8E6BC",
+    "flash": "#183D4B",
+    "detail": "Oversized reels anchor a continuous ribbon along both sides."
+  },
+  {
+    "id": "paint-04-3",
+    "family": "cassette tape loops",
+    "vehicle": "tuk tuk",
+    "name": {
+      "th": "ล้อเทปสามล้อ",
+      "en": "Three-Wheel Reel"
+    },
+    "base": "#006B69",
+    "stripe": "#FFD65A",
+    "flash": "#E84B64",
+    "detail": "Playful reels flank a ribbon zigzagging beneath the canopy."
+  },
+  {
+    "id": "paint-04-4",
+    "family": "cassette tape loops",
+    "vehicle": "hatchback",
+    "name": {
+      "th": "ม้วนม่วง",
+      "en": "Violet Rewind"
+    },
+    "base": "#49246B",
+    "stripe": "#B9F3DA",
+    "flash": "#FFB347",
+    "detail": "Angular cassette windows frame a ribbon sweeping over the roof."
+  },
+  {
+    "id": "paint-04-5",
+    "family": "cassette tape loops",
+    "vehicle": "pickup truck",
+    "name": {
+      "th": "เทปทางดอย",
+      "en": "Highland Tape"
+    },
+    "base": "#233B2C",
+    "stripe": "#F2D49B",
+    "flash": "#E76F51",
+    "detail": "Broad reels meet a ribbon tracing ridgelines across the bed."
+  },
+  {
+    "id": "paint-04-6",
+    "family": "cassette tape loops",
+    "vehicle": "campus shuttle",
+    "name": {
+      "th": "เทปทอฝัน",
+      "en": "Dreamweave Tape"
+    },
+    "base": "#EFE6D2",
+    "stripe": "#3652A3",
+    "flash": "#ED6C4E",
+    "detail": "Interlaced ribbons connect paired reels along the passenger compartment."
+  },
+  {
+    "id": "paint-04-7",
+    "family": "cassette tape loops",
+    "vehicle": "delivery van",
+    "name": {
+      "th": "ส่งต่อจังหวะ",
+      "en": "Rhythm Relay"
+    },
+    "base": "#164C63",
+    "stripe": "#F6D55C",
+    "flash": "#F07C82",
+    "detail": "Offset reels send looping ribbons across the cargo doors."
+  },
+  {
+    "id": "paint-04-8",
+    "family": "cassette tape loops",
+    "vehicle": "bicycle",
+    "name": {
+      "th": "ม้วนลม",
+      "en": "Wind Reel"
+    },
+    "base": "#F4C9D8",
+    "stripe": "#26483E",
+    "flash": "#D6542C",
+    "detail": "Small reels adorn wheel covers; thin ribbons spiral along tubes."
+  },
+  {
+    "id": "paint-04-9",
+    "family": "cassette tape loops",
+    "vehicle": "sedan",
+    "name": {
+      "th": "คืนเทปดาว",
+      "en": "Star Tape Night"
+    },
+    "base": "#161C35",
+    "stripe": "#C7DBED",
+    "flash": "#F4A340",
+    "detail": "A star-speckled ribbon links reels across hood and trunk."
+  },
+  {
+    "id": "paint-05-0",
+    "family": "woven diamond patterns",
+    "vehicle": "step-through scooter",
+    "name": {
+      "th": "เพชรดอย",
+      "en": "Mountain Diamond"
+    },
+    "base": "#14213D",
+    "stripe": "#FCA311",
+    "flash": "#FFFFFF",
+    "detail": "Step-through scooter: stepped woven diamonds; no lettering."
+  },
+  {
+    "id": "paint-05-1",
+    "family": "woven diamond patterns",
+    "vehicle": "motorbike",
+    "name": {
+      "th": "เพชรสายฟ้า",
+      "en": "Lightning Diamond"
+    },
+    "base": "#210B2C",
+    "stripe": "#00E5FF",
+    "flash": "#FFED4A",
+    "detail": "Motorbike: lightning-cut woven diamonds; no lettering."
+  },
+  {
+    "id": "paint-05-2",
+    "family": "woven diamond patterns",
+    "vehicle": "songthaew",
+    "name": {
+      "th": "เพชรปิง",
+      "en": "Ping Diamond"
+    },
+    "base": "#073B3A",
+    "stripe": "#F4F1DE",
+    "flash": "#EF476F",
+    "detail": "Songthaew: river-wave woven diamonds; no lettering."
+  },
+  {
+    "id": "paint-05-3",
+    "family": "woven diamond patterns",
+    "vehicle": "tuk tuk",
+    "name": {
+      "th": "เพชรสามล้อ",
+      "en": "Three-Wheel Diamond"
+    },
+    "base": "#8B1E3F",
+    "stripe": "#FFE66D",
+    "flash": "#00D9C0",
+    "detail": "Tuk tuk: radiating woven diamonds; no lettering."
+  },
+  {
+    "id": "paint-05-4",
+    "family": "woven diamond patterns",
+    "vehicle": "hatchback",
+    "name": {
+      "th": "เพชรใบชา",
+      "en": "Tea Leaf Diamond"
+    },
+    "base": "#173F35",
+    "stripe": "#D9ED92",
+    "flash": "#FF6B35",
+    "detail": "Hatchback: leaf-shaped woven diamonds; no lettering."
+  },
+  {
+    "id": "paint-05-5",
+    "family": "woven diamond patterns",
+    "vehicle": "pickup truck",
+    "name": {
+      "th": "เพชรทางฝุ่น",
+      "en": "Dust Trail Diamond"
+    },
+    "base": "#523A28",
+    "stripe": "#F6D8AE",
+    "flash": "#00B4D8",
+    "detail": "Pickup truck: staggered trail-woven diamonds; no lettering."
+  },
+  {
+    "id": "paint-05-6",
+    "family": "woven diamond patterns",
+    "vehicle": "campus shuttle",
+    "name": {
+      "th": "เพชรสวน",
+      "en": "Garden Diamond"
+    },
+    "base": "#243B53",
+    "stripe": "#F8F9FA",
+    "flash": "#FF9F1C",
+    "detail": "Campus shuttle: garden-grid woven diamonds; no lettering."
+  },
+  {
+    "id": "paint-05-7",
+    "family": "woven diamond patterns",
+    "vehicle": "delivery van",
+    "name": {
+      "th": "เพชรเส้นทาง",
+      "en": "Route Diamond"
+    },
+    "base": "#3D1A4A",
+    "stripe": "#F7F052",
+    "flash": "#2EC4B6",
+    "detail": "Delivery van: interlocking route-woven diamonds; no lettering."
+  },
+  {
+    "id": "paint-05-8",
+    "family": "woven diamond patterns",
+    "vehicle": "bicycle",
+    "name": {
+      "th": "เพชรสายลม",
+      "en": "Breeze Diamond"
+    },
+    "base": "#003049",
+    "stripe": "#EAE2B7",
+    "flash": "#F77F00",
+    "detail": "Bicycle: airy ribbon-woven diamonds; no lettering."
+  },
+  {
+    "id": "paint-05-9",
+    "family": "woven diamond patterns",
+    "vehicle": "sedan",
+    "name": {
+      "th": "เพชรจันทรา",
+      "en": "Moon Diamond"
+    },
+    "base": "#1B1B2F",
+    "stripe": "#C9D6DF",
+    "flash": "#E94560",
+    "detail": "Sedan: crescent-framed woven diamonds; no lettering."
+  },
+  {
+    "id": "paint-06-0",
+    "family": "rainbow pinstripes",
+    "vehicle": "step-through scooter",
+    "name": {
+      "th": "รุ้งข้ามคูเมือง",
+      "en": "Moat Rainbow"
+    },
+    "base": "#102A43",
+    "stripe": "#FF3B30",
+    "flash": "#FFD60A",
+    "detail": "Step-through scooter; rainbow pinstripes arc over fenders. No lettering."
+  },
+  {
+    "id": "paint-06-1",
+    "family": "rainbow pinstripes",
+    "vehicle": "motorbike",
+    "name": {
+      "th": "สายฟ้าดอย",
+      "en": "Mountain Lightning"
+    },
+    "base": "#F5F3EB",
+    "stripe": "#7B2CBF",
+    "flash": "#00B4D8",
+    "detail": "Motorbike; rainbow pinstripes zigzag along the tank. No lettering."
+  },
+  {
+    "id": "paint-06-2",
+    "family": "rainbow pinstripes",
+    "vehicle": "songthaew",
+    "name": {
+      "th": "รุ้งรอบเวียง",
+      "en": "Old City Rainbow"
+    },
+    "base": "#6B0F1A",
+    "stripe": "#00D4B3",
+    "flash": "#FFD166",
+    "detail": "Songthaew; rainbow pinstripes frame the passenger canopy. No lettering."
+  },
+  {
+    "id": "paint-06-3",
+    "family": "rainbow pinstripes",
+    "vehicle": "tuk tuk",
+    "name": {
+      "th": "รุ้งสามล้อ",
+      "en": "Three-Wheel Rainbow"
+    },
+    "base": "#003049",
+    "stripe": "#FF6B35",
+    "flash": "#F7FFF7",
+    "detail": "Tuk tuk; rainbow pinstripes spiral around the nose. No lettering."
+  },
+  {
+    "id": "paint-06-4",
+    "family": "rainbow pinstripes",
+    "vehicle": "hatchback",
+    "name": {
+      "th": "รุ้งแหวกเมฆ",
+      "en": "Cloudbreak Rainbow"
+    },
+    "base": "#E8EDF2",
+    "stripe": "#D0006F",
+    "flash": "#00A878",
+    "detail": "Hatchback; rainbow pinstripes sweep diagonally across doors. No lettering."
+  },
+  {
+    "id": "paint-06-5",
+    "family": "rainbow pinstripes",
+    "vehicle": "pickup truck",
+    "name": {
+      "th": "สายรุ้งลำธาร",
+      "en": "Stream Rainbow"
+    },
+    "base": "#173F35",
+    "stripe": "#FFB703",
+    "flash": "#E63946",
+    "detail": "Pickup truck; rainbow pinstripes ripple along bed rails. No lettering."
+  },
+  {
+    "id": "paint-06-6",
+    "family": "rainbow pinstripes",
+    "vehicle": "campus shuttle",
+    "name": {
+      "th": "รุ้งในรั้ว",
+      "en": "Campus Rainbow"
+    },
+    "base": "#28213D",
+    "stripe": "#70E000",
+    "flash": "#FF5D8F",
+    "detail": "Campus shuttle; rainbow pinstripes weave beneath windows. No lettering."
+  },
+  {
+    "id": "paint-06-7",
+    "family": "rainbow pinstripes",
+    "vehicle": "delivery van",
+    "name": {
+      "th": "รุ้งส่งถึง",
+      "en": "Rainbow Delivery"
+    },
+    "base": "#FFF4D6",
+    "stripe": "#0057B8",
+    "flash": "#F15BB5",
+    "detail": "Delivery van; rainbow pinstripes form nested chevrons. No lettering."
+  },
+  {
+    "id": "paint-06-8",
+    "family": "rainbow pinstripes",
+    "vehicle": "bicycle",
+    "name": {
+      "th": "รุ้งปั่นเพลิน",
+      "en": "Rainbow Spin"
+    },
+    "base": "#161616",
+    "stripe": "#FF7F11",
+    "flash": "#38F2E6",
+    "detail": "Bicycle; rainbow pinstripes circle the frame tubes. No lettering."
+  },
+  {
+    "id": "paint-06-9",
+    "family": "rainbow pinstripes",
+    "vehicle": "sedan",
+    "name": {
+      "th": "รุ้งยามค่ำ",
+      "en": "Twilight Rainbow"
+    },
+    "base": "#34205C",
+    "stripe": "#F4E04D",
+    "flash": "#FF595E",
+    "detail": "Sedan; rainbow pinstripes taper from hood to tail. No lettering."
+  },
+  {
+    "id": "paint-07-0",
+    "family": "lake wave crests",
+    "vehicle": "step-through scooter",
+    "name": {
+      "th": "ยอดคลื่นหยก",
+      "en": "Jade Crest"
+    },
+    "base": "#083D3B",
+    "stripe": "#F5F1D0",
+    "flash": "#FF6B35",
+    "detail": "Scooter: twin crests sweep across the leg shield."
+  },
+  {
+    "id": "paint-07-1",
+    "family": "lake wave crests",
+    "vehicle": "motorbike",
+    "name": {
+      "th": "คลื่นจันทร์",
+      "en": "Moon Wave"
+    },
+    "base": "#101B40",
+    "stripe": "#F2E9C2",
+    "flash": "#FF7849",
+    "detail": "Motorbike: a crescent wave arcs over the tank."
+  },
+  {
+    "id": "paint-07-2",
+    "family": "lake wave crests",
+    "vehicle": "songthaew",
+    "name": {
+      "th": "เกลียวคราม",
+      "en": "Indigo Swirl"
+    },
+    "base": "#F5C542",
+    "stripe": "#183B73",
+    "flash": "#FFFFFF",
+    "detail": "Songthaew: rolling crests wrap around the passenger canopy."
+  },
+  {
+    "id": "paint-07-3",
+    "family": "lake wave crests",
+    "vehicle": "tuk tuk",
+    "name": {
+      "th": "ฟองรุ่งอรุณ",
+      "en": "Dawn Foam"
+    },
+    "base": "#7B2034",
+    "stripe": "#FFE7A3",
+    "flash": "#55E0CD",
+    "detail": "Tuk tuk: foamy curls fan outward from the nose."
+  },
+  {
+    "id": "paint-07-4",
+    "family": "lake wave crests",
+    "vehicle": "hatchback",
+    "name": {
+      "th": "ระลอกเงิน",
+      "en": "Silver Ripple"
+    },
+    "base": "#263238",
+    "stripe": "#E8F1F2",
+    "flash": "#FF9F1C",
+    "detail": "Hatchback: staggered crests rise toward the rear window."
+  },
+  {
+    "id": "paint-07-5",
+    "family": "lake wave crests",
+    "vehicle": "pickup truck",
+    "name": {
+      "th": "คลื่นศิลา",
+      "en": "Stone Wave"
+    },
+    "base": "#D9C6A5",
+    "stripe": "#174B57",
+    "flash": "#E54B2F",
+    "detail": "Pickup truck: jagged wave peaks cross the bed panels."
+  },
+  {
+    "id": "paint-07-6",
+    "family": "lake wave crests",
+    "vehicle": "campus shuttle",
+    "name": {
+      "th": "คลื่นใบบัว",
+      "en": "Lotus Leaf Wave"
+    },
+    "base": "#194E35",
+    "stripe": "#F8EED6",
+    "flash": "#F47C98",
+    "detail": "Campus shuttle: rounded crests overlap like lotus leaves."
+  },
+  {
+    "id": "paint-07-7",
+    "family": "lake wave crests",
+    "vehicle": "delivery van",
+    "name": {
+      "th": "สายน้ำวน",
+      "en": "Spiral Current"
+    },
+    "base": "#F4F0E6",
+    "stripe": "#164C8C",
+    "flash": "#E95D22",
+    "detail": "Delivery van: a broad spiral crest spans both sides."
+  },
+  {
+    "id": "paint-07-8",
+    "family": "lake wave crests",
+    "vehicle": "bicycle",
+    "name": {
+      "th": "ยอดคลื่นปะการัง",
+      "en": "Coral Crest"
+    },
+    "base": "#142F3D",
+    "stripe": "#FF7F6A",
+    "flash": "#F8F5DC",
+    "detail": "Bicycle: slender crest shapes flow along the frame."
+  },
+  {
+    "id": "paint-07-9",
+    "family": "lake wave crests",
+    "vehicle": "sedan",
+    "name": {
+      "th": "คลื่นราตรี",
+      "en": "Night Wave"
+    },
+    "base": "#271B43",
+    "stripe": "#BFECE8",
+    "flash": "#F6C453",
+    "detail": "Sedan: a low crest tapers along the doors."
+  },
+  {
+    "id": "paint-08-0",
+    "family": "chilli peppers",
+    "vehicle": "step-through scooter",
+    "name": {
+      "th": "พริกจี๊ด",
+      "en": "Chilli Zip"
+    },
+    "base": "#F7E7B5",
+    "stripe": "#B5121B",
+    "flash": "#176B3A",
+    "detail": "Scooter with a curled chilli tail; no lettering."
+  },
+  {
+    "id": "paint-08-1",
+    "family": "chilli peppers",
+    "vehicle": "motorbike",
+    "name": {
+      "th": "พริกสายฟ้า",
+      "en": "Lightning Chilli"
+    },
+    "base": "#171B26",
+    "stripe": "#FF4B24",
+    "flash": "#FFD438",
+    "detail": "Motorbike with jagged chilli flames; no lettering."
+  },
+  {
+    "id": "paint-08-2",
+    "family": "chilli peppers",
+    "vehicle": "songthaew",
+    "name": {
+      "th": "พริกแห่ดอย",
+      "en": "Mountain Chilli Parade"
+    },
+    "base": "#1E5B45",
+    "stripe": "#FFF3D1",
+    "flash": "#E52B32",
+    "detail": "Songthaew with a row of dancing chillies; no lettering."
+  },
+  {
+    "id": "paint-08-3",
+    "family": "chilli peppers",
+    "vehicle": "tuk tuk",
+    "name": {
+      "th": "พริกปั่นป่วน",
+      "en": "Chilli Whirl"
+    },
+    "base": "#6A2687",
+    "stripe": "#FFDF3A",
+    "flash": "#FF5733",
+    "detail": "Tuk tuk with spinning chilli spirals; no lettering."
+  },
+  {
+    "id": "paint-08-4",
+    "family": "chilli peppers",
+    "vehicle": "hatchback",
+    "name": {
+      "th": "พริกกระโดด",
+      "en": "Chilli Hop"
+    },
+    "base": "#F2F5F4",
+    "stripe": "#D51F36",
+    "flash": "#007C83",
+    "detail": "Hatchback with leaping chilli silhouettes; no lettering."
+  },
+  {
+    "id": "paint-08-5",
+    "family": "chilli peppers",
+    "vehicle": "pickup truck",
+    "name": {
+      "th": "พริกลุยฝุ่น",
+      "en": "Dust Trail Chilli"
+    },
+    "base": "#563A28",
+    "stripe": "#F4A62A",
+    "flash": "#C9E76B",
+    "detail": "Pickup truck with chilli-shaped dust trails; no lettering."
+  },
+  {
+    "id": "paint-08-6",
+    "family": "chilli peppers",
+    "vehicle": "campus shuttle",
+    "name": {
+      "th": "พริกวนเวียน",
+      "en": "Chilli Circuit"
+    },
+    "base": "#143B73",
+    "stripe": "#F7F2D0",
+    "flash": "#F06732",
+    "detail": "Campus shuttle with looping chilli vines; no lettering."
+  },
+  {
+    "id": "paint-08-7",
+    "family": "chilli peppers",
+    "vehicle": "delivery van",
+    "name": {
+      "th": "พริกส่งด่วน",
+      "en": "Chilli Dash"
+    },
+    "base": "#D9F2E6",
+    "stripe": "#A71930",
+    "flash": "#3F348B",
+    "detail": "Delivery van with stacked chilli chevrons; no lettering."
+  },
+  {
+    "id": "paint-08-8",
+    "family": "chilli peppers",
+    "vehicle": "bicycle",
+    "name": {
+      "th": "พริกล้อหมุน",
+      "en": "Chilli Wheel"
+    },
+    "base": "#F9C92E",
+    "stripe": "#243B27",
+    "flash": "#D62828",
+    "detail": "Bicycle with chilli spokes and leaf accents; no lettering."
+  },
+  {
+    "id": "paint-08-9",
+    "family": "chilli peppers",
+    "vehicle": "sedan",
+    "name": {
+      "th": "พริกดาวเหนือ",
+      "en": "Northern Star Chilli"
+    },
+    "base": "#20294A",
+    "stripe": "#EAE6D8",
+    "flash": "#EF392D",
+    "detail": "Sedan with a starburst of slender chillies; no lettering."
+  },
+  {
+    "id": "paint-09-0",
+    "family": "angular lightning",
+    "vehicle": "step-through scooter",
+    "name": {
+      "th": "สายฟ้าหยก",
+      "en": "Jade Lightning"
+    },
+    "base": "#006B5B",
+    "stripe": "#FFF1C1",
+    "flash": "#FF4D35",
+    "detail": "Forked bolts sweep sharply across the leg shield."
+  },
+  {
+    "id": "paint-09-1",
+    "family": "angular lightning",
+    "vehicle": "motorbike",
+    "name": {
+      "th": "อสนีม่วง",
+      "en": "Violet Thunderbolt"
+    },
+    "base": "#32104F",
+    "stripe": "#F8E71C",
+    "flash": "#00E5FF",
+    "detail": "Jagged streaks race from tank to tail."
+  },
+  {
+    "id": "paint-09-2",
+    "family": "angular lightning",
+    "vehicle": "songthaew",
+    "name": {
+      "th": "ฟ้าผ่าแดง",
+      "en": "Red Lightning"
+    },
+    "base": "#A51C30",
+    "stripe": "#F4F4ED",
+    "flash": "#FFB000",
+    "detail": "Layered lightning shards slash along the passenger canopy."
+  },
+  {
+    "id": "paint-09-3",
+    "family": "angular lightning",
+    "vehicle": "tuk tuk",
+    "name": {
+      "th": "ประกายเทอร์ควอยซ์",
+      "en": "Turquoise Spark"
+    },
+    "base": "#007C83",
+    "stripe": "#FF6B35",
+    "flash": "#FFFFFF",
+    "detail": "Zigzag bolts wrap around the cabin and rear panel."
+  },
+  {
+    "id": "paint-09-4",
+    "family": "angular lightning",
+    "vehicle": "hatchback",
+    "name": {
+      "th": "สายฟ้าเที่ยงคืน",
+      "en": "Midnight Lightning"
+    },
+    "base": "#101C3A",
+    "stripe": "#E8F1F2",
+    "flash": "#D5FF00",
+    "detail": "Asymmetric lightning blades cut across doors and hood."
+  },
+  {
+    "id": "paint-09-5",
+    "family": "angular lightning",
+    "vehicle": "pickup truck",
+    "name": {
+      "th": "อสนีทองแดง",
+      "en": "Copper Thunderbolt"
+    },
+    "base": "#713B2A",
+    "stripe": "#BDEDE0",
+    "flash": "#FFCF40",
+    "detail": "Broad angular bolts span the bed and cab."
+  },
+  {
+    "id": "paint-09-6",
+    "family": "angular lightning",
+    "vehicle": "campus shuttle",
+    "name": {
+      "th": "ประกายคราม",
+      "en": "Indigo Spark"
+    },
+    "base": "#26358C",
+    "stripe": "#FFD6A5",
+    "flash": "#41F2C2",
+    "detail": "Stepped lightning ribbons run beneath the windows."
+  },
+  {
+    "id": "paint-09-7",
+    "family": "angular lightning",
+    "vehicle": "delivery van",
+    "name": {
+      "th": "สายฟ้ามะนาว",
+      "en": "Lime Lightning"
+    },
+    "base": "#C7E600",
+    "stripe": "#252525",
+    "flash": "#E544A4",
+    "detail": "Interlocking bolt shapes frame the sliding door."
+  },
+  {
+    "id": "paint-09-8",
+    "family": "angular lightning",
+    "vehicle": "bicycle",
+    "name": {
+      "th": "อสนีส้ม",
+      "en": "Orange Thunderbolt"
+    },
+    "base": "#EE5A24",
+    "stripe": "#172B4D",
+    "flash": "#F7F3E8",
+    "detail": "Sharp lightning accents trace the frame and fork."
+  },
+  {
+    "id": "paint-09-9",
+    "family": "angular lightning",
+    "vehicle": "sedan",
+    "name": {
+      "th": "ประกายเงิน",
+      "en": "Silver Spark"
+    },
+    "base": "#AAB7C4",
+    "stripe": "#4A163A",
+    "flash": "#00A6A6",
+    "detail": "Split lightning wedges converge toward the rear wheels."
+  },
+  {
+    "id": "paint-10-0",
+    "family": "tangerine peel spiral",
+    "vehicle": "step-through scooter",
+    "name": {
+      "th": "เกลียวส้มดอย",
+      "en": "Mountain Tangerine Spiral"
+    },
+    "base": "#143D35",
+    "stripe": "#FF8C24",
+    "flash": "#FFF0B3",
+    "detail": "Peel spiral wraps the step-through scooter’s leg shield."
+  },
+  {
+    "id": "paint-10-1",
+    "family": "tangerine peel spiral",
+    "vehicle": "motorbike",
+    "name": {
+      "th": "เปลวเปลือกส้ม",
+      "en": "Tangerine Peel Flame"
+    },
+    "base": "#172A52",
+    "stripe": "#FF9F1C",
+    "flash": "#F7E7C6",
+    "detail": "Tapered peel flames spiral across the motorbike’s tank."
+  },
+  {
+    "id": "paint-10-2",
+    "family": "tangerine peel spiral",
+    "vehicle": "songthaew",
+    "name": {
+      "th": "วงส้มสองแถว",
+      "en": "Songthaew Citrus Rings"
+    },
+    "base": "#72252D",
+    "stripe": "#FFC04D",
+    "flash": "#F6F1DC",
+    "detail": "Interlocking peel rings sweep along the songthaew’s sides."
+  },
+  {
+    "id": "paint-10-3",
+    "family": "tangerine peel spiral",
+    "vehicle": "tuk tuk",
+    "name": {
+      "th": "ส้มวนสามล้อ",
+      "en": "Three-Wheel Tangerine Swirl"
+    },
+    "base": "#006D77",
+    "stripe": "#FF8A3D",
+    "flash": "#FFF3C4",
+    "detail": "A broad peel curl circles the tuk tuk’s canopy."
+  },
+  {
+    "id": "paint-10-4",
+    "family": "tangerine peel spiral",
+    "vehicle": "hatchback",
+    "name": {
+      "th": "ส้มซิ่งโค้งดอย",
+      "en": "Mountain Bend Tangerine"
+    },
+    "base": "#263238",
+    "stripe": "#FFAD33",
+    "flash": "#F5F5E8",
+    "detail": "A tight peel spiral races over the hatchback’s roof."
+  },
+  {
+    "id": "paint-10-5",
+    "family": "tangerine peel spiral",
+    "vehicle": "pickup truck",
+    "name": {
+      "th": "เปลือกส้มลุยดิน",
+      "en": "Earthbound Tangerine Peel"
+    },
+    "base": "#4B3524",
+    "stripe": "#FF9B35",
+    "flash": "#CDE7BE",
+    "detail": "Angular peel coils cross the pickup truck’s bed panels."
+  },
+  {
+    "id": "paint-10-6",
+    "family": "tangerine peel spiral",
+    "vehicle": "campus shuttle",
+    "name": {
+      "th": "ส้มวนร่มไม้",
+      "en": "Shaded Tangerine Swirl"
+    },
+    "base": "#234D36",
+    "stripe": "#FFAA45",
+    "flash": "#F4E8C2",
+    "detail": "Leaf-shaped peel spirals flow along the campus shuttle."
+  },
+  {
+    "id": "paint-10-7",
+    "family": "tangerine peel spiral",
+    "vehicle": "delivery van",
+    "name": {
+      "th": "ส้มส่งไว",
+      "en": "Swift Tangerine Delivery"
+    },
+    "base": "#34495E",
+    "stripe": "#FF982E",
+    "flash": "#F4E9D7",
+    "detail": "A continuous peel ribbon curls around the delivery van."
+  },
+  {
+    "id": "paint-10-8",
+    "family": "tangerine peel spiral",
+    "vehicle": "bicycle",
+    "name": {
+      "th": "ส้มหมุนสองล้อ",
+      "en": "Two-Wheel Tangerine Spin"
+    },
+    "base": "#38234F",
+    "stripe": "#FF9F43",
+    "flash": "#EAF6D2",
+    "detail": "Miniature peel spirals decorate the bicycle’s frame and mudguards."
+  },
+  {
+    "id": "paint-10-9",
+    "family": "tangerine peel spiral",
+    "vehicle": "sedan",
+    "name": {
+      "th": "ส้มวนยามค่ำ",
+      "en": "Evening Tangerine Spiral"
+    },
+    "base": "#102A43",
+    "stripe": "#FF8F32",
+    "flash": "#E8E8D5",
+    "detail": "A slender peel spiral arcs across the sedan’s hood."
+  },
+  {
+    "id": "paint-11-0",
+    "family": "bamboo leaves",
+    "vehicle": "step-through scooter",
+    "name": {
+      "th": "ใบไผ่ยามรุ่ง",
+      "en": "Dawn Bamboo"
+    },
+    "base": "#164A36",
+    "stripe": "#F4D35E",
+    "flash": "#F7F3E8",
+    "detail": "Sweeping bamboo leaves curl along the scooter's side panels."
+  },
+  {
+    "id": "paint-11-1",
+    "family": "bamboo leaves",
+    "vehicle": "motorbike",
+    "name": {
+      "th": "ไผ่สายฟ้า",
+      "en": "Lightning Bamboo"
+    },
+    "base": "#18233D",
+    "stripe": "#71E3B1",
+    "flash": "#FFB347",
+    "detail": "Sharp bamboo leaves trail backward from the fuel tank."
+  },
+  {
+    "id": "paint-11-2",
+    "family": "bamboo leaves",
+    "vehicle": "songthaew",
+    "name": {
+      "th": "ไผ่ดอย",
+      "en": "Mountain Bamboo"
+    },
+    "base": "#8B342B",
+    "stripe": "#E8D7A8",
+    "flash": "#4ED4C0",
+    "detail": "Layered bamboo leaves frame the songthaew's long passenger cabin."
+  },
+  {
+    "id": "paint-11-3",
+    "family": "bamboo leaves",
+    "vehicle": "tuk tuk",
+    "name": {
+      "th": "ไผ่ลมเหนือ",
+      "en": "Northern Breeze"
+    },
+    "base": "#482568",
+    "stripe": "#B5ED6B",
+    "flash": "#FFBD59",
+    "detail": "Spiraling bamboo leaves wrap around the tuk tuk's canopy."
+  },
+  {
+    "id": "paint-11-4",
+    "family": "bamboo leaves",
+    "vehicle": "hatchback",
+    "name": {
+      "th": "ไผ่น้ำค้าง",
+      "en": "Dew Bamboo"
+    },
+    "base": "#DCEEEB",
+    "stripe": "#165D52",
+    "flash": "#F05D5E",
+    "detail": "Overlapping bamboo leaves sweep across the hatchback's rear doors."
+  },
+  {
+    "id": "paint-11-5",
+    "family": "bamboo leaves",
+    "vehicle": "pickup truck",
+    "name": {
+      "th": "ไผ่ทางฝุ่น",
+      "en": "Dust Trail Bamboo"
+    },
+    "base": "#A65D36",
+    "stripe": "#F4E6C1",
+    "flash": "#147D80",
+    "detail": "Angular bamboo leaves climb from the pickup's wheel arches."
+  },
+  {
+    "id": "paint-11-6",
+    "family": "bamboo leaves",
+    "vehicle": "campus shuttle",
+    "name": {
+      "th": "ไผ่ร่มเงา",
+      "en": "Bamboo Shade"
+    },
+    "base": "#1D5361",
+    "stripe": "#F6D56F",
+    "flash": "#E9F7E7",
+    "detail": "Broad bamboo leaves form a shaded band beneath the windows."
+  },
+  {
+    "id": "paint-11-7",
+    "family": "bamboo leaves",
+    "vehicle": "delivery van",
+    "name": {
+      "th": "ไผ่ลัดเลาะ",
+      "en": "Bamboo Dash"
+    },
+    "base": "#F5C945",
+    "stripe": "#244B3D",
+    "flash": "#E65A42",
+    "detail": "Staggered bamboo leaves race along the van's lower panels."
+  },
+  {
+    "id": "paint-11-8",
+    "family": "bamboo leaves",
+    "vehicle": "bicycle",
+    "name": {
+      "th": "ไผ่ปีกบาง",
+      "en": "Slender Bamboo Wing"
+    },
+    "base": "#EBF4DA",
+    "stripe": "#285C48",
+    "flash": "#E86F3D",
+    "detail": "Fine bamboo leaves follow the bicycle frame's diagonal tubes."
+  },
+  {
+    "id": "paint-11-9",
+    "family": "bamboo leaves",
+    "vehicle": "sedan",
+    "name": {
+      "th": "ไผ่จันทร์เพ็ญ",
+      "en": "Moonlit Bamboo"
+    },
+    "base": "#292A50",
+    "stripe": "#C6E6D6",
+    "flash": "#E8B45C",
+    "detail": "Silver-green bamboo leaves arc across the sedan's hood and doors."
+  },
+  {
+    "id": "paint-12-0",
+    "family": "midnight stars",
+    "vehicle": "step-through scooter",
+    "name": {
+      "th": "ดาวดอยสุเทพ",
+      "en": "Doi Suthep Star"
+    },
+    "base": "#14213D",
+    "stripe": "#FCA311",
+    "flash": "#F8F9FA",
+    "detail": "Step-through scooter with mountain silhouettes and scattered stars; no lettering."
+  },
+  {
+    "id": "paint-12-1",
+    "family": "midnight stars",
+    "vehicle": "motorbike",
+    "name": {
+      "th": "ดาวสายฝน",
+      "en": "Raintrail Star"
+    },
+    "base": "#063B3B",
+    "stripe": "#65E6C4",
+    "flash": "#FF6B6B",
+    "detail": "Motorbike with slanted rain streaks and a comet tail; no lettering."
+  },
+  {
+    "id": "paint-12-2",
+    "family": "midnight stars",
+    "vehicle": "songthaew",
+    "name": {
+      "th": "ดาวคูเมือง",
+      "en": "Moat Star"
+    },
+    "base": "#7A1F32",
+    "stripe": "#B9E3F2",
+    "flash": "#FFD166",
+    "detail": "Songthaew with rippling moat bands and starbursts; no lettering."
+  },
+  {
+    "id": "paint-12-3",
+    "family": "midnight stars",
+    "vehicle": "tuk tuk",
+    "name": {
+      "th": "ดาวโคมลอย",
+      "en": "Lantern Star"
+    },
+    "base": "#321B55",
+    "stripe": "#FFB347",
+    "flash": "#7FFFD4",
+    "detail": "Tuk tuk with floating lantern shapes and sparks; no lettering."
+  },
+  {
+    "id": "paint-12-4",
+    "family": "midnight stars",
+    "vehicle": "hatchback",
+    "name": {
+      "th": "ดาวสวนดอก",
+      "en": "Flower Garden Star"
+    },
+    "base": "#F2E9E4",
+    "stripe": "#8B2F72",
+    "flash": "#36B37E",
+    "detail": "Hatchback with sweeping flower petals and tiny stars; no lettering."
+  },
+  {
+    "id": "paint-12-5",
+    "family": "midnight stars",
+    "vehicle": "pickup truck",
+    "name": {
+      "th": "ดาวป่าสน",
+      "en": "Pine Forest Star"
+    },
+    "base": "#233D2E",
+    "stripe": "#E8C547",
+    "flash": "#F45B69",
+    "detail": "Pickup truck with angular pine silhouettes and sparks; no lettering."
+  },
+  {
+    "id": "paint-12-6",
+    "family": "midnight stars",
+    "vehicle": "campus shuttle",
+    "name": {
+      "th": "ดาวร่มไม้",
+      "en": "Canopy Star"
+    },
+    "base": "#214E8A",
+    "stripe": "#EAF6FF",
+    "flash": "#FF8C42",
+    "detail": "Campus shuttle with leafy arcs and orbiting stars; no lettering."
+  },
+  {
+    "id": "paint-12-7",
+    "family": "midnight stars",
+    "vehicle": "delivery van",
+    "name": {
+      "th": "ดาวทางเหนือ",
+      "en": "Northern Route Star"
+    },
+    "base": "#E5E7EB",
+    "stripe": "#3949AB",
+    "flash": "#FF5722",
+    "detail": "Delivery van with winding road ribbons and comets; no lettering."
+  },
+  {
+    "id": "paint-12-8",
+    "family": "midnight stars",
+    "vehicle": "bicycle",
+    "name": {
+      "th": "ดาวหิ่งห้อย",
+      "en": "Firefly Star"
+    },
+    "base": "#251B37",
+    "stripe": "#B7F171",
+    "flash": "#FFCF56",
+    "detail": "Bicycle with glowing dots and slim wing motifs; no lettering."
+  },
+  {
+    "id": "paint-12-9",
+    "family": "midnight stars",
+    "vehicle": "sedan",
+    "name": {
+      "th": "ดาวแม่น้ำปิง",
+      "en": "Ping River Star"
+    },
+    "base": "#101820",
+    "stripe": "#56CFE1",
+    "flash": "#E76F51",
+    "detail": "Sedan with flowing river curves and sharp starbursts; no lettering."
+  },
+  {
+    "id": "paint-13-0",
+    "family": "coffee cherry branch",
+    "vehicle": "step-through scooter",
+    "name": {
+      "th": "เชอร์รี่โค้งดอย",
+      "en": "Mountain Cherry Curve"
+    },
+    "base": "#F5E7CC",
+    "stripe": "#A11D33",
+    "flash": "#25805B",
+    "detail": "Coffee cherry branches sweep along the step-through scooter."
+  },
+  {
+    "id": "paint-13-1",
+    "family": "coffee cherry branch",
+    "vehicle": "motorbike",
+    "name": {
+      "th": "ผลแดงพุ่ง",
+      "en": "Cherry Surge"
+    },
+    "base": "#172B3A",
+    "stripe": "#F04E36",
+    "flash": "#EFC84A",
+    "detail": "Angular cherry twigs race across the motorbike fairing."
+  },
+  {
+    "id": "paint-13-2",
+    "family": "coffee cherry branch",
+    "vehicle": "songthaew",
+    "name": {
+      "th": "พวงกาแฟแห่ดอย",
+      "en": "Mountain Cherry Procession"
+    },
+    "base": "#A51C30",
+    "stripe": "#F4D58D",
+    "flash": "#225B45",
+    "detail": "Cherry clusters trail beneath the songthaew windows."
+  },
+  {
+    "id": "paint-13-3",
+    "family": "coffee cherry branch",
+    "vehicle": "tuk tuk",
+    "name": {
+      "th": "กิ่งกาแฟลมวน",
+      "en": "Cherry Branch Whirl"
+    },
+    "base": "#136F80",
+    "stripe": "#FFCE54",
+    "flash": "#D63E42",
+    "detail": "Spiraling cherry branches wrap the tuk tuk's rear."
+  },
+  {
+    "id": "paint-13-4",
+    "family": "coffee cherry branch",
+    "vehicle": "hatchback",
+    "name": {
+      "th": "เชอร์รี่ตัดลม",
+      "en": "Cherry Slipstream"
+    },
+    "base": "#E9ECE8",
+    "stripe": "#2E674E",
+    "flash": "#D92D3A",
+    "detail": "A slender cherry branch darts across the hatchback doors."
+  },
+  {
+    "id": "paint-13-5",
+    "family": "coffee cherry branch",
+    "vehicle": "pickup truck",
+    "name": {
+      "th": "กิ่งกาแฟลุยดอย",
+      "en": "Mountain Branch Run"
+    },
+    "base": "#4A352C",
+    "stripe": "#F2AE49",
+    "flash": "#E84039",
+    "detail": "Bold cherry branches climb the pickup truck bed."
+  },
+  {
+    "id": "paint-13-6",
+    "family": "coffee cherry branch",
+    "vehicle": "campus shuttle",
+    "name": {
+      "th": "พวงแดงรับอรุณ",
+      "en": "Dawn Cherry Cluster"
+    },
+    "base": "#F6B65D",
+    "stripe": "#44356B",
+    "flash": "#C72C41",
+    "detail": "Cherry clusters fan across the campus shuttle sides."
+  },
+  {
+    "id": "paint-13-7",
+    "family": "coffee cherry branch",
+    "vehicle": "delivery van",
+    "name": {
+      "th": "กิ่งกาแฟสายฟ้า",
+      "en": "Lightning Branch"
+    },
+    "base": "#273C31",
+    "stripe": "#E3E8C5",
+    "flash": "#F25545",
+    "detail": "Zigzag cherry branches streak down the delivery van."
+  },
+  {
+    "id": "paint-13-8",
+    "family": "coffee cherry branch",
+    "vehicle": "bicycle",
+    "name": {
+      "th": "เชอร์รี่ปั่นไว",
+      "en": "Cherry Spin"
+    },
+    "base": "#FFF3D6",
+    "stripe": "#9C2454",
+    "flash": "#159B89",
+    "detail": "Tiny cherry branches circle the bicycle frame."
+  },
+  {
+    "id": "paint-13-9",
+    "family": "coffee cherry branch",
+    "vehicle": "sedan",
+    "name": {
+      "th": "กิ่งกาแฟเงาจันทร์",
+      "en": "Moonshadow Branch"
+    },
+    "base": "#282344",
+    "stripe": "#C3D9D1",
+    "flash": "#F05B65",
+    "detail": "A moonlit cherry branch flows over the sedan hood."
+  },
+  {
+    "id": "paint-14-0",
+    "family": "paper lantern",
+    "vehicle": "step-through scooter",
+    "name": {
+      "th": "หิ่งห้อยลอยลม",
+      "en": "Drifting Firefly"
+    },
+    "base": "#17324D",
+    "stripe": "#F8E16C",
+    "flash": "#F26B4F",
+    "detail": "Step-through scooter with glowing lantern circles and a scalloped tail."
+  },
+  {
+    "id": "paint-14-1",
+    "family": "paper lantern",
+    "vehicle": "motorbike",
+    "name": {
+      "th": "เปลวเหนือ",
+      "en": "Northern Flame"
+    },
+    "base": "#F5EFE0",
+    "stripe": "#A82F24",
+    "flash": "#173F5F",
+    "detail": "Motorbike with pointed flame folds and a pleated paper tank."
+  },
+  {
+    "id": "paint-14-2",
+    "family": "paper lantern",
+    "vehicle": "songthaew",
+    "name": {
+      "th": "โคมแห่ดอย",
+      "en": "Mountain Lantern Parade"
+    },
+    "base": "#315B3A",
+    "stripe": "#FFD166",
+    "flash": "#D94F70",
+    "detail": "Songthaew with a lantern procession beneath layered mountain silhouettes."
+  },
+  {
+    "id": "paint-14-3",
+    "family": "paper lantern",
+    "vehicle": "tuk tuk",
+    "name": {
+      "th": "ดาวหมุน",
+      "en": "Spinning Star"
+    },
+    "base": "#41245B",
+    "stripe": "#F9C74F",
+    "flash": "#55D6C2",
+    "detail": "Tuk tuk with pinwheel stars and folded paper roof panels."
+  },
+  {
+    "id": "paint-14-4",
+    "family": "paper lantern",
+    "vehicle": "hatchback",
+    "name": {
+      "th": "สายลมยามค่ำ",
+      "en": "Evening Breeze"
+    },
+    "base": "#E7F0EA",
+    "stripe": "#146C6A",
+    "flash": "#D84A5A",
+    "detail": "Hatchback with sweeping wind ribbons and floating lantern silhouettes."
+  },
+  {
+    "id": "paint-14-5",
+    "family": "paper lantern",
+    "vehicle": "pickup truck",
+    "name": {
+      "th": "โคมข้ามทุ่ง",
+      "en": "Lantern Across the Fields"
+    },
+    "base": "#9B4A29",
+    "stripe": "#F3E4B5",
+    "flash": "#1F6D68",
+    "detail": "Pickup truck with terraced fields and lanterns along the bed."
+  },
+  {
+    "id": "paint-14-6",
+    "family": "paper lantern",
+    "vehicle": "campus shuttle",
+    "name": {
+      "th": "แสงแห่งการเรียนรู้",
+      "en": "Light of Learning"
+    },
+    "base": "#214E7A",
+    "stripe": "#F4E7BD",
+    "flash": "#F28C45",
+    "detail": "Campus shuttle with paper lanterns orbiting open book shapes."
+  },
+  {
+    "id": "paint-14-7",
+    "family": "paper lantern",
+    "vehicle": "delivery van",
+    "name": {
+      "th": "โคมส่งสุข",
+      "en": "Lanterns of Good Cheer"
+    },
+    "base": "#F4D35E",
+    "stripe": "#273B63",
+    "flash": "#B7355A",
+    "detail": "Delivery van with lantern-shaped parcels and looping ribbons."
+  },
+  {
+    "id": "paint-14-8",
+    "family": "paper lantern",
+    "vehicle": "bicycle",
+    "name": {
+      "th": "จันทร์ลอย",
+      "en": "Floating Moon"
+    },
+    "base": "#253448",
+    "stripe": "#F7E8B0",
+    "flash": "#ED7899",
+    "detail": "Bicycle with crescent lantern motifs on both wheel covers."
+  },
+  {
+    "id": "paint-14-9",
+    "family": "paper lantern",
+    "vehicle": "sedan",
+    "name": {
+      "th": "ราตรีดอกแก้ว",
+      "en": "Orange Jasmine Night"
+    },
+    "base": "#18483F",
+    "stripe": "#F7F0D5",
+    "flash": "#EAA84F",
+    "detail": "Sedan with jasmine petals unfolding into angular lantern facets."
+  },
+  {
+    "id": "paint-15-0",
+    "family": "sunrise rays",
+    "vehicle": "step-through scooter",
+    "name": {
+      "th": "อรุณล้านนา",
+      "en": "Lanna Dawn"
+    },
+    "base": "#14213D",
+    "stripe": "#FFD166",
+    "flash": "#F04E23",
+    "detail": "Step-through scooter with rays fanning from the front shield."
+  },
+  {
+    "id": "paint-15-1",
+    "family": "sunrise rays",
+    "vehicle": "motorbike",
+    "name": {
+      "th": "ตะวันพุ่ง",
+      "en": "Sunburst Sprint"
+    },
+    "base": "#33204A",
+    "stripe": "#FFB703",
+    "flash": "#F5F3F0",
+    "detail": "Motorbike with sharp rays streaming along the fuel tank."
+  },
+  {
+    "id": "paint-15-2",
+    "family": "sunrise rays",
+    "vehicle": "songthaew",
+    "name": {
+      "th": "รุ่งเรืองสองแถว",
+      "en": "Songthaew Sunrise"
+    },
+    "base": "#7A1020",
+    "stripe": "#FFE08A",
+    "flash": "#25A7A0",
+    "detail": "Songthaew with broad sunrise rays across its side panels."
+  },
+  {
+    "id": "paint-15-3",
+    "family": "sunrise rays",
+    "vehicle": "tuk tuk",
+    "name": {
+      "th": "แสงแรกตุ๊กตุ๊ก",
+      "en": "Tuk Tuk First Light"
+    },
+    "base": "#006B70",
+    "stripe": "#FFCD38",
+    "flash": "#F15A3C",
+    "detail": "Tuk tuk with curved rays radiating over the canopy."
+  },
+  {
+    "id": "paint-15-4",
+    "family": "sunrise rays",
+    "vehicle": "hatchback",
+    "name": {
+      "th": "รุ่งสางคล่องตัว",
+      "en": "Nimble Daybreak"
+    },
+    "base": "#203866",
+    "stripe": "#FF825C",
+    "flash": "#FFF2B2",
+    "detail": "Hatchback with tapered rays sweeping backward from the headlights."
+  },
+  {
+    "id": "paint-15-5",
+    "family": "sunrise rays",
+    "vehicle": "pickup truck",
+    "name": {
+      "th": "ตะวันลุยทาง",
+      "en": "Trailblaze Sunrise"
+    },
+    "base": "#394D2F",
+    "stripe": "#FFC857",
+    "flash": "#F4F1E8",
+    "detail": "Pickup truck with rugged rays climbing from the wheel arches."
+  },
+  {
+    "id": "paint-15-6",
+    "family": "sunrise rays",
+    "vehicle": "campus shuttle",
+    "name": {
+      "th": "อรุณรอบรั้ว",
+      "en": "Campus Morning"
+    },
+    "base": "#24405C",
+    "stripe": "#F7D154",
+    "flash": "#E97955",
+    "detail": "Campus shuttle with gentle rays beneath the windows."
+  },
+  {
+    "id": "paint-15-7",
+    "family": "sunrise rays",
+    "vehicle": "delivery van",
+    "name": {
+      "th": "แสงส่งถึง",
+      "en": "Dawn Delivery"
+    },
+    "base": "#482A56",
+    "stripe": "#FFCA5C",
+    "flash": "#8CE0D0",
+    "detail": "Delivery van with geometric rays spreading across both sides."
+  },
+  {
+    "id": "paint-15-8",
+    "family": "sunrise rays",
+    "vehicle": "bicycle",
+    "name": {
+      "th": "ปั่นรับตะวัน",
+      "en": "Pedal into Dawn"
+    },
+    "base": "#175B4E",
+    "stripe": "#FFE66D",
+    "flash": "#FF7759",
+    "detail": "Bicycle with fine rays along the frame and wheel guards."
+  },
+  {
+    "id": "paint-15-9",
+    "family": "sunrise rays",
+    "vehicle": "sedan",
+    "name": {
+      "th": "อรุณพลิ้ว",
+      "en": "Silken Sunrise"
+    },
+    "base": "#292C49",
+    "stripe": "#FFB9A3",
+    "flash": "#FCE38A",
+    "detail": "Sedan with slender rays flowing from hood to rear."
+  },
+  {
+    "id": "paint-16-0",
+    "family": "checkerboard edge",
+    "vehicle": "step-through scooter",
+    "name": {
+      "th": "สายหมอกดอย",
+      "en": "Mountain Mist"
+    },
+    "base": "#167D8D",
+    "stripe": "#F5EBDD",
+    "flash": "#F05D4E",
+    "detail": "Checkerboard edges frame misty mountain curves."
+  },
+  {
+    "id": "paint-16-1",
+    "family": "checkerboard edge",
+    "vehicle": "motorbike",
+    "name": {
+      "th": "เหยี่ยวเหนือ",
+      "en": "Northern Hawk"
+    },
+    "base": "#202A44",
+    "stripe": "#FFD34E",
+    "flash": "#F36B3F",
+    "detail": "Checkerboard edges trail sharp, swept-back wings."
+  },
+  {
+    "id": "paint-16-2",
+    "family": "checkerboard edge",
+    "vehicle": "songthaew",
+    "name": {
+      "th": "แดงลำพูน",
+      "en": "Lamphun Red"
+    },
+    "base": "#B51F36",
+    "stripe": "#FFF1C7",
+    "flash": "#1D6870",
+    "detail": "Checkerboard edges border a flowing river motif."
+  },
+  {
+    "id": "paint-16-3",
+    "family": "checkerboard edge",
+    "vehicle": "tuk tuk",
+    "name": {
+      "th": "ประกายโคม",
+      "en": "Lantern Spark"
+    },
+    "base": "#4B246B",
+    "stripe": "#FFB627",
+    "flash": "#54D6C7",
+    "detail": "Checkerboard edges surround glowing lantern-shaped diamonds."
+  },
+  {
+    "id": "paint-16-4",
+    "family": "checkerboard edge",
+    "vehicle": "hatchback",
+    "name": {
+      "th": "ทางโค้งดอย",
+      "en": "Mountain Bend"
+    },
+    "base": "#285943",
+    "stripe": "#F6F4D2",
+    "flash": "#E56B6F",
+    "detail": "Checkerboard edges follow looping hillside contours."
+  },
+  {
+    "id": "paint-16-5",
+    "family": "checkerboard edge",
+    "vehicle": "pickup truck",
+    "name": {
+      "th": "ฝุ่นแดง",
+      "en": "Red Dust"
+    },
+    "base": "#8E3B2F",
+    "stripe": "#E8DAB2",
+    "flash": "#55B8C4",
+    "detail": "Checkerboard edges break into angular dust clouds."
+  },
+  {
+    "id": "paint-16-6",
+    "family": "checkerboard edge",
+    "vehicle": "campus shuttle",
+    "name": {
+      "th": "ร่มเงาอินทนิล",
+      "en": "Inthanin Shade"
+    },
+    "base": "#74539A",
+    "stripe": "#F4E8FF",
+    "flash": "#A6D854",
+    "detail": "Checkerboard edges weave between stylized flower clusters."
+  },
+  {
+    "id": "paint-16-7",
+    "family": "checkerboard edge",
+    "vehicle": "delivery van",
+    "name": {
+      "th": "ส่งไวริมปิง",
+      "en": "Ping River Rush"
+    },
+    "base": "#126782",
+    "stripe": "#F7FAF2",
+    "flash": "#FF934F",
+    "detail": "Checkerboard edges bracket swift, overlapping wave shapes."
+  },
+  {
+    "id": "paint-16-8",
+    "family": "checkerboard edge",
+    "vehicle": "bicycle",
+    "name": {
+      "th": "สายลมทุ่งนา",
+      "en": "Ricefield Breeze"
+    },
+    "base": "#A4C639",
+    "stripe": "#253C2C",
+    "flash": "#F6C85F",
+    "detail": "Checkerboard edges skim slender rice-stalk silhouettes."
+  },
+  {
+    "id": "paint-16-9",
+    "family": "checkerboard edge",
+    "vehicle": "sedan",
+    "name": {
+      "th": "คืนดาวล้านนา",
+      "en": "Lanna Starry Night"
+    },
+    "base": "#161E45",
+    "stripe": "#D9E4F5",
+    "flash": "#FF6F91",
+    "detail": "Checkerboard edges frame scattered stars and sweeping arcs."
+  },
+  {
+    "id": "paint-17-0",
+    "family": "orchid blossoms",
+    "vehicle": "step-through scooter",
+    "name": {
+      "th": "เอื้องม่วงพลิ้ว",
+      "en": "Violet Orchid Drift"
+    },
+    "base": "#24133F",
+    "stripe": "#F8E8FF",
+    "flash": "#FFB000",
+    "detail": "Step-through scooter with sweeping orchid petals; no lettering."
+  },
+  {
+    "id": "paint-17-1",
+    "family": "orchid blossoms",
+    "vehicle": "motorbike",
+    "name": {
+      "th": "กล้วยไม้เพลิง",
+      "en": "Orchid Flame"
+    },
+    "base": "#151515",
+    "stripe": "#FF4E78",
+    "flash": "#F8F3E8",
+    "detail": "Motorbike with sharp flame-shaped orchid petals; no lettering."
+  },
+  {
+    "id": "paint-17-2",
+    "family": "orchid blossoms",
+    "vehicle": "songthaew",
+    "name": {
+      "th": "เอื้องแดงรับอรุณ",
+      "en": "Dawn Orchid"
+    },
+    "base": "#A71930",
+    "stripe": "#FFF4D1",
+    "flash": "#35C4B1",
+    "detail": "Songthaew with orchid garlands along the sides; no lettering."
+  },
+  {
+    "id": "paint-17-3",
+    "family": "orchid blossoms",
+    "vehicle": "tuk tuk",
+    "name": {
+      "th": "กล้วยไม้ฟ้าซิ่ง",
+      "en": "Azure Orchid Dash"
+    },
+    "base": "#006A82",
+    "stripe": "#FFE070",
+    "flash": "#F9F9F4",
+    "detail": "Tuk tuk with radiating orchid blossoms; no lettering."
+  },
+  {
+    "id": "paint-17-4",
+    "family": "orchid blossoms",
+    "vehicle": "hatchback",
+    "name": {
+      "th": "เอื้องชมพูสายลม",
+      "en": "Pink Orchid Breeze"
+    },
+    "base": "#F7C9DD",
+    "stripe": "#27405D",
+    "flash": "#F7FAF0",
+    "detail": "Hatchback with windblown orchid petals; no lettering."
+  },
+  {
+    "id": "paint-17-5",
+    "family": "orchid blossoms",
+    "vehicle": "pickup truck",
+    "name": {
+      "th": "กล้วยไม้พงไพร",
+      "en": "Forest Orchid"
+    },
+    "base": "#173E32",
+    "stripe": "#E7D6A2",
+    "flash": "#F36B9A",
+    "detail": "Pickup truck with wild orchids over mountain silhouettes; no lettering."
+  },
+  {
+    "id": "paint-17-6",
+    "family": "orchid blossoms",
+    "vehicle": "campus shuttle",
+    "name": {
+      "th": "เอื้องขาวร่มเย็น",
+      "en": "White Orchid Calm"
+    },
+    "base": "#F4F2E8",
+    "stripe": "#385B78",
+    "flash": "#D85B9A",
+    "detail": "Campus shuttle with a flowing chain of orchids; no lettering."
+  },
+  {
+    "id": "paint-17-7",
+    "family": "orchid blossoms",
+    "vehicle": "delivery van",
+    "name": {
+      "th": "กล้วยไม้สายฟ้า",
+      "en": "Orchid Lightning"
+    },
+    "base": "#31344A",
+    "stripe": "#D3F45A",
+    "flash": "#FA9DD0",
+    "detail": "Delivery van with angular orchid petals; no lettering."
+  },
+  {
+    "id": "paint-17-8",
+    "family": "orchid blossoms",
+    "vehicle": "bicycle",
+    "name": {
+      "th": "เอื้องทองทะยาน",
+      "en": "Golden Orchid Flight"
+    },
+    "base": "#E5A900",
+    "stripe": "#27305F",
+    "flash": "#FFF9E8",
+    "detail": "Bicycle with orchid petals circling the frame; no lettering."
+  },
+  {
+    "id": "paint-17-9",
+    "family": "orchid blossoms",
+    "vehicle": "sedan",
+    "name": {
+      "th": "กล้วยไม้ราตรี",
+      "en": "Midnight Orchid"
+    },
+    "base": "#142A58",
+    "stripe": "#D3B8F0",
+    "flash": "#FFCF45",
+    "detail": "Sedan with layered orchids across the hood; no lettering."
+  },
+  {
+    "id": "paint-18-0",
+    "family": "geometric koi fish",
+    "vehicle": "step-through scooter",
+    "name": {
+      "th": "ปลาคาร์ปสายน้ำ",
+      "en": "Stream Koi"
+    },
+    "base": "#123A52",
+    "stripe": "#F5F1E6",
+    "flash": "#FF6B35",
+    "detail": "Step-through scooter: triangular koi swim along a zigzag stream."
+  },
+  {
+    "id": "paint-18-1",
+    "family": "geometric koi fish",
+    "vehicle": "motorbike",
+    "name": {
+      "th": "ครีบอัคคี",
+      "en": "Ember Fin"
+    },
+    "base": "#211A2C",
+    "stripe": "#F05D3B",
+    "flash": "#FFD166",
+    "detail": "Motorbike: angular fins flare across the tank and tail."
+  },
+  {
+    "id": "paint-18-2",
+    "family": "geometric koi fish",
+    "vehicle": "songthaew",
+    "name": {
+      "th": "เกล็ดมรกต",
+      "en": "Emerald Scales"
+    },
+    "base": "#F4E8C1",
+    "stripe": "#087F5B",
+    "flash": "#D64550",
+    "detail": "Songthaew: tessellated koi scales sweep beneath the passenger windows."
+  },
+  {
+    "id": "paint-18-3",
+    "family": "geometric koi fish",
+    "vehicle": "tuk tuk",
+    "name": {
+      "th": "หางสายฟ้า",
+      "en": "Lightning Tail"
+    },
+    "base": "#482673",
+    "stripe": "#FFCB3D",
+    "flash": "#4DE1C1",
+    "detail": "Tuk tuk: lightning-shaped koi tails frame the canopy."
+  },
+  {
+    "id": "paint-18-4",
+    "family": "geometric koi fish",
+    "vehicle": "hatchback",
+    "name": {
+      "th": "วงแหวนวารี",
+      "en": "Water Rings"
+    },
+    "base": "#D6EDF2",
+    "stripe": "#1A4F8B",
+    "flash": "#F26A8D",
+    "detail": "Hatchback: polygonal koi circle concentric hexagons on the doors."
+  },
+  {
+    "id": "paint-18-5",
+    "family": "geometric koi fish",
+    "vehicle": "pickup truck",
+    "name": {
+      "th": "ครีบภูผา",
+      "en": "Mountain Fin"
+    },
+    "base": "#394B3B",
+    "stripe": "#EACFA3",
+    "flash": "#E85D2A",
+    "detail": "Pickup truck: faceted koi leap above mountain-shaped bed panels."
+  },
+  {
+    "id": "paint-18-6",
+    "family": "geometric koi fish",
+    "vehicle": "campus shuttle",
+    "name": {
+      "th": "ฝูงปลารุ่งอรุณ",
+      "en": "Dawn Shoal"
+    },
+    "base": "#F8E6D8",
+    "stripe": "#7051A0",
+    "flash": "#00A6A6",
+    "detail": "Campus shuttle: small diamond koi form a flowing school."
+  },
+  {
+    "id": "paint-18-7",
+    "family": "geometric koi fish",
+    "vehicle": "delivery van",
+    "name": {
+      "th": "คลื่นบรรทุก",
+      "en": "Cargo Current"
+    },
+    "base": "#16324F",
+    "stripe": "#F6AE2D",
+    "flash": "#E8F1F2",
+    "detail": "Delivery van: blocky koi cross diagonal currents on each side."
+  },
+  {
+    "id": "paint-18-8",
+    "family": "geometric koi fish",
+    "vehicle": "bicycle",
+    "name": {
+      "th": "ครีบสายลม",
+      "en": "Breeze Fin"
+    },
+    "base": "#E8F3D6",
+    "stripe": "#CC3F65",
+    "flash": "#246A73",
+    "detail": "Bicycle: slender geometric koi trace the frame tubes."
+  },
+  {
+    "id": "paint-18-9",
+    "family": "geometric koi fish",
+    "vehicle": "sedan",
+    "name": {
+      "th": "เงาจันทร์คาร์ป",
+      "en": "Moonshadow Koi"
+    },
+    "base": "#252A34",
+    "stripe": "#D9D9E8",
+    "flash": "#AA72D5",
+    "detail": "Sedan: mirrored origami koi arc around a faceted moon."
+  },
+  {
+    "id": "paint-19-0",
+    "family": "bronze bell",
+    "vehicle": "step-through scooter",
+    "name": {
+      "th": "ระฆังรุ่งอรุณ",
+      "en": "Dawn Bell"
+    },
+    "base": "#472C23",
+    "stripe": "#E6B85C",
+    "flash": "#F5E6C8",
+    "detail": "Step-through scooter with a sunrise bell silhouette."
+  },
+  {
+    "id": "paint-19-1",
+    "family": "bronze bell",
+    "vehicle": "motorbike",
+    "name": {
+      "th": "ระฆังสายฟ้า",
+      "en": "Thunder Bell"
+    },
+    "base": "#172A3A",
+    "stripe": "#D79A36",
+    "flash": "#F4F1E8",
+    "detail": "Motorbike with jagged bell-shaped lightning."
+  },
+  {
+    "id": "paint-19-2",
+    "family": "bronze bell",
+    "vehicle": "songthaew",
+    "name": {
+      "th": "ระฆังดอย",
+      "en": "Mountain Bell"
+    },
+    "base": "#315044",
+    "stripe": "#D9A441",
+    "flash": "#F2DDB0",
+    "detail": "Songthaew with layered mountain and bell motifs."
+  },
+  {
+    "id": "paint-19-3",
+    "family": "bronze bell",
+    "vehicle": "tuk tuk",
+    "name": {
+      "th": "ระฆังโค้งน้ำ",
+      "en": "Riverbend Bell"
+    },
+    "base": "#174E68",
+    "stripe": "#E2AB52",
+    "flash": "#E9F3E8",
+    "detail": "Tuk tuk with flowing river curves around bells."
+  },
+  {
+    "id": "paint-19-4",
+    "family": "bronze bell",
+    "vehicle": "hatchback",
+    "name": {
+      "th": "ระฆังดอกไม้",
+      "en": "Blossom Bell"
+    },
+    "base": "#703B50",
+    "stripe": "#E6B963",
+    "flash": "#FAEBD9",
+    "detail": "Hatchback with scattered petals and a bronze bell."
+  },
+  {
+    "id": "paint-19-5",
+    "family": "bronze bell",
+    "vehicle": "pickup truck",
+    "name": {
+      "th": "ระฆังฝุ่นทอง",
+      "en": "Golden Dust Bell"
+    },
+    "base": "#514032",
+    "stripe": "#DBA13B",
+    "flash": "#EEE2C6",
+    "detail": "Pickup truck with dust trails framing a bell."
+  },
+  {
+    "id": "paint-19-6",
+    "family": "bronze bell",
+    "vehicle": "campus shuttle",
+    "name": {
+      "th": "ระฆังใบไม้",
+      "en": "Leaf Bell"
+    },
+    "base": "#254C36",
+    "stripe": "#D9AA54",
+    "flash": "#EEF2CF",
+    "detail": "Campus shuttle with overlapping leaves and bell outlines."
+  },
+  {
+    "id": "paint-19-7",
+    "family": "bronze bell",
+    "vehicle": "delivery van",
+    "name": {
+      "th": "ระฆังดาว",
+      "en": "Star Bell"
+    },
+    "base": "#282E50",
+    "stripe": "#E1AB4F",
+    "flash": "#F5EED9",
+    "detail": "Delivery van with a bell beneath clustered stars."
+  },
+  {
+    "id": "paint-19-8",
+    "family": "bronze bell",
+    "vehicle": "bicycle",
+    "name": {
+      "th": "ระฆังลม",
+      "en": "Wind Bell"
+    },
+    "base": "#3A5960",
+    "stripe": "#DDAA58",
+    "flash": "#F4F2DA",
+    "detail": "Bicycle with sweeping wind ribbons and tiny bells."
+  },
+  {
+    "id": "paint-19-9",
+    "family": "bronze bell",
+    "vehicle": "sedan",
+    "name": {
+      "th": "ระฆังจันทรา",
+      "en": "Moon Bell"
+    },
+    "base": "#432C4B",
+    "stripe": "#D6A24A",
+    "flash": "#F4E6C7",
+    "detail": "Sedan with a crescent cradling a bronze bell."
+  }
+]

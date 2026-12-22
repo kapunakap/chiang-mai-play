@@ -1,0 +1,452 @@
+[
+  {
+    "title": {
+      "th": "วิ่งรับตะวันกับแมวง่วง",
+      "en": "Sunrise Race with a Sleepy Cat"
+    },
+    "rules": {
+      "th": "ผู้เล่นผู้ใหญ่ 2–8 คนสมัครใจเข้าร่วมในแผนที่จำลองช่วงพระอาทิตย์ขึ้น เริ่มพร้อมกันที่ประตูหลัก มช. แล้วแตะจุดตรวจเมฆ ถ้วยกาแฟ และแมวง่วงตามลำดับ จุดแมวอยู่ที่แยกเมญ่า แข่งกับเวลาเท่านั้น ไม่มีการรบกวนกัน",
+      "en": "Two to eight adult players opt in on a virtual sunrise map. Starting together at CMU's main gate, they touch the cloud, coffee cup, and sleepy cat checkpoints in order. The cat is at MAYA intersection. Players race the clock without interfering with one another."
+    },
+    "score": {
+      "th": "สำเร็จเมื่อแตะครบทั้งสามจุดภายใน 120 วินาที ได้ 300 คะแนน บวกจำนวนวินาทีเต็มที่เหลือ ผู้ที่ทำไม่สำเร็จได้ 0 คะแนน คะแนนสูงสุดชนะ",
+      "en": "Touch all three checkpoints within 120 seconds to succeed. Score 300 points plus the number of whole seconds remaining. An unsuccessful player scores 0. The highest score wins."
+    },
+    "tie": {
+      "th": "หากคะแนนเท่ากัน ผู้ที่ใช้เวลาน้อยกว่าเมื่อวัดถึงมิลลิวินาทีชนะ หากยังเท่ากันให้ชนะร่วมกัน แมวไม่รับตัดสิน",
+      "en": "If scores tie, the faster time measured to the millisecond wins. If still tied, players share the win. The cat declines to judge."
+    },
+    "id": "event-00",
+    "minPlayers": 2,
+    "maxPlayers": 8,
+    "mode": "checkpoint race",
+    "start": "CMU main gate",
+    "end": "MAYA intersection",
+    "optIn": true
+  },
+  {
+    "title": {
+      "th": "ส่งรุ่งอรุณ: ผลัดพัสดุ",
+      "en": "Sunrise Delivery: Parcel Relay"
+    },
+    "rules": {
+      "th": "ผู้เล่นวัยผู้ใหญ่ 3–8 คนกดเข้าร่วมโดยสมัครใจ รับบททีมส่งของในเกมจากอ่างแก้วไปมาลินพลาซ่ายามพระอาทิตย์ขึ้น เส้นทางเสมือนแบ่งเป็นช่วงเท่าจำนวนผู้เล่น แต่ละคนต้องถือพัสดุผ่านหนึ่งช่วงแล้วส่งต่อให้คนถัดไป หากทำตก ให้เก็บในเกมแล้วเล่นต่อ ไม่มีการแย่งหรือขัดขวางทีมอื่น",
+      "en": "Three to eight adult players opt in as a courier team in a game set at sunrise, traveling from Ang Kaew Reservoir to Malin Plaza. The virtual route has one leg per player. Each player carries the parcel through one leg and hands it to the next. If it is dropped, pick it up in the game and continue. Teams cannot steal from or obstruct one another."
+    },
+    "score": {
+      "th": "สำเร็จเมื่อพัสดุถึงจุดหมายภายใน 180 วินาทีและผู้เล่นทุกคนได้ถือครบหนึ่งช่วง คะแนนเท่ากับ 1,000 ลบ 2 คะแนนต่อเวลาที่ใช้หนึ่งวินาที โดยปัดเศษวินาทีขึ้น และลบอีก 20 คะแนนต่อการทำตกหนึ่งครั้ง คะแนนต่ำสุดคือ 0 หากไม่สำเร็จได้ 0 คะแนน พัสดุอาจหนัก แต่คณิตศาสตร์เบาอยู่",
+      "en": "Succeed by delivering the parcel within 180 seconds, with every player having carried it through one leg. Score 1,000 minus 2 points per second taken, rounding elapsed time up to a whole second, and minus 20 points per drop. The minimum score is 0; an unsuccessful team scores 0. The parcel may be heavy, but the arithmetic is light."
+    },
+    "tie": {
+      "th": "ทีมสำเร็จที่คะแนนเท่ากันให้ทีมที่ใช้เวลาจริงน้อยกว่าชนะ หากเวลาจริงเท่ากันให้ครองอันดับร่วมกัน",
+      "en": "If successful teams tie on points, the team with the shorter actual elapsed time wins. If their actual times are also equal, they share the rank."
+    },
+    "id": "event-01",
+    "minPlayers": 3,
+    "maxPlayers": 8,
+    "mode": "cooperative courier relay",
+    "start": "Ang Kaew Reservoir",
+    "end": "Malin Plaza",
+    "optIn": true
+  },
+  {
+    "title": {
+      "th": "ล่าเสียงอรุณนิมมาน",
+      "en": "Nimman Sunrise Sound Hunt"
+    },
+    "rules": {
+      "th": "ผู้เล่นตัวละครผู้ใหญ่ 4–8 คนสมัครใจเข้าร่วมในฉากเกมยามอรุณจากแยก MAYA ถึง One Nimman เล่นพร้อมกัน 3 รอบ แต่ละรอบหาเสียงจำลองที่เกมกำหนดบนแผนที่ แล้วแตะจับเสียง ไม่มีการรบกวนผู้เล่นอื่นหรือบันทึกเสียงจริง",
+      "en": "Four to eight players with adult characters opt in to a sunrise game scene from MAYA intersection to One Nimman. Play three rounds simultaneously. In each round, find the game’s designated fictional sound on the map and tap to catch it. No interfering with other players or recording real sounds."
+    },
+    "score": {
+      "th": "จับเสียงที่กำหนดได้ภายในเวลาของรอบถือว่าสำเร็จ ได้รอบละ 3 แต้ม จับผิดหรือหมดเวลาได้ 0 แต้ม รวมคะแนนสามรอบ ใครมากสุดชนะ แม้เสียงกาแฟเดือดจะดูมั่นใจเกินไปหน่อย",
+      "en": "Catch the designated sound within the round’s time limit to succeed and earn 3 points; a wrong catch or timeout earns 0. Add the three rounds: the highest total wins, even if the bubbling-coffee sound seems rather overconfident."
+    },
+    "tie": {
+      "th": "หากคะแนนเท่ากัน ผู้ที่ใช้เวลาในเกมรวมสามรอบน้อยกว่าชนะ หากยังเท่ากันให้ชนะร่วม",
+      "en": "If scores are tied, the player with the lowest combined in-game time across all three rounds wins. If still tied, they share the win."
+    },
+    "id": "event-02",
+    "minPlayers": 4,
+    "maxPlayers": 8,
+    "mode": "spontaneous location sound hunt",
+    "start": "MAYA intersection",
+    "end": "One Nimman",
+    "optIn": true
+  },
+  {
+    "title": {
+      "th": "จอดรับตะวัน",
+      "en": "Sunrise Parking"
+    },
+    "rules": {
+      "th": "ผู้เล่น 5–8 คนสมัครใจเข้าร่วม แล้วผลัดกันขับรถในเกมจากมาลินพลาซ่าไปยังประตูหลัก มช. ตอนพระอาทิตย์ขึ้น จากนั้นจอดในช่องเป้าหมาย คนละ 3 ครั้ง ไม่มีการชนหรือขัดขวางกันในเกม",
+      "en": "Five to eight players opt in, then take turns driving in-game from Malin Plaza to CMU’s main gate at sunrise. Each gets three parking attempts. Players cannot collide with or obstruct one another."
+    },
+    "score": {
+      "th": "จอดสำเร็จเมื่อรถหยุดโดยล้อทุกล้ออยู่ในช่อง ตัวรถเอียงจากแนวช่องไม่เกิน 5 องศา และจุดกึ่งกลางรถห่างจากจุดเป้าหมายไม่เกิน 50 ซม. เกมวัดระยะเป็นจำนวนเซนติเมตรเต็ม แต่ละครั้งที่สำเร็จได้ 100 ลบด้วยระยะห่างนั้น ครั้งที่ไม่สำเร็จได้ 0 คะแนน รวมคะแนนทั้ง 3 ครั้ง คะแนนเต็ม 300",
+      "en": "An attempt succeeds when the car stops with all wheels inside the bay, its alignment within 5 degrees of the bay, and its center no more than 50 cm from the target. The game measures distance in whole centimeters. A successful attempt scores 100 minus that distance; a failed attempt scores 0. Add all three scores, for a maximum of 300."
+    },
+    "tie": {
+      "th": "หากคะแนนรวมเท่ากัน ผู้ที่มีคะแนนจากครั้งเดียวสูงกว่าชนะ หากยังเท่ากัน หมายเลขผู้เล่นที่เกมกำหนดตอนเข้าร่วมน้อยกว่าชนะ พระอาทิตย์ไม่ต้องลงคะแนน",
+      "en": "If totals tie, the higher single-attempt score wins. If still tied, the lower player number assigned by the game on joining wins. The sun does not get a vote."
+    },
+    "id": "event-03",
+    "minPlayers": 5,
+    "maxPlayers": 8,
+    "mode": "precision parking challenge",
+    "start": "Malin Plaza",
+    "end": "CMU main gate",
+    "optIn": true
+  },
+  {
+    "title": {
+      "th": "สลาลอมคู่รับอรุณ",
+      "en": "Sunrise Tandem Slalom"
+    },
+    "rules": {
+      "th": "ผู้เล่น 6–8 คนสมัครใจจับคู่เป็น 3–4 ทีม ในฉากเกมจำลองยามอาทิตย์ขึ้น แต่ละคนขี่สกูตเตอร์เสมือนจากวันนิมมานไปอ่างแก้ว ผ่านประตู 6 ประตูตามลำดับภายใน 90 วินาที ไม่มีการชนหรือรบกวนทีมอื่น เป้าหมายคือให้ทั้งคู่ผ่านประตูครบก่อนหมดเวลา",
+      "en": "Six to eight consenting players form three to four pairs. In a fictional sunrise game scene, each player rides a virtual scooter from One Nimman to Ang Kaew Reservoir, passing six gates in order within 90 seconds. Teams cannot collide with or interfere with one another. The goal is for both partners to pass every gate before time expires."
+    },
+    "score": {
+      "th": "ทีมได้ 10 คะแนนต่อประตูที่ทั้งคู่ผ่าน และได้เพิ่ม 2 คะแนนถ้าทั้งคู่ผ่านประตูนั้นห่างกันไม่เกิน 1 วินาที โคมไฟหนึ่งดวงบนสนามให้ 3 คะแนนต่อทีมเมื่อคนใดคนหนึ่งเก็บได้ คะแนนเต็ม 75 ทีมที่คะแนนสูงสุดชนะ ส่วนคู่ที่เข้าเส้นพร้อมกันก็ไม่ต้องเถียงว่าใครนำ",
+      "en": "A team earns 10 points for each gate both partners pass, plus 2 points if they pass that gate no more than one second apart. One lantern on the course awards 3 points per team when either partner collects it. The maximum is 75 points; the highest score wins. Partners who finish together needn’t argue over who led."
+    },
+    "tie": {
+      "th": "หากคะแนนเท่ากัน ทีมที่สมาชิกคนหลังผ่านประตูสุดท้ายได้เร็วกว่าเป็นฝ่ายชนะ หากเวลาเท่ากัน หรือไม่มีทีมใดผ่านครบ ให้ชนะร่วมกัน",
+      "en": "If scores are tied, the team whose second partner passed the final gate sooner wins. If those times are equal, or neither team completed all gates, they share the win."
+    },
+    "id": "event-04",
+    "minPlayers": 6,
+    "maxPlayers": 8,
+    "mode": "paired scooter slalom",
+    "start": "One Nimman",
+    "end": "Ang Kaew Reservoir",
+    "optIn": true
+  },
+  {
+    "title": {
+      "th": "แรลลี่ภาพเช้า ประตู มช. ถึงแยกเมญ่า",
+      "en": "Sunrise Snapshot Rally: CMU Gate to MAYA Intersection"
+    },
+    "rules": {
+      "th": "กิจกรรมสมัครใจสำหรับผู้เล่น 2–8 คนในฉากเกมยามพระอาทิตย์ขึ้น จากประตูหลัก มช. ถึงแยกเมญ่า ผู้เล่นแต่ละคนถ่ายภาพในเกม 3 ใบ: ประตูในแสงเช้า จักรยานสีเหลือง และเงาแมวที่แยก ไม่มีการปะทะหรือรบกวนผู้เล่นอื่น แมวอาจไม่สนใจกล้อง ซึ่งถือว่ามีคาแรกเตอร์",
+      "en": "An opt-in event for 2–8 players in a sunrise game scene, from CMU’s main gate to MAYA intersection. Each player takes three in-game photos: the gate in morning light, a yellow bicycle, and a cat’s shadow at the intersection. There is no combat or interference with other players. The cat may ignore the camera; that counts as character."
+    },
+    "score": {
+      "th": "ส่งภาพทั้ง 3 ใบก่อนเวลาจบ 3 นาทีจึงถือว่าทำภารกิจสำเร็จ ภาพที่มีวัตถุตามโจทย์ได้ใบละ 10 คะแนน ภาพที่มีวัตถุอยู่กลางกรอบได้เพิ่มใบละ 2 คะแนน รวมสูงสุด 36 คะแนน ผู้สำเร็จภารกิจที่ได้คะแนนสูงสุดชนะ",
+      "en": "Submit all three photos before the three-minute timer ends to complete the rally. Each photo containing its requested subject earns 10 points; each with that subject centered earns 2 more, for a maximum of 36. The finisher with the highest score wins."
+    },
+    "tie": {
+      "th": "หากคะแนนเท่ากัน ผู้ที่ส่งภาพครบก่อนชนะ หากเวลาส่งเท่ากันด้วย ให้ชนะร่วมกัน",
+      "en": "If scores tie, the player who submitted all three photos first wins. If submission times also match, they share the win."
+    },
+    "id": "event-05",
+    "minPlayers": 2,
+    "maxPlayers": 8,
+    "mode": "pop-up photo rally",
+    "start": "CMU main gate",
+    "end": "MAYA intersection",
+    "optIn": true
+  },
+  {
+    "title": {
+      "th": "วิ่งรับฝน ส่งร่มดิจิทัล",
+      "en": "Rain Run: Digital Umbrella Delivery"
+    },
+    "rules": {
+      "th": "ผู้เล่น 3–8 คนกดเข้าร่วมเอง แล้วแข่งในฉากฝนจำลองจากอ่างแก้วถึงมาลินพลาซ่า ภายใน 5 นาที แตะจุดตรวจเสมือนรูปกบ เมฆ และร่มตามลำดับ ก่อนแตะเส้นชัย ไม่มีการขัดขวางกัน ฝนในเกมตกฟรี ร่มก็เช่นกัน",
+      "en": "Three to eight players opt in, then race through a simulated rainy scene from Ang Kaew Reservoir to Malin Plaza within 5 minutes. Tap the virtual frog, cloud, and umbrella checkpoints in order, then tap the finish. Players cannot interfere with one another. The rain is free; so are the umbrellas."
+    },
+    "score": {
+      "th": "แต่ละจุดตรวจที่แตะถูกลำดับได้ 10 คะแนน แตะเส้นชัยหลังผ่านครบทั้งสามจุดได้อีก 20 คะแนน รวมสูงสุด 50 คะแนน เมื่อหมดเวลา ผู้เล่นที่มีคะแนนสูงสุดชนะ",
+      "en": "Each checkpoint tapped in order earns 10 points. Tapping the finish after all three earns another 20, for a maximum of 50. When time expires, the highest score wins."
+    },
+    "tie": {
+      "th": "หากคะแนนเท่ากัน ผู้ที่ทำคะแนนครั้งล่าสุดได้ในเวลาน้อยกว่าชนะ หากเวลานั้นเท่ากัน หรือทุกคนที่เสมอมี 0 คะแนน ให้ชนะร่วมกัน",
+      "en": "If scores are tied, the player who reached their last scoring action in less time wins. If those times are equal, or all tied players have 0 points, they share the win."
+    },
+    "id": "event-06",
+    "minPlayers": 3,
+    "maxPlayers": 8,
+    "mode": "checkpoint race",
+    "start": "Ang Kaew Reservoir",
+    "end": "Malin Plaza",
+    "optIn": true
+  },
+  {
+    "title": {
+      "th": "ผลัดพัสดุฝ่าสายฝน",
+      "en": "Rainy Parcel Relay"
+    },
+    "rules": {
+      "th": "ผู้เล่น 4–8 คนสมัครใจเข้าทีม แล้วผลัดกันถือพัสดุในแผนที่เกมสมมติจากแยก MAYA ไป One Nimman ส่งต่อด้วยปุ่มส่งพัสดุ โดยทุกคนต้องถือคนละครั้งก่อนคนสุดท้ายแตะจุดหมาย ไม่มีการแย่งพัสดุหรือขัดขวางผู้เล่นอื่น",
+      "en": "Four to eight players opt in as a team and relay a parcel across a fictional game map from MAYA intersection to One Nimman. Use the handoff button; everyone must carry it exactly once before the last carrier touches the finish. There is no stealing or obstructing other players."
+    },
+    "score": {
+      "th": "สำเร็จเมื่อทำครบภายใน 3 นาที เริ่มที่ 100 คะแนน หัก 5 คะแนนทุกครั้งที่ผู้ถือเหยียบแอ่งน้ำ และบวก 10 คะแนนต่อเวลาที่เหลือครบทุก 10 วินาที คะแนนต่ำสุดคือ 0 หากไม่สำเร็จได้ 0 คะแนน พัสดุอาจเปียก แต่ยังรักษามารยาทดีอยู่",
+      "en": "Succeed by finishing within 3 minutes. Start with 100 points, subtract 5 each time the carrier steps in a puddle, and add 10 for each full 10 seconds remaining. The minimum score is 0; an unsuccessful team scores 0. The parcel may be damp, but it remains polite."
+    },
+    "tie": {
+      "th": "หากทีมที่สำเร็จได้คะแนนเท่ากัน ทีมที่เหยียบแอ่งน้ำน้อยกว่าชนะ หากยังเท่ากันให้ชนะร่วมกัน",
+      "en": "If successful teams tie on points, the team with fewer puddle steps wins. If still tied, they share the win."
+    },
+    "id": "event-07",
+    "minPlayers": 4,
+    "maxPlayers": 8,
+    "mode": "cooperative courier relay",
+    "start": "MAYA intersection",
+    "end": "One Nimman",
+    "optIn": true
+  },
+  {
+    "title": {
+      "th": "หูผึ่งกลางฝน: มาลินถึงประตู มช.",
+      "en": "Rainy Ears: Malin to the CMU Gate"
+    },
+    "rules": {
+      "th": "ผู้ใหญ่ 5–8 คนสมัครใจเข้าร่วมได้ทันที บนแผนที่เกมจำลองเส้นทางจากมาลินพลาซ่าถึงประตูหลัก มช. ท่ามกลางฝน ผู้เล่นแต่ละคนแตะหาเสียงสมมติ 6 จุด แล้วเลือกที่มาของเสียงจาก 3 ตัวเลือก เสียงอาจเป็นกบใส่เสื้อกันฝน—ในเกมเท่านั้น ไม่มีการรบกวนผู้เล่นคนอื่น",
+      "en": "Five to eight adults can opt in and play immediately on a rainy game map representing the route from Malin Plaza to CMU’s main gate. Each player finds six fictional sound markers and picks each sound’s source from three choices. One might be a frog in a raincoat—in the game only. Players do not disturb one another."
+    },
+    "score": {
+      "th": "ตอบถูกจุดละ 2 คะแนน ตอบผิดหรือไม่ตอบได้ 0 คะแนน ตอบถูกอย่างน้อย 4 จาก 6 จุดถือว่าผ่าน ผู้ผ่านที่ได้คะแนนสูงสุดชนะ หากไม่มีใครผ่าน เกมจบโดยไม่มีผู้ชนะ",
+      "en": "Each correct answer earns 2 points; a wrong or missing answer earns 0. Identifying at least 4 of the 6 sounds counts as success. The successful player with the highest score wins; if nobody succeeds, there is no winner."
+    },
+    "tie": {
+      "th": "หากคะแนนสูงสุดเสมอกัน ผู้เสมอตอบเสียงพิเศษอีก 1 จุด ผู้ตอบถูกชนะ หากยังเสมอให้เกมสุ่มเลือกผู้ชนะจากผู้ที่ยังเสมอกัน",
+      "en": "If the top score is tied, the tied players identify one bonus sound. A correct answer wins; if a tie remains, the game randomly selects a winner from those still tied."
+    },
+    "id": "event-08",
+    "minPlayers": 5,
+    "maxPlayers": 8,
+    "mode": "spontaneous location sound hunt",
+    "start": "Malin Plaza",
+    "end": "CMU main gate",
+    "optIn": true
+  },
+  {
+    "title": {
+      "th": "จอดเป๊ะกลางฝน",
+      "en": "Rainy-Day Precision Park"
+    },
+    "rules": {
+      "th": "ผู้เล่น 6–8 คนสมัครใจร่วมเกม แต่ละคนขับรถเกมในเลนส่วนตัวจากวันนิมมานไปอ่างแก้วท่ามกลางฝน แล้วจอดในช่องเรืองแสงให้รถหยุดนิ่ง 2 วินาทีภายใน 90 วินาที สำเร็จเมื่อค่าคลาดเคลื่อนบนหน้าจอไม่เกิน 20 ซม. ไม่มีการชนหรือรบกวนกัน",
+      "en": "Six to eight players opt in. Each drives a game vehicle in a private lane from One Nimman to Ang Kaew Reservoir through rain, then parks in a glowing bay and stays still for 2 seconds within 90 seconds. Success requires a displayed position error of no more than 20 cm. Players cannot collide with or disrupt one another."
+    },
+    "score": {
+      "th": "ผู้ที่จอดสำเร็จได้ 1,000 คะแนน ลบ 10 คะแนนต่อค่าคลาดเคลื่อน 1 ซม. ตามจำนวนเต็มที่หน้าจอแสดง ผู้ที่ไม่สำเร็จได้ 0 คะแนน คะแนนสูงสุดชนะ ฝนไม่มีสิทธิ์บ่นเรื่องที่จอด",
+      "en": "A successful player scores 1,000 points minus 10 points per whole centimetre of error shown on screen. An unsuccessful player scores 0. Highest score wins; the rain gets no say about the parking."
+    },
+    "tie": {
+      "th": "หากคะแนนสูงสุดเท่ากัน ผู้ที่ใช้เวลาน้อยกว่าจนรถหยุดนิ่งครบ 2 วินาทีชนะ หากเวลายังเท่ากันให้ชนะร่วมกัน หากไม่มีใครสำเร็จ ถือว่าไม่มีผู้ชนะ",
+      "en": "If the top scores tie, the player who completes the 2-second stop sooner wins. If their times also match, they share the win. If nobody succeeds, there is no winner."
+    },
+    "id": "event-09",
+    "minPlayers": 6,
+    "maxPlayers": 8,
+    "mode": "precision parking challenge",
+    "start": "One Nimman",
+    "end": "Ang Kaew Reservoir",
+    "optIn": true
+  },
+  {
+    "title": {
+      "th": "สลาลมคู่ ฝนพรำหน้ามช.",
+      "en": "Rainy Tandem Slalom"
+    },
+    "rules": {
+      "th": "ในฉากเกมสมมติ ผู้เล่นวัยผู้ใหญ่ 2–8 คนสมัครใจจับคู่ขี่สกู๊ตเตอร์จากประตูหลัก มช. ไปยังแยกเมญ่า คู่ละรอบ ผ่านประตูเรืองแสง 3 แห่งกลางสายฝน หากผู้เล่นเป็นเลขคี่ คนที่เหลือรอชมโดยสมัครใจ แต่ละคู่มีเวลา 30 วินาที และจะสำเร็จเมื่อทั้งคู่ผ่านประตูครบตามลำดับภายในเวลา ไม่มีการปะทะหรือขัดขวางคู่อื่น ฝนเป็นกรรมการที่เงียบขรึมดี",
+      "en": "In a fictional game scene, 2–8 adult players opt in and form pairs. Each pair takes a turn riding scooters from CMU main gate to MAYA intersection through three glowing gates in the rain. If the player count is odd, the remaining player may watch voluntarily. Each pair has 30 seconds and succeeds if both players clear every gate in order within that time. There is no contact with or interference against other pairs. The rain makes a suitably quiet referee."
+    },
+    "score": {
+      "th": "คู่ที่สำเร็จได้ 10 คะแนนต่อประตูที่ทั้งคู่ผ่าน บวก 1 คะแนนต่อวินาทีเต็มที่เหลือจาก 30 วินาที เวลาหยุดเมื่อคนที่สองผ่านประตูสุดท้าย คู่ที่ไม่สำเร็จได้ 0 คะแนน คู่ที่คะแนนสูงสุดชนะ",
+      "en": "A successful pair earns 10 points for each gate both players clear, plus 1 point for each full second remaining out of 30. The clock stops when the second player clears the final gate. An unsuccessful pair scores 0. The highest-scoring pair wins."
+    },
+    "tie": {
+      "th": "หากคะแนนเสมอ คู่ที่คนที่สองผ่านประตูสุดท้ายด้วยเวลาน้อยกว่าชนะ โดยเทียบเวลาถึงหนึ่งในร้อยวินาที หากยังเสมอให้ชนะร่วมกัน",
+      "en": "If scores are tied, the pair whose second player cleared the final gate in the shorter time wins, comparing times to the hundredth of a second. If still tied, they share the win."
+    },
+    "id": "event-10",
+    "minPlayers": 2,
+    "maxPlayers": 8,
+    "mode": "paired scooter slalom",
+    "start": "CMU main gate",
+    "end": "MAYA intersection",
+    "optIn": true
+  },
+  {
+    "title": {
+      "th": "แรลลี่ฝนปรอย: จากอ่างแก้วถึงมาลิน",
+      "en": "Drizzle Rally: Ang Kaew to Malin"
+    },
+    "rules": {
+      "th": "ผู้เล่นวัยผู้ใหญ่ 3–8 คนกดเข้าร่วมโดยสมัครใจ ในฉากจำลองยามฝนตก ถ่ายภาพในเกมคนละหนึ่งภาพสำหรับแต่ละจุด: อ่างแก้ว ทางเชื่อม และมาลินพลาซ่า แต่ละภาพต้องมีของเป้าหมายประจำจุดตามที่เกมแสดง จะถ่ายเดี่ยวก็ได้ ไม่มีการขัดขวางผู้เล่นอื่น ร่มในเกมอาจดูภูมิใจเกินเหตุ",
+      "en": "Three to eight adult players opt in. In a rainy simulated scene, each player takes one in-game photo at each stop: Ang Kaew, the connecting path, and Malin Plaza. Each photo must include that stop’s target object, shown by the game. Solo photos are fine; players cannot interfere with one another. The in-game umbrellas may look excessively proud."
+    },
+    "score": {
+      "th": "แต่ละภาพได้ 2 คะแนนถ้าเห็นของเป้าหมาย และอีก 1 คะแนนถ้าเห็นเม็ดฝน รวมสูงสุด 9 คะแนน ภารกิจสำเร็จเมื่อส่งครบทั้งสามภาพและได้อย่างน้อย 6 คะแนน ผู้สำเร็จที่มีคะแนนสูงสุดชนะ",
+      "en": "Each photo earns 2 points if the target is visible and 1 more if raindrops are visible, for a maximum of 9. Complete the rally by submitting all three photos and earning at least 6 points. The successful player with the highest score wins."
+    },
+    "tie": {
+      "th": "หากคะแนนเท่ากัน ผู้ที่ส่งภาพที่สามก่อนชนะ หากส่งพร้อมกันให้ชนะร่วม",
+      "en": "If scores are tied, the player who submitted their third photo first wins. If those submissions were simultaneous, they share the win."
+    },
+    "id": "event-11",
+    "minPlayers": 3,
+    "maxPlayers": 8,
+    "mode": "pop-up photo rally",
+    "start": "Ang Kaew Reservoir",
+    "end": "Malin Plaza",
+    "optIn": true
+  },
+  {
+    "title": {
+      "th": "แข่งโคมยิ้มยามเย็น",
+      "en": "Evening Lantern Smile Race"
+    },
+    "rules": {
+      "th": "ผู้เล่นผู้ใหญ่ 4–8 คนสมัครใจเข้าร่วมในฉากเกมยามเย็น เริ่มที่สี่แยก MAYA แตะจุดโคมเสมือน 3 จุดตามลำดับ แล้วแตะเส้นชัยที่ One Nimman ภายใน 90 วินาที ไม่มีการขัดขวางผู้เล่นอื่น โคมแต่ละดวงรออย่างใจเย็นเสมอ",
+      "en": "Four to eight adult players opt in to an evening game scene. Start at MAYA intersection, tap three virtual lantern checkpoints in order, then tap the finish at One Nimman within 90 seconds. Players cannot interfere with one another. The lanterns are always patient."
+    },
+    "score": {
+      "th": "แตะโคมถูกลำดับได้จุดละ 10 คะแนน และได้อีก 20 คะแนนเมื่อถึงเส้นชัยหลังครบทั้ง 3 จุดภายในเวลา คะแนนสูงสุดในกลุ่มผู้เข้าเส้นชัยชนะ หากไม่มีใครเข้าเส้นชัยทัน จะไม่มีผู้ชนะ",
+      "en": "Earn 10 points for each lantern tapped in order, plus 20 for finishing after all three within the time limit. The highest-scoring finisher wins. If nobody finishes in time, there is no winner."
+    },
+    "tie": {
+      "th": "หากคะแนนเท่ากัน ผู้เข้าเส้นชัยเร็วกว่าชนะ หากเวลาเท่ากันด้วย ให้ชนะร่วมกัน",
+      "en": "If scores are tied, the faster finisher wins. If their times also match, they share the win."
+    },
+    "id": "event-12",
+    "minPlayers": 4,
+    "maxPlayers": 8,
+    "mode": "checkpoint race",
+    "start": "MAYA intersection",
+    "end": "One Nimman",
+    "optIn": true
+  },
+  {
+    "title": {
+      "th": "ผลัดส่งพัสดุยามเย็น: มาลินพลาซ่าสู่ประตูหลัก มช.",
+      "en": "Evening Parcel Relay: Malin Plaza to CMU Main Gate"
+    },
+    "rules": {
+      "th": "ผู้ใหญ่ 5–8 คนกดยินยอมเข้าร่วมทีมเดียวกัน ในฉากเกมยามเย็น แต่ละคนรับหน้าที่ส่งพัสดุหนึ่งช่วงตามลำดับ แตะเก็บโคมดิจิทัลได้ช่วงละ 2 ดวง แล้วกดส่งต่อให้คนถัดไป ทีมชนะเมื่อทุกคนส่งครบและพัสดุถึงประตูหลักภายใน 3 นาที ไม่มีการขัดขวางผู้เล่นอื่น พัสดุอาจบ่นช้า แต่ไม่เคยช่วยถือ",
+      "en": "Five to eight adults opt in to one team. In the evening game scene, each player carries the parcel for one leg in turn, tapping up to two digital lanterns on their leg before pressing the handoff button. The team succeeds if everyone completes their leg and the parcel reaches the main gate within 3 minutes. Players cannot interfere with others. The parcel may complain about the pace, but never offers to help."
+    },
+    "score": {
+      "th": "โคมแต่ละดวงได้ 10 คะแนน และได้โบนัส 20 คะแนนเมื่อทำภารกิจสำเร็จ หากไม่สำเร็จจะได้เฉพาะคะแนนโคม",
+      "en": "Each lantern is worth 10 points, plus a 20-point bonus for completing the mission. Unsuccessful teams keep only their lantern points."
+    },
+    "tie": {
+      "th": "หากคะแนนเท่ากัน ทีมที่ส่งครบมากช่วงกว่าชนะ หากยังเท่ากันและทั้งสองทีมทำสำเร็จ ทีมที่ใช้เวลาน้อยกว่าชนะ มิฉะนั้นถือว่าเสมอ",
+      "en": "If scores are tied, the team with more completed legs wins. If still tied and both teams succeeded, the faster finish wins. Otherwise, the teams share the rank."
+    },
+    "id": "event-13",
+    "minPlayers": 5,
+    "maxPlayers": 8,
+    "mode": "cooperative courier relay",
+    "start": "Malin Plaza",
+    "end": "CMU main gate",
+    "optIn": true
+  },
+  {
+    "title": {
+      "th": "ล่าเสียงเย็นจากวันนิมมานสู่อ่างแก้ว",
+      "en": "The Evening Sound Hunt: One Nimman to Ang Kaew"
+    },
+    "rules": {
+      "th": "ผู้เล่น 6–8 คนเข้าร่วมโดยสมัครใจ ในฉากจำลองยามเย็นจากวันนิมมานถึงอ่างเก็บน้ำอ่างแก้ว เล่น 3 รอบ แต่ละรอบทุกคนเลือกเสียงสมมติพร้อมกันหนึ่งเสียง: กระดิ่งง่วง กบฮัมเพลง หรือกาน้ำถอนใจ",
+      "en": "For 6–8 consenting players, set in a fictional evening scene from One Nimman to Ang Kaew Reservoir. Play three rounds. Each round, everyone simultaneously chooses one imaginary sound: a sleepy bell, a humming frog, or a sighing kettle."
+    },
+    "score": {
+      "th": "แต่ละรอบ ถ้ามีผู้เลือกเสียงเดียวกันพอดี 2 คน แต่ละคนได้ 2 คะแนน; ถ้ามีพอดี 3 คน แต่ละคนได้ 1 คะแนน; จำนวนอื่นได้ 0 คะแนน ทีมทำภารกิจสำเร็จเมื่อรวมกันได้อย่างน้อย 12 คะแนนตลอด 3 รอบ และผู้เล่นทุกคนได้คะแนนอย่างน้อย 1 คะแนน",
+      "en": "Each round, if exactly two players choose the same sound, each earns 2 points; if exactly three choose it, each earns 1 point; any other group size earns 0. The team succeeds with at least 12 total points across three rounds, provided every player scores at least once."
+    },
+    "tie": {
+      "th": "หากคะแนนส่วนตัวสูงสุดเท่ากัน ให้เทียบคะแนนรอบแรก แล้วจึงรอบที่สอง หากยังเท่ากันให้ชนะร่วมกัน กบไม่ขอตัดสิน",
+      "en": "If the highest individual scores are tied, compare round-one scores, then round-two scores. If still tied, share the win. The frog declines to judge."
+    },
+    "id": "event-14",
+    "minPlayers": 6,
+    "maxPlayers": 8,
+    "mode": "spontaneous location sound hunt",
+    "start": "One Nimman",
+    "end": "Ang Kaew Reservoir",
+    "optIn": true
+  },
+  {
+    "title": {
+      "th": "จอดเป๊ะรับลมเย็น",
+      "en": "Evening Precision Park"
+    },
+    "rules": {
+      "th": "ผู้เล่นผู้ใหญ่ 2–8 คนสมัครใจเข้าร่วม ฉากเกมยามเย็นทอดจากประตูหลัก มช. ถึงแยกเมญ่า แต่ละคนเล่นแยกกัน 3 รอบ กดหยุดรถจำลองให้ใกล้กึ่งกลางช่องจอดที่สุด ไม่มีการชนหรือขัดขวางกัน",
+      "en": "Two to eight adult players opt in. The evening game scene stretches from CMU main gate to MAYA intersection. Each player takes three separate turns, pressing stop to park a simulated car as close to the center of the bay as possible. Players cannot collide or interfere."
+    },
+    "score": {
+      "th": "แต่ละรอบสำเร็จเมื่อกดหยุดรถในช่องจอด เกมวัดระยะจากกึ่งกลางเป็นจำนวนเต็ม 0–100 หน่วย ได้คะแนน 100 ลบระยะนั้น หากหยุดนอกช่องได้ 0 คะแนน รวมคะแนนทั้ง 3 รอบ ผู้ได้คะแนนรวมสูงสุดชนะ จอดเป๊ะได้ 100 แต้มและสิทธิ์ยิ้มเงียบ ๆ",
+      "en": "A turn succeeds when the car stops inside the bay. The game measures the distance from the center as a whole number from 0 to 100 units; the score is 100 minus that distance. Stopping outside the bay scores 0. Scores are totaled over three turns, and the highest total wins. A perfect park earns 100 points and the right to smile quietly."
+    },
+    "tie": {
+      "th": "หากคะแนนรวมเท่ากัน ผู้ที่จอดตรงกลางระยะ 0 หน่วยได้มากกว่าชนะ หากยังเท่ากันให้ชนะร่วมกัน",
+      "en": "If totals are tied, the player with more zero-distance parks wins. If still tied, they share the win."
+    },
+    "id": "event-15",
+    "minPlayers": 2,
+    "maxPlayers": 8,
+    "mode": "precision parking challenge",
+    "start": "CMU main gate",
+    "end": "MAYA intersection",
+    "optIn": true
+  },
+  {
+    "title": {
+      "th": "สลาลอมคู่ยามเย็น: อ่างแก้วถึงมาลิน",
+      "en": "Evening Pair Slalom: Ang Kaew to Malin"
+    },
+    "rules": {
+      "th": "เกมจำลองสำหรับผู้ใหญ่ 3–8 คนที่สมัครใจร่วมเล่น ทุกคนจับคู่กับผู้เล่นคนอื่นคนละหนึ่งรอบ ในแต่ละรอบ คู่หูขี่สกูตเตอร์เสมือนจริงผ่านประตู 6 ประตูตามลำดับภายใน 60 วินาที รอบนั้นสำเร็จเมื่อทั้งคู่ผ่านครบทุกประตูทันเวลา ไม่มีการชนหรือขัดขวางกัน มีแต่ความเร่งรีบแบบสุภาพ",
+      "en": "A simulated game for 3–8 consenting adults. Everyone pairs with each other player once. In each run, partners ride virtual scooters through six gates in order within 60 seconds. A run succeeds when both pass all six gates in time. There is no collision or interference, only polite urgency."
+    },
+    "score": {
+      "th": "คู่ได้ 10 คะแนนต่อประตูที่ทั้งคู่ผ่านทันเวลา และอีก 20 คะแนนถ้ารอบนั้นสำเร็จ ผู้เล่นแต่ละคนได้รับคะแนนเต็มของคู่ในแต่ละรอบ แล้วรวมคะแนนทุกรอบ ผู้ที่มีคะแนนรวมสูงสุดชนะ",
+      "en": "A pair earns 10 points for each gate both pass in time, plus 20 points for a successful run. Each player receives the pair’s full score for each run; scores are then totaled. The highest total wins."
+    },
+    "tie": {
+      "th": "หากคะแนนรวมเท่ากัน ผู้ที่มีรอบสำเร็จมากกว่าชนะ หากยังเท่ากัน ให้ครองชัยร่วมกัน",
+      "en": "If totals are tied, the player with more successful runs wins. If still tied, they share the win."
+    },
+    "id": "event-16",
+    "minPlayers": 3,
+    "maxPlayers": 8,
+    "mode": "paired scooter slalom",
+    "start": "Ang Kaew Reservoir",
+    "end": "Malin Plaza",
+    "optIn": true
+  },
+  {
+    "title": {
+      "th": "แรลลี่รูปโคมขี้อาย",
+      "en": "The Shy Lantern Photo Rally"
+    },
+    "rules": {
+      "th": "ผู้เล่น 4–8 คนสมัครใจเข้าร่วมป๊อปอัปยามเย็นบนฉากในเกมจากแยกเมญ่าไปวันนิมมาน เล่น 3 รอบ แต่ละรอบเลือกท่าและพร็อพในเกมอย่างละหนึ่ง แล้วส่งภาพโคมขี้อายตามการ์ดโจทย์ โคมไม่รีบไปไหน แต่ชอบแต่งตัว",
+      "en": "Four to eight players opt in to an evening pop-up set on an in-game scene from MAYA intersection to One Nimman. Play three rounds: each round, choose one in-game pose and one prop, then submit a photo of the shy lantern to match the prompt card. The lantern is in no hurry, but it does like to dress up."
+    },
+    "score": {
+      "th": "ส่งภาพสำเร็จเมื่อเลือกทั้งท่าและพร็อพก่อนหมดเวลารอบ ได้ 2 คะแนนต่อสิ่งที่ตรงกับการ์ด และโบนัส 1 คะแนนเมื่อตรงทั้งคู่ รวมสูงสุด 5 คะแนนต่อรอบ ภาพที่ไม่ส่งหรือส่งไม่ทันได้ 0 คะแนน ผู้มีคะแนนรวมสูงสุดชนะ",
+      "en": "A photo succeeds when both a pose and a prop are selected before the round timer expires. Score 2 points for each match with the card, plus 1 bonus point for matching both: a maximum of 5 per round. An unsubmitted or late photo scores 0. The highest total wins."
+    },
+    "tie": {
+      "th": "หากคะแนนรวมเท่ากัน ผู้ที่ส่งภาพสำเร็จในรอบสามก่อนชนะ หากยังเท่ากันหรือไม่มีใครส่งสำเร็จในรอบสาม ให้ชนะร่วมกัน",
+      "en": "If totals are tied, the tied player who submitted a successful photo earliest in round three wins. If still tied, or if none submitted successfully in round three, they share the win."
+    },
+    "id": "event-17",
+    "minPlayers": 4,
+    "maxPlayers": 8,
+    "mode": "pop-up photo rally",
+    "start": "MAYA intersection",
+    "end": "One Nimman",
+    "optIn": true
+  }
+]
