@@ -16,7 +16,7 @@ window.addEventListener('unhandledrejection',e=>fail(e.reason));
 
 const compact = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) ||
   (navigator.platform==='MacIntel' && navigator.maxTouchPoints>1);
-for(const src of ['city-c8b487c4d0da4d603314.js',compact?'mobile-f743ed69ff12fe40d58f.js':'desktop-4156e0ae3c88fdb77c62.js','game-8c8d98946b69dda8593e.js']){
+for(const src of ['city-c8b487c4d0da4d603314.js',compact?'mobile-f743ed69ff12fe40d58f.js':'desktop-4156e0ae3c88fdb77c62.js','game-384bd0dc190c78bf4166.js']){
  const script=document.createElement('script');
  script.async=false;
  script.src=src;
